@@ -1,0 +1,602 @@
+[
+  {
+    "number": 1,
+    "question": "Express 0.0000407, correct to 2 significant figures",
+    "options": {
+      "A": "0.0",
+      "B": "0.00004",
+      "C": "0.000041",
+      "D": "0.0000407"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 0,
+    "question": "0000407 to 2 s.f",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "answer": ""
+  },
+  {
+    "number": 0,
+    "question": "000041 (2 s.f)",
+    "options": {
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": ""
+    },
+    "answer": ""
+  },
+  {
+    "number": 2,
+    "question": "If x varies inversely as y and y varies directly as z, what is the relationship between x and z?",
+    "options": {
+      "A": "x α\n z",
+      "B": "x α <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mi>z</mi>\n  </mfrac>\n</math>",
+      "C": "a α z2",
+      "D": "x α <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <msup>\n      <mi>z</mi>\n      <mn>2</mn>\n    </msup>\n  </mfrac>\n</math>"
+    },
+    "answer": "B",
+    "explanation": "x∝ <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>x</mi>\n  <mo>&#x221D;<!-- ∝ --></mo>\n  <mfrac>\n    <mn>1</mn>\n    <mi>y</mi>\n  </mfrac>\n</math>, y ∝ z\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>k</mi>\n    <mi>y</mi>\n  </mfrac>\n</math>\ny = mz\nSince y = mz,\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>k</mi>\n    <mrow>\n      <mi>m</mi>\n      <mi>z</mi>\n    </mrow>\n  </mfrac>\n</math>, where k and m are constants. Hence,\nx ∝ <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mi>z</mi>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 3,
+    "question": "Evaluate <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>3</mn>\n      <mfrac>\n        <mn>1</mn>\n        <mn>4</mn>\n      </mfrac>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>1</mn>\n      <mfrac>\n        <mn>3</mn>\n        <mn>5</mn>\n      </mfrac>\n    </mrow>\n    <mrow>\n      <mn>11</mn>\n      <mfrac>\n        <mn>1</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>5</mn>\n      <mfrac>\n        <mn>1</mn>\n        <mn>3</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math>",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>14</mn>\n    <mn>15</mn>\n  </mfrac>\n</math>",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>13</mn>\n    <mn>15</mn>\n  </mfrac>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>4</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>",
+      "D": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>11</mn>\n    <mn>15</mn>\n  </mfrac>\n</math>"
+    },
+    "answer": "B",
+    "explanation": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>3</mn>\n      <mfrac>\n        <mn>1</mn>\n        <mn>4</mn>\n      </mfrac>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>1</mn>\n      <mfrac>\n        <mn>3</mn>\n        <mn>5</mn>\n      </mfrac>\n    </mrow>\n    <mrow>\n      <mn>11</mn>\n      <mfrac>\n        <mn>1</mn>\n        <mn>3</mn>\n      </mfrac>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>5</mn>\n      <mfrac>\n        <mn>1</mn>\n        <mn>3</mn>\n      </mfrac>\n    </mrow>\n  </mfrac>\n</math> =\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mfrac>\n      <mn>26</mn>\n      <mn>5</mn>\n    </mfrac>\n    <mfrac>\n      <mn>18</mn>\n      <mn>3</mn>\n    </mfrac>\n  </mfrac>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>26</mn>\n    <mn>5</mn>\n  </mfrac>\n  <mo>&#x00F7;<!-- ÷ --></mo>\n  <mfrac>\n    <mn>18</mn>\n    <mn>3</mn>\n  </mfrac>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>26</mn>\n    <mn>5</mn>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <mfrac>\n    <mn>3</mn>\n    <mn>18</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>13</mn>\n    <mn>15</mn>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 4,
+    "question": "The ages of Tunde and Ola are in the ratio 1:2. If the ratio of Ola's age to Musa's age is 4:5, what is the ratio of Tunde's age to Musa's age?",
+    "options": {
+      "A": "1 : 4",
+      "B": "1 : 5",
+      "C": "2 : 5",
+      "D": "5 : 2"
+    },
+    "answer": "C",
+    "explanation": "Tunde: Ola →\n 1 : 2 ; Ola; Musa → 4 : 5\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math> X <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>4</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 5,
+    "question": "If M = {x : 3 ≤ x < 8} and N = {x : 8 <  x ≤ 12}, which of the following is true?\ni. 8 ∈ M ∩ N\nii. 8 ∈ M ∪ N\niii. M ∩ N = ∅",
+    "options": {
+      "A": "iii only",
+      "B": "i and ii",
+      "C": "ii and iii only",
+      "D": "i, ii and iii"
+    },
+    "answer": "A",
+    "explanation": "M = {3, 4, 5, 6, 7,}, N = {9, 10, 11, 12}"
+  },
+  {
+    "number": 6,
+    "question": "Given that a = log 7 and b = log2, express log 35 in terms of a and b.",
+    "options": {
+      "A": "a + b + 1",
+      "B": "ab - 1",
+      "C": "a - b + 1",
+      "D": "b - a + 1"
+    },
+    "answer": "C",
+    "explanation": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>log</mi>\n      <mo>&#x2061;<!-- ⁡ --></mo>\n      <mn>7</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mi>log</mi>\n      <mo>&#x2061;<!-- ⁡ --></mo>\n      <mn>10</mn>\n    </mrow>\n    <mrow>\n      <mi>log</mi>\n      <mo>&#x2061;<!-- ⁡ --></mo>\n      <mn>2</mn>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 7,
+    "question": "If x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math> and y = - 6, evaluate xy - <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>y</mi>\n    <mi>x</mi>\n  </mfrac>\n</math>",
+    "options": {
+      "A": "0",
+      "B": "5",
+      "C": "8",
+      "D": "9"
+    },
+    "answer": "B",
+    "explanation": "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math> and y = -6\nxy - <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>y</mi>\n    <mi>x</mi>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mo>&#x2212;<!-- − --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>6</mn>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>6</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x00F7;<!-- ÷ --></mo>\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>\n= -4 - (-6) X <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>3</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>\n= -4 - (-9)\n= -4 + 9\n= 5"
+  },
+  {
+    "number": 8,
+    "question": "Solve the equation: <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mrow>\n      <mn>5</mn>\n      <mi>x</mi>\n    </mrow>\n  </mfrac>\n  <mo>+</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mi>x</mi>\n  </mfrac>\n</math> = 3",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>3</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>",
+      "D": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>4</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>"
+    },
+    "answer": "B",
+    "explanation": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mrow>\n      <mn>5</mn>\n      <mi>x</mi>\n    </mrow>\n  </mfrac>\n  <mo>+</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mi>x</mi>\n  </mfrac>\n</math> = 3\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>1</mn>\n      <mo>+</mo>\n      <mn>5</mn>\n    </mrow>\n    <mrow>\n      <mn>5</mn>\n      <mi>x</mi>\n    </mrow>\n  </mfrac>\n</math> = 3\n6 = 15x\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>6</mn>\n    <mn>15</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 9,
+    "question": "A sum of N18,100 was shared among 5 boys and 4 girls with each boy taking N20.00 more than each girl. Find a boy's share.",
+    "options": {
+      "A": "N1,820.00",
+      "B": "2,000.00",
+      "C": "N2,020.00",
+      "D": "N2,040.00"
+    },
+    "answer": "C",
+    "explanation": "Let a girl's share = x + 20\n4x + 5(x + 20) = 18,100\n4x + 5x + 100 = 18,100\n9x + 100 = 18,100\n9x = 18,000\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>18</mn>\n      <mo>,</mo>\n      <mn>000</mn>\n    </mrow>\n    <mn>9</mn>\n  </mfrac>\n</math>\nx = 2,000\n∴ Each boy gets N(2,000 + 20)\n = N2,020."
+  },
+  {
+    "number": 10,
+    "question": "One factor of 7x2+33x−10 is",
+    "options": {
+      "A": "7x + 5",
+      "B": "x - 2",
+      "C": "7x - 2",
+      "D": "x - 5"
+    },
+    "answer": "C",
+    "explanation": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>7</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mn>33</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>10</mn>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>7</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mn>35</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>10</mn>\n</math>\n7x (x + 5) - 2 (x + 5)\n(7x - 2) (x + 5)"
+  },
+  {
+    "number": 11,
+    "question": "Solve: - <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>4</mn>\n  </mfrac>\n</math> < <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>3</mn>\n    <mn>4</mn>\n  </mfrac>\n</math> (3x - 2) < <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>",
+    "options": {
+      "A": "- <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>5</mn>\n    <mn>9</mn>\n  </mfrac>\n</math> < x < <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>8</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "B": "-<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>8</mn>\n    <mn>9</mn>\n  </mfrac>\n</math> < x <<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>7</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "C": "- <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>8</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>< x < <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>5</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "D": "-<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>7</mn>\n    <mn>9</mn>\n  </mfrac>\n</math> < x < <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>8</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>"
+    },
+    "answer": "A",
+    "explanation": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mtable columnalign=\"left\">\n    <mtr>\n      <mtd>\n        <mrow>\n          <mfrac><mn>3</mn><mn>4</mn></mfrac>\n          <mo>(</mo>\n            <mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn></mrow>\n          <mo>)</mo>\n          <mo>&lt;</mo>\n          <mfrac><mn>1</mn><mn>2</mn></mfrac>\n          <mo>&nbsp;;&nbsp;</mo>\n          <mfrac><mn>3</mn><mn>4</mn></mfrac>\n          <mo>(</mo>\n            <mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn></mrow>\n          <mo>)</mo>\n          <mo>&gt;</mo>\n          <mfrac><mn>-1</mn><mn>4</mn></mfrac>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mn>3</mn>\n          <mo>(</mo>\n            <mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn></mrow>\n          <mo>)</mo>\n          <mo>&lt;</mo>\n          <mn>2</mn>\n          <mo>&nbsp;;&nbsp;</mo>\n          <mn>3</mn>\n          <mo>(</mo>\n            <mrow><mn>3</mn><mi>x</mi><mo>-</mo><mn>2</mn></mrow>\n          <mo>)</mo>\n          <mo>&gt;</mo>\n          <mrow><mo>-</mo><mn>1</mn></mrow>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mn>9</mn><mi>x</mi><mo>-</mo><mn>6</mn>\n          <mo>&lt;</mo>\n          <mn>2</mn>\n          <mo>&nbsp;;&nbsp;</mo>\n          <mn>9</mn><mi>x</mi><mo>-</mo><mn>6</mn>\n          <mo>&gt;</mo>\n          <mrow><mo>-</mo><mn>1</mn></mrow>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mn>9</mn><mi>x</mi>\n          <mo>&lt;</mo>\n          <mn>8</mn>\n          <mo>&nbsp;;&nbsp;</mo>\n          <mn>9</mn><mi>x</mi>\n          <mo>&gt;</mo>\n          <mn>5</mn>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mfrac><mn>5</mn><mn>9</mn></mfrac>\n          <mo>&lt;</mo>\n          <mi>x</mi>\n          <mo>&lt;</mo>\n          <mfrac><mn>8</mn><mn>9</mn></mfrac>\n        </mrow>\n      </mtd>\n    </mtr>\n  </mtable>\n</math>"
+  },
+  {
+    "number": 12,
+    "question": "Simplify; 3x - (p - x) - (r - p)",
+    "options": {
+      "A": "2x - r",
+      "B": "2x + r",
+      "C": "4x - r",
+      "D": "2x - 2p - r"
+    },
+    "answer": "C",
+    "explanation": "3x - (p - x) - ( r - p)\n= 3x - p + x - r + p\n= 4x - r"
+  },
+  {
+    "number": 13,
+    "question": "An arc of a circle of radius 7.5cm is 7.5cm  long. Find, correct to the nearest degree, the angle which the arc subtends at the centre of the circle. [Take π=<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <mo>=</mo>\n  <mfrac>\n    <mn>22</mn>\n    <mn>7</mn>\n  </mfrac>\n</math>]",
+    "options": {
+      "A": "29o",
+      "B": "57o",
+      "C": "65o",
+      "D": "115o"
+    },
+    "answer": "B",
+    "explanation": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\n  <mtable columnalign=\"left\">\n    <mtr>\n      <mtd>\n        <mrow>\n          <mi>l</mi><mi>a</mi><mi>c</mi>\n          <mo>=</mo>\n          <mfrac>\n            <mi>θ</mi>\n            <mn>360</mn>\n          </mfrac>\n          <mo>×</mo>\n          <mn>2</mn><mi>π</mi><mi>r</mi>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mn>7.5</mn>\n          <mo>=</mo>\n          <mfrac>\n            <mi>θ</mi>\n            <mn>360</mn>\n          </mfrac>\n          <mo>×</mo>\n          <mn>2</mn>\n          <mo>×</mo>\n          <mfrac>\n            <mn>22</mn>\n            <mn>7</mn>\n          </mfrac>\n          <mo>×</mo>\n          <mn>7.5</mn>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mn>7.5</mn>\n          <mo>=</mo>\n          <mfrac>\n            <mrow><mn>330θ</mn></mrow>\n            <mn>2520</mn>\n          </mfrac>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mi>θ</mi>\n          <mo>=</mo>\n          <mfrac>\n            <mn>7.5</mn>\n            <mn>0.1309</mn>\n          </mfrac>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mi>θ</mi>\n          <mo>=</mo>\n          <mn>57.29</mn>\n        </mrow>\n      </mtd>\n    </mtr>\n    <mtr>\n      <mtd>\n        <mrow>\n          <mi>θ</mi>\n          <mo>=</mo>\n          <mn>57</mn>\n          <mo>°</mo>\n        </mrow>\n      </mtd>\n    </mtr>\n  </mtable>\n</math>"
+  },
+  {
+    "number": 14,
+    "question": "Water flows out of a pipe at a rate of 40<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <mi>c</mi>\n  <msup>\n    <mi>m</mi>\n    <mn>2</mn>\n  </msup>\n</math> per seconds into an empty cylinder container of base radius 4cm. Find the height of water in the container after 4 seconds.",
+    "options": {
+      "A": "10 cm",
+      "B": "14 cm",
+      "C": "16 cm",
+      "D": "20 cm"
+    },
+    "answer": "A",
+    "explanation": "Volume of a cylinder = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <msup>\n    <mi>r</mi>\n    <mn>2</mn>\n  </msup>\n  <mi>h</mi>\n</math>\n40<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <mi>c</mi>\n  <msup>\n    <mi>m</mi>\n    <mn>3</mn>\n  </msup>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <mo>.</mo>\n  <msup>\n    <mn>4</mn>\n    <mn>2</mn>\n  </msup>\n  <mi>h</mi>\n</math>\n40<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>c</mi>\n  <msup>\n    <mi>m</mi>\n    <mn>3</mn>\n  </msup>\n</math> = 16h\nh = 2.5cm/sec\nIn 4 seconds, 2.5cm x 4\n= 10cm"
+  },
+  {
+    "number": 15,
+    "question": "The dimensions of water tank are 13cm, 10cm and 70cm. If it is half-filled with water, calculate the volume of water in litres",
+    "options": {
+      "A": "4.55 litres",
+      "B": "7.50 litres",
+      "C": "8.10 litres",
+      "D": "9.55 litres"
+    },
+    "answer": "A",
+    "explanation": "Vol of a cubiod = L x b x h\nv = 13cm  x 10cm x 70cm\n= 9100cm\nSince it is half-filled = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>9100</mn>\n    <mn>2</mn>\n  </mfrac>\n</math> cm\n= 4550cm\n4550cm → 4.55 litres"
+  },
+  {
+    "number": 16,
+    "question": "If the total surface area of a solid hemisphere is equal to its volume, find the radius",
+    "options": {
+      "A": "3.0cm",
+      "B": "4.5cm",
+      "C": "5.0cm",
+      "D": "9.0cm"
+    },
+    "answer": ""
+  },
+  {
+    "number": 17,
+    "question": "Which of the following is true about parallelogram?",
+    "options": {
+      "A": "opposite angles are supplementary",
+      "B": "opposite angles are complementary",
+      "C": "opposite angles are equal",
+      "D": "opposite angles are reflex angles"
+    },
+    "answer": ""
+  },
+  {
+    "number": 18,
+    "question": "Calculate the gradient (slope) of the joining points (-1, 1) and (2, -2)",
+    "options": {
+      "A": "-1",
+      "B": "−<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>2</mn>\n  </mfrac>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>",
+      "D": "1"
+    },
+    "answer": ""
+  },
+  {
+    "number": 19,
+    "question": "If P(2,3) and Q)2, 5) are points on a graph, calculate the length PQ",
+    "options": {
+      "A": "6 units",
+      "B": "5 units",
+      "C": "4 units",
+      "D": "2 units"
+    },
+    "answer": "B",
+    "explanation": "T.S.A of hemisphere = 3<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <msup>\n    <mi>r</mi>\n    <mn>2</mn>\n  </msup>\n</math>\nvol of hemisphere = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mi>&#x03C0;<!-- π --></mi>\n  <msup>\n    <mi>r</mi>\n    <mn>3</mn>\n  </msup>\n</math>\n3<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <msup>\n    <mi>r</mi>\n    <mn>2</mn>\n  </msup>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mi>&#x03C0;<!-- π --></mi>\n  <msup>\n    <mi>r</mi>\n    <mn>3</mn>\n  </msup>\n</math>\n3 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mi>r</mi>\n</math>r\n9 = 2r\nr = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>9</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>\nr = 4.5cm"
+  },
+  {
+    "number": 20,
+    "question": "A bearing of 320o expressed as a compass bearing is",
+    "options": {
+      "A": "N 50o W",
+      "B": "N 40o W",
+      "C": "N 50o E",
+      "D": "N 40o E"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "Given that cos 30o = sin 60o = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>3</mn>\n    <mn>2</mn>\n  </mfrac>\n</math> and sin 30o = cos 60o = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>, evaluate <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>t</mi>\n      <mi>a</mi>\n      <mi>n</mi>\n      <msup>\n        <mn>60</mn>\n        <mi>o</mi>\n      </msup>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mrow>\n      <mn>1</mn>\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>t</mi>\n      <mi>a</mi>\n      <mi>n</mi>\n      <msup>\n        <mn>30</mn>\n        <mi>o</mi>\n      </msup>\n    </mrow>\n  </mfrac>\n</math>",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n    <mo>&#x2212;<!-- − --></mo>\n    <mn>2</mn>\n  </msqrt>\n</math>",
+      "B": "2- <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math>",
+      "D": "-2"
+    },
+    "answer": "C",
+    "explanation": "From the figure above, tan30º = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <msqrt>\n      <mn>3</mn>\n    </msqrt>\n  </mfrac>\n</math>and tan60º = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math>\nso <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>t</mi>\n      <mi>a</mi>\n      <mi>n</mi>\n      <mn>60</mn>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mrow>\n      <mn>1</mn>\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>t</mi>\n      <mi>a</mi>\n      <mi>n</mi>\n      <mn>30</mn>\n    </mrow>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <msqrt>\n      <mn>3</mn>\n    </msqrt>\n    <mn>1</mn>\n  </mfrac>\n  <mo>&#x00F7;<!-- ÷ --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>&#x2212;<!-- − --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mfrac>\n    <mn>1</mn>\n    <msqrt>\n      <mn>3</mn>\n    </msqrt>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>1</mn>\n  </mfrac>\n  <mo>&#x00F7;<!-- ÷ --></mo>\n  <mfrac>\n    <mrow>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <msqrt>\n      <mn>3</mn>\n    </msqrt>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>1</mn>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <mfrac>\n    <msqrt>\n      <mn>3</mn>\n    </msqrt>\n    <mrow>\n      <msqrt>\n        <mn>3</mn>\n      </msqrt>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n  </mfrac>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math>"
+  },
+  {
+    "number": 22,
+    "question": "The average age of a group of 25 girls is 10year. If one girl, aged 12 years and 4 months joins the group, find the new average age of the group",
+    "options": {
+      "A": "10.1 years",
+      "B": "9.3 years",
+      "C": "8.7 years",
+      "D": "8 . 3 years"
+    },
+    "answer": "A",
+    "explanation": "x = 10 ; 10 = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>x</mi>\n    <mn>25</mn>\n  </mfrac>\n</math>\nx = 250\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>250</mn>\n      <mo>+</mo>\n      <mn>12.4</mn>\n    </mrow>\n    <mn>26</mn>\n  </mfrac>\n</math>\nx = 10.09\nx = 10.1 years"
+  },
+  {
+    "number": 23,
+    "question": "In what number base was the addition 1 + nn = 100, where n > 0, done?",
+    "options": {
+      "A": "n - 1",
+      "B": "n + 1",
+      "C": "n",
+      "D": "n + 2"
+    },
+    "answer": "B",
+    "explanation": "Assuming the numbers 1 + nn =100 were added in base n + 1\nn + 1 = n +1 and n + 1 in base n + 1 = 10, write 0 and carry 1, which will be added to the second n, resulting in another n + 1 in base n + 1 = 10.\nSo, putting the result together 1 + nn = 100 provided, the addition was carried out in base n + 1."
+  },
+  {
+    "number": 24,
+    "question": "Simplify; <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n  <mo stretchy=\"false\">(</mo>\n  <msqrt>\n    <mn>6</mn>\n  </msqrt>\n  <mo>+</mo>\n  <mn>2</mn>\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math>",
+    "options": {
+      "A": "4",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n  <mo>+</mo>\n  <mn>4</mn>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n</math>",
+      "D": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n  <mo>+</mo>\n  <mn>4</mn>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n  <mo stretchy=\"false\">(</mo>\n  <msqrt>\n    <mn>6</mn>\n  </msqrt>\n  <mo>+</mo>\n  <mn>2</mn>\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>12</mn>\n  </msqrt>\n</math> + 2x2-2 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math>\n2 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math> - 2 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>3</mn>\n  </msqrt>\n</math> +  4\n= 4"
+    },
+    "answer": ""
+  },
+  {
+    "number": 25,
+    "question": "Three exterior angles of a polygon are 30, 40o and 60o. If the remaining exterior angles are 46o each, name the polygon.",
+    "options": {
+      "A": "decagon",
+      "B": "nonagon",
+      "C": "octagon",
+      "D": "hexagon"
+    },
+    "answer": "C",
+    "explanation": "Sum of all exterior angles is 360o\n360o (30o- 40o)\n360 - (130o)\n230o\nremaining is 46o = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>230</mn>\n    <mn>46</mn>\n  </mfrac>\n</math> = 5\n5 + 3 = 8 sides; Octagon"
+  },
+  {
+    "number": 26,
+    "question": "Simplify the expression <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mi>a</mi>\n        <mn>2</mn>\n      </msup>\n      <msup>\n        <mi>b</mi>\n        <mn>4</mn>\n      </msup>\n      <mo>&#x2212;<!-- − --></mo>\n      <msup>\n        <mi>b</mi>\n        <mn>2</mn>\n      </msup>\n      <msup>\n        <mi>a</mi>\n        <mn>4</mn>\n      </msup>\n    </mrow>\n    <mrow>\n      <mi>a</mi>\n      <mi>b</mi>\n      <mo stretchy=\"false\">(</mo>\n      <mi>a</mi>\n      <mo>+</mo>\n      <mi>b</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n  </mfrac>\n</math>",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>a</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>b</mi>\n    <mn>2</mn>\n  </msup>\n</math>",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>b</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>a</mi>\n    <mn>2</mn>\n  </msup>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>a</mi>\n    <mn>2</mn>\n  </msup>\n  <mi>b</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mi>a</mi>\n  <msup>\n    <mi>b</mi>\n    <mn>2</mn>\n  </msup>\n</math>",
+      "D": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>a</mi>\n  <msup>\n    <mi>b</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>a</mi>\n    <mn>2</mn>\n  </msup>\n  <mi>b</mi>\n</math>"
+    },
+    "answer": "D",
+    "explanation": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mi>a</mi>\n        <mn>2</mn>\n      </msup>\n      <msup>\n        <mi>b</mi>\n        <mn>4</mn>\n      </msup>\n      <mo>&#x2212;<!-- − --></mo>\n      <msup>\n        <mi>b</mi>\n        <mn>2</mn>\n      </msup>\n      <msup>\n        <mi>a</mi>\n        <mn>4</mn>\n      </msup>\n    </mrow>\n    <mrow>\n      <mi>a</mi>\n      <mi>b</mi>\n      <mo stretchy=\"false\">(</mo>\n      <mi>a</mi>\n      <mo>+</mo>\n      <mi>b</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n  </mfrac>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <msup>\n        <mi>a</mi>\n        <mn>2</mn>\n      </msup>\n      <msup>\n        <mi>b</mi>\n        <mn>2</mn>\n      </msup>\n      <mo stretchy=\"false\">(</mo>\n      <msup>\n        <mi>b</mi>\n        <mn>2</mn>\n      </msup>\n      <mo>&#x2212;<!-- − --></mo>\n      <msup>\n        <mi>a</mi>\n        <mn>2</mn>\n      </msup>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n    <mrow>\n      <mi>a</mi>\n      <mi>b</mi>\n      <mo stretchy=\"false\">(</mo>\n      <mi>a</mi>\n      <mo>+</mo>\n      <mi>b</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mi>a</mi>\n      <mi>b</mi>\n      <mo stretchy=\"false\">[</mo>\n      <mo stretchy=\"false\">(</mo>\n      <mi>b</mi>\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>a</mi>\n      <mo stretchy=\"false\">)</mo>\n      <mo stretchy=\"false\">(</mo>\n      <mi>b</mi>\n      <mo>+</mo>\n      <mi>a</mi>\n      <mo stretchy=\"false\">)</mo>\n      <mo stretchy=\"false\">]</mo>\n    </mrow>\n    <mrow>\n      <mi>a</mi>\n      <mo>+</mo>\n      <mi>b</mi>\n    </mrow>\n  </mfrac>\n</math\n= ab(b - a)\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>a</mi>\n  <msup>\n    <mi>b</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <msup>\n    <mi>a</mi>\n    <mn>2</mn>\n  </msup>\n  <mi>b</mi>\n</math>"
+  },
+  {
+    "number": 27,
+    "question": "Find the 6th term of the sequence <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mfrac>\n    <mn>7</mn>\n    <mn>15</mn>\n  </mfrac>\n  <mfrac>\n    <mn>4</mn>\n    <mn>15</mn>\n  </mfrac>\n</math>,...\nA - <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>",
+    "options": {
+      "B": "-<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>5</mn>\n  </mfrac>\n</math>",
+      "C": "- <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>15</mn>\n  </mfrac>\n</math>",
+      "D": "-<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "A": ""
+    },
+    "answer": "A",
+    "explanation": "a = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>, d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>7</mn>\n    <mn>15</mn>\n  </mfrac>\n</math> - <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>\n= 7 - 10\n= −<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>3</mn>\n    </mrow>\n    <mn>15</mn>\n  </mfrac>\n</math>\nd = - −<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>5</mn>\n  </mfrac>\n</math>\nT6 = a + 5d\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math> + <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>5</mn>\n  </mfrac>\n</math>)\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math> - 1\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>2</mn>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>3</mn>\n    </mrow>\n    <mn>3</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>3</mn>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 28,
+    "question": "The roots of a quadratic equation are <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>2</mn>\n  </mfrac>\n</math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math> . Find the equation.",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mi>x</mi>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>",
+      "D": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mi>x</mi>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>"
+    },
+    "answer": "B",
+    "explanation": "(x + <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>) (n -<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>)\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mfrac>\n    <mn>2</mn>\n    <msup>\n      <mn>3</mn>\n      <mi>x</mi>\n    </msup>\n  </mfrac>\n  <mo>+</mo>\n  <mfrac>\n    <mi>x</mi>\n    <mn>2</mn>\n  </mfrac>\n  <mo>&#x2212;<!-- − --></mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>4</mn>\n  <mi>n</mi>\n  <mo>+</mo>\n  <mn>3</mn>\n  <mi>n</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>6</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>&#x2212;<!-- − --></mo>\n  <mi>x</mi>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>"
+  },
+  {
+    "number": 29,
+    "question": "Make x the subject of the relation d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mfrac>\n      <mn>6</mn>\n      <mi>x</mi>\n    </mfrac>\n    <mo>&#x2212;<!-- − --></mo>\n    <mfrac>\n      <mi>y</mi>\n      <mn>2</mn>\n    </mfrac>\n  </msqrt>\n</math>",
+    "options": {
+      "A": "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>6</mn>\n      <mo>+</mo>\n      <mn>12</mn>\n    </mrow>\n    <mrow>\n      <msup>\n        <mi>d</mi>\n        <mn>2</mn>\n      </msup>\n      <mo>+</mo>\n      <mi>y</mi>\n    </mrow>\n  </mfrac>\n</math>",
+      "B": "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>12</mn>\n    <mrow>\n      <msup>\n        <mi>d</mi>\n        <mn>2</mn>\n      </msup>\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>y</mi>\n    </mrow>\n  </mfrac>\n</math>",
+      "C": "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>12</mn>\n    <mi>y</mi>\n  </mfrac>\n  <mo>&#x2212;<!-- − --></mo>\n  <mn>2</mn>\n  <msup>\n    <mi>d</mi>\n    <mn>2</mn>\n  </msup>\n</math>",
+      "D": "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>12</mn>\n    <mrow>\n      <mn>2</mn>\n      <msup>\n        <mi>d</mi>\n        <mn>2</mn>\n      </msup>\n      <mo>+</mo>\n      <mi>y</mi>\n    </mrow>\n  </mfrac>\n</math>"
+    },
+    "answer": "D",
+    "explanation": "d = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mfrac>\n      <mn>6</mn>\n      <mi>x</mi>\n    </mfrac>\n    <mo>&#x2212;<!-- − --></mo>\n    <mfrac>\n      <mi>y</mi>\n      <mn>2</mn>\n    </mfrac>\n  </msqrt>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>d</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>=</mo>\n  <mfrac>\n    <mn>6</mn>\n    <mi>x</mi>\n  </mfrac>\n  <mo>&#x2212;<!-- − --></mo>\n  <mfrac>\n    <mi>y</mi>\n    <mn>2</mn>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>2</mn>\n  <mi>x</mi>\n  <msup>\n    <mi>d</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>=</mo>\n  <mn>12</mn>\n  <mo>&#x2212;<!-- − --></mo>\n  <mi>x</mi>\n  <mi>y</mi>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>2</mn>\n  <mi>x</mi>\n  <msup>\n    <mi>d</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <mi>x</mi>\n  <mi>y</mi>\n  <mo>=</mo>\n  <mn>12</mn>\n</math>\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>12</mn>\n    <mrow>\n      <mn>2</mn>\n      <msup>\n        <mi>d</mi>\n        <mn>2</mn>\n      </msup>\n      <mo>+</mo>\n      <mi>y</mi>\n    </mrow>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 30,
+    "question": "Consider the statements: p it is hot, q: it is raining\nWhich of the following symbols correctly represents the statement \"It is raining if and only if it it is cold\"?",
+    "options": {
+      "A": "p ⟺ ∼q",
+      "B": "p ⟺ q",
+      "C": "∼p ⟺ ∼q",
+      "D": "q ⟺ ∼p"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 31,
+    "question": "Given that t = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mn>2</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>x</mi>\n    </mrow>\n  </msup>\n</math>, find <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mn>2</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>x</mi>\n      <mo>+</mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n</math> in terms of t.",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mi>t</mi>\n  </mfrac>\n</math>",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>t</mi>\n    <mn>2</mn>\n  </mfrac>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mrow>\n      <mn>2</mn>\n      <mi>t</mi>\n    </mrow>\n  </mfrac>\n</math>",
+      "D": "t"
+    },
+    "answer": "A",
+    "explanation": "t = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mn>2</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mi>x</mi>\n    </mrow>\n  </msup>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <msup>\n      <mn>2</mn>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mi>x</mi>\n      </mrow>\n    </msup>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mspace width=\"thickmathspace\" />\n  <mo stretchy=\"false\">&#x27F9;<!-- ⟹ --></mo>\n  <mspace width=\"thickmathspace\" />\n  <msup>\n    <mn>2</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>x</mi>\n    </mrow>\n  </msup>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mi>t</mi>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mn>2</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>x</mi>\n      <mo>+</mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n  <mo>=</mo>\n  <msup>\n    <mn>2</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mi>x</mi>\n    </mrow>\n  </msup>\n  <mo>&#x00D7;<!-- × --></mo>\n  <msup>\n    <mn>2</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>1</mn>\n    </mrow>\n  </msup>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mi>t</mi>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <mn>2</mn>\n  <mo>=</mo>\n  <mfrac>\n    <mn>2</mn>\n    <mi>t</mi>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 32,
+    "question": "Two bottles are drawn with replacement from a crate containing 8 Coke, 12 Fanta, and 4 Sprite bottles. What is the probability that the first is coke and the second is not coke?",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>12</mn>\n  </mfrac>\n</math>",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>6</mn>\n  </mfrac>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "D": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>3</mn>\n    <mn>8</mn>\n  </mfrac>\n</math>"
+    },
+    "answer": "C",
+    "explanation": "Total = 8 + 12 + 4\n= 24\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <mo stretchy=\"false\">(</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n  <mo>+</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>6</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <mfrac>\n    <mrow>\n      <mn>3</mn>\n      <mo>+</mo>\n      <mn>1</mn>\n    </mrow>\n    <mn>6</mn>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <mfrac>\n    <mn>4</mn>\n    <mn>6</mn>\n  </mfrac>\n  <mo>=</mo>\n  <mfrac>\n    <mn>2</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 33,
+    "question": "If the simple interest on a certain amount of money saved in a bank for 5 years at 212% annum is N500.00, calculate the total amount due after 6 years at the same rate",
+    "options": {
+      "A": "N2,500.00",
+      "B": "N2,600.00",
+      "C": "N4,500.00",
+      "D": "N4,600.00"
+    },
+    "answer": "D",
+    "explanation": "P = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>100</mn>\n      <mi>l</mi>\n    </mrow>\n    <mrow>\n      <mi>R</mi>\n      <mi>T</mi>\n    </mrow>\n  </mfrac>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>100</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>500</mn>\n    </mrow>\n    <mrow>\n      <mn>5</mn>\n      <mo>&#x00D7;<!-- × --></mo>\n      <mn>2.5</mn>\n    </mrow>\n  </mfrac>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>50</mn>\n      <mo>,</mo>\n      <mn>000</mn>\n    </mrow>\n    <mn>12.5</mn>\n  </mfrac>\n</math>\n= 4,000\nAnnual interest is <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>500</mn>\n    <mn>5</mn>\n  </mfrac>\n</math> = 100\nfor 6 year = 4,000 + 100 + 100 + 100 + 100 + 100 + 100\n= N 4,600"
+  },
+  {
+    "number": 34,
+    "question": "Calculate the variance of 2, 3, 3, 4, 5, 5, 5, 7, 7 and 9",
+    "options": {
+      "A": "2.2",
+      "B": "3.4",
+      "D": "4.2",
+      "C": ""
+    },
+    "answer": "D",
+    "explanation": "x = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>2</mn>\n      <mo>+</mo>\n      <mn>3</mn>\n      <mo>+</mo>\n      <mn>3</mn>\n      <mo>+</mo>\n      <mn>4</mn>\n      <mo>+</mo>\n      <mn>5</mn>\n      <mo>+</mo>\n      <mn>5</mn>\n      <mo>+</mo>\n      <mn>5</mn>\n      <mo>+</mo>\n      <mn>7</mn>\n      <mo>+</mo>\n      <mn>7</mn>\n      <mo>+</mo>\n      <mn>9</mn>\n    </mrow>\n    <mn>10</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>50</mn>\n    <mn>10</mn>\n  </mfrac>\n</math>\n= 5\nVariance = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mo>&#x2211;<!-- ∑ --></mo>\n      <mrow class=\"MJX-TeXAtom-ORD\">\n        <mo stretchy=\"false\">(</mo>\n        <mi>x</mi>\n        <mo>&#x2212;<!-- − --></mo>\n        <mi>x</mi>\n      </mrow>\n      <msup>\n        <mo stretchy=\"false\">)</mo>\n        <mn>2</mn>\n      </msup>\n    </mrow>\n    <mi>N</mi>\n  </mfrac>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>9</mn>\n      <mo>+</mo>\n      <mn>4</mn>\n      <mo>+</mo>\n      <mn>4</mn>\n      <mo>+</mo>\n      <mn>1</mn>\n      <mo>+</mo>\n      <mn>4</mn>\n      <mo>+</mo>\n      <mn>4</mn>\n      <mo>+</mo>\n      <mn>16</mn>\n    </mrow>\n    <mn>10</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>42</mn>\n    <mn>10</mn>\n  </mfrac>\n</math>\n= 4.2"
+  },
+  {
+    "number": 35,
+    "question": "A circular pond of radius 4m has a path of width 2.5m round it. Find, correct to two decimal places, the area of the path. [Take<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>22</mn>\n    <mn>7</mn>\n  </mfrac>\n</math>]",
+    "options": {
+      "A": "7.83m2",
+      "B": "32.29m2",
+      "C": "50.29m2",
+      "D": "82.50m2"
+    },
+    "answer": "D",
+    "explanation": "Area of path = Area of (pond+path) - Area of pond\nThe area of the pond with the path: The radius = (4 + 2.5)m = 6.5m\nArea = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x03C0;<!-- π --></mi>\n  <mo>&#x00D7;<!-- × --></mo>\n  <msup>\n    <mi>r</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msup>\n</math> = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>22</mn>\n    <mn>7</mn>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <msup>\n    <mn>6.5</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msup>\n  <mo>&#x224A;<!-- ≊ --></mo>\n  <mn>132.79</mn>\n  <msup>\n    <mi>m</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msup>\n</math>\nArea of the pond =  <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>22</mn>\n    <mn>7</mn>\n  </mfrac>\n  <mo>&#x00D7;<!-- × --></mo>\n  <msup>\n    <mn>4</mn>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msup>\n  <mo>&#x224A;<!-- ≊ --></mo>\n  <mn>50.29</mn>\n  <msup>\n    <mi>m</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mn>2</mn>\n    </mrow>\n  </msup>\n</math>\nArea of the path  = (132.79 - 50.29)m^{2} = 82.50m^{2}\\)"
+  },
+  {
+    "number": 36,
+    "question": "Fig. 1 and Fig. 2 are the addition and multiplication tables respectively in modulo 5. Use these tables to solve the equation (n ⊕4)",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "C",
+    "explanation": "(n ⊕ 4) ⊕ 3 = 0 (mod 5)\n(3 ⊕ 4) ⊕ 3\n12 ⊕ 3 = 15 (mod 5)\n(5 x 3 + 0) = 0 (mod 5)"
+  },
+  {
+    "number": 37,
+    "question": "The diagram shows a circle centre O. if <STR = 29º and < RST = 46º, Calculate the value of <STO.",
+    "options": {
+      "A": "12o",
+      "B": "15o",
+      "C": "29o",
+      "D": "34o"
+    },
+    "answer": "B",
+    "explanation": "SOT = 2 x 46 (< at the centre is twice < at circumference) = 92\n2x + 92 = 180( sum of\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mrow>\n      <mn>180</mn>\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>92</mn>\n    </mrow>\n    <mn>2</mn>\n  </mfrac>\n</math> = 44º\n< STO = 44º - 29º\n= 15o"
+  },
+  {
+    "number": 38,
+    "question": "In the diagram, XY is a straight line. <POX = <POQ and <ROY = <QOR. Find the value of <POQ + <ROY.",
+    "options": {
+      "A": "60o",
+      "B": "90o",
+      "C": "100o",
+      "D": "120o"
+    },
+    "answer": ""
+  },
+  {
+    "number": 39,
+    "question": "The diagram shows a circle O. If < ZYW = 33o, find < ZWX",
+    "options": {
+      "A": "33o",
+      "B": "57o",
+      "C": "90o",
+      "D": "100o"
+    },
+    "answer": "B",
+    "explanation": "<POX = <POQ; <ROY = QOR\n2 <POQ + 2 <ROY = 180\n2(<POQ = <ROY) = 180\n<POQ + <ROY = 90"
+  },
+  {
+    "number": 40,
+    "question": "In the diagram, PQ and PS are tangents to the circle O. If PSQ = m, <SPQ = n and <SQR = 33o, find the value of (m + n)",
+    "options": {
+      "A": "103o",
+      "B": "123o",
+      "C": "133o",
+      "D": "143o"
+    },
+    "answer": "B",
+    "explanation": "In <WZX = 90o < subtends In a semi O\n<ZXW = 33º <s in same segment\n<ZWX = 180º - (90o + 33º)\n= 57º"
+  },
+  {
+    "number": 41,
+    "question": "The table gives the distribution of marks obtained by a number of pupils in a class test. Using this information, Find the median of the distribution",
+    "options": {
+      "A": "4",
+      "B": "3",
+      "C": "1",
+      "D": "2"
+    },
+    "answer": "B",
+    "explanation": "Median is <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>n</mi>\n    <mn>2</mn>\n  </mfrac>\n  <mo>=</mo>\n  <mfrac>\n    <mn>6</mn>\n    <mn>2</mn>\n  </mfrac>\n</math>\n= 3\nMedian = 3"
+  },
+  {
+    "number": 42,
+    "question": "The table gives the distribution of marks obtained by a number of pupils in a class test. Using this information, find the first quartile",
+    "options": {
+      "A": "1.0",
+      "B": "1.5",
+      "C": "2.0",
+      "D": "2.5"
+    },
+    "answer": "C",
+    "explanation": "First quartile = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mi>n</mi>\n    <mn>4</mn>\n  </mfrac>\n  <mo>=</mo>\n  <mfrac>\n    <mn>60</mn>\n    <mn>4</mn>\n  </mfrac>\n</math> = 15\nThe 15th value is 2"
+  },
+  {
+    "number": 43,
+    "question": "In a class of 45 students, 28 offer chemistry and 25 offer Biology. If each student offers at least one of the two subjects, calculate the probability that a student selected at random from the class the class offers chemistry only.",
+    "options": {
+      "A": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>2</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "B": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>4</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "C": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>5</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>",
+      "D": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>7</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>"
+    },
+    "answer": "B",
+    "explanation": "28 - x + x + 25 - x = 45\n53 - x = 45\nx = 53 - 45\nx = 8\nchemistry only = 28 - 8\n= 20\nProbability = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>20</mn>\n    <mn>45</mn>\n  </mfrac>\n</math>\n= <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mfrac>\n    <mn>4</mn>\n    <mn>9</mn>\n  </mfrac>\n</math>"
+  },
+  {
+    "number": 44,
+    "question": "In the diagram, NQ//TS, <RTS = 50o and <PRT = 100o. Find the value of <NPR",
+    "options": {
+      "A": "110o",
+      "B": "130o",
+      "C": "140o",
+      "D": "150o"
+    },
+    "answer": "B",
+    "explanation": "< TSR = 180 - (80 + 50)\n= 180 - (130)\n= 50o\n< QPR = < TSR corresponding < s\n< NPR + QPR = < NPR\n180o - < QPR = < NPR\n180o - 50 = < NPR\n< NPR = 130o"
+  },
+  {
+    "number": 45,
+    "question": "A stationary boat is observed from a height of 100m. If the horizontal distance between the observer and the boat is 80m, calculate, correct to two decimal places, the angles of depression of the boat from point of observation",
+    "options": {
+      "A": "36.87o",
+      "B": "39.70o",
+      "C": "51.34o",
+      "D": "53.13o\nTan <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>x</mi>\n    <mi>o</mi>\n  </msup>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>100</mn>\n      <mi>m</mi>\n    </mrow>\n    <mn>80</mn>\n  </mfrac>\n</math>\nTan <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>x</mi>\n    <mi>o</mi>\n  </msup>\n  <mo>=</mo>\n  <mi>T</mi>\n  <mi>a</mi>\n  <msup>\n    <mi>n</mi>\n    <mrow class=\"MJX-TeXAtom-ORD\">\n      <mo>&#x2212;<!-- − --></mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n  <mn>1.25</mn>\n</math>\nx = 51.34o"
+    },
+    "answer": ""
+  },
+  {
+    "number": 46,
+    "question": "The diagonal of a square is 60 cm. Calculate its peremeter",
+    "options": {
+      "A": "20 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n</math>",
+      "B": "40 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n</math>",
+      "C": "90 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n</math>",
+      "D": "120 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mn>60</mn>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>+</mo>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mn>360</mn>\n    <mn>2</mn>\n  </msup>\n  <mo>=</mo>\n  <mn>2</mn>\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n</math>\n<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msup>\n    <mi>x</mi>\n    <mn>2</mn>\n  </msup>\n</math> = 1800\nx = <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>1800</mn>\n  </msqrt>\n</math>\nx = 42.4264\nx = 42.4264\nperimeter = 4x\n= 4 x 42.4264\n= 169.7056\n= 120 <math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msqrt>\n    <mn>2</mn>\n  </msqrt>\n</math>"
+    },
+    "answer": ""
+  },
+  {
+    "number": 47,
+    "question": "Find the value of m in the diagram",
+    "options": {
+      "A": "72o",
+      "B": "68o",
+      "C": "44o",
+      "D": "34o"
+    },
+    "answer": "C",
+    "explanation": "2x + m = 180\nx + m = 112\nx = 122 - m\n2(112 - m) + m = 180\n224 - 2m + m = 180\n224 - m = 180\n224 - 180 = m\nm = 44o"
+  },
+  {
+    "number": 48,
+    "question": "The graph of y = ax2+bx+c is shown oon the diagram. Find the minimum value of y",
+    "options": {
+      "A": "-2.0",
+      "B": "-2.1",
+      "C": "-2.3",
+      "D": "-2.5"
+    },
+    "answer": "B",
+    "explanation": "Find the minimum value of y is the point where the base of the curve corresponds to the value of y i.e. at -2.1"
+  },
+  {
+    "number": 49,
+    "question": "In the diagram, RPS is a diameter of the circle RSP, RP is produced to T and TS is a tangent to the circle at S. If < PRS = 24o\n, calculate the value of < STR",
+    "options": {
+      "A": "24o",
+      "B": "42o",
+      "C": "48o",
+      "D": "66o"
+    },
+    "answer": "B",
+    "explanation": "RSP = 90 < substance in semi a circle\nRPS = 180 - (90 + 24)\n= 180 - (114)\n= 66\nTPS = 180 - 66\n= 114\nRST = 24\n< STR = 180 - (114 + 24)\n= 180 - 138\n= 42o"
+  }
+]

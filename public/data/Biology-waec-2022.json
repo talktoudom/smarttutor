@@ -1,0 +1,586 @@
+{
+  "exam": "Biology WAEC 2022",
+  "questions": [
+    {
+      "number": 1,
+      "question": "Which of the following statements about living things is correct?",
+      "options": [
+        "A. Animals respire using carbon(IV) oxide as a raw material",
+        "B. Growth in plants is limited after some time",
+        "C. Most plants respond to stimulus slowly",
+        "D. Higher animals can reproduce asexually"
+      ],
+      "answer": "C",
+      "explanation": "Plants generally show slower responses to stimuli (e.g., tropisms) compared with rapid responses in many animals. Higher animals reproduce sexually; animals do not use CO₂ for respiration."
+    },
+    {
+      "number": 2,
+      "question": "Organ level of organization in living things is found in?",
+      "options": [
+        "A. Waterleaf plant",
+        "B. Virus particle",
+        "C. Kidney",
+        "D. Spermatozoon"
+      ],
+      "answer": "C",
+      "explanation": "An organ (e.g., kidney) is a body part made of different tissues working together. Viruses are acellular; a sperm is a single cell; a whole plant has organ systems, not just a single organ as an example of the level."
+    },
+    {
+      "number": 3,
+      "question": "Diagrams X and Y are transverse sections of a part of plants. Which statement is NOT correct? Diagrams X and Y are sections of ______.",
+      "options": [
+        "A. roots",
+        "B. a dicotyledonous root",
+        "C. vascular bundles",
+        "D. stems"
+      ],
+      "answer": "A",
+      "explanation": "The arrangements shown (distinct pith, ringed bundles) are characteristic of dicotyledonous STEMS, not roots.",
+      "image": "smarttutor/public/data/image/biology2022_q3.jpg"
+    },
+    {
+      "number": 4,
+      "question": "In the diagrams in question 3, the part responsible for conducting water and dissolved mineral salts from the soil to the leaves is labelled ______.",
+      "options": [
+        "A. I",
+        "B. II",
+        "C. III",
+        "D. IV"
+      ],
+      "answer": "D",
+      "explanation": "Xylem conducts water and minerals; it is the region labelled IV in the diagram.",
+      "image": "smarttutor/public/data/image/biology2022_q4.jpg"
+    },
+    {
+      "number": 5,
+      "question": "In the diagrams in question 3, the part labelled II is the ______.",
+      "options": [
+        "A. Pith",
+        "B. Xylem",
+        "C. Phloem",
+        "D. Endodermis"
+      ],
+      "answer": "A",
+      "explanation": "The central region shown is the pith, typical of dicot stems.",
+      "image": "smarttutor/public/data/image/biology2022_q5.jpg"
+    },
+    {
+      "number": 6,
+      "question": "The organelles in cells which are also referred to as suicidal bags are the",
+      "options": [
+        "A. Mitochondria",
+        "B. Lysosomes",
+        "C. Ribosomes",
+        "D. Nuclei"
+      ],
+      "answer": "B",
+      "explanation": "Lysosomes contain hydrolytic enzymes that can digest cell components during autolysis, hence “suicidal bags.”"
+    },
+    {
+      "number": 7,
+      "question": "The process that brings about the shrinking of a Spirogyra cell when placed in a strong solution is",
+      "options": [
+        "A. Osmosis",
+        "B. Autolysis",
+        "C. Plasmolysis",
+        "D. Diffusion"
+      ],
+      "answer": "C",
+      "explanation": "In a hypertonic solution, water leaves the cell by osmosis and the cytoplasm pulls away from the wall—plasmolysis."
+    },
+    {
+      "number": 8,
+      "question": "The region of a plant stem in which cells divide to increase its diameter is the",
+      "options": [
+        "A. Cambium",
+        "B. Phloem",
+        "C. Xylem",
+        "D. Collenchyma"
+      ],
+      "answer": "A",
+      "explanation": "The vascular cambium is a lateral meristem responsible for secondary (girth) growth."
+    },
+    {
+      "number": 9,
+      "question": "The total number of caudal vertebrae in animals X and Y is 4 and 27 respectively. The animals are likely to be",
+      "options": [
+        "A. Fish and human",
+        "B. Toad and rat",
+        "C. Toad and fish",
+        "D. Human and rat"
+      ],
+      "answer": "D",
+      "explanation": "Humans have a vestigial tail (coccyx) ~3–5 fused vertebrae; rats have many caudal vertebrae (long tails)."
+    },
+    {
+      "number": 10,
+      "question": "Which blood component has the greatest affinity for oxygen and carbon(IV) oxide?",
+      "options": [
+        "A. Lymphocyte",
+        "B. Erythrocyte",
+        "C. Blood plasma",
+        "D. Thrombocyte"
+      ],
+      "answer": "B",
+      "explanation": "Erythrocytes (RBCs) contain haemoglobin which binds O₂ and CO₂."
+    },
+    {
+      "number": 11,
+      "question": "Use the processes below: I–Ribs move upward and outward; II–Diaphragm relaxes; III–Volume of thorax increases; IV–Air is forced out of the lungs. Which take place during inspiration?",
+      "options": [
+        "A. I and III only",
+        "B. II and III only",
+        "C. II and III only",
+        "D. III and IV only"
+      ],
+      "answer": "A",
+      "explanation": "Inspiration: external intercostals contract lifting ribs (I), and thoracic volume increases (III). The diaphragm contracts (not relaxes) in inspiration."
+    },
+    {
+      "number": 12,
+      "question": "From the same list in question 11, which process is a direct result of contraction of the intercostal muscles?",
+      "options": [
+        "A. I",
+        "B. II",
+        "C. III",
+        "D. IV"
+      ],
+      "answer": "A",
+      "explanation": "Intercostal contraction elevates the ribs—process I."
+    },
+    {
+      "number": 13,
+      "question": "The table shows the effects (✓) or no effect (x) of four hormones (I–IV) on body parts. Which are I, II, III and IV respectively?",
+      "options": [
+        "A. ADH, Glucagon, Oestrogen, Adrenaline",
+        "B. Adrenaline, Glucagon, Oestrogen, ADH",
+        "C. Glucagon, ADH, Oestrogen, Adrenaline",
+        "D. Adrenaline, ADH, Oestrogen, Glucagon"
+      ],
+      "answer": "D",
+      "explanation": "I fits adrenaline (broad effects inc. heart, gut, kidney, uterus); II matches ADH (kidney); III oestrogen (uterus); IV glucagon (digestive/glucose metabolism).",
+      "image": "smarttutor/public/data/image/biology2022_q13.jpg"
+    },
+    {
+      "number": 14,
+      "question": "Using the same table in question 13, the hormone responsible for anxiety is",
+      "options": [
+        "A. I",
+        "B. II",
+        "C. III",
+        "D. IV"
+      ],
+      "answer": "A",
+      "explanation": "Adrenaline (hormone I) mediates “fight or flight,” associated with anxiety/arousal.",
+      "image": "smarttutor/public/data/image/biology2022_q14.jpg"
+    },
+    {
+      "number": 15,
+      "question": "The diagram shows parts of a mammalian ear. The middle ear is connected to the pharynx by the part labelled",
+      "options": [
+        "A. I",
+        "B. II",
+        "C. III",
+        "D. IV"
+      ],
+      "answer": "C",
+      "explanation": "Label III is the Eustachian tube which connects middle ear to the nasopharynx, equalizing pressure.",
+      "image": "smarttutor/public/data/image/biology2022_q15.jpg"
+    },
+    {
+      "number": 16,
+      "question": "In the same ear diagram, the parts labelled I are the",
+      "options": [
+        "A. Semicircular canals",
+        "B. Ossicles",
+        "C. Cochlea",
+        "D. External auditory meatus"
+      ],
+      "answer": "B",
+      "explanation": "The chain of small bones (malleus, incus, stapes) are the ossicles.",
+      "image": "smarttutor/public/data/image/biology2022_q16.jpg"
+    },
+    {
+      "number": 17,
+      "question": "Which grouping of parts is correct?",
+      "options": [
+        "A. (Inner ear I, IV) (Middle ear III) (Outer ear II)",
+        "B. (Inner ear III) (Middle ear II, IV) (Outer ear I)",
+        "C. (Inner ear III) (Middle ear II) (Outer ear III, IV)",
+        "D. (Inner ear II) (Middle ear I, III) (Outer ear IV)"
+      ],
+      "answer": "D",
+      "explanation": "Inner ear: II (cochlea/vestibule); Middle ear: I (ossicles) & III (Eustachian tube); Outer ear: IV (pinna/external canal).",
+      "image": "smarttutor/public/data/image/biology2022_q17.jpg"
+    },
+    {
+      "number": 18,
+      "question": "The diagrams show two different cells (P and Q) involved in a process. Which parts of P and Q fuse to complete the process?",
+      "options": [
+        "A. III and I",
+        "B. IV and I",
+        "C. III and II",
+        "D. IV and II"
+      ],
+      "answer": "A",
+      "explanation": "P is sperm; Q is ovum. Fusion is of nuclei—label III (sperm nucleus) with label I (egg nucleus).",
+      "image": "smarttutor/public/data/image/biology2022_q18.jpg"
+    },
+    {
+      "number": 19,
+      "question": "About the cells P and Q in question 18, which statement is correct?",
+      "options": [
+        "A. Both are for asexual reproduction",
+        "B. Both normally belong to the same individual",
+        "C. Both are found in plants",
+        "D. The union of both cells gives rise to a new mammal"
+      ],
+      "answer": "D",
+      "explanation": "Sperm and egg fuse (fertilization) to form a zygote which develops into a new mammal.",
+      "image": "smarttutor/public/data/image/biology2022_q19.jpg"
+    },
+    {
+      "number": 20,
+      "question": "If the number of chromosomes in mammalian skin cells is 46, how many chromosomes are found in P and Q respectively?",
+      "options": [
+        "A. 23 and 23",
+        "B. 23 and 46",
+        "C. 46 and 23",
+        "D. 46 and 46"
+      ],
+      "answer": "A",
+      "explanation": "Gametes (sperm and ovum) are haploid: 23 chromosomes each in humans.",
+      "image": "smarttutor/public/data/image/biology2022_q20.jpg"
+    },
+    {
+      "number": 21,
+      "question": "In which of the following structures is simple sugar produced?",
+      "options": [
+        "A. Vacuole",
+        "B. Cytoplasm",
+        "C. Chloroplast",
+        "D. Cell wall"
+      ],
+      "answer": "C",
+      "explanation": "Glucose is produced during photosynthesis in the chloroplasts."
+    },
+    {
+      "number": 22,
+      "question": "An evidence of photosynthesis in an experiment is the",
+      "options": [
+        "A. Release of carbon(IV) oxide",
+        "B. Release of oxygen",
+        "C. Formation of water molecules",
+        "D. Formation and release of fructose"
+      ],
+      "answer": "B",
+      "explanation": "O₂ evolution (e.g., gas bubbles from pondweed) indicates photosynthesis."
+    },
+    {
+      "number": 23,
+      "question": "The major sources of vitamin A are",
+      "options": [
+        "A. Egg yolk, carrot and palm oil",
+        "B. Mango, pawpaw and eggs",
+        "C. Sorghum, soya bean and liver",
+        "D. Rice bran, green vegetables and milk"
+      ],
+      "answer": "A",
+      "explanation": "Vitamin A/β-carotene rich: carrots, palm oil; animal source: egg yolk."
+    },
+    {
+      "number": 24,
+      "question": "Diagram J is a protease while K, L, M and N are food substances. Protease J would react with the particular illustrated substance because enzymes",
+      "options": [
+        "A. are denatured at a high frequency",
+        "B. are specific in their action",
+        "C. remain unchanged after a reaction",
+        "D. speed"
+      ],
+      "answer": "B",
+      "explanation": "Enzymes show specificity—substrate must fit the active site (lock-and-key).",
+      "image": "smarttutor/public/data/image/biology2022_q24.jpg"
+    },
+    {
+      "number": 25,
+      "question": "After a reaction between protease J and its substrate, the end products would be",
+      "options": [
+        "A. Fatty acids",
+        "B. Glucose",
+        "C. Amino acids",
+        "D. Water"
+      ],
+      "answer": "C",
+      "explanation": "Proteases hydrolyse proteins into amino acids/peptides.",
+      "image": "smarttutor/public/data/image/biology2022_q25.jpg"
+    },
+    {
+      "number": 26,
+      "question": "The property of clayey soil that prevents it from supporting thick vegetation is its",
+      "options": [
+        "A. composition from chemically weathered granite rocks",
+        "B. inability to retain much water",
+        "C. tendency of becoming waterlogged",
+        "D. porosity and low water retention ability"
+      ],
+      "answer": "C",
+      "explanation": "Clay retains too much water and drains poorly; waterlogging excludes air and harms roots."
+    },
+    {
+      "number": 27,
+      "question": "Which of the following practices will NOT maintain soil fertility?",
+      "options": [
+        "A. Preventing soil erosion",
+        "B. Bush fallowing",
+        "C. Tendency of becoming waterlogged",
+        "D. Porosity and low water retention ability"
+      ],
+      "answer": "C",
+      "explanation": "Options C/D are not practices; waterlogging actually degrades soil fertility. (Among listed, the one that does NOT maintain fertility is allowing waterlogging.)"
+    },
+    {
+      "number": 28,
+      "question": "A group of organisms of the same species living in a particular place is known as",
+      "options": [
+        "A. Colony",
+        "B. Ecosystem",
+        "C. Niche",
+        "D. Population"
+      ],
+      "answer": "D",
+      "explanation": "Population = same species in the same area interbreeding."
+    },
+    {
+      "number": 29,
+      "question": "In the sedimentation experiment illustrated, the organic component of the soil is labelled",
+      "options": [
+        "A. I",
+        "B. II",
+        "C. III",
+        "D. IV"
+      ],
+      "answer": "A",
+      "explanation": "Humus/organic matter floats near the top layer.",
+      "image": "smarttutor/public/data/image/biology2022_q29.jpg"
+    },
+    {
+      "number": 30,
+      "question": "In the same sedimentation setup, the part labelled IV is",
+      "options": [
+        "A. Silt",
+        "B. Sand",
+        "C. Humus",
+        "D. Clay"
+      ],
+      "answer": "B",
+      "explanation": "Heaviest particles (sand) settle at the bottom; silt and clay above in increasing fineness.",
+      "image": "smarttutor/public/data/image/biology2022_q30.jpg"
+    },
+    {
+      "number": 31,
+      "question": "Which of the following pyramids is NOT used in ecology?",
+      "options": [
+        "A. Pyramid of energy",
+        "B. Pyramid of numbers",
+        "C. Pyramid of biomass",
+        "D. Pyramid of organisms"
+      ],
+      "answer": "D",
+      "explanation": "Ecological pyramids include numbers, biomass, and energy—there is no standard “pyramid of organisms.”"
+    },
+    {
+      "number": 32,
+      "question": "Study the food chain: J → K → L → M → N. Organism J is normally sustained by energy from",
+      "options": [
+        "A. Green plants",
+        "B. Carbohydrates",
+        "C. Organism",
+        "D. Sunlight"
+      ],
+      "answer": "D",
+      "explanation": "The producer (J) ultimately captures energy from sunlight."
+    },
+    {
+      "number": 33,
+      "question": "For the same chain J → K → L → M → N, which statement about organism L is correct?",
+      "options": [
+        "A. Feeds on organism",
+        "B. Is a primary consumer",
+        "C. Is the producer",
+        "D. Is a secondary consumer"
+      ],
+      "answer": "D",
+      "explanation": "Positions: J producer; K primary consumer; L secondary consumer; M tertiary; N quaternary."
+    },
+    {
+      "number": 34,
+      "question": "The position occupied by each of J, K, L, M, N in the food chain is known as the",
+      "options": [
+        "A. Energy level",
+        "B. Trophic level",
+        "C. Food web",
+        "D. Pyramid of numbers"
+      ],
+      "answer": "B",
+      "explanation": "Trophic level refers to feeding position in a chain."
+    },
+    {
+      "number": 35,
+      "question": "Which of the following features is NOT an adaptation of aquatic plants?",
+      "options": [
+        "A. Breathing roots for entry of air",
+        "B. Flowers raised above water to attract pollinators",
+        "C. Spongy tissues containing gases for buoyancy",
+        "D. Hairy structures on the leaves to reduce water loss"
+      ],
+      "answer": "D",
+      "explanation": "Hairy leaves to reduce transpiration are more typical of xerophytes; hydrophytes often have thin cuticles."
+    },
+    {
+      "number": 36,
+      "question": "The biological association that contributes directly to succession in a community is",
+      "options": [
+        "A. Competition",
+        "B. Predation",
+        "C. Parasitism",
+        "D. Commensalism"
+      ],
+      "answer": "A",
+      "explanation": "Competition drives replacement of species and changes in community composition over time (succession)."
+    },
+    {
+      "number": 37,
+      "question": "Conservation of natural resources is enhanced by the following practices EXCEPT",
+      "options": [
+        "A. Controlling farm activities",
+        "B. Protecting endangered species",
+        "C. Poaching in game reserves",
+        "D. Establishing parks and gardens"
+      ],
+      "answer": "C",
+      "explanation": "Poaching threatens wildlife; the others support conservation."
+    },
+    {
+      "number": 38,
+      "question": "The burning of farmlands should be discouraged because it",
+      "options": [
+        "A. Destroys organic components of the soil",
+        "B. Increases population of wild animals",
+        "C. Increases dormancy period of some seeds",
+        "D. Destroys some plant seeds"
+      ],
+      "answer": "A",
+      "explanation": "Bush burning oxidizes organic matter, reduces soil fauna and fertility."
+    },
+    {
+      "number": 39,
+      "question": "The use of a lighter instead of matchsticks is a way of conserving",
+      "options": [
+        "A. Petroleum",
+        "B. Forest",
+        "C. Water",
+        "D. Wildlife"
+      ],
+      "answer": "B",
+      "explanation": "Matches are made from wood; reducing match use conserves forest resources."
+    },
+    {
+      "number": 40,
+      "question": "An accident victim was successfully transfused with blood from the father whose blood group is AB. The blood group of the accident victim is",
+      "options": [
+        "A. B",
+        "B. O",
+        "C. AB",
+        "D. A"
+      ],
+      "answer": "C",
+      "explanation": "AB is the universal recipient; a successful transfusion from AB implies the recipient can accept AB—i.e., is AB."
+    },
+    {
+      "number": 41,
+      "question": "Which trait in humans is an example of physiological variation?",
+      "options": [
+        "A. Skin colour",
+        "B. Fingerprint",
+        "C. Tongue rolling",
+        "D. Height"
+      ],
+      "answer": "C",
+      "explanation": "Tongue rolling is a physiological ability; the others are mainly morphological traits."
+    },
+    {
+      "number": 42,
+      "question": "Individuals belonging to blood group O are universal donors because",
+      "options": [
+        "A. Antigens are absent on their red blood cells",
+        "B. Members of the group are the most numerous",
+        "C. There are no antibodies in their plasma",
+        "D. The antigens in their blood cells are easily destroyed"
+      ],
+      "answer": "A",
+      "explanation": "Group O erythrocytes lack A and B antigens; thus they are unlikely to be attacked by recipient antibodies."
+    },
+    {
+      "number": 43,
+      "question": "Two tall plants were crossed and all the F1 plants were tall. When the F1 plants were selfed, some F2 plants were tall while others were short. The possible genotypes of the original plants were",
+      "options": [
+        "A. Tt and tt",
+        "B. TT and TT",
+        "C. tt and tt",
+        "D. TT and Tt"
+      ],
+      "answer": "D",
+      "explanation": "Cross TT × Tt gives all tall F1 (T–). Selfing F1 (mostly Tt) produces tall and short in F2."
+    },
+    {
+      "number": 44,
+      "question": "Which statement best describes a test cross?",
+      "options": [
+        "A. To determine the genotype of an individual whose phenotype is known",
+        "B. To determine the phenotype of an individual whose genotype is known",
+        "C. Between the progeny of parents to ascertain external expressions",
+        "D. Between two homozygous recessive individuals to confirm genotypes"
+      ],
+      "answer": "A",
+      "explanation": "A test cross mates an individual with a recessive homozygote to reveal the unknown genotype."
+    },
+    {
+      "number": 45,
+      "question": "Which statement about sex-linked traits is NOT correct?",
+      "options": [
+        "A. Males inherit sex-linked traits from their fathers",
+        "B. Sex-linked traits are more common in males",
+        "C. Females can be carriers because they can be heterozygous for the trait",
+        "D. Males are never carriers since they only receive one sex chromosome"
+      ],
+      "answer": "A",
+      "explanation": "X-linked traits in males come from the mother (male inherits his X from mother). The other statements are correct."
+    },
+    {
+      "number": 46,
+      "question": "Protease J and shapes K, L, M, N are shown. Which substrate would react with protease J?",
+      "options": [
+        "A. K",
+        "B. L",
+        "C. M",
+        "D. N"
+      ],
+      "answer": "B",
+      "explanation": "Only L fits the active site of J (lock-and-key complement).",
+      "image": "smarttutor/public/data/image/biology2022_q46.jpg"
+    },
+    {
+      "number": 47,
+      "question": "The process by which the amount of water and solutes in the blood is controlled is known as",
+      "options": [
+        "A. Haemolysis",
+        "B. Diffusion",
+        "C. Turgidity",
+        "D. Osmoregulation"
+      ],
+      "answer": "D",
+      "explanation": "Osmoregulation maintains water and solute balance via kidneys/hormonal control (e.g., ADH)."
+    }
+  ],
+  
+}

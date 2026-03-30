@@ -1,0 +1,607 @@
+[
+  {
+    "number": 1,
+    "question": "The vacuum and silvered wall surfaces of a vacuum flask walls are respectively",
+    "options": {
+      "A": "minimize conduction and convection and prevent radiation",
+      "B": "prevent conduction and convection and minimize radiation",
+      "C": "prevent conduction and minimize convection and radiation",
+      "D": "minimize convection and prevent conduction and radiation"
+    },
+    "answer": "B",
+    "explanation": "The vacuum stops conduction and convection; the silvered surfaces reflect heat radiation and so minimize it."
+  },
+  {
+    "number": 2,
+    "question": "The magnitude of the acceleration of a moving object is equal to the",
+    "options": {
+      "A": "gradient of a displacement–time graph",
+      "B": "gradient of a velocity–time graph",
+      "C": "area below a force–time graph",
+      "D": "area below a velocity–time graph"
+    },
+    "answer": "B",
+    "explanation": "a = dv/dt; it is the slope of a velocity–time graph."
+  },
+  {
+    "number": 3,
+    "question": "In which of the following states is MAXIMUM pressure exerted on a person?",
+    "options": {
+      "A": "Standing on two feet",
+      "B": "Standing on one foot",
+      "C": "Lying on the floor",
+      "D": "Kneeling on the floor"
+    },
+    "answer": "B",
+    "explanation": "Pressure P = F/A; one foot gives the smallest area."
+  },
+  {
+    "number": 4,
+    "question": "What are cathode rays?",
+    "options": {
+      "A": "Stream of electrons",
+      "B": "Beam of neutrons",
+      "C": "Beam of protons",
+      "D": "Stream of alpha particles"
+    },
+    "answer": "A",
+    "explanation": "Cathode rays are electrons emitted from the cathode in a discharge tube."
+  },
+  {
+    "number": 5,
+    "question": "The capacitance of a parallel plate capacitor",
+    "options": {
+      "A": "decreases when the temperature between the plates decreases",
+      "B": "increases when the potential difference between the plates is increased",
+      "C": "is greater without a dielectric between the plates than with dielectric",
+      "D": "is greater with dielectric between the plates than without dielectric"
+    },
+    "answer": "D",
+    "explanation": "A dielectric increases C by reducing the effective field for a given charge."
+  },
+  {
+    "number": 6,
+    "question": "The diagram illustrates the motion of a cyclist from P to R. The distance travelled is determined by the",
+    "options": {
+      "A": "area under QR",
+      "B": "area under PQR",
+      "C": "gradient of PQR",
+      "D": "gradient of QR"
+    },
+    "answer": "B",
+    "explanation": "On a v–t graph, area under the curve equals distance.",
+    "image": "public/data/images/physics2024_q6.png"
+  },
+  {
+    "number": 7,
+    "question": "A ray of light travels from a less dense medium to a denser medium. How are the speed and frequency of the light affected?",
+    "options": {
+      "A": "Speed increases and frequency increases",
+      "B": "Speed decreases and frequency decreases",
+      "C": "Speed increases and frequency remains the same",
+      "D": "Speed decreases and frequency remains the same"
+    },
+    "answer": "D",
+    "explanation": "Frequency is fixed by the source; speed reduces in denser media."
+  },
+  {
+    "number": 8,
+    "question": "The function of a fuse in an electric circuit is to",
+    "options": {
+      "A": "break the circuit when the current exceeds a certain value",
+      "B": "save energy by reducing voltage",
+      "C": "ensure that the current in the circuit exceeds a certain value",
+      "D": "save energy by reducing the current"
+    },
+    "answer": "A",
+    "explanation": "A fuse melts when current is excessive, opening the circuit."
+  },
+  {
+    "number": 9,
+    "question": "A body moves with uniform velocity when the resultant force on it is",
+    "options": {
+      "A": "greater than the frictional force acting on it",
+      "B": "less than the frictional force acting on it",
+      "C": "equal to zero",
+      "D": "equal to unity"
+    },
+    "answer": "C",
+    "explanation": "Newton’s first law: net force zero ⇒ constant velocity."
+  },
+  {
+    "number": 10,
+    "question": "The law of conservation of momentum is stated for closed and isolated systems. What are the two conditions?",
+    "options": {
+      "A": "No external force acts and mass is constant",
+      "B": "No external force acts and there is a gain in mass",
+      "C": "No external force acts and there is a loss in mass",
+      "D": "An external force acts and mass is constant"
+    },
+    "answer": "A",
+    "explanation": "Closed ⇒ constant mass; isolated ⇒ no external force."
+  },
+  {
+    "number": 11,
+    "question": "A stone of mass 200 g attached to a string moves in a horizontal circle of radius 1.5 m at 5 m/s. Calculate the tension in the string at the bottom of the circle.",
+    "options": {
+      "A": "5.3 N",
+      "B": "3.3 N",
+      "C": "2.0 N",
+      "D": "1.3 N"
+    },
+    "answer": "A",
+    "explanation": "Fc = mv²/r = 0.2×25/1.5 = 3.33 N; add weight mg = 2 N ⇒ T ≈ 5.3 N."
+  },
+  {
+    "number": 12,
+    "question": "To convert a milli-ammeter to an ammeter, a resistor is connected",
+    "options": {
+      "A": "of low value in series with it",
+      "B": "of high value in series with it",
+      "C": "of low value in parallel with it",
+      "D": "of high value in parallel with it"
+    },
+    "answer": "C",
+    "explanation": "A low-resistance shunt in parallel bypasses most of the current."
+  },
+  {
+    "number": 13,
+    "question": "An object is placed 1.5 m from a plane mirror. How far is the image from the object?",
+    "options": {
+      "A": "3.0 m",
+      "B": "1.3 m",
+      "C": "1.0 m",
+      "D": "0.3 m"
+    },
+    "answer": "A",
+    "explanation": "Image distance equals object distance behind mirror ⇒ separation 2×1.5 m."
+  },
+  {
+    "number": 14,
+    "question": "Chromatic aberration in lenses can be corrected by using a combination of",
+    "options": {
+      "A": "diverging and converging lenses",
+      "B": "an opaque material to cover the rims",
+      "C": "wide parallel beams on the lens surface",
+      "D": "a thin convex lens"
+    },
+    "answer": "A",
+    "explanation": "An achromatic doublet (concave + convex of different glasses) corrects dispersion."
+  },
+  {
+    "number": 15,
+    "question": "A cube of wood of side 10.0 cm floats with 4.5 cm submerged. Calculate the density of the wood.",
+    "options": {
+      "A": "0.090 g/cm³",
+      "B": "0.450 g/cm³",
+      "C": "0.230 g/cm³",
+      "D": "0.0450 g/cm³"
+    },
+    "answer": "B",
+    "explanation": "Fraction submerged = 4.5/10 = 0.45 ⇒ ρ_wood = 0.45 g/cm³."
+  },
+  {
+    "number": 16,
+    "question": "A temperature of 60°C is equivalent to",
+    "options": {
+      "A": "25°F",
+      "B": "140°F",
+      "C": "50°F",
+      "D": "108°F"
+    },
+    "answer": "B",
+    "explanation": "°F = 1.8×°C + 32 = 108 + 32 = 140°F."
+  },
+  {
+    "number": 17,
+    "question": "All of the following are practical applications of X-rays except",
+    "options": {
+      "A": "the treatment of tumors",
+      "B": "determining the depth of a mine",
+      "C": "dental operation",
+      "D": "detecting fractures in bones"
+    },
+    "answer": "B",
+    "explanation": "Mine depth is not measured with X-rays."
+  },
+  {
+    "number": 18,
+    "question": "Two isolated charged spheres each of +1.0×10⁻⁶ C are 2.0×10⁻¹ m apart. Calculate the force between them (k = 9×10⁹ N m² C⁻²).",
+    "options": {
+      "A": "2.25×10⁻¹ N",
+      "B": "4.50×10⁻¹ N",
+      "C": "2.25×10¹ N",
+      "D": "4.50×10¹ N"
+    },
+    "answer": "A",
+    "explanation": "F = kq₁q₂/r² = 9e9(1e-6)²/(0.2)² = 0.225 N."
+  },
+  {
+    "number": 19,
+    "question": "In the circuit diagram above, which lamp causes the others to go off?",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "answer": "D",
+    "explanation": "Lamp S is in series with the supply; if it goes off, the whole circuit opens.",
+    "image": "public/data/images/physics2024_q19.png"
+  },
+  {
+    "number": 20,
+    "question": "A particle of mass 3.6×10⁻⁶ kg revolving around the earth has radial acceleration 4.3×10⁷ m s⁻². Calculate the centripetal force.",
+    "options": {
+      "A": "1.55×10² N",
+      "B": "2.00×10⁻² N",
+      "C": "6.25×10⁻¹⁴ N",
+      "D": "1.00×10² N"
+    },
+    "answer": "A",
+    "explanation": "F = ma = 3.6e-6 × 4.3e7 ≈ 1.548e2 N."
+  },
+  {
+    "number": 21,
+    "question": "For a convex lens to form a real image, the distance between the object and the screen will be",
+    "options": {
+      "A": "equal to the focal length",
+      "B": "less than the focal length",
+      "C": "twice the focal length",
+      "D": "four times the focal length"
+    },
+    "answer": "C",
+    "explanation": "At u = v = 2f a real image forms on the screen (object beyond f)."
+  },
+  {
+    "number": 22,
+    "question": "A constant voltage source supplies a sinusoidal a.c. The labeled voltages across L, R and C are peak values. Determine the peak value of the applied e.m.f.",
+    "options": {
+      "A": "1 V",
+      "B": "4 V",
+      "C": "5 V",
+      "D": "2 V"
+    },
+    "answer": "C",
+    "explanation": "V = √(V_R² + (V_L − V_C)²) = √(3² + (6−2)²) = 5 V.",
+    "image": "public/data/images/physics2024_q22.png"
+  },
+  {
+    "number": 23,
+    "question": "A 2 μF capacitor is connected across a 150 V_rms, 60 Hz a.c. source. Calculate the rms current.",
+    "options": {
+      "A": "0.113 A",
+      "B": "0.160 A",
+      "C": "150 A",
+      "D": "1324 A"
+    },
+    "answer": "A",
+    "explanation": "X_c = 1/(2πfC) ≈ 1326 Ω; I = V/X_c ≈ 150/1326 ≈ 0.113 A."
+  },
+  {
+    "number": 24,
+    "question": "A body of mass m is projected vertically upward with speed y. At what height is the potential energy maximum?",
+    "options": {
+      "A": "yg",
+      "B": "2y²/g",
+      "C": "y²/(2g)",
+      "D": "y²/(4g)"
+    },
+    "answer": "C",
+    "explanation": "At top: mgh = ½my² ⇒ h = y²/(2g)."
+  },
+  {
+    "number": 25,
+    "question": "Light of energy 1.12×10⁻¹⁸ J ejects electrons with maximum energy 8.0×10⁻¹⁹ J. Calculate the threshold frequency (h = 6.626×10⁻³⁴ J s).",
+    "options": {
+      "A": "4.8×10¹⁴ Hz",
+      "B": "1.2×10¹⁵ Hz",
+      "C": "1.7×10¹⁵ Hz",
+      "D": "2.8×10¹⁵ Hz"
+    },
+    "answer": "A",
+    "explanation": "Work function φ = 1.12e-18 − 8.0e-19 = 3.2e-19 J; f₀ = φ/h ≈ 4.83e14 Hz."
+  },
+  {
+    "number": 26,
+    "question": "An object 2.0 cm high is placed at the radius of curvature of a concave mirror. Determine the height of the image.",
+    "options": {
+      "A": "0.5 cm",
+      "B": "1.0 cm",
+      "C": "1.5 cm",
+      "D": "2.0 cm"
+    },
+    "answer": "D",
+    "explanation": "At C (2f) the image is real, same size as object."
+  },
+  {
+    "number": 27,
+    "question": "Two boxes P (27.3 kg) and Q (6.2 kg) on a smooth surface are pushed by a 150 N horizontal force. Calculate the acceleration.",
+    "options": {
+      "A": "4.5 m s⁻²",
+      "B": "33.5 m s⁻²",
+      "C": "70 m s⁻²",
+      "D": "150 m s⁻²"
+    },
+    "answer": "A",
+    "explanation": "Total mass = 33.5 kg; a = F/m ≈ 150/33.5 ≈ 4.48 m s⁻².",
+    "image": "public/data/images/physics2024_q27.png"
+  },
+  {
+    "number": 28,
+    "question": "A 40 kg boy jumps off a stationary skateboard and moves at 1.5 m/s while the skateboard moves opposite at 20 m/s. Find the mass of the skateboard.",
+    "options": {
+      "A": "60 kg",
+      "B": "40 kg",
+      "C": "3 kg",
+      "D": "2 kg"
+    },
+    "answer": "C",
+    "explanation": "0 = m_b v_b + m_k v_k ⇒ m_k = (40×1.5)/20 = 3 kg."
+  },
+  {
+    "number": 29,
+    "question": "The depolarizing agent in a Leclanché cell is",
+    "options": {
+      "A": "powdered carbon",
+      "B": "manganese(IV) oxide",
+      "C": "carbon rod",
+      "D": "ammonium"
+    },
+    "answer": "B",
+    "explanation": "MnO₂ acts as the depolarizer."
+  },
+  {
+    "number": 30,
+    "question": "Which of the following terms has different dimension from the others?",
+    "options": {
+      "A": "Stress × Strain",
+      "B": "Pressure",
+      "C": "stress/strain",
+      "D": "Torque"
+    },
+    "answer": "D",
+    "explanation": "Torque has dimensions ML²T⁻², whereas stress and pressure are ML⁻¹T⁻² and strain is dimensionless."
+  },
+  {
+    "number": 31,
+    "question": "A capacitor described as a mica capacitor has",
+    "options": {
+      "A": "both plates made of mica",
+      "B": "a mica dielectric",
+      "C": "a dielectric made of mica",
+      "D": "the same capacitance as that of mica"
+    },
+    "answer": "C",
+    "explanation": "The dielectric material is mica."
+  },
+  {
+    "number": 32,
+    "question": "In which of the following devices is thermal expansion a disadvantage?",
+    "options": {
+      "A": "Fire alarm",
+      "B": "Thermostat",
+      "C": "Bimetallic thermometer",
+      "D": "Balance wheel of a watch"
+    },
+    "answer": "D",
+    "explanation": "Expansion alters timekeeping accuracy of the balance wheel."
+  },
+  {
+    "number": 33,
+    "question": "The inside portion of a hollow metal sphere of diameter 20 cm is polished. The portion will therefore form a",
+    "options": {
+      "A": "Concave mirror of focal length 5 cm",
+      "B": "Concave mirror of focal length 10 cm",
+      "C": "Convex mirror of focal length 10 cm",
+      "D": "Convex mirror of focal length 5 cm"
+    },
+    "answer": "D",
+    "explanation": "R = 10 cm, f = R/2 = 5 cm; outside reflects ⇒ convex."
+  },
+  {
+    "number": 34,
+    "question": "Which of the following statements about a projectile is NOT correct?",
+    "options": {
+      "A": "Projectile motion is a two-dimensional motion.",
+      "B": "A projectile is launched and allowed to move freely due to gravity.",
+      "C": "The range of a projectile is independent of g.",
+      "D": "The time of flight depends on g."
+    },
+    "answer": "C",
+    "explanation": "R = (u² sin2θ)/g, so it depends on g."
+  },
+  {
+    "number": 35,
+    "question": "Atmospheric pressure decreases with an increase in altitude because",
+    "options": {
+      "A": "g increases with altitude",
+      "B": "temperature increases with altitude",
+      "C": "internal energy increases with altitude",
+      "D": "there is less air; molecular interactions reduce"
+    },
+    "answer": "D",
+    "explanation": "Less overlying air mass and lower density at high altitude."
+  },
+  {
+    "number": 36,
+    "question": "The main difference between X-rays and gamma rays is in their",
+    "options": {
+      "A": "ionizing ability",
+      "B": "absorbing rate",
+      "C": "mode of propagation",
+      "D": "mode of production"
+    },
+    "answer": "D",
+    "explanation": "X-rays: extra-nuclear (electron transitions). Gamma: nuclear origin."
+  },
+  {
+    "number": 37,
+    "question": "The phenomenon used for explaining the formation of a rainbow in the sky is",
+    "options": {
+      "A": "interference",
+      "B": "refraction",
+      "C": "reflection",
+      "D": "dispersion"
+    },
+    "answer": "D",
+    "explanation": "Water droplets disperse white light into colors."
+  },
+  {
+    "number": 38,
+    "question": "Which is the most economical method of transmitting electrical power over long distances?",
+    "options": {
+      "A": "AC at high voltage and low current",
+      "B": "AC at low voltage and high current",
+      "C": "DC at high voltage and low current",
+      "D": "DC at low voltage and high current"
+    },
+    "answer": "A",
+    "explanation": "High V, low I minimizes I²R losses; transformers require AC."
+  },
+  {
+    "number": 39,
+    "question": "The correct sequence of ionization power of alpha particle, gamma ray, and beta particle respectively is",
+    "options": {
+      "A": "low, medium, high",
+      "B": "high, medium, low",
+      "C": "medium, low, high",
+      "D": "high, low, medium"
+    },
+    "answer": "D",
+    "explanation": "α most ionizing, β moderate, γ least."
+  },
+  {
+    "number": 40,
+    "question": "Four pieces of constantan wire E, F, G, H each 1.0 m long have diameters 1, 2, 6 and 10 mm respectively. Which has the highest resistance?",
+    "options": {
+      "A": "E",
+      "B": "F",
+      "C": "G",
+      "D": "H"
+    },
+    "answer": "A",
+    "explanation": "R ∝ 1/A; smallest diameter ⇒ largest resistance."
+  },
+  {
+    "number": 41,
+    "question": "The maximum displacement of particles from equilibrium in wave motion is the",
+    "options": {
+      "A": "wavelength",
+      "B": "amplitude",
+      "C": "frequency",
+      "D": "polarization"
+    },
+    "answer": "B",
+    "explanation": "Amplitude is the maximum displacement."
+  },
+  {
+    "number": 42,
+    "question": "A non-conducting vessel contains 70 g of a liquid at 25°C. Another 70 g at 35°C is poured in quickly. Determine the final temperature.",
+    "options": {
+      "A": "15°C",
+      "B": "20°C",
+      "C": "30°C",
+      "D": "40°C"
+    },
+    "answer": "C",
+    "explanation": "Equal masses ⇒ mean temperature = (25+35)/2 = 30°C."
+  },
+  {
+    "number": 43,
+    "question": "A galvanometer (10 mA full-scale, 5 Ω) is to read up to 2 A. Calculate the shunt needed.",
+    "options": {
+      "A": "0.025 Ω",
+      "B": "0.050 Ω",
+      "C": "0.250 Ω",
+      "D": "0.500 Ω"
+    },
+    "answer": "A",
+    "explanation": "I_s = 1.99 A; R_s = I_g R_g / I_s = 0.01×5/1.99 ≈ 0.025 Ω."
+  },
+  {
+    "number": 44,
+    "question": "In storing magnets, the keeper is used to",
+    "options": {
+      "A": "cancel earth’s magnetism",
+      "B": "reduce self-demagnetization",
+      "C": "protect from stray electric field",
+      "D": "increase the strength of the magnet"
+    },
+    "answer": "B",
+    "explanation": "Keeper provides a low-reluctance path, retaining flux."
+  },
+  {
+    "number": 45,
+    "question": "Which of the following factors does NOT affect the speed of sound?",
+    "options": {
+      "A": "Loudness",
+      "B": "Wind direction",
+      "C": "Temperature",
+      "D": "Material density"
+    },
+    "answer": "A",
+    "explanation": "Speed depends on medium properties, not amplitude (loudness)."
+  },
+  {
+    "number": 46,
+    "question": "A convex mirror is used as a driving mirror; a disadvantage is that the image",
+    "options": {
+      "A": "it produces is virtual",
+      "B": "it produces is real",
+      "C": "is not as bright as desired",
+      "D": "appears farther away from the driver"
+    },
+    "answer": "D",
+    "explanation": "Convex mirrors make objects appear smaller and farther away."
+  },
+  {
+    "number": 47,
+    "question": "How much heat is extracted when 0.02 kg of steam condenses to water at 97°C? (c = 4200 J kg⁻¹ K⁻¹; L_v = 2.26×10⁶ J kg⁻¹)",
+    "options": {
+      "A": "45,452 J",
+      "B": "45,200 J",
+      "C": "25,200 J",
+      "D": "252 J"
+    },
+    "answer": "A",
+    "explanation": "Q = mL + mcΔθ = 0.02×2.26e6 + 0.02×4200×3 = 45,452 J."
+  },
+  {
+    "number": 48,
+    "question": "Water is readily available but is not a thermometric liquid mainly because it",
+    "options": {
+      "A": "clings to glass",
+      "B": "does not expand uniformly",
+      "C": "boils at low temperature",
+      "D": "is colourless"
+    },
+    "answer": "B",
+    "explanation": "Non-uniform expansion (not linear) makes calibration inaccurate."
+  },
+  {
+    "number": 49,
+    "question": "The constant temperature at which a liquid changes into the gaseous state is known as the",
+    "options": {
+      "A": "evaporation point",
+      "B": "boiling point",
+      "C": "melting point",
+      "D": "dew point"
+    },
+    "answer": "B",
+    "explanation": "At the boiling point, phase change occurs at constant temperature."
+  },
+  {
+    "number": 50,
+    "question": "The diagram illustrates the graph for",
+    "options": {
+      "A": "variation of the volume of a gas with increasing temperature",
+      "B": "expansion curve of mercury",
+      "C": "expansion curve of liquid oxygen",
+      "D": "anomalous expansion of water"
+    },
+    "answer": "D",
+    "explanation": "Water has minimum volume (maximum density) at 4°C.",
+    "image": "public/data/images/physics2024_q50.png"
+  }
+]

@@ -1,0 +1,563 @@
+[
+  {
+    "number": 1,
+    "question": "The blood vessel that supplies blood rich in digested food to the liver is the",
+    "options": {
+      "A": "Hepatic artery",
+      "B": "Hepatic portal artery",
+      "C": "Hepatic portal vein",
+      "D": "Hepatic vein",
+      "E": "Renal artery"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 2,
+    "question": "The cell organelle from which spindle fibers originate during cell division in animal cells is known as",
+    "options": {
+      "A": "Centrosome",
+      "B": "Chromosome",
+      "C": "Leucoplast",
+      "D": "Lysosome",
+      "E": "Ribosome"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 3,
+    "question": "Which part of the brain regulates and co-ordinates muscular movements?",
+    "options": {
+      "A": "Cerebellum",
+      "B": "Cerebrum",
+      "C": "Hypothalamus",
+      "D": "Medulla oblongata",
+      "E": "Thalamus"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 4,
+    "question": "Bacteria which derive energy by oxidizing certain inorganic compounds are said to be",
+    "options": {
+      "A": "Chemosynthetic",
+      "B": "Holozoic",
+      "C": "Parasitic",
+      "D": "Photosynthetic",
+      "E": "Saprophytic"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 5,
+    "question": "Which is the most ecologically viable method of insect pest control?",
+    "options": {
+      "A": "Draining all stagnant pools of water",
+      "B": "Eliminating one of the development stages of the insect",
+      "C": "Employing a lot of labourers to physically handpick the insect pests",
+      "D": "Erecting physical barriers against insect pests",
+      "E": "Using stronger insecticides which can kill a greater number of insects"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 6,
+    "question": "Which is NOT an effect of food shortage on a population?",
+    "options": {
+      "A": "Cannibalism",
+      "B": "Competition",
+      "C": "Increase in mortality",
+      "D": "Increase in natality",
+      "E": "Migration"
+    },
+    "answer": "D",
+    "explanation": "Food shortage could lead to any of the listed options in a bid for survival except an increase in natality rate."
+  },
+  {
+    "number": 7,
+    "question": "Which pollutant is likely to cause cholera?",
+    "options": {
+      "A": "Agricultural wastes",
+      "B": "Industrial wastes",
+      "C": "Nuclear fallouts",
+      "D": "Oil spillages",
+      "E": "Untreated sewage"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 8,
+    "question": "The gradient of land can be measured with an instrument called a/an",
+    "options": {
+      "A": "Aneroid barometer",
+      "B": "Hygrometer",
+      "C": "Metre rule",
+      "D": "Secchi disc",
+      "E": "Slope gauge"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 9,
+    "question": "What is NOT a reflex action?",
+    "options": {
+      "A": "Blinking of an eye",
+      "B": "Jerking of the knee",
+      "C": "Leaning",
+      "D": "Salivating",
+      "E": "Sneezing"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "What is NOT a kidney disease?",
+    "options": {
+      "A": "Cirrhosis",
+      "B": "Kidney stones",
+      "C": "Nephritis",
+      "D": "Uraemia",
+      "E": "Wilm’s tumour"
+    },
+    "answer": "A",
+    "explanation": "Cirrhosis is a late stage of scarring of the liver caused by many forms of liver diseases and conditions, such as hepatitis and chronic alcoholism."
+  },
+  {
+    "number": 11,
+    "question": "Which is a morphological variation?",
+    "options": {
+      "A": "Ability to taste PTC",
+      "B": "Ability to roll the tongue",
+      "C": "Behaviour",
+      "D": "Blood group",
+      "E": "Finger print"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 12,
+    "question": "Which one is NOT an essential part of a flower?",
+    "options": {
+      "A": "Anther",
+      "B": "Filament",
+      "C": "Ovary",
+      "D": "Petal",
+      "E": "Stigma"
+    },
+    "answer": "D",
+    "explanation": "The essential parts of a flower, crucial for reproduction, are the male stamen and the female pistil, while petals are accessory parts."
+  },
+  {
+    "number": 13,
+    "question": "Evidence of organic evolution can be deduced from all the following EXCEPT",
+    "options": {
+      "A": "Antecology",
+      "B": "Comparative anatomy",
+      "C": "Embryology",
+      "D": "Fossil records",
+      "E": "Geographical distribution"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "What is NOT an abiotic factor?",
+    "options": {
+      "A": "Humidity",
+      "B": "Predators",
+      "C": "Temperature",
+      "D": "Turbidity",
+      "E": "Wind"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "The instrument used to measure the rate of transpiration in plants is called a/an",
+    "options": {
+      "A": "Anemometer",
+      "B": "Barometer",
+      "C": "Hydrometer",
+      "D": "Photometer",
+      "E": "Potometer"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 16,
+    "question": "What percentage of oxygen is contained in exhaled air?",
+    "options": {
+      "A": "21%",
+      "B": "16%",
+      "C": "4%",
+      "D": "0.04%",
+      "E": "Less than 0.01%"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 17,
+    "question": "The structure that hydra uses to immobilize its prey is called",
+    "options": {
+      "A": "Enteron",
+      "B": "Osteoblasts",
+      "C": "Osteocysts",
+      "D": "Nematocysts",
+      "E": "Pneumatophores"
+    },
+    "answer": "D",
+    "explanation": "Hydras use nematocysts, which are stinging cells, to immobilize their prey."
+  },
+  {
+    "number": 18,
+    "question": "Which statement about a nerve cell is NOT correct?",
+    "options": {
+      "A": "Sensory neurones have their cell bodies in the ganglia along the dorsal wall",
+      "B": "The axon conducts impulses away from the cell body",
+      "C": "The cell body consists of the nucleus and cytoplasm",
+      "D": "The cell bodies of motor neurones are located in the white matter of the spinal cord",
+      "E": "The dendrites transmit impulses towards the cell body"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "Undersecretion of thyroxine before maturity causes an abnormality known as",
+    "options": {
+      "A": "Cretinism",
+      "B": "Gigantism",
+      "C": "Dwarfism",
+      "D": "Myxoedema",
+      "E": "Obesity"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 20,
+    "question": "Which is NOT a carnivorous plant?",
+    "options": {
+      "A": "Bladderwort",
+      "B": "Dodder plant",
+      "C": "Drosera",
+      "D": "Pitcher plant",
+      "E": "Venus flytrap"
+    },
+    "answer": "B",
+    "explanation": "The dodder plant is not a carnivorous plant; it is a parasitic plant that lacks chlorophyll and survives by attaching to other plants."
+  },
+  {
+    "number": 21,
+    "question": "Relative humidity can be measured with a/an",
+    "options": {
+      "A": "Anemometer",
+      "B": "Barometer",
+      "C": "Hydrometer",
+      "D": "Hygrometer",
+      "E": "Photometer"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 22,
+    "question": "Which element is a micro element?",
+    "options": {
+      "A": "Iron",
+      "B": "Magnesium",
+      "C": "Manganese",
+      "D": "Phosphorus",
+      "E": "Potassium"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 23,
+    "question": "Which disease is caused by a virus?",
+    "options": {
+      "A": "Cholera",
+      "B": "Measles",
+      "C": "Tetanus",
+      "D": "Typhoid",
+      "E": "Tuberculosis"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 24,
+    "question": "The vector of the malaria parasite is the",
+    "options": {
+      "A": "female anopheles mosquito",
+      "B": "female culex mosquito",
+      "C": "male anopheles mosquito",
+      "D": "male culex mosquito"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "Which scientist did NOT contribute to the formulation of the cell theory?",
+    "options": {
+      "A": "Isaac Newton",
+      "B": "Matthias Schleiden",
+      "C": "Robert Hooke",
+      "D": "Rudolf Virchow",
+      "E": "Theodor Schwann"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 26,
+    "question": "Which is NOT an adaptive feature of hydrophytes?",
+    "options": {
+      "A": "Air spaces in tissues for buoyancy",
+      "B": "Broad leaves to enhance transpiration",
+      "C": "Extensive root system for absorption of water",
+      "D": "Fibrous root for absorption of water",
+      "E": "Waxy cuticle on leaves to prevent wetting"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "Which plant stores food in its roots?",
+    "options": {
+      "A": "Cassava",
+      "B": "Cocoyam",
+      "C": "Irish potato",
+      "D": "Onion",
+      "E": "Yam"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "Which is NOT a benefit of conservation of natural resources?",
+    "options": {
+      "A": "Permits nature studies",
+      "B": "Preserves the beauty of nature",
+      "C": "Prosecutes poachers",
+      "D": "Protects endangered species",
+      "E": "Sources of revenue earning"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 29,
+    "question": "The process through which excess amino acids in the body are broken down into urea and a carbohydrate is called",
+    "options": {
+      "A": "Deamination",
+      "B": "Denaturation",
+      "C": "Detoxication",
+      "D": "Emulsification",
+      "E": "Excretion"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 30,
+    "question": "The toad’s long, sticky tongue is an adaptation for",
+    "options": {
+      "A": "Catching insects",
+      "B": "Conserving water",
+      "C": "Escaping from its predators",
+      "D": "Regulating body temperature",
+      "E": "Securing mates"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 31,
+    "question": "The scientist who propounded the theory of inheritance of acquired characters via use and disuse was",
+    "options": {
+      "A": "August Weismann",
+      "B": "Charles Darwin",
+      "C": "Gregory Mendel",
+      "D": "Jean Lamarck",
+      "E": "Thomas Morgan"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 32,
+    "question": "Which plant hormone inhibits the development of lateral buds in plants?",
+    "options": {
+      "A": "Abscisic acid",
+      "B": "Auxins",
+      "C": "Cytokinins",
+      "D": "Florigen",
+      "E": "Gibberellins"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 33,
+    "question": "The movement of food in soluble form within the vascular bundles to all parts of the plant is known as",
+    "options": {
+      "A": "Diffusion",
+      "B": "Evaporation",
+      "C": "Transportation",
+      "D": "Translocation",
+      "E": "Transpiration"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 34,
+    "question": "The first bone of the vertebral column located in the neck region is called",
+    "options": {
+      "A": "Atlas",
+      "B": "Axis",
+      "C": "Caudal",
+      "D": "Cervical",
+      "E": "Thoracic"
+    },
+    "answer": "A",
+    "explanation": "The first bone of the vertebral column is called the atlas."
+  },
+  {
+    "number": 35,
+    "question": "A cell that is capable of self existence is a/an",
+    "options": {
+      "A": "Amoeba",
+      "B": "Human cheek cell",
+      "C": "Onion epidermal cell",
+      "D": "Ovum",
+      "E": "Spermatozoon"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "Which caste is NOT found in termites?",
+    "options": {
+      "A": "Drone",
+      "B": "King",
+      "C": "Queen",
+      "D": "Soldier",
+      "E": "Worker"
+    },
+    "answer": "A",
+    "explanation": "Principal castes in termites are king, queen, worker and soldier."
+  },
+  {
+    "number": 37,
+    "question": "The number of individuals of a species per unit area of the habitat can be best described as",
+    "options": {
+      "A": "Distribution",
+      "B": "Frequency",
+      "C": "Percentage cover",
+      "D": "Population size",
+      "E": "Population density"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 38,
+    "question": "The tissue which carries organic food from its site of production to all other parts of the plant is called the",
+    "options": {
+      "A": "Cambium",
+      "B": "Epidermis",
+      "C": "Phloem",
+      "D": "Sclerenchyma",
+      "E": "Xylem"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "Soil fertility is NOT conserved by",
+    "options": {
+      "A": "Continuous cropping",
+      "B": "Contour ridging",
+      "C": "Crop rotation",
+      "D": "Mulching",
+      "E": "Terracing"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 40,
+    "question": "The genotype of a species with respect to a particular trait can be determined by carrying out",
+    "options": {
+      "A": "a back cross with a pure stock known to be recessive for that trait",
+      "B": "a cross between two F1 generations that are heterozygous for the trait",
+      "C": "a testcross with a pure stock known to be dominant for that trait",
+      "D": "in-breeding among the members of the species",
+      "E": "out-breeding with an exotic variety of the species"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 41,
+    "question": "The vector of trypanosome is the",
+    "options": {
+      "A": "Black fly",
+      "B": "Cockroach",
+      "C": "House-fly",
+      "D": "Mosquito",
+      "E": "Tsetse fly"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 42,
+    "question": "Which world biome can be found in Nigeria?",
+    "options": {
+      "A": "Afro-alpine",
+      "B": "Coniferous forest",
+      "C": "Desert",
+      "D": "Savannah",
+      "E": "Tundra"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 43,
+    "question": "The organelle which is contractile in function in Euglena is the",
+    "options": {
+      "A": "Chloroplast",
+      "B": "Eyespot",
+      "C": "Gullet",
+      "D": "Myoneme",
+      "E": "Paramylon"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 44,
+    "question": "Which organism is NOT a filter feeder?",
+    "options": {
+      "A": "Adult mosquito",
+      "B": "Copepod",
+      "C": "Mosquito larva",
+      "D": "Oyster",
+      "E": "Whale"
+    },
+    "answer": "A",
+    "explanation": "Adult mosquitoes are fluid feeders, unlike mosquito larvae and other filter feeders."
+  },
+  {
+    "number": 45,
+    "question": "What type of association does an epiphyte on a tree trunk illustrate?",
+    "options": {
+      "A": "Cannibalism",
+      "B": "Commensalism",
+      "C": "Parasitism",
+      "D": "Saprophytism",
+      "E": "Symbiosis"
+    },
+    "answer": "B",
+    "explanation": "The epiphyte benefits from support while the tree is neither helped nor harmed."
+  },
+  {
+    "number": 46,
+    "question": "Which is NOT a social animal?",
+    "options": {
+      "A": "Ant",
+      "B": "Bee",
+      "C": "Butterfly",
+      "D": "Termite",
+      "E": "Wolf"
+    },
+    "answer": "C",
+    "explanation": "Butterflies are mostly solitary creatures, while ants, bees, termites and wolves are social animals."
+  }
+]

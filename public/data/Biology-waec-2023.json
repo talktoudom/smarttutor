@@ -1,0 +1,370 @@
+[
+  {
+    "number": 1,
+    "question": "The type of nutrition in which organisms take solid organic materials into their body is",
+    "options": ["parasitic", "holozoic", "saprophytic", "symbiotic"],
+    "answer": "B",
+    "explanation": "Holozoic nutrition involves ingestion of solid organic food followed by digestion and absorption (typical of most animals)."
+  },
+  {
+    "number": 2,
+    "question": "The ability of organisms to maintain a constant internal environment is known as",
+    "options": ["diuresis", "plasmolysis", "endosmosis", "homeostasis"],
+    "answer": "D",
+    "explanation": "Homeostasis keeps conditions like temperature, pH, and water balance within narrow limits despite external change."
+  },
+  {
+    "number": 3,
+    "question": "Organisms that feed on dead, decaying tissues of other organisms are known as",
+    "options": ["saprophytes", "autotrophs", "parasites", "heterotrophs"],
+    "answer": "A",
+    "explanation": "Saprophytes (saprotrophs) obtain nutrients from dead/decaying organic matter."
+  },
+  {
+    "number": 4,
+    "question": "Which of the following activities is against the conservation of natural resources?",
+    "options": ["Contour ploughing", "Establishment of game reserves", "Deforestation", "Afforestation"],
+    "answer": "C",
+    "explanation": "Deforestation destroys habitats, reduces biodiversity and accelerates erosion—opposite of conservation."
+  },
+  {
+    "number": 5,
+    "question": "The food substance that would produce the highest amount of energy is",
+    "options": ["protein", "amino acid", "fat", "glucose"],
+    "answer": "C",
+    "explanation": "Fats yield ~9 kcal g⁻¹, higher than carbohydrates or proteins (~4 kcal g⁻¹)."
+  },
+  {
+    "number": 6,
+    "question": "The diagrams below are illustrations of forms in which a particular group of organisms exist. Study them and answer the question. Which group of organisms is illustrated?",
+    "options": ["protozoa", "viruses", "fungi", "bacteria"],
+    "answer": "D",
+    "explanation": "The forms (cocci, bacilli, spirilla, vibrios, etc.) are typical bacterial shapes.",
+    "images": ["smarttutor/public/data/images/biology2023_q6.png"]
+  },
+  {
+    "number": 7,
+    "question": "The diagrams above are illustrations of forms in which a particular group of organisms exist. In which of the illustrated forms does the organism that causes cholera exist?",
+    "options": ["III", "II", "IV", "V"],
+    "answer": "D",
+    "explanation": "Vibrio cholerae (cholera) is comma-shaped—‘vibrio’, represented by V in the figure.",
+    "images": ["smarttutor/public/data/images/biology2023_q6.png"]
+  },
+  {
+    "number": 8,
+    "question": "Growth in animals differs from that in plants because growth in",
+    "options": ["plants is indefinite", "plants is intercalary", "animals is apical", "plants is from within"],
+    "answer": "A",
+    "explanation": "Many plants show indeterminate growth (continue to grow at meristems); animals typically have determinate growth."
+  },
+  {
+    "number": 9,
+    "question": "The structure that its action could result in choking when talking and eating at the same time is",
+    "options": ["oesophagus", "epiglottis", "oesophagus", "liver"],
+    "answer": "B",
+    "explanation": "If the epiglottis fails to cover the trachea during swallowing (e.g., talking while eating), food may enter the airway and cause choking."
+  },
+  {
+    "number": 10,
+    "question": "The diagram is an illustration of a mango leaf drawn by a student in a Biology test. The student failed the test. The likely reason was that the",
+    "options": ["labels were wrong and the guidelines were not touching the structures", "net venation shown were few, rough, not properly drawn and wrongly placed", "leaf venation should have been parallel and the midrib should be thicker", "leaf was too tapered at the apex, the leaf stalk was too short and the shape of leaf was wrong"],
+    "answer": "A",
+    "explanation": "In biological drawing, labels must be accurate and guidelines must touch the exact structures.",
+    "images": ["smarttutor/public/data/images/biology2023_q10.png"]
+  },
+  {
+    "number": 11,
+    "question": "The diagram below is an illustration of a mango leaf drawn by a student in a Biology test. Which features of the diagram would have earned the student more marks if shown?",
+    "options": ["colour and size", "spelling of label and length of midrib", "habitat and agricultural qualities of leaf", "title and margin"],
+    "answer": "D",
+    "explanation": "Proper title and neat margins/margin labeling are expected conventions in biological drawings.",
+    "images": ["smarttutor/public/data/images/biology2023_q11.png"]
+  },
+  {
+    "number": 12,
+    "question": "A group of organisms belonging to different species that coexist in the same habitat and interact is referred to as",
+    "options": ["community", "biosphere", "niche", "population"],
+    "answer": "A",
+    "explanation": "A community comprises interacting populations of different species sharing a habitat."
+  },
+  {
+    "number": 13,
+    "question": "The mouthparts of a grasshopper are adapted for",
+    "options": ["sucking", "chewing", "grinding", "absorption"],
+    "answer": "B",
+    "explanation": "Grasshoppers have strong mandibles and maxillae adapted for chewing plant materials."
+  },
+  {
+    "number": 14,
+    "question": "What is the probability that a pregnancy would result in a male child?",
+    "options": ["3/4", "1/2", "1", "1/4"],
+    "answer": "B",
+    "explanation": "A father contributes either X or Y with equal probability; XY (male) is 1/2."
+  },
+  {
+    "number": 15,
+    "question": "A vestigial structure in humans is",
+    "options": ["earlobe", "gallbladder", "tailbone", "villus"],
+    "answer": "C",
+    "explanation": "The coccyx (tailbone) is a vestige of ancestral tails."
+  },
+  {
+    "number": 16,
+    "question": "Which of the following instruments is not used in measuring abiotic factors in a habitat?",
+    "options": ["microscope", "wind vane", "thermometer", "hygrometer"],
+    "answer": "A",
+    "explanation": "A microscope is for viewing specimens, not measuring abiotic factors like temp, humidity, wind."
+  },
+  {
+    "number": 17,
+    "question": "Which of the following factors is the main problem facing xerophytes?",
+    "options": ["Conservation of excess water", "competition for sunlight", "lack of adequate water", "formation of poor roots"],
+    "answer": "C",
+    "explanation": "Xerophytes are adapted to arid environments; water scarcity is the primary challenge."
+  },
+  {
+    "number": 18,
+    "question": "A Rhesus negative woman may experience stillbirth of the second child that is Rhesus positive because",
+    "options": ["the foetus is deprived of nourishment", "they have poor circulatory system", "the blood of the foetus might clump", "the woman is susceptible to diseases during pregnancy"],
+    "answer": "C",
+    "explanation": "Maternal anti-Rh antibodies formed after the first Rh⁺ pregnancy can hemolyze fetal RBCs in subsequent Rh⁺ pregnancies."
+  },
+  {
+    "number": 19,
+    "question": "Which of the following hormones is wrongly paired with its secretory organ?",
+    "options": ["oestrogen and ovary", "oxytocin and hypothalamus", "adrenalin and kidney", "insulin and pancreas"],
+    "answer": "C",
+    "explanation": "Adrenaline is secreted by the adrenal medulla (on top of kidneys), not the kidney itself."
+  },
+  {
+    "number": 20,
+    "question": "The rate of decomposition of dead organisms is faster in the tropical rainforest than in other biomes because",
+    "options": ["of consistent cool temperature", "of availability of moisture", "of the relatively constant day light", "there are more plants"],
+    "answer": "B",
+    "explanation": "Warm, moist conditions favor microbial activity and rapid decay."
+  },
+  {
+    "number": 21,
+    "question": "Which of the following organisms would be the producer in a food chain?",
+    "options": ["Goat", "maize", "man", "bacterium"],
+    "answer": "B",
+    "explanation": "Maize is a photosynthetic plant (producer)."
+  },
+  {
+    "number": 22,
+    "question": "The diagrams below are illustrations of organisms in a habitat. The feeding relationship between the organisms labelled III and IV in the diagrams is",
+    "options": ["predation", "mutualism", "parasitism", "saprophytism"],
+    "answer": "A",
+    "explanation": "One organism hunts/consumes another—predator–prey interaction.",
+    "images": ["smarttutor/public/data/images/biology2023_q22.png"]
+  },
+  {
+    "number": 23,
+    "question": "The diagrams below are illustrations of organisms in a habitat. The producer in the diagram is",
+    "options": ["IV because it is the largest organism in the diagram", "IV because it is the organism that receives the highest amount of sunlight", "I because it uses sunlight to manufacture food", "I because it contains the least amount of energy"],
+    "answer": "C",
+    "explanation": "Producers (plants/algae) use sunlight to synthesize food.",
+    "images": ["smarttutor/public/data/images/biology2023_q23.png"]
+  },
+  {
+    "number": 24,
+    "question": "Which of the following soil types have a high capillarity?",
+    "options": ["Sand and clay", "loam and sand", "silt and sand", "silt and clay"],
+    "answer": "D",
+    "explanation": "Fine particles (silt, clay) create small pores that enhance capillary rise."
+  },
+  {
+    "number": 25,
+    "question": "The diagram below is an illustration of a structure in the skeletal system of humans. The illustrated structure is a part of the",
+    "options": ["appendicular skeleton", "axial skeleton", "axis vertebrae", "cervical vertebrae"],
+    "answer": "B",
+    "explanation": "The skull is part of the axial skeleton.",
+    "images": ["smarttutor/public/data/images/biology2023_q25.png"]
+  },
+  {
+    "number": 26,
+    "question": "The diagram below is an illustration of a structure in the skeletal system of humans. An individual was in a car accident and the illustrated structure was badly injured. Which of the following structures would most likely be affected?",
+    "options": ["Clavicle, tongue and pelvis", "Eye, cerebellum and ear", "Ear, brain and hinge joint", "Lumbar, eye and teeth"],
+    "answer": "B",
+    "explanation": "Skull injury risks damage to brain (e.g., cerebellum) and sensory organs like eye and ear.",
+    "images": ["smarttutor/public/data/images/biology2023_q26.png"]
+  },
+  {
+    "number": 27,
+    "question": "Study the list of organisms below and use them to answer the question. I—Hydra, II—Owl, III—Snake, IV—Snail. The arrangement of the organisms in order of increasing complexity is",
+    "options": ["II–III–I–IV", "I–IV–III–II", "I–II–III–IV", "IV–III–II–I"],
+    "answer": "B",
+    "explanation": "Hydra (simple) → Snail (mollusc) → Snake (vertebrate) → Owl (bird; more complex)."
+  },
+  {
+    "number": 28,
+    "question": "Study the list of organisms below and use them to answer the question. I—Hydra, II—Owl, III—Snake, IV—Snail. The Phylum of the organism labeled IV is",
+    "options": ["Platyhelminthes", "mollusca", "Arthropoda", "Coelenterata"],
+    "answer": "B",
+    "explanation": "Snails are molluscs (Phylum Mollusca)."
+  },
+  {
+    "number": 29,
+    "question": "Placentation in fruits is referred to as the",
+    "options": ["arrangement of ovules in the ovary of a flower", "part of the ovary where the ovules originate and remain till maturity", "ovules borne on a central column of tissues in an ovary", "formation of a single carpel joined at the two edges of an ovule"],
+    "answer": "A",
+    "explanation": "Placentation describes how ovules are arranged within the ovary."
+  },
+  {
+    "number": 30,
+    "question": "Which of the following characteristics shows discontinuous variation in plants?",
+    "options": ["Colour of flower", "Leaf size", "Height of plant", "fruit size"],
+    "answer": "A",
+    "explanation": "Flower colour shows discrete categories; size traits are typically continuous."
+  },
+  {
+    "number": 31,
+    "question": "An example of a process that involves osmosis is the",
+    "options": ["movement of water from root hairs into cortical cell", "reabsorption of food nutrients from the kidney into blood capillaries", "translocation of starch from leaves to all parts of a plant", "movement of digested food from ileum into blood capillaries"],
+    "answer": "A",
+    "explanation": "Water passes by osmosis from higher to lower water potential into root cortical cells."
+  },
+  {
+    "number": 32,
+    "question": "Stunted growth and small yellow leaves in plants are symptoms of the deficiencies of",
+    "options": ["nitrogen", "iron", "sulphur", "magnesium"],
+    "answer": "B",
+    "explanation": "Iron deficiency causes chlorosis (yellowing), often with stunted growth."
+  },
+  {
+    "number": 33,
+    "question": "The eye defect caused by an uneven curvature of the cornea or lens or both is",
+    "options": ["myopia", "presbyopia", "astigmatism", "hypermetropia"],
+    "answer": "C",
+    "explanation": "Astigmatism results from irregular curvature, causing distorted focus."
+  },
+  {
+    "number": 34,
+    "question": "Which of the following processes does not occur during photosynthesis?",
+    "options": ["Energy from sunlight is absorbed", "Carbon (IV) oxide is evolved", "oxygen is evolved", "water is split"],
+    "answer": "B",
+    "explanation": "CO₂ is consumed (not evolved); O₂ is evolved and water is split in light reactions."
+  },
+  {
+    "number": 35,
+    "question": "The illustration below is a genetic diagram. What is the name of the genetic diagram?",
+    "options": ["Genetic square", "Inheritance diagram", "Punnett square", "Genetic cross"],
+    "answer": "C",
+    "explanation": "A Punnett square predicts offspring genotypes from parental crosses.",
+    "images": ["smarttutor/public/data/images/biology2023_q35.png"]
+  },
+  {
+    "number": 36,
+    "question": "The illustration below is a genetic diagram. What do the labels I, II, III, and IV respectively represent?",
+    "options": ["Ee, Ee, EE and E", "EE, EE, Ee and Ee", "EE, EE, EE and EE", "EE, EE, Ee and ee"],
+    "answer": "B",
+    "explanation": "Cross of heterozygotes yields EE, EE, Ee, Ee in the shown arrangement.",
+    "images": ["smarttutor/public/data/images/biology2023_q36.png"]
+  },
+  {
+    "number": 37,
+    "question": "The illustration below is a genetic diagram. What is the genotypic ratio?",
+    "options": ["1:1", "4:0", "1:3", "1:2:1"],
+    "answer": "A",
+    "explanation": "From two EE and two Ee, ratio is 2:2 → 1:1.",
+    "images": ["smarttutor/public/data/images/biology2023_q37.png"]
+  },
+  {
+    "number": 38,
+    "question": "The diagram below is an illustration of a cell in which photosynthesis takes place. In which of the labeled parts would molecules of water and carbon (IV) oxide combine to form sugar?",
+    "options": ["I", "III", "II", "IV"],
+    "answer": "D",
+    "explanation": "Sugar formation (Calvin cycle) occurs in the chloroplast (stroma), indicated by the chloroplast region.",
+    "images": ["smarttutor/public/data/images/biology2023_q38.png"]
+  },
+  {
+    "number": 39,
+    "question": "The diagram below is an illustration of a cell in which photosynthesis takes place. The oxygen gas formed in the cell diffuses out of the cytoplasm into the air spaces through the part labeled",
+    "options": ["I", "II", "III", "IV"],
+    "answer": "C",
+    "explanation": "O₂ produced diffuses through cell membrane/cell wall indicated by the labeled pathway.",
+    "images": ["smarttutor/public/data/images/biology2023_q39.png"]
+  },
+  {
+    "number": 40,
+    "question": "Fishes survive in water mainly because they possess",
+    "options": ["streamlined body", "scales", "paired fins", "gills"],
+    "answer": "D",
+    "explanation": "Gills extract dissolved oxygen from water; other features aid movement/protection."
+  },
+  {
+    "number": 41,
+    "question": "The tricuspid valve is located between the",
+    "options": ["right auricle and right ventricle", "aorta and the left ventricle", "left auricle and left ventricle", "right auricle and the superior vena cava"],
+    "answer": "A",
+    "explanation": "Tricuspid valve separates right atrium (auricle) and right ventricle."
+  },
+  {
+    "number": 42,
+    "question": "The androecium in a flowering plant is a collection of",
+    "options": ["stamens", "sperms", "ovules", "filament"],
+    "answer": "A",
+    "explanation": "Androecium = all stamens (each with anther + filament)."
+  },
+  {
+    "number": 43,
+    "question": "The diagram below is an illustration of some structures used for gaseous exchange in humans. The parts labeled I, II, III, and IV respectively are",
+    "options": ["larynx, bronchus, bronchiole and trachea", "bronchus, bronchiole, trachea and larynx", "bronchiole, trachea, bronchus and larynx", "larynx, trachea, bronchiole, and bronchus"],
+    "answer": "D",
+    "explanation": "Airway order shown is larynx → trachea → bronchi → bronchioles.",
+    "images": ["smarttutor/public/data/images/biology2023_q43.png"]
+  },
+  {
+    "number": 44,
+    "question": "Referring to the same diagram (Question 43), the part labeled III can be found in the",
+    "options": ["lung", "heart", "kidney", "sternum"],
+    "answer": "A",
+    "explanation": "Bronchioles are within the lung parenchyma.",
+    "images": ["smarttutor/public/data/images/biology2023_q44.png"]
+  },
+  {
+    "number": 45,
+    "question": "Use the information below to answer the question. I — making shoes from crocodile skin; II — making tables with plastic; III — using elephant tusk for decoration; IV — using firewood for cooking. The act that should be encouraged for the conservation of wildlife and forests is",
+    "options": ["III", "IV", "II", "I"],
+    "answer": "C",
+    "explanation": "Using plastic tables reduces dependence on timber, helping conserve forests and wildlife habitat."
+  },
+  {
+    "number": 46,
+    "question": "Use the information below to answer the question. I — making shoes from crocodile skin; II — making tables with plastic; III — using elephant tusk for decoration; IV — using firewood for cooking. In order to avoid acts that negatively affect conservation, Government should",
+    "options": ["encourage over-utilization of forest resources", "enact and enforce laws towards conservation of resources", "encourage indiscriminate killing of wildlife", "promote felling of trees without planting new ones"],
+    "answer": "B",
+    "explanation": "Legislation and enforcement protect endangered species and forests."
+  },
+  {
+    "number": 47,
+    "question": "The following activities are associated with termites except",
+    "options": ["nuptial flight", "searching for food", "communication", "pollination"],
+    "answer": "D",
+    "explanation": "Termites are not pollinators; nuptial flight, trophallaxis/foraging, and pheromonal communication are typical."
+  },
+  {
+    "number": 48,
+    "question": "The capturing and digestion of insects by a pitcher plant is a special form of nutrition that is",
+    "options": ["heterotrophic", "saprophytic", "chemosynthetic", "autotrophic"],
+    "answer": "A",
+    "explanation": "Carnivory in plants supplements nutrients via heterotrophic feeding on insects."
+  },
+  {
+    "number": 49,
+    "question": "Paternity disputes could be resolved accurately through",
+    "options": ["finger printing", "tongue rolling", "DNA test", "blood group"],
+    "answer": "C",
+    "explanation": "DNA profiling provides high-confidence parentage testing."
+  },
+  {
+    "number": 50,
+    "question": "A sudden change in the genetic composition of an organism is termed",
+    "options": ["mutation", "linkage", "variation", "epistasis"],
+    "answer": "A",
+    "explanation": "A mutation is a heritable change in DNA sequence; it introduces new alleles/variations."
+  }
+]
+
+
+ 

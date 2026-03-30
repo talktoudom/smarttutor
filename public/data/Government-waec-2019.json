@@ -1,0 +1,242 @@
+[
+  {
+    "number": 1,
+    "question": "The constitutional power given to the judiciary to interpret legislative acts, executive and administrative actions and to declare its constitutionality or otherwise is _____",
+    "options": {
+      "A": "judicial power",
+      "B": "separation of power",
+      "C": "judicial review",
+      "D": "administrative processes"
+    },
+    "answer": "C",
+    "explanation": "Judicial review is the constitutional power given to the judiciary to interpret legislative acts, executive actions and administrative decisions and to declare them unconstitutional if they do not comply with the constitution."
+  },
+  {
+    "number": 2,
+    "question": "The ultimate duty of a citizen is to demonstrate his/her __________",
+    "options": {
+      "A": "allegiance to the sovereign",
+      "B": "loyalty to the state",
+      "C": "respect for the national flag",
+      "D": "contribution to government expenditure"
+    },
+    "answer": "B",
+    "explanation": "The ultimate duty of a citizen is to demonstrate loyalty to the state."
+  },
+  {
+    "number": 3,
+    "question": "Conventions and usages are rules based on ________",
+    "options": {
+      "A": "traditions and customs",
+      "B": "previous constitutions",
+      "C": "legal documents",
+      "D": "decisions of commoners"
+    },
+    "answer": "A",
+    "explanation": "Conventions and usages are rules based on traditions and customs."
+  },
+  {
+    "number": 4,
+    "question": "The body responsible for the execution of the policies of government is the ______",
+    "options": {
+      "A": "Pressure group",
+      "B": "Civil service",
+      "C": "Constitutional Conference",
+      "D": "Electoral Commission"
+    },
+    "answer": "B",
+    "explanation": "The civil service is responsible for the execution of government policies."
+  },
+  {
+    "number": 5,
+    "question": "The Electorate is defined as ________",
+    "options": {
+      "A": "intended candidates for voting",
+      "B": "elected party members",
+      "C": "elected civil society group",
+      "D": "citizens that are qualified to vote"
+    },
+    "answer": "D",
+    "explanation": "The electorate refers to citizens who are legally qualified to vote."
+  },
+  {
+    "number": 6,
+    "question": "The right to govern and administer the affairs of the people of a country is ________",
+    "options": {
+      "A": "power",
+      "B": "diplomacy",
+      "C": "authority",
+      "D": "influence"
+    },
+    "answer": "C",
+    "explanation": "Authority is the legitimate right to govern and administer a country."
+  },
+  {
+    "number": 7,
+    "question": "One of the following is a characteristic of a unitary system",
+    "options": {
+      "A": "Heterogeneous society",
+      "B": "Homogeneous society",
+      "C": "Communal society",
+      "D": "Feudal society"
+    },
+    "answer": "B",
+    "explanation": "A unitary system is often associated with a homogeneous society."
+  },
+  {
+    "number": 8,
+    "question": "The mass type of party is ________",
+    "options": {
+      "A": "broad-based",
+      "B": "capitalist",
+      "C": "feudalist",
+      "D": "conservative"
+    },
+    "answer": "A",
+    "explanation": "Mass parties are broad-based and appeal to a wide population."
+  },
+  {
+    "number": 9,
+    "question": "Who among the following provided the detailed work on sovereignty?",
+    "options": {
+      "A": "Jean Bodin",
+      "B": "Fredrick Englels",
+      "C": "Bolaji Akinyemi",
+      "D": "Thomas Hobbes"
+    },
+    "answer": "A",
+    "explanation": "Jean Bodin provided detailed work on sovereignty."
+  },
+  {
+    "number": 10,
+    "question": "The family and peer groups are important agents of _________",
+    "options": {
+      "A": "political culture",
+      "B": "political socialization",
+      "C": "charismatic authority",
+      "D": "traditional authority"
+    },
+    "answer": "B",
+    "explanation": "Family and peer groups are agents of political socialization."
+  },
+  {
+    "number": 11,
+    "question": "The confederal system of government is unpopular because ___________",
+    "options": {
+      "A": "the government operates oligarchy system",
+      "B": "it does not follow due process",
+      "C": "it discourages rapid development",
+      "D": "all the component units are sovereign"
+    },
+    "answer": "D",
+    "explanation": "Confederation is unpopular because all component units remain sovereign."
+  },
+  {
+    "number": 12,
+    "question": "Local government is relevant because it provides political ______",
+    "options": {
+      "A": "discussion among electorate",
+      "B": "discipline among party members",
+      "C": "representation in the judiciary",
+      "D": "participation at the grassroots"
+    },
+    "answer": "D",
+    "explanation": "Local government promotes political participation at the grassroots."
+  },
+  {
+    "number": 13,
+    "question": "Pressure groups provide _______",
+    "options": {
+      "A": "manifestoes for political parties",
+      "B": "sponsorship of candidates",
+      "C": "aims and objectives for wider appeal",
+      "D": "means by which government ascertain public reactions to their policies"
+    },
+    "answer": "D",
+    "explanation": "Pressure groups help government gauge public reaction to policies."
+  },
+  {
+    "number": 14,
+    "question": "The authority of the state is collectively exercised by the _______",
+    "options": {
+      "A": "executive, legislative, judiciary",
+      "B": "president, governor and chairman",
+      "C": "police, army and navy",
+      "D": "government, people and civil servants"
+    },
+    "answer": "A",
+    "explanation": "State authority is exercised by the executive, legislative and judiciary."
+  },
+  {
+    "number": 15,
+    "question": "In a presidential system of government, legislative approval is not necessary for the ________",
+    "options": {
+      "A": "appointment of supreme court judges",
+      "B": "rectification of treaties",
+      "C": "granting of pardons",
+      "D": "appointments of civil servants"
+    },
+    "answer": "D",
+    "explanation": "Legislative approval is not required for appointment of civil servants."
+  },
+  {
+    "number": 16,
+    "question": "The following are reasons widely espoused for military intervention in West Africa except ______",
+    "options": {
+      "A": "Tribalism and Nepotism",
+      "B": "inordinate ambition of soldiers",
+      "C": "maladministration",
+      "D": "religion"
+    },
+    "answer": "D",
+    "explanation": "Religion is not a common reason cited for military intervention."
+  },
+  {
+    "number": 17,
+    "question": "Which of the following electoral systems is ideal for a heterogeneous society?",
+    "options": {
+      "A": "simple majority",
+      "B": "preferential ballot",
+      "C": "non-transferable vote",
+      "D": "proportional representation"
+    },
+    "answer": "D",
+    "explanation": "Proportional representation suits heterogeneous societies."
+  },
+  {
+    "number": 18,
+    "question": "A constitution performs the role of ________",
+    "options": {
+      "A": "law making",
+      "B": "law enforcement",
+      "C": "communicating ideals of leaders",
+      "D": "stating functions and limitations of leaders"
+    },
+    "answer": "D",
+    "explanation": "A constitution defines the powers and limitations of leaders."
+  },
+  {
+    "number": 19,
+    "question": "The impeachment process is a unique feature of the ______",
+    "options": {
+      "A": "parliamentary system",
+      "B": "presidential system",
+      "C": "federal system",
+      "D": "unitary system"
+    },
+    "answer": "B",
+    "explanation": "Impeachment is a feature of the presidential system."
+  },
+  {
+    "number": 20,
+    "question": "Which of the following is a function of the party whip?",
+    "options": {
+      "A": "flogging erring party members",
+      "B": "ensuring members tow party position",
+      "C": "ensuring safety of the speaker",
+      "D": "assessing lawmakers’ performance"
+    },
+    "answer": "B",
+    "explanation": "The party whip ensures members adhere to party positions."
+  }
+]

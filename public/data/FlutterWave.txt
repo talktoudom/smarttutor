@@ -1,0 +1,22 @@
+Client ID : e44d4bab-9ac9-4bcd-9bd1-9aa9dfba5209
+
+Client Secret : VBKE5XwDGXXpkndCrpD2pt1PdjGlWajk
+
+Encryption Key: cw3D6zfaDBz/bTvYgp37weQMSVsDGBeFzbf3tZQuGuk=
+
+
+
+
+
+
+
+Document required to verify this business type
+
+1. Application for Registration for Business Name form (CAC/BN/1 or Form A)
+2. Business owner/ representative ID
+3. CAC Certificate
+4. Operating License where business is regulated
+5. Operational Business Address- attach proof of address
+6. SCUML Certificate (Optional)
+7. TIN or TIN certificate
+8. Website/Social media Url

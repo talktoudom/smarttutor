@@ -1,0 +1,480 @@
+[
+  {
+    "number": 1,
+    "question": "By studying and participating extensively in social activities on the campus, Adamu appeared to be biting more than he can chew. This means Adamu was",
+    "options": {
+      "A": "attempting too much",
+      "B": "becoming a glutton",
+      "C": "becoming popular",
+      "D": "being sociable",
+      "E": "getting over-ambitious"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 2,
+    "question": "John is a very industrious man though people think he is____________",
+    "options": {
+      "A": "dull",
+      "B": "indifferent",
+      "C": "ineffective",
+      "D": "inefficient",
+      "E": "idle"
+    },
+    "answer": "E",
+    "explanation": "The opposite of industrious is idle."
+  },
+  {
+    "number": 3,
+    "question": "The headmaster used to be very rigid in his opinion but now he has become more experienced and_________ of other people’s views",
+    "options": {
+      "A": "antagonistic",
+      "B": "critical",
+      "C": "flexible",
+      "D": "tolerant",
+      "E": "unyielding"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "The cashier decided to alter the records in order to feather his own nest. This means that he tried to",
+    "options": {
+      "A": "always wear feathered caps",
+      "B": "build a big house",
+      "C": "deceive his colleagues",
+      "D": "make himself rich",
+      "E": "make the records clear"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 5,
+    "question": "Most fixed assets do not depreciate easily.",
+    "options": {
+      "A": "appreciate",
+      "B": "decay",
+      "C": "degenerate",
+      "D": "devaluate",
+      "E": "improve"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 6,
+    "question": "JANE is writing examination this year.",
+    "options": {
+      "A": "Is Jane writing six examinations this year?",
+      "B": "Is Jane writing four examinations next year?",
+      "C": "Is Andrew writing an examination this year?",
+      "D": "Was Jane writing four examinations last year?",
+      "E": "Is Jane writing four examinations this week?"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 7,
+    "question": "Choose the option that has the correct stress with the word given: civilization",
+    "options": {
+      "A": "CI-vi-li-za-tion",
+      "B": "ci-VI-li-za-tion",
+      "C": "ci-vi-LI-za-tion",
+      "D": "ci-vi-li-ZA-tion",
+      "E": "CI-vi-za-TION"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "I prefer Mathematics .......... English Language.",
+    "options": {
+      "A": "from",
+      "B": "for",
+      "C": "rather",
+      "D": "than",
+      "E": "to"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 9,
+    "question": "The voice of the best singer reverberated across the room.",
+    "options": {
+      "A": "re-appeared",
+      "B": "re-bounced",
+      "C": "re-echoed",
+      "D": "renounced",
+      "E": "resonated"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "Choose the option that has the same vowel sound as the one represented by the underlined letter(s) in 'Burst'.",
+    "options": {
+      "A": "bed",
+      "B": "best",
+      "C": "bird",
+      "D": "must",
+      "E": "thorn"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "The trader wanted to pull wool over my face. This means the trader wanted to",
+    "options": {
+      "A": "cover my face with wool",
+      "B": "deceive me in order to cheat me",
+      "C": "ensure my patronage",
+      "D": "make me pay wrong amounts",
+      "E": "sell fake goods to me"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 12,
+    "question": "The explanation by the Finance Minister on the budget wasn’t__________ to the journalists",
+    "options": {
+      "A": "excusable",
+      "B": "penetrating",
+      "C": "plausible",
+      "D": "possible",
+      "E": "relevant"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 13,
+    "question": "Choose the option that contains the sound segment represented by the phonetic symbol /ɪə/",
+    "options": {
+      "A": "plain",
+      "B": "slain",
+      "C": "spare",
+      "D": "speak",
+      "E": "spear"
+    },
+    "answer": "E",
+    "explanation": "The word 'spear' contains the /ɪə/ sound."
+  },
+  {
+    "number": 14,
+    "question": "Choose the option that has the same consonant sound as the one represented by the underlined letter(s) in 'bar'.",
+    "options": {
+      "A": "comb",
+      "B": "lamb",
+      "C": "plumber",
+      "D": "stab",
+      "E": "tomb"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 15,
+    "question": "In Lagos, one can easily be held .......... by traffic for hours.",
+    "options": {
+      "A": "about",
+      "B": "down",
+      "C": "off",
+      "D": "out",
+      "E": "up"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 16,
+    "question": "The principal gave us notice for the .................... meeting",
+    "options": {
+      "A": "Parent - Teachers Association",
+      "B": "Parent- Teacher Association",
+      "C": "Parents-Teachers Association",
+      "D": "Parents - Teacher Associations",
+      "E": "Parents- teachers Associations"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 17,
+    "question": "You sometimes put me .......... by your rash behavior.",
+    "options": {
+      "A": "about",
+      "B": "around",
+      "C": "off",
+      "D": "on",
+      "E": "out"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 18,
+    "question": "Paul is the DIRECTOR of this club.",
+    "options": {
+      "A": "Was Paul the director of this club?",
+      "B": "Is Paul the director of that club?",
+      "C": "Is Paul a director of this club?",
+      "D": "Is Paul the founder of this club?",
+      "E": "Was Paul the owner of this house?"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "Choose the option that has the same vowel sound as the one represented by the underlined letter(s) in 'Toe'.",
+    "options": {
+      "A": "boil",
+      "B": "no",
+      "C": "now",
+      "D": "side",
+      "E": "towel"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "To avoid a clash between the two factions, the meeting was___________",
+    "options": {
+      "A": "called off",
+      "B": "called up",
+      "C": "broken down",
+      "D": "dropped off",
+      "E": "pushed off"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 21,
+    "question": "Sekinatu is the .......... of the two sisters",
+    "options": {
+      "A": "more wiser",
+      "B": "most wise",
+      "C": "wise",
+      "D": "wiser",
+      "E": "wisest"
+    },
+    "answer": "D",
+    "explanation": "When comparing two people, 'wiser' is the correct comparative form."
+  },
+  {
+    "number": 22,
+    "question": "Choose the option that has the same vowel sound as the one represented by the underlined letter(s) in 'Cure'.",
+    "options": {
+      "A": "door",
+      "B": "fire",
+      "C": "here",
+      "D": "our",
+      "E": "spare"
+    },
+    "answer": "D",
+    "explanation": "Based on the provided source, the answer is D."
+  },
+  {
+    "number": 23,
+    "question": "Choose the option that has the same vowel sound as the one represented by the underlined letter(s) in 'Chair'.",
+    "options": {
+      "A": "are",
+      "B": "beer",
+      "C": "face",
+      "D": "home",
+      "E": "mayor"
+    },
+    "answer": "E",
+    "explanation": "Based on the provided source, the answer is E."
+  },
+  {
+    "number": 24,
+    "question": "People who are sensitive to the sufferings of others are more likeable than those who are",
+    "options": {
+      "A": "avaricious",
+      "B": "blunt",
+      "C": "callous",
+      "D": "sadistic",
+      "E": "vivacious"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 25,
+    "question": "Choose the option that has the same consonant sound as the one represented by the underlined letter(s) in 'wing'.",
+    "options": {
+      "A": "line",
+      "B": "pant",
+      "C": "rake",
+      "D": "wink",
+      "E": "wind"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 26,
+    "question": "Choose the option that has a different stress pattern from the other four.",
+    "options": {
+      "A": "administration",
+      "B": "participation",
+      "C": "temperamental",
+      "D": "consideration",
+      "E": "civilization"
+    },
+    "answer": "A",
+    "explanation": "The source marks option A, which corresponds to 'administration'."
+  },
+  {
+    "number": 27,
+    "question": "The climate of the southern part of Nigeria is severe",
+    "options": {
+      "A": "excruciating",
+      "B": "harsh",
+      "C": "hostile",
+      "D": "mild",
+      "E": "rough"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 28,
+    "question": "Choose the option that has the correct stress with the word given: unreasonable",
+    "options": {
+      "A": "UN-re-so-na-ble",
+      "B": "un-REA-so-na-ble",
+      "C": "un-rea-SO-na-ble",
+      "D": "un-rea-so-NA-ble",
+      "E": "un-rea-so-na-BLE"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "Choose the option that has the same vowel sound as the one represented by the underlined letter(s) in 'Tailor'.",
+    "options": {
+      "A": "beaten",
+      "B": "ever",
+      "C": "pen",
+      "D": "when",
+      "E": "work"
+    },
+    "answer": "B",
+    "explanation": "Based on the provided source, the answer is B."
+  },
+  {
+    "number": 30,
+    "question": "The government gave deaf ear to the demands of the opposition. This means the government",
+    "options": {
+      "A": "accepted the demands of the opposition",
+      "B": "desired cutting the ears of the opposition",
+      "C": "gave its ears to the opposition",
+      "D": "made the opposition deaf",
+      "E": "refused to listen to the demands of the opposition"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 31,
+    "question": "Choose the option that rhymes with the word given: reverse",
+    "options": {
+      "A": "rehearse",
+      "B": "reverts",
+      "C": "revise",
+      "D": "review",
+      "E": "reserve"
+    },
+    "answer": "A",
+    "explanation": "'Reverse' rhymes with 'rehearse'."
+  },
+  {
+    "number": 32,
+    "question": "Choose the option that has the same vowel sound as the one represented by the underlined letter(s) in 'Nose'.",
+    "options": {
+      "A": "blow",
+      "B": "horn",
+      "C": "horse",
+      "D": "noose",
+      "E": "nurse"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 33,
+    "question": "Each of the authors received .................... royalties",
+    "options": {
+      "A": "his",
+      "B": "our",
+      "C": "their",
+      "D": "there",
+      "E": "those"
+    },
+    "answer": "A",
+    "explanation": "'Each' is singular, so the matching possessive pronoun is 'his' in the source."
+  },
+  {
+    "number": 34,
+    "question": "The Governor was .......... hasty in his economic policy.",
+    "options": {
+      "A": "enough",
+      "B": "more",
+      "C": "somewhat",
+      "D": "somewhere",
+      "E": "such"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 35,
+    "question": "Choose the option that contains the sound segment represented by the phonetic symbol /g/",
+    "options": {
+      "A": "biology",
+      "B": "king",
+      "C": "resign",
+      "D": "sign",
+      "E": "signature"
+    },
+    "answer": "E",
+    "explanation": "The word 'signature' contains the /g/ sound."
+  },
+  {
+    "number": 36,
+    "question": "The President promised not to introduce any belt-tightening measures this year. This means the year will be less stressful",
+    "options": {
+      "A": "culturally",
+      "B": "economically",
+      "C": "educationally",
+      "D": "politically",
+      "E": "socially"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 37,
+    "question": "Choose the option that has the same consonant sound as the one represented by the underlined letter(s) in 'vice'.",
+    "options": {
+      "A": "cat",
+      "B": "chalk",
+      "C": "dot",
+      "D": "dress",
+      "E": "show"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 38,
+    "question": "We all expected him to pull .......... his illness soon",
+    "options": {
+      "A": "away",
+      "B": "in",
+      "C": "off",
+      "D": "over",
+      "E": "through"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 39,
+    "question": "Choose the option that has the same consonant sound as the one represented by the underlined letter(s) in 'mutton'.",
+    "options": {
+      "A": "bitten",
+      "B": "commotion",
+      "C": "dean",
+      "D": "kettle",
+      "E": "ton"
+    },
+    "answer": "A"
+  }
+]

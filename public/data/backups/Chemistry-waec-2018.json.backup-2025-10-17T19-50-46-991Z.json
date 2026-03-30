@@ -1,0 +1,596 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following raw materials is used in the plastic industry?",
+    "options": {
+      "A": "Ethene",
+      "B": "Methane",
+      "C": "Sulphur",
+      "D": "Hydrogen"
+    },
+    "answer": "A",
+    "explanation": "Ethene is the most important organic chemical, by weight, that is manufactured. It is an important raw material for the production of plastics and antifreeze solutions as well as solvents."
+  },
+  {
+    "number": 2,
+    "question": "Which of the following organic compounds can undergo both addition and substitution reactions?",
+    "options": {
+      "A": "Pentane",
+      "B": "Benzene",
+      "C": "Propane",
+      "D": "Hexane"
+    },
+    "answer": "B",
+    "explanation": "An example of benzene addition reaction is the formation of cyclohexane by a mix of benzene vapour and hydrogen passed over nickel catalyst; while chlorobenzene is formed by substitution reaction."
+  },
+  {
+    "number": 3,
+    "question": "Which of the following equations represents a redox reaction?",
+    "options": {
+      "A": "HNO3(aq) + NaOH(aq) → NaNO3(aq) + H2O(l)",
+      "B": "AgNO3(aq) + KCl(aq) → AgCl(s) + KNO3(aq)",
+      "C": "CaCO3(s) → CaO(s) + CO2(g)",
+      "D": "2H2S(s) + SO2(g) → 2H2O + 3S(g)"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 4,
+    "question": "The process of extraction of iron from its ore is",
+    "options": {
+      "A": "decomposition",
+      "B": "oxidation",
+      "C": "reduction",
+      "D": "sublimation"
+    },
+    "answer": "C",
+    "explanation": "Iron is obtained by the removal of oxygen from its ore, and this is called a reduction reaction."
+  },
+  {
+    "number": 5,
+    "question": "What is the solubility of a salt if 0.4 g of it is obtained on evaporating 200 cm³ of its saturated solution to dryness?",
+    "options": {
+      "A": "0.08 g dm⁻³",
+      "B": "2.00 g dm⁻³",
+      "C": "8.00 g dm⁻³",
+      "D": "80.00 g dm⁻³"
+    },
+    "answer": "B",
+    "explanation": "200 cm³ = 0.2 dm³ contains 0.4 g, so 1 dm³ would contain 0.4 / 0.2 = 2.0 g."
+  },
+  {
+    "number": 6,
+    "question": "An acidic salt has",
+    "options": {
+      "A": "double anions in its aqueous solution",
+      "B": "a single cation in its aqueous solution",
+      "C": "hydrogen ions in its aqueous solution",
+      "D": "hydrogen atoms in its aqueous solution"
+    },
+    "answer": "C",
+    "explanation": "Acid salts are salts whose aqueous solutions are acidic in character, implying that their aqueous solutions possess hydrogen ions."
+  },
+  {
+    "number": 7,
+    "question": "A reaction is endothermic if the",
+    "options": {
+      "A": "reaction vessel feels cool during the reaction",
+      "B": "enthalpy change is negative",
+      "C": "bond forming energy exceeds bond breaking energy",
+      "D": "heat of formation of reactants exceeds heat of formation of products"
+    },
+    "answer": "A",
+    "explanation": "Endothermic reactions absorb heat from their surroundings, so the vessel feels cool."
+  },
+  {
+    "number": 8,
+    "question": "In which of the following compounds does hydrogen form ionic compounds?",
+    "options": {
+      "A": "CH4",
+      "B": "HCl",
+      "C": "NH3",
+      "D": "NaH"
+    },
+    "answer": "D",
+    "explanation": "In metal hydrides (e.g. NaH) hydrogen has an ionic charge of -1, forming ionic bonds with metals."
+  },
+  {
+    "number": 9,
+    "question": "An organic compound has the empirical formula CH2. If its molar mass is 42 g mol⁻¹, what is its molecular formula? (C = 12.0, H = 1.0)",
+    "options": {
+      "A": "C2H4",
+      "B": "C3H4",
+      "C": "C3H6",
+      "D": "C4H8"
+    },
+    "answer": "C",
+    "explanation": "Empirical mass of CH2 = 14. n = 42/14 = 3 ⇒ molecular formula = C3H6."
+  },
+  {
+    "number": 10,
+    "question": "Consider the reaction: Br2 + 2KI → 2KBr + I2. Bromine is acting as",
+    "options": {
+      "A": "an oxidizing agent",
+      "B": "a reducing agent",
+      "C": "an acid",
+      "D": "a base"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 11,
+    "question": "Ethene is produced from ethanol by",
+    "options": {
+      "A": "decomposition",
+      "B": "hydrolysis",
+      "C": "ozonolysis",
+      "D": "dehydration"
+    },
+    "answer": "D",
+    "explanation": "Ethene is produced by dehydration of ethanol in presence of concentrated H2SO4 or H3PO4."
+  },
+  {
+    "number": 12,
+    "question": "Consider the equilibrium: 2AB2(g) + B2(g) → 2AB3(g). ΔH = −X kJ mol⁻¹. The backward reaction will be favored by",
+    "options": {
+      "A": "a decrease in pressure",
+      "B": "an increase in pressure",
+      "C": "a decrease in temperature",
+      "D": "an introduction of a positive catalyst"
+    },
+    "answer": "A",
+    "explanation": "Decreasing pressure shifts equilibrium toward the side with more gas molecules (left), so the backward reaction is favored."
+  },
+  {
+    "number": 13,
+    "question": "What is the mass of solute in 500 cm³ of 0.005 mol dm⁻³ H2SO4? (H = 1, S = 32.0, O = 16.0)",
+    "options": {
+      "A": "0.490 g",
+      "B": "0.049 g",
+      "C": "0.245 g",
+      "D": "0.0245 g"
+    },
+    "answer": "C",
+    "explanation": "Volume = 0.5 dm³. Moles = 0.005 × 0.5 = 0.0025 mol. Molar mass H2SO4 = 98 g/mol. Mass = 0.0025 × 98 = 0.245 g."
+  },
+  {
+    "number": 14,
+    "question": "Pure water can be made to boil at a temperature lower than 100°C by",
+    "options": {
+      "A": "reducing its quantity",
+      "B": "decreasing the external pressure",
+      "C": "distilling it",
+      "D": "increasing the external pressure"
+    },
+    "answer": "B",
+    "explanation": "Lowering the external pressure reduces the boiling point."
+  },
+  {
+    "number": 15,
+    "question": "At what temperature does the solubility of KNO3 equal that of NaNO3?",
+    "options": {
+      "A": "0°C",
+      "B": "20°C",
+      "C": "30°C",
+      "D": "40°C"
+    },
+    "answer": "B",
+    "explanation": "From the solubility graphs the intersection point corresponds to 20°C."
+  },
+  {
+    "number": 16,
+    "question": "When a salt is added to its saturated solution, the salt",
+    "options": {
+      "A": "dissolves and the solution becomes supersaturated",
+      "B": "dissolves and the solution becomes unsaturated",
+      "C": "precipitates and the solution remains unchanged",
+      "D": "dissolves and crystals are formed"
+    },
+    "answer": "C",
+    "explanation": "At saturation the solution cannot dissolve more salt; added salt precipitates while the solution remains at saturation."
+  },
+  {
+    "number": 17,
+    "question": "When substance X was added to a solution of bromine water, the solution became colourless. X is likely to be",
+    "options": {
+      "A": "propane",
+      "B": "propanoic acid",
+      "C": "propyne",
+      "D": "propanol"
+    },
+    "answer": "C",
+    "explanation": "Alkynes (e.g. propyne) decolorize bromine water due to addition across multiple bonds."
+  },
+  {
+    "number": 18,
+    "question": "The preferential discharge of ions during electrolysis is influenced by the",
+    "options": {
+      "A": "mechanism of electrolysis",
+      "B": "electrolytic reactions",
+      "C": "nature of the electrode",
+      "D": "type of electrolytic cell"
+    },
+    "answer": "C",
+    "explanation": "Preferential discharge is influenced by electrode material, ion concentration and electrochemical series."
+  },
+  {
+    "number": 19,
+    "question": "The valence electrons of 12Mg are in the",
+    "options": {
+      "A": "3s orbital",
+      "B": "2px",
+      "C": "2s orbital",
+      "D": "1s orbital"
+    },
+    "answer": "A",
+    "explanation": "Mg electron configuration: 1s2 2s2 2p6 3s2; valence electrons are in the 3s orbital."
+  },
+  {
+    "number": 20,
+    "question": "Stainless steel is an alloy comprising of",
+    "options": {
+      "A": "Fe and C",
+      "B": "Fe and Ni",
+      "C": "Fe, C and Ni",
+      "D": "Fe, C and Al"
+    },
+    "answer": "C",
+    "explanation": "Stainless steel commonly contains Fe, C and significant amounts of Ni (also Cr, Mn, Mo etc.)."
+  },
+  {
+    "number": 21,
+    "question": "The number of hydrogen ions in 1.0 dm³ of 0.02 mol dm⁻³ tetraoxosulphate(VI) acid is [NA = 6.02×10²³]",
+    "options": {
+      "A": "1.2×10²²",
+      "B": "1.2×10²³",
+      "C": "2.4×10²²",
+      "D": "2.4×10²³"
+    },
+    "answer": "A",
+    "explanation": "0.02 mol × Avogadro's number = 0.02 × 6.02×10²³ ≈ 1.204×10²² ≈ 1.2×10²² hydrogen ions."
+  },
+  {
+    "number": 22,
+    "question": "The most suitable substance for putting out a petrol fire is",
+    "options": {
+      "A": "water",
+      "B": "carbon(IV) oxide",
+      "C": "fire blanket",
+      "D": "sand"
+    },
+    "answer": "B",
+    "explanation": "Carbon dioxide extinguishes fuel fires by displacing oxygen and diluting combustible gases."
+  },
+  {
+    "number": 23,
+    "question": "The following factors would contribute to environmental pollution except",
+    "options": {
+      "A": "production of ammonia",
+      "B": "manufacture of cement",
+      "C": "photosynthesis",
+      "D": "combustion"
+    },
+    "answer": "C",
+    "explanation": "Photosynthesis consumes CO2 and produces O2; it does not contribute to pollution."
+  },
+  {
+    "number": 24,
+    "question": "The position of equilibrium in a reversible reaction is affected by",
+    "options": {
+      "A": "particle size of the reactants",
+      "B": "vigorous stirring of the reaction mixture",
+      "C": "presence of a catalyst",
+      "D": "change in concentration of the reactants"
+    },
+    "answer": "D",
+    "explanation": "Concentration changes shift equilibrium (Le Chatelier's principle). Catalysts affect rate but not equilibrium position."
+  },
+  {
+    "number": 25,
+    "question": "A conical flask contains water and ice. Which of the following is correct about the diagram?",
+    "options": {
+      "A": "The water is at lower temperature than the ice",
+      "B": "Energy is absorbed when the ice changes to water",
+      "C": "Energy is released when the ice changes to water",
+      "D": "The water molecules vibrate about a fixed point"
+    },
+    "answer": "B",
+    "explanation": "Melting is endothermic: energy is absorbed when ice changes to water."
+  },
+  {
+    "number": 26,
+    "question": "Which statement best explains the difference between a gas and a vapour?",
+    "options": {
+      "A": "Unlike gases, vapours are liquids at room temperature",
+      "B": "Unlike gases, vapour can easily be condensed into liquids",
+      "C": "Unlike gases, vapour is readily converted into solids",
+      "D": "Vapours are generally denser than gases"
+    },
+    "answer": "B",
+    "explanation": "Vapour is the gaseous form of a substance that can coexist with its liquid at ordinary temperatures and can be readily condensed."
+  },
+  {
+    "number": 27,
+    "question": "Consider: 2HCl + Ca(OH)2 → CaCl2 + H2O. What volume of 0.1 mol dm⁻³ HCl will neutralize 25 cm³ of 0.3 mol dm⁻³ Ca(OH)2?",
+    "options": {
+      "A": "150 cm³",
+      "B": "75 cm³",
+      "C": "30 cm³",
+      "D": "25 cm³"
+    },
+    "answer": "A",
+    "explanation": "Use mole ratios: Ca(OH)2 moles = 0.3 × 0.025 = 0.0075 mol. HCl moles needed = 2 × 0.0075 = 0.015 mol. Volume = moles / concentration = 0.015 / 0.1 = 0.15 dm³ = 150 cm³."
+  },
+  {
+    "number": 28,
+    "question": "Cu and HNO3 are not suitable for preparing hydrogen gas because of their",
+    "options": {
+      "A": "reactivity and oxidation respectively",
+      "B": "conductivity and corrosiveness respectively",
+      "C": "melting point and reduction respectively",
+      "D": "electronegativity and solubility respectively"
+    },
+    "answer": "A",
+    "explanation": "Copper is not reactive enough to replace hydrogen, and nitric acid is a strong oxidizing agent that oxidizes hydrogen to water."
+  },
+  {
+    "number": 29,
+    "question": "Which of the following CANNOT be an empirical formula?",
+    "options": {
+      "A": "CH",
+      "B": "CH2",
+      "C": "P2O5",
+      "D": "N2O4"
+    },
+    "answer": "D",
+    "explanation": "N2O4 reduces to the simplest whole-number ratio NO2; thus N2O4 is not an empirical formula."
+  },
+  {
+    "number": 30,
+    "question": "One criterion for confirming purity of benzene is to determine its",
+    "options": {
+      "A": "heat capacity",
+      "B": "boiling point",
+      "C": "mass",
+      "D": "colour"
+    },
+    "answer": "B",
+    "explanation": "A pure substance has a sharp boiling point; impurities change the boiling point."
+  },
+  {
+    "number": 31,
+    "question": "When chlorine is passed through a sample of water, the pH of the sample would be",
+    "options": {
+      "A": "< 7",
+      "B": "> 7",
+      "C": "= 7",
+      "D": "0"
+    },
+    "answer": "A",
+    "explanation": "Cl2 + H2O → HCl + HOCl; the products are acidic, so pH < 7."
+  },
+  {
+    "number": 32,
+    "question": "How many atoms are contained in 0.2 moles of nitrogen? [NA = 6.02×10²³]",
+    "options": {
+      "A": "1.20×10²3",
+      "B": "2.41×10²3",
+      "C": "3.62×10²3",
+      "D": "4.82×10²3"
+    },
+    "answer": "A",
+    "explanation": "0.2 mol × 6.02×10²³ ≈ 1.204×10²³ ≈ 1.2×10²³ atoms."
+  },
+  {
+    "number": 33,
+    "question": "The strength of metallic bonds depends on the",
+    "options": {
+      "A": "charge density of the atoms",
+      "B": "ductility of the metal",
+      "C": "number of valence electrons",
+      "D": "total number of electrons in the atom"
+    },
+    "answer": "C",
+    "explanation": "The number of valence electrons (available for the metallic bonding sea) influences metallic bond strength."
+  },
+  {
+    "number": 34,
+    "question": "When zinc is added to AgNO3 solution, crystals of silver form on the zinc surface. This indicates that zinc is",
+    "options": {
+      "A": "oxidised",
+      "B": "reduced",
+      "C": "decomposed",
+      "D": "dissociated"
+    },
+    "answer": "A",
+    "explanation": "Zn → Zn²⁺: zinc loses electrons (is oxidised) while Ag⁺ is reduced to Ag(s)."
+  },
+  {
+    "number": 35,
+    "question": "The empirical formula of a compound containing 0.067 mol Cu and 0.066 mol O is",
+    "options": {
+      "A": "Cu2O",
+      "B": "CuO",
+      "C": "CuO2",
+      "D": "CuO4"
+    },
+    "answer": "B",
+    "explanation": "Mole ratio Cu:O = 0.067:0.066 ≈ 1:1 → empirical formula CuO."
+  },
+  {
+    "number": 36,
+    "question": "The change in the oxidation state of iron in 2FeCl3 + H2S → 2FeCl2 + 2HCl + S is",
+    "options": {
+      "A": "+2 to +3",
+      "B": "0 to +2",
+      "C": "+3 to +2",
+      "D": "+3 to 0"
+    },
+    "answer": "C",
+    "explanation": "Iron goes from +3 in FeCl3 to +2 in FeCl2 (reduction)."
+  },
+  {
+    "number": 37,
+    "question": "Which method can be used to separate blood cells from plasma?",
+    "options": {
+      "A": "Centrifugation",
+      "B": "Filtration",
+      "C": "Chromatography",
+      "D": "Distillation"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 38,
+    "question": "Which statement is true about ionic radius? Ionic radius",
+    "options": {
+      "A": "increases as nuclear charge increases",
+      "B": "decreases as nuclear charge increases",
+      "C": "decreases as nuclear charge decreases",
+      "D": "remains constant as nuclear charge increases"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 39,
+    "question": "Analysis of a hydrocarbon shows it contains 0.93 g of carbon per gram of compound. The mole ratio of C:H is",
+    "options": {
+      "A": "1:1",
+      "B": "1:2",
+      "C": "2:1",
+      "D": "2:3"
+    },
+    "answer": "A",
+    "explanation": "For 1 g compound: C = 0.93 g → 0.93/12 = 0.0775 mol; H = 0.07 g → 0.07/1 = 0.07 mol. Ratio ≈ 0.0775:0.07 ≈ 1:1."
+  },
+  {
+    "number": 40,
+    "question": "The law of definite proportions states that",
+    "options": {
+      "A": "pure samples of the same compound contain the same elements combined in the same proportion by mass",
+      "B": "pure samples of substances are in the same proportion by mass",
+      "C": "chemical compounds are pure because they contain the same elements",
+      "D": "matter can neither be created nor destroyed"
+    },
+    "answer": "A",
+    "explanation": "All pure samples of a compound have the same proportion by mass of constituent elements."
+  },
+  {
+    "number": 41,
+    "question": "What is the relative molecular mass of a compound whose empirical formula is CH2O? [C=12, H=1, O=16]",
+    "options": {
+      "A": "42",
+      "B": "45",
+      "C": "126",
+      "D": "180"
+    },
+    "answer": "D",
+    "explanation": "Empirical mass = 30. To get 180 the multiplier n = 6 → molecular mass = 30 × 6 = 180."
+  },
+  {
+    "number": 42,
+    "question": "Atoms are electrically neutral because they",
+    "options": {
+      "A": "do not conduct electricity",
+      "B": "contain equal number of protons and electrons",
+      "C": "are composed of neutrons and electrons",
+      "D": "cannot be attracted by electromagnetic field"
+    },
+    "answer": "B",
+    "explanation": "Neutrality arises from equal positive (protons) and negative (electrons) charges."
+  },
+  {
+    "number": 43,
+    "question": "Common salt (NaCl) purity before use can be determined by",
+    "options": {
+      "A": "Solubility in water",
+      "B": "Melting point",
+      "C": "Relative density",
+      "D": "Crystalline nature"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 44,
+    "question": "Which electron configuration represents chromium (Cr, Z=24)?",
+    "options": {
+      "A": "1s2 2s2 2p6 3s2 3p6 4s2 3d4",
+      "B": "1s2 2s2 2p6 3s2 3p6 3d6",
+      "C": "1s2 2s2 2p6 3s2 3d4 4s1",
+      "D": "1s2 2s2 2p6 3s2 3p6 4s1 3d5"
+    },
+    "answer": "D",
+    "explanation": "Chromium has the anomalous configuration 4s1 3d5, giving 1s2 2s2 2p6 3s2 3p6 4s1 3d5."
+  },
+  {
+    "number": 45,
+    "question": "The atomic number of an isotope of hydrogen is equal to its mass number because it",
+    "options": {
+      "A": "has a totally filled valence shell",
+      "B": "has a high charge to mass ratio",
+      "C": "does not contain neutrons",
+      "D": "exhibits isotopy"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 46,
+    "question": "What is the total number of shared pairs of electrons in the compound shown? (structure implied)",
+    "options": {
+      "A": "5",
+      "B": "8",
+      "C": "10",
+      "D": "12"
+    },
+    "answer": "D",
+    "explanation": "Counting all C=C double bonds and C–H bonds as shared pairs yields 12 shared pairs based on the supplied structure description."
+  },
+  {
+    "number": 47,
+    "question": "The bonding pair of electrons in a hydrogen chloride molecule is pulled towards chlorine because",
+    "options": {
+      "A": "chlorine has a larger atomic size",
+      "B": "chlorine has a larger atomic mass",
+      "C": "chlorine is more electronegative",
+      "D": "there is no bonding orbitals within the hydrogen atom"
+    },
+    "answer": "C",
+    "explanation": "Chlorine is more electronegative than hydrogen, causing the bond to be polar toward chlorine."
+  },
+  {
+    "number": 48,
+    "question": "The solubility of CO2 in water can be accounted for by",
+    "options": {
+      "A": "Van der Waals forces",
+      "B": "Ionic attraction",
+      "C": "Dipole attraction",
+      "D": "Covalent bonding"
+    },
+    "answer": "A",
+    "explanation": "CO2 is solvated in water partly via intermolecular (Van der Waals) interactions and induced-dipole effects."
+  },
+  {
+    "number": 49,
+    "question": "Which property would NOT influence electrovalent (ionic) bond formation?",
+    "options": {
+      "A": "Electronegativity",
+      "B": "Electron affinity",
+      "C": "Ionization potential",
+      "D": "Catalytic ability"
+    },
+    "answer": "D",
+    "explanation": "Catalytic ability does not affect the fundamental formation of ionic bonds."
+  },
+  {
+    "number": 50,
+    "question": "Particles in a solid exhibit",
+    "options": {
+      "A": "vibrational motion",
+      "B": "vibrational and translational motion",
+      "C": "vibrational and random motion",
+      "D": "random and translational motion"
+    },
+    "answer": "A",
+    "explanation": "Particles in a solid vibrate about fixed positions (vibrational motion)."
+  }
+]

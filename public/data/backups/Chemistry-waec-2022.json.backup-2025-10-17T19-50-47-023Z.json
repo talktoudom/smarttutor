@@ -1,0 +1,601 @@
+[
+  {
+    "number": 1,
+    "question": "The by-product of fermentation of sugar is",
+    "options": {
+      "A": "carbon(IV) oxide",
+      "B": "ethanoic acid",
+      "C": "propanol",
+      "D": "propan-1,2,3-triol"
+    },
+    "answer": "A",
+    "explanation": "Ethanol fermentation converts sugars into ethanol and carbon dioxide (CO₂) as by-products."
+  },
+  {
+    "number": 2,
+    "question": "Which of the following sugars is a product of the condensation of monosaccharides?",
+    "options": {
+      "A": "galactose",
+      "B": "maltose",
+      "C": "glucose",
+      "D": "fructose"
+    },
+    "answer": "B",
+    "explanation": "Maltose is produced by enzymatic condensation (or linkage) of two glucose units (a disaccharide)."
+  },
+  {
+    "number": 3,
+    "question": "The cleansing effect of soap is low in acidic water because of",
+    "options": {
+      "A": "the formation of unionized fatty acid",
+      "B": "increase in the pH of the soap molecules",
+      "C": "anti-biodegradable effect of hydrogen ions",
+      "D": "the hardness of the acidic water"
+    },
+    "answer": "A",
+    "explanation": "In acidic water soap forms long-chain fatty acids (RCOOH) which are insoluble and precipitate, losing cleansing action."
+  },
+  {
+    "number": 4,
+    "question": "The following compounds are condensation polymers except",
+    "options": {
+      "A": "nylon",
+      "B": "protein",
+      "C": "starch",
+      "D": "polyethene"
+    },
+    "answer": "D",
+    "explanation": "Polyethene is formed by addition polymerization (no small molecule lost), whereas nylon, proteins and starch involve condensation steps."
+  },
+  {
+    "number": 5,
+    "question": "What amount of electricity is required to deposit one mole of aluminium from a solution of AlCl₃?",
+    "options": {
+      "A": "One Faraday",
+      "B": "One ampere",
+      "C": "Three Faradays",
+      "D": "Three amperes"
+    },
+    "answer": "C",
+    "explanation": "Al³⁺ + 3 e⁻ → Al(s). Three moles of electrons (3 F) are required per mole Al."
+  },
+  {
+    "number": 6,
+    "question": "Which of the following compounds would react rapidly with bromine?",
+    "options": {
+      "A": "Benzene",
+      "B": "Hexane",
+      "C": "Hexene",
+      "D": "Hexanol"
+    },
+    "answer": "C",
+    "explanation": "Alkenes (like hexene) undergo fast addition with Br₂; the brown colour disappears immediately (qualitative test)."
+  },
+  {
+    "number": 7,
+    "question": "Alkanols can be manufactured from alkenes by the initial reaction of alkenes with",
+    "options": {
+      "A": "bromine in tetrachloromethane",
+      "B": "concentrated tetraoxosulphate(VI) acid",
+      "C": "aqueous potassium tetraoxomanganate(VII)",
+      "D": "sodium hydroxide solution"
+    },
+    "answer": "B",
+    "explanation": "Alkenes + conc. H₂SO₄ → alkyl hydrogen sulfate; hydrolysis of that salt yields the corresponding alcohol."
+  },
+  {
+    "number": 8,
+    "question": "Which of the following statements about the standard hydrogen electrode is not correct?",
+    "options": {
+      "A": "The hydrogen gas is at a pressure of 1 atmosphere",
+      "B": "A solution containing 1 mol dm⁻³ of H⁺(aq) ions is used",
+      "C": "A platinum electrode is used",
+      "D": "The temperature is kept at 20 °C"
+    },
+    "answer": "D",
+    "explanation": "The standard hydrogen electrode conditions specify 1 atm H₂, 1 mol·dm⁻³ H⁺ and temperature 25 °C (298 K), not 20 °C."
+  },
+  {
+    "number": 9,
+    "question": "If 60 g of M combines with 24 g of oxygen, what would the empirical formula of the oxide be? (molar mass of M = 120, O = 16)",
+    "options": {
+      "A": "MO",
+      "B": "MO₂",
+      "C": "MO₃",
+      "D": "MO₄"
+    },
+    "answer": "C",
+    "explanation": "M: 60/120 = 0.5 mol; O: 24/16 = 1.5 mol. Ratio M:O = 0.5:1.5 = 1:3 → MO₃."
+  },
+  {
+    "number": 10,
+    "question": "The products of the electrolysis of dilute sodium chloride using carbon electrodes are (Anode / Cathode)",
+    "options": {
+      "A": "chlorine and sodium",
+      "B": "oxygen and hydrogen",
+      "C": "chlorine and hydrogen",
+      "D": "hydrogen and oxygen"
+    },
+    "answer": "B",
+    "explanation": "In dilute NaCl, water is oxidized at the anode to O₂ and reduced at the cathode to H₂ (not Cl₂ which appears with concentrated NaCl/brine)."
+  },
+  {
+    "number": 11,
+    "question": "Determine the quantity of electricity used when a current of 0.20 A is passed through an electrolytic cell for 60 minutes.",
+    "options": {
+      "A": "12 C",
+      "B": "120 C",
+      "C": "360 C",
+      "D": "720 C"
+    },
+    "answer": "D",
+    "explanation": "Q = I t = 0.20 A × (60×60) s = 0.20 × 3600 = 720 C."
+  },
+  {
+    "number": 12,
+    "question": "Oxochlorate(I) acid (HOCl) is used as a bleaching agent because it is",
+    "options": {
+      "A": "a weak acid",
+      "B": "a reducing agent",
+      "C": "an oxidizing agent",
+      "D": "a strong acid"
+    },
+    "answer": "C",
+    "explanation": "HOCl oxidizes coloured dyes to colourless compounds; it is an oxidizing bleaching agent."
+  },
+  {
+    "number": 13,
+    "question": "The IUPAC name for CH₃CHCH₃CHClCHCH₃CH₂CH₃ is",
+    "options": {
+      "A": "2,4-dimethyl-3-chlorohexane",
+      "B": "3,5-dimethyl-4-chlorohexane",
+      "C": "4-chloro-3,5-dimethylhexane",
+      "D": "3-chloro-2,4-dimethylhexane"
+    },
+    "answer": "D",
+    "explanation": "Number the longest chain to give lowest locants; substituents alphabetical order and correct numbering yields 3-chloro-2,4-dimethylhexane."
+  },
+  {
+    "number": 14,
+    "question": "A colourless gas with a pungent smell is evolved when dilute HCl is added to a salt; the gas turns acidified KMnO₄ colourless. The gas could be",
+    "options": {
+      "A": "one that decolourizes acidified K₂Cr₂O₇",
+      "B": "one that decolourizes acidified KMnO₄",
+      "C": "one that turns Fe(NO₃)₂ green",
+      "D": "one that turns Pb(NO₃)₂ paper black"
+    },
+    "answer": "B",
+    "explanation": "SO₂ (from e.g. Na₂SO₃ + 2 HCl → 2 NaCl + H₂O + SO₂) is colourless, pungent and reduces/destroys purple KMnO₄ colour."
+  },
+  {
+    "number": 15,
+    "question": "If 5.0 g of marble reacts with 25.0 cm³ HCl, which combination has the fastest reaction rate?",
+    "options": {
+      "A": "Marble chips & 2.0 mol·dm⁻³ HCl",
+      "B": "Marble chips & 2.5 mol·dm⁻³ HCl",
+      "C": "Powdered marble & 2.5 mol·dm⁻³ HCl",
+      "D": "Powdered marble & 2.0 mol·dm⁻³ HCl"
+    },
+    "answer": "C",
+    "explanation": "Powdered marble has larger surface area and higher acid concentration increases rate; both factors maximise rate in option C."
+  },
+  {
+    "number": 16,
+    "question": "Increasing the temperature generally",
+    "options": {
+      "A": "decreases solubility of a solid and increases solubility of a gas",
+      "B": "increases solubility of a solid and decreases solubility of a gas",
+      "C": "increases solubility of both solid and gas",
+      "D": "decreases solubility of both solid and gas"
+    },
+    "answer": "B",
+    "explanation": "Most solids become more soluble with increasing temperature; gases become less soluble as temperature rises."
+  },
+  {
+    "number": 17,
+    "question": "A white precipitate forms with BaCl₂(aq) and dissolves in dilute HCl with rapid effervescence. Salt X likely contains",
+    "options": {
+      "A": "SO₄²⁻",
+      "B": "SO₃²⁻",
+      "C": "NO₃⁻",
+      "D": "CO₃²⁻"
+    },
+    "answer": "B",
+    "explanation": "Ba²⁺ + SO₃²⁻ → BaSO₃(s) white ppt; SO₃²⁻ salts evolve SO₂ on acidification (effervescence) and dissolve."
+  },
+  {
+    "number": 18,
+    "question": "Before a reaction could take place, there should be",
+    "options": {
+      "A": "ionization of reactant particles",
+      "B": "breakage of bonds of products",
+      "C": "breakage of bonds of reactants",
+      "D": "ionization of product particles"
+    },
+    "answer": "C",
+    "explanation": "Reactant bonds must be broken (activation energy) before new bonds form in products."
+  },
+  {
+    "number": 19,
+    "question": "In CaO + SiO₂ → CaSiO₃, silicon(IV) oxide is acting as",
+    "options": {
+      "A": "a basic oxide",
+      "B": "a reducing agent",
+      "C": "an acidic oxide",
+      "D": "an oxidizing agent"
+    },
+    "answer": "C",
+    "explanation": "SiO₂ (a non-metal oxide) reacts with basic oxides (CaO) to form salts (silicates); it is acidic."
+  },
+  {
+    "number": 20,
+    "question": "Which of the following acids would form normal salt only?",
+    "options": {
+      "A": "Tetraoxosulphate(VI) acid (H₂SO₄)",
+      "B": "Trioxonitrate(V) acid (HNO₃)",
+      "C": "Tetraoxophosphate(V) acid (H₃PO₄)",
+      "D": "Trioxosulphate(IV) acid (H₂SO₃)"
+    },
+    "answer": "B",
+    "explanation": "HNO₃ is monoprotic (one replaceable H⁺) so it forms normal salt only."
+  },
+  {
+    "number": 21,
+    "question": "What is the partial pressure of oxygen at s.t.p. in a gaseous mixture containing 100 cm³ O₂ and 900 cm³ N₂?",
+    "options": {
+      "A": "1.0 atm",
+      "B": "0.1 atm",
+      "C": "9.0 atm",
+      "D": "0.9 atm"
+    },
+    "answer": "B",
+    "explanation": "Fraction of O₂ = 100/(100+900) = 0.1. Total pressure at s.t.p. = 1.0 atm. Partial pressure O₂ = 0.1 × 1 atm = 0.1 atm."
+  },
+  {
+    "number": 22,
+    "question": "Graphite is used as a dry lubricant due to the presence of",
+    "options": {
+      "A": "mobile electrons",
+      "B": "free electrons",
+      "C": "octahedral structures",
+      "D": "layered structures"
+    },
+    "answer": "D",
+    "explanation": "Graphite's layered structure lets layers slide over each other with low friction; it is an excellent dry lubricant."
+  },
+  {
+    "number": 23,
+    "question": "Which of the following gases is alkaline?",
+    "options": {
+      "A": "NO₂",
+      "B": "CO₂",
+      "C": "NH₃",
+      "D": "N₂O"
+    },
+    "answer": "C",
+    "explanation": "Ammonia (NH₃) forms alkaline solutions (NH₄⁺/OH⁻) in water."
+  },
+  {
+    "number": 24,
+    "question": "Which statement about an equilibrium system is correct?",
+    "options": {
+      "A": "Forward and backward reactions occur at the same rate",
+      "B": "The concentrations of reactants equal that of the products",
+      "C": "Concentrations can be changed by adding a catalyst",
+      "D": "Concentrations are not affected by a change in temperature"
+    },
+    "answer": "A",
+    "explanation": "At equilibrium the forward and reverse reaction rates are equal; concentrations need not be equal."
+  },
+  {
+    "number": 25,
+    "question": "N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)  ΔH = −92 kJ. Increasing temperature would",
+    "options": {
+      "A": "shift equilibrium to the right",
+      "B": "increase yield of ammonia",
+      "C": "decrease amount of hydrogen",
+      "D": "decrease yield of ammonia"
+    },
+    "answer": "D",
+    "explanation": "Exothermic forward reaction (ΔH negative). Increasing T favours the endothermic reverse reaction, lowering NH₃ yield."
+  },
+  {
+    "number": 26,
+    "question": "When air in a syringe is compressed isothermally (no temp change), the",
+    "options": {
+      "A": "air liquefies",
+      "B": "pressure increases",
+      "C": "intermolecular space increases",
+      "D": "density decreases"
+    },
+    "answer": "B",
+    "explanation": "For isothermal compression PV = constant; reducing volume increases pressure (molecules collide more frequently)."
+  },
+  {
+    "number": 27,
+    "question": "Which statements about liquids are true? I. Liquids maintain their volume at constant temperature. II. Liquids have fixed shape. III. Liquids do not diffuse. IV. Change in pressure affects volume of liquids",
+    "options": {
+      "A": "I only",
+      "B": "IV only",
+      "C": "I and IV only",
+      "D": "II and III only"
+    },
+    "answer": "A",
+    "explanation": "Liquids have a nearly constant volume at given temperature (nearly incompressible); they adopt container shape (not fixed)."
+  },
+  {
+    "number": 28,
+    "question": "Hydrogen chloride gas reacts with oxygen to yield water and chlorine gas. The mole ratio HCl : H₂O is",
+    "options": {
+      "A": "1:3",
+      "B": "2:1",
+      "C": "3:1",
+      "D": "4:1"
+    },
+    "answer": "B",
+    "explanation": "Balanced equation: 4 HCl + O₂ → 2 Cl₂ + 2 H₂O. HCl : H₂O = 4 : 2 = 2 : 1."
+  },
+  {
+    "number": 29,
+    "question": "What number of moles of oxygen would exert 10 atm at 320 K in an 8.2 dm³ cylinder? [R = 0.082 atm·dm³·mol⁻¹·K⁻¹]",
+    "options": {
+      "A": "0.32",
+      "B": "1.52",
+      "C": "3.13",
+      "D": "31.25"
+    },
+    "answer": "C",
+    "explanation": "n = PV/(RT) = 10×8.2 / (0.082×320) ≈ 3.13 mol."
+  },
+  {
+    "number": 30,
+    "question": "If 50 cm³ of saturated KNO₃ solution at 40 °C contained 5.05 g salt, solubility (mol·dm⁻³) is [KNO₃ = 101]",
+    "options": {
+      "A": "1.0",
+      "B": "1.5",
+      "C": "2.0",
+      "D": "5.0"
+    },
+    "answer": "A",
+    "explanation": "5.05 g / 101 g·mol⁻¹ = 0.05 mol in 0.05 dm³ → 0.05/0.05 = 1.0 mol·dm⁻³."
+  },
+  {
+    "number": 31,
+    "question": "Which element would displace copper from Cu²⁺ solution?",
+    "options": {
+      "A": "silver",
+      "B": "gold",
+      "C": "lead",
+      "D": "mercury"
+    },
+    "answer": "C",
+    "explanation": "Lead is more reactive (higher in reactivity series) than copper and will displace Cu from solution."
+  },
+  {
+    "number": 32,
+    "question": "Percentage composition of carbon in Ca(HCO₃)₂? [Ca=40.0, H=1.0, C=12.0, O=16.0]",
+    "options": {
+      "A": "22.2%",
+      "B": "14.8%",
+      "C": "7.4%",
+      "D": "3.7%"
+    },
+    "answer": "B",
+    "explanation": "Molar mass = 40 + 2×(1 + 12 + 3×16) = 162. Carbon mass = 12×2 = 24. %C = 24/162 ×100 ≈ 14.8%."
+  },
+  {
+    "number": 33,
+    "question": "Which of the following bond types is intermolecular?",
+    "options": {
+      "A": "Covalent bond",
+      "B": "Hydrogen bond",
+      "C": "Ionic bond",
+      "D": "Metallic bond"
+    },
+    "answer": "B",
+    "explanation": "Hydrogen bonds are intermolecular forces between molecules; covalent/ionic/metallic are intramolecular (within species)."
+  },
+  {
+    "number": 34,
+    "question": "The maximum number of covalent bonds formed by nitrogen is",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "answer": "D",
+    "explanation": "Nitrogen commonly forms 3 covalent bonds plus can form a coordinate bond (e.g., NH₄⁺), giving four shared pairs in some species."
+  },
+  {
+    "number": 35,
+    "question": "The IUPAC name of CH₃CH(CH₃)CH=CH₂ is",
+    "options": {
+      "A": "2-methylbut-1-ene",
+      "B": "2-methylbut-2-ene",
+      "C": "3-methylbut-1-ene",
+      "D": "3-methylbut-2-ene"
+    },
+    "answer": "C",
+    "explanation": "Longest chain has 4 carbons with double bond starting at C-1; methyl substituent at C-3 → 3-methylbut-1-ene."
+  },
+  {
+    "number": 36,
+    "question": "Ionization energy increases across a period because",
+    "options": {
+      "A": "atomic number increases",
+      "B": "effective nuclear charge increases",
+      "C": "mass number decreases",
+      "D": "screening effect decreases"
+    },
+    "answer": "B",
+    "explanation": "Increasing effective nuclear charge pulls electrons more strongly, requiring more energy to remove them."
+  },
+  {
+    "number": 37,
+    "question": "Which properties indicate an element is a metal? I. reacts with oxygen to form acidic oxide II. forms ionic chlorides III. has variable oxidation states IV. displaces H from dilute HCl",
+    "options": {
+      "A": "I and III only",
+      "B": "I and II only",
+      "C": "II and IV only",
+      "D": "I, II, III and IV"
+    },
+    "answer": "C",
+    "explanation": "Metals typically form ionic chlorides and can displace H₂ from dilute acids; non-metals form acidic oxides (I is false for metals)."
+  },
+  {
+    "number": 38,
+    "question": "An excited-state electron configuration for carbon is",
+    "options": {
+      "A": "1s² 2s² 2pₓ² 2p_y⁰",
+      "B": "1s² 2s² 2pₓ¹ 2p_y¹",
+      "C": "1s² 2s¹ 2pₓ¹ 2p_y¹ 2p_z¹",
+      "D": "1s¹ 2s² 2pₓ¹ 2p_y¹"
+    },
+    "answer": "C",
+    "explanation": "In an excited state one 2s electron is promoted to 2p giving 2s¹ 2pₓ¹ 2p_y¹ 2p_z¹."
+  },
+  {
+    "number": 39,
+    "question": "An oxide with properties: white powder, reacts with HCl, reacts with NaOH, insoluble in water — the oxide is",
+    "options": {
+      "A": "alkaline",
+      "B": "amphoteric",
+      "C": "acidic",
+      "D": "neutral"
+    },
+    "answer": "C",
+    "explanation": "These properties match an acidic oxide (reacts with base and acid; the given explanation text in source seems duplicated but the intended answer is acidic)."
+  },
+  {
+    "number": 40,
+    "question": "Which statement about atoms of a metal is correct? They",
+    "options": {
+      "A": "readily accept electrons",
+      "B": "are soft",
+      "C": "are held together by covalent bond",
+      "D": "are held together by a sea of electron cloud"
+    },
+    "answer": "D",
+    "explanation": "Metal atoms are held together by metallic bonding: a lattice of positive ions in a sea of delocalised electrons."
+  },
+  {
+    "number": 41,
+    "question": "The atom with configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s² 4p⁴ is in",
+    "options": {
+      "A": "period 4, p-block",
+      "B": "period 3, p-block",
+      "C": "period 4, d-block",
+      "D": "period 3, d-block"
+    },
+    "answer": "A",
+    "explanation": "Highest principal quantum number n = 4 and last electrons are in p orbitals → period 4, p-block (element Se, Z=34)."
+  },
+  {
+    "number": 42,
+    "question": "Electropositivity across the periodic table normally",
+    "options": {
+      "A": "remains constant down the group",
+      "B": "increases across the period",
+      "C": "decreases across the period",
+      "D": "decreases down the group"
+    },
+    "answer": "C",
+    "explanation": "Electropositivity decreases across a period (left → right) and increases down a group."
+  },
+  {
+    "number": 43,
+    "question": "Which substance (from a provided table) is a liquid at room temperature and rapidly evaporates on exposure to air?",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 44,
+    "question": "Which of the following oxides is amphoteric?",
+    "options": {
+      "A": "Carbon(II) oxide",
+      "B": "Nitrogen(IV) oxide",
+      "C": "Lead(II) oxide",
+      "D": "Calcium oxide"
+    },
+    "answer": "C",
+    "explanation": "PbO (lead(II) oxide) exhibits amphoteric behaviour (reacts with acids and bases)."
+  },
+  {
+    "number": 45,
+    "question": "Which processes occur during fractional distillation of petroleum?",
+    "options": {
+      "A": "Condensation and diffusion",
+      "B": "Diffusion and evaporation",
+      "C": "Diffusion and sublimation",
+      "D": "Evaporation and condensation"
+    },
+    "answer": "D",
+    "explanation": "Fractional distillation relies on repeated evaporation and condensation at different column heights."
+  },
+  {
+    "number": 46,
+    "question": "If the molar mass of X(HCO₃)₂ is 162 g·mol⁻¹, determine the relative atomic mass of X. [H=1.0, C=12.0, O=16.0]",
+    "options": {
+      "A": "40",
+      "B": "48",
+      "C": "61",
+      "D": "101"
+    },
+    "answer": "A",
+    "explanation": "Molar mass of (HCO₃)₂ = 2×(1+12+3×16) = 122; X = 162 − 122 = 40."
+  },
+  {
+    "number": 47,
+    "question": "Charcoal is used in decolourization of sugar because of its",
+    "options": {
+      "A": "absorption property",
+      "B": "amorphous property",
+      "C": "oxidizing property",
+      "D": "adsorption property"
+    },
+    "answer": "D",
+    "explanation": "Charcoal has a large surface area and adsorbs coloured impurities (adsorption, not absorption)."
+  },
+  {
+    "number": 48,
+    "question": "The first definition of an element was made by",
+    "options": {
+      "A": "J. Dalton",
+      "B": "A. Lavoisier",
+      "C": "R. Boyle",
+      "D": "J. J. Thomson"
+    },
+    "answer": "C",
+    "explanation": "Robert Boyle provided an early clear definition of 'element' in his writings."
+  },
+  {
+    "number": 49,
+    "question": "Which scientist formulated the law of conservation of mass?",
+    "options": {
+      "A": "A. Lavoisier",
+      "B": "J. Dalton",
+      "C": "R. Boyle",
+      "D": "J. Proust"
+    },
+    "answer": "A",
+    "explanation": "Antoine Lavoisier is credited with formulating the law of conservation of mass."
+  },
+  {
+    "number": 50,
+    "question": "Which sketch is a graphical representation of Boyle's law?",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "answer": "C",
+    "explanation": "Boyle's law: at constant T, P ∝ 1/V, so the P vs V graph is a hyperbola (curve like option C)."
+  }
+]

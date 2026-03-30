@@ -1,0 +1,602 @@
+[
+  {
+    "number": 1,
+    "question": "A bank is interested in accounting information of a client for the purpose of",
+    "options": {
+      "A": "evaluating the entity's share of the market.",
+      "B": "ascertaining the tax payable by the entity.",
+      "C": "assessing the credit worthiness of the customer.",
+      "D": "determining the dividend payable to shareholders."
+    },
+    "answer": "C",
+    "explanation": "The banks will examine the financial statement of a business when it wishes to give them to such business."
+  },
+  {
+    "number": 2,
+    "question": "An item recorded in the profit and loss account is",
+    "options": {
+      "A": "creditors.",
+      "B": "cash-in-hand.",
+      "C": "debtors.",
+      "D": "general expenses."
+    },
+    "answer": "D",
+    "explanation": "General expenses is posted to the debit side of the profit and cross account."
+  },
+  {
+    "number": 3,
+    "question": "The concept which assumes that transactions should be expressed using a common denominator is",
+    "options": {
+      "A": "historical cost concept.",
+      "B": "money measurement concept.",
+      "C": "materiality concept.",
+      "D": "consistency concept."
+    },
+    "answer": "B",
+    "explanation": "Money measurement concepts emphasis expressing all transactions in one currency denomination."
+  },
+  {
+    "number": 4,
+    "question": "Use the following information to answer the questions The yearly depreciation charge using the straight line method is X−Y/Z The letter X in the formula represents",
+    "options": {
+      "A": "cost of the asset.",
+      "B": "accumulated depreciation.",
+      "C": "estimated useful life of the asset.",
+      "D": "rate of depreciation."
+    },
+    "answer": "A",
+    "explanation": "The straight line method of depreciation formular is: cost of asset−scrap /valueestimated useful year"
+  },
+  {
+    "number": 5,
+    "question": "Use the following information to answer the questions The yearly depreciation charge using the straight line method is X−YZ The letter Z in the formula represents",
+    "options": {
+      "A": "cost of the asset.",
+      "B": "accumulated depreciation.",
+      "C": "estimated useful life of the asset.",
+      "D": "rate of depreciation."
+    },
+    "answer": "C",
+    "explanation": "The straight line method of depreciation formular is: cost of asset−scrap /valueestimated useful year"
+  },
+  {
+    "number": 6,
+    "question": "In manufacturing account, wages of machine operators are classified as",
+    "options": {
+      "A": "prime cost.",
+      "B": "factory overheads.",
+      "C": "work-in- progress.",
+      "D": "administrative overheads."
+    },
+    "answer": "A",
+    "explanation": "Wages of machines operators is a direct cost because in most cases, he will be remunerated based on the quantity produced. This has a direct relationship with output. Thus, it is part of prime cost and prime cost are direct cost in production."
+  },
+  {
+    "number": 7,
+    "question": "Use the following information to answer this question Le Opening stock 6,000 Sales 180,000 Closing stock 4,200 Mark-up is 33\\(\\frac{1}{3}\\)% The value of purchases is",
+    "options": {
+      "A": "Le 139,200.",
+      "B": "Le 135,000.",
+      "C": "Le 133,200.",
+      "D": "Le 127,200."
+    },
+    "answer": "C",
+    "explanation": "Mark-up = profitcost of sales = 13 Margin = profitcost+profit = 13+1 = 14 14 = profitcost+profit = profitsales 14 = profit180000 Profit = le180,0004 = Le 45,000 Cost of sales + Profit = Sales Cost of sales = Sales - Profit = Le 180,000 - Le 45,000 Cost of sales = Le 135,000 Cost of sales = opening stock + purchase - closing stock Le 135,000 = Le 6,000 + purchase - Le 4,200 Purchase = Le 135,000 + 4,200 - Le 6,000 = Le 133,200"
+  },
+  {
+    "number": 8,
+    "question": "Use the following information to answer this question Le Opening stock 6,000 Sales 180,000 Closing stock 4,200 Mark-up is 33\\(\\frac{1}{3}\\)% The cost of goods sold is",
+    "options": {
+      "A": "Le 139,200.",
+      "B": "Le 135,000.",
+      "C": "Le 133,200.",
+      "D": "Le 127,200."
+    },
+    "answer": "B",
+    "explanation": "Mark-up = profitcost of sales = 13 Margin = profitcost+profit = 13+1 = 14 14 = profitcost+profit = profitsales 14 = profit180000 Profit = le180,0004 = Le 45,000 Cost of sales + Profit = Sales Cost of sales = Sales - Profit = Le 180,000 - Le 45,000 Cost of sales = Le 135,000 Cost of sales = opening stock + purchase - closing stock Le 135,000 = Le 6,000 + purchase - Le 4,200 Purchase = Le 135,000 + 4,200 - Le 6,000 = Le 133,200"
+  },
+  {
+    "number": 9,
+    "question": "Use the following information to answer this question Le Opening stock 6,000 Sales 180,000 Closing stock 4,200 Mark-up is 33\\(\\frac{1}{3}\\)% The gross profit is",
+    "options": {
+      "A": "Le 60,000.",
+      "B": "Le 45,000.",
+      "C": "Le 44,400",
+      "D": "Le 33,750."
+    },
+    "answer": "B",
+    "explanation": "Mark-up = profitcost of sales = 13 Margin = profitcost+profit = 13+1 = 14 14 = profitcost+profit = profitsales 14 = profit180000 Profit = le180,0004 = Le 45,000 Cost of sales + Profit = Sales Cost of sales = Sales - Profit = Le 180,000 - Le 45,000 Cost of sales = Le 135,000 Cost of sales = opening stock + purchase - closing stock Le 135,000 = Le 6,000 + purchase - Le 4,200 Purchase = Le 135,000 + 4,200 - Le 6,000 = Le 133,200"
+  },
+  {
+    "number": 10,
+    "question": "A sole trader received the sum of # 4,860 cash from a debtor. The effect of this transaction in the balance sheet is",
+    "options": {
+      "A": "decrease in stock and increase in debtor.",
+      "B": "decrease in asse and increase in liability.",
+      "C": "increase in cash and decrease in debtor.",
+      "D": "increase in cash and decrease in capital."
+    },
+    "answer": "C",
+    "explanation": "Cash receive from debtors will increase cash and will reduce the balance of debtors."
+  },
+  {
+    "number": 11,
+    "question": "According lo the entity concept, ownership is",
+    "options": {
+      "A": "vested or the board of directors.",
+      "B": "vested on the management.",
+      "C": "separated from the business.",
+      "D": "not separated from the business"
+    },
+    "answer": "C",
+    "explanation": "Entity concept try to establish that the firm/ company is a separate entity that can sue and be sued in its name separate from the owner of the business."
+  },
+  {
+    "number": 12,
+    "question": "An item recorded in the trial balance is",
+    "options": {
+      "A": "opening stock.",
+      "B": "closing stock.",
+      "C": "accrued expenses.",
+      "D": "depreciation charged for the year."
+    },
+    "answer": "A",
+    "explanation": "Opening stock is part of the asset of the company at the beginning of the year. Thus, it appears in the debit side of the trial balance, while other options will not appear in the trial balance because they are usually accounted for by the ending of the accounting period. Therefore, are additional information."
+  },
+  {
+    "number": 13,
+    "question": "The class of shares which are available only to the promoters of a company are",
+    "options": {
+      "A": "ordinary shares.",
+      "B": "cumulative preference shares.",
+      "C": "non-cumulative preference shares",
+      "D": "deferred shares."
+    },
+    "answer": "D",
+    "explanation": "Deferred shares are only meant for the founder of the company."
+  },
+  {
+    "number": 14,
+    "question": "Expense incurred but not yet paid is",
+    "options": {
+      "A": "long-term liability",
+      "B": "current liability.",
+      "C": "current asset.",
+      "D": "capital expenditure."
+    },
+    "answer": "B",
+    "explanation": "An expense that has been incurred is a liability for the business, if it remains unpaid for."
+  },
+  {
+    "number": 15,
+    "question": "Work-in-progress is an item in",
+    "options": {
+      "A": "income and expenditure account.",
+      "B": "receipts and payments account.",
+      "C": "appropriation account.",
+      "D": "manufacturing account."
+    },
+    "answer": "D",
+    "explanation": "Work in progress only appears in manufacturing account."
+  },
+  {
+    "number": 16,
+    "question": "In an incomplete record, the excess of opening capital ove closing capital is",
+    "options": {
+      "A": "provision.",
+      "B": "loss.",
+      "C": "profit.",
+      "D": "reserve."
+    },
+    "answer": "B",
+    "explanation": "If the opening capital is greater than the closing capital, it means the organization has incurred loss that drains its capital or make withdrawals."
+  },
+  {
+    "number": 17,
+    "question": "Use the following information to answer this question Bayo issued a credit note to Ayo who returned defective goods. Each party maintains sales ledger control account and purchases ledger control account. Ayo will record this transaction on the",
+    "options": {
+      "A": "debit side of the sales ledger control account.",
+      "B": "credit side of the sales ledger control account",
+      "C": "debit side of the purchases ledger control account.",
+      "D": "credit side of the purchases ledger control account."
+    },
+    "answer": "C",
+    "explanation": "Since Ayo is the purchaser, the credit note will appear in his purchase ledger control account against purchase."
+  },
+  {
+    "number": 18,
+    "question": "Use the following information to answer this question ﻿ Bayo issued a credit note to Ayo who returned defective goods. Each party maintains sales ledger control account and purchases ledger control account. Bayo will record this transaction on the",
+    "options": {
+      "A": "debit side of the sales lodger control account.",
+      "B": "credit side of the sales ledger control account.",
+      "C": "debit side of the purchases ledger control account.",
+      "D": "credit side of the purchases ledger control account."
+    },
+    "answer": "B",
+    "explanation": "Bayo is the seller, thus, the credit note issued against him- self will appear in the sales ledger control account against credit sales."
+  },
+  {
+    "number": 19,
+    "question": "The concept that underlies the comparing of expenditure for a period with the revenue of same period is",
+    "options": {
+      "A": "accrual concept.",
+      "B": "money measurement concept.",
+      "C": "matching concept.",
+      "D": "dual aspect concept."
+    },
+    "answer": "C",
+    "explanation": "Matching concept emphasis matching expenses against income for the period in which they are incurred."
+  },
+  {
+    "number": 20,
+    "question": "An item is classified as a current asset if it is",
+    "options": {
+      "A": "purchased for long-term use.",
+      "B": "expected to be realized within the balance sheet date.",
+      "C": "fictitious in nature.",
+      "D": "neither cash nor cash equivalent."
+    },
+    "answer": "B",
+    "explanation": "A current asset is an asset whose life span does not last longer than a year. Its value is expected to be realized within a year, in contrast to non-current asset whose value spans for more than a year."
+  },
+  {
+    "number": 21,
+    "question": "Subscriptions classified in the balance sheet as a current asset is subscriptions",
+    "options": {
+      "A": "in advance.",
+      "B": "in arrears.",
+      "C": "received or the year.",
+      "D": "income for the year."
+    },
+    "answer": "B",
+    "explanation": "Subscription in arrears is a type of income that we have earned or worked for within a certain period, but yet to receive. Thus, it is classified as a current asset of the balance sheet."
+  },
+  {
+    "number": 22,
+    "question": "Which of the following items will not be charged to the manufacturing account?",
+    "options": {
+      "A": "Warehouse rent",
+      "B": "Opening work-in-progress",
+      "C": "Direct expenses",
+      "D": "Carriage on raw materials"
+    },
+    "answer": "A",
+    "explanation": "Warehouse rent is part of selling and distribution expense. Thus, it will only appear in the profit and loss account."
+  },
+  {
+    "number": 23,
+    "question": "An account in the real ledger is",
+    "options": {
+      "A": "sales account.",
+      "B": "insurance account",
+      "C": "discount received account.",
+      "D": "machinery"
+    },
+    "answer": "D",
+    "explanation": "Machinery account is a real account because it is named and identified against what it is incurred on."
+  },
+  {
+    "number": 24,
+    "question": "Use the following information to answer this question. The margin for a business is 2/5 and the cost of sales is $ 120,000. The mark-up for the business is",
+    "options": {
+      "A": "4/5",
+      "B": "3/5",
+      "C": "2/3",
+      "D": "1/5"
+    },
+    "answer": "C",
+    "explanation": "If margin = 23 = profitsales Cost = sales - profit Mark up = profitcost = 25.2 = 23"
+  },
+  {
+    "number": 25,
+    "question": "Use the following information to answer this question. The margin for a business is 2/5 and the cost of sales is $ 120,000. The sales value for the business is",
+    "options": {
+      "A": "$216,000.",
+      "B": "$204,000.",
+      "C": "$ 200,000.",
+      "D": "$ 192,000."
+    },
+    "answer": "C",
+    "explanation": "\\(\\frac{2}{3}\\) = \\(\\frac{\\text{profit}}{\\text{cost}}\\) = \\(\\frac{\\text{profit}}{120,000}\\) Profit = \\(\\frac{2 \\times 120,000}{3}\\) = #80,000 Sales = cost + profit = #120,000 + #80,000 = # 200,000"
+  },
+  {
+    "number": 26,
+    "question": "The objective of preparing a departmental account is to",
+    "options": {
+      "A": "ascertain the cost of raw materials of each department.",
+      "B": "ascertain the profit of each department.",
+      "C": "determine the value of unused stock of each department.",
+      "D": "calculate the stock turnover ratio of each department."
+    },
+    "answer": "B",
+    "explanation": "The departmental account will help to determine which department is making profit and which is making loss."
+  },
+  {
+    "number": 27,
+    "question": "A debit balance of D 61,000 on a customer's bank statement means that",
+    "options": {
+      "A": "the customer's bank balance is D 61,000.",
+      "B": "the customer owes the bank D 61,000.",
+      "C": "a customer's cheque of D 61,000 is yet to be cleared by the bank.",
+      "D": "a direct deposit of D 61,000 was made by a customer."
+    },
+    "answer": "B",
+    "explanation": "A customer's account with the bank is supposed to have credit balance. Thus, a debit balance indicates that the customer is owing the bank."
+  },
+  {
+    "number": 28,
+    "question": "Use the following information to answer this question. GH¢ Trade creditors 1/1/2022 35,000 Payment to suppliers in 2022 30,000 Discounts received 1,800 Trade creditors 31/12/2022 24,000 The purchases for 2022 is",
+    "options": {
+      "A": "GH¢ 90,800.",
+      "B": "GH¢ 55,800.",
+      "C": "GH¢ 39,200.",
+      "D": "GH¢ 20,800."
+    },
+    "answer": "D",
+    "explanation": "GH¢ GH¢ Payment to supplier Discount received Bal c/d 30,000 1,800 24,000 55,800 Bal b/d Purchases 35,000 20,800 ——— 55,800"
+  },
+  {
+    "number": 29,
+    "question": "Use the following information to answer this question. GH¢ Trade creditors 1/1/2022 35,000 Payment to suppliers in 2022 30,000 Discounts received 1,800 Trade creditors 31/12/2022 24,000 The balance sheet as at 31/12/2022 will show current liability of",
+    "options": {
+      "A": "GH¢ 59,000.",
+      "B": "GH¢ 24,000.",
+      "C": "GH¢ 22,200.",
+      "D": "GH¢ 1,000."
+    },
+    "answer": "B",
+    "explanation": "The balance on the purchases control account at the end is the creditors balance that is shown in the balance sheet."
+  },
+  {
+    "number": 30,
+    "question": "A credit purchase of D 63 from Kofi has been entered in he accounts as D 16. This is an error of",
+    "options": {
+      "A": "principle.",
+      "B": "original entry.",
+      "C": "complete reversal of entry.",
+      "D": "omission."
+    },
+    "answer": "B",
+    "explanation": "The error that involves changing the amounts totally at the point of entry is error of original entry."
+  },
+  {
+    "number": 31,
+    "question": "Use the following information to answer this question. Taiyelolu and Ejire are partners sharing profits or losses equally. Extracts from their books showed: Taiyelolu Ejire # # Capital accounts (1/1/2023) 200,000 100,000 Current accounts (1/1/2023) 40,000 80,000 Drawings within the year 20,000 30,000 Annual salaries 28,000 24,000 Interest on capital is agreed at 10% and the net profit for the year is # 120,000. The interest on Taiyelolu's capital is",
+    "options": {
+      "A": "#20,000.",
+      "B": "#12,000.",
+      "C": "# 4,000.",
+      "D": "#2,000."
+    },
+    "answer": "A",
+    "explanation": "Int. on Taiyelolu's Capital = 10% × #200,000 = #20,000"
+  },
+  {
+    "number": 32,
+    "question": "Use the following information to answer this question. Taiyelolu and Ejire are partners sharing profits or losses equally. Extracts from their books showed: Taiyelolu Ejire # # Capital accounts (1/1/2023) 200,000 100,000 Current accounts (1/1/2023) 40,000 80,000 Drawings within the year 20,000 30,000 Annual salaries 28,000 24,000 Interest on capital is agreed at 10% and the net profit for the year is # 120,000. Ejire's share of profit is",
+    "options": {
+      "A": "#45,000.",
+      "B": "# 38,000.",
+      "C": "# 34,000.",
+      "D": "#19,000"
+    },
+    "answer": "D",
+    "explanation": "Appropriation account # # 120,000 Net profit Less: interest on capital Taiyelolu 10% x #200,000 20,000 (30,000) Ejire 10% x #100,000 10,000 90,000 Annual salaries: Taiyelolu 28,000 (52,000) Ejire 24,000 38,000 Share of profit: Taiyelolu (#38,000/2) 19,000 (38,000) Ejire (#38,000/2) 19,000"
+  },
+  {
+    "number": 33,
+    "question": "Use the following information to answer this question. Taiyelolu and Ejire are partners sharing profits or losses equally. Extracts from their books showed: Taiyelolu Ejire # # Capital accounts (1/1/2023) 200,000 100,000 Current accounts (1/1/2023) 40,000 80,000 Drawings within the year 20,000 30,000 Annual salaries 28,000 24,000 Interest on capital is agreed at 10% and the net profit for the year is # 120,000. Taiyelolu's balance of current account at the end of the year is",
+    "options": {
+      "A": "#107,000.",
+      "B": "$87,000.",
+      "C": "#68,000.",
+      "D": "#40,000."
+    },
+    "answer": "B",
+    "explanation": "Taiyelolu current value # # Drawing 20,000 Bal c/d 87,000 107,000 Balance b/d 40,000 Salary 28,000 Int. on capital 20,000 Share of profit 19,000 107,000 Bal b/d 87,000 Goodwill value is the difference between the purchase consideration and the net value of all assets of the business."
+  },
+  {
+    "number": 34,
+    "question": "Purchased goodwill is purchase consideration less the value of",
+    "options": {
+      "A": "gross identifiable assets.",
+      "B": "net identifiable assets.",
+      "C": "gross non-current assets.",
+      "D": "current assets."
+    },
+    "answer": "B",
+    "explanation": "Purchased goodwill is calculated as the difference between the purchase consideration (the amount paid to acquire a business) and the net identifiable assets (the fair value of the acquired assets minus liabilities). This goodwill represents the intangible advantages of the business, such as brand reputation, customer loyalty, and operational efficiencies."
+  },
+  {
+    "number": 35,
+    "question": "Errors in the trial balance are corrected using the",
+    "options": {
+      "A": "control account.",
+      "B": "cash book.",
+      "C": "ledger.",
+      "D": "journal."
+    },
+    "answer": "D",
+    "explanation": "The journal is used to correct the errors in the trial balance."
+  },
+  {
+    "number": 36,
+    "question": "The equivalent of income and expenditure account in a limited liability company is",
+    "options": {
+      "A": "cash book.",
+      "B": "receipts and payments account.",
+      "C": "appropriation account.",
+      "D": "profit and loss account."
+    },
+    "answer": "D",
+    "explanation": "Profit and loss account is used by profit making organizations in place of income and expenditure account in a not for profit making organizations."
+  },
+  {
+    "number": 37,
+    "question": "The owner's claim on the asset of a business is",
+    "options": {
+      "A": "capital.",
+      "B": "loan.",
+      "C": "liabilities.",
+      "D": "drawings.."
+    },
+    "answer": "A",
+    "explanation": "Creditor's claims over a business asset are called Liabilities while Owner's claims are called Capital/or Owner's Equity."
+  },
+  {
+    "number": 38,
+    "question": "A partner who has not contributed any form of capital into the firm but only lends his name to be used as a partner is a",
+    "options": {
+      "A": "limited partner.",
+      "B": "dormant partner.",
+      "C": "general partner.",
+      "D": "nominal partner."
+    },
+    "answer": "D",
+    "explanation": "The nominal partner is the partner that only allows his/her name to be used as goodwill in the business."
+  },
+  {
+    "number": 39,
+    "question": "Liquid assets refer to",
+    "options": {
+      "A": "cash and other assets that can be easily converted into cash.",
+      "B": "cash and other current assets.",
+      "C": "current assets less current liabilities.",
+      "D": "bank balance less overdraft."
+    },
+    "answer": "A",
+    "explanation": "Liquid assets or near cash assets are assets that are close to cash including cash at hand or cash in bank."
+  },
+  {
+    "number": 40,
+    "question": "Use the following information to answer this question. Ade bought goods worth le 30,000 from Ode and was given a 7.5% discount. The evidence of payment for the goods Ade bought is the",
+    "options": {
+      "A": "receipt.",
+      "B": "invoice.",
+      "C": "waybill.",
+      "D": "voucher."
+    },
+    "answer": "A",
+    "explanation": "Receipt is the documents that shows transfer of ownership of a good to the bearer."
+  },
+  {
+    "number": 41,
+    "question": "Use the following information to answer this question. Ade bought goods worth le 30,000 from Ode and was given a 7.5% discount. The amount paid for the goods is",
+    "options": {
+      "A": "Le 32,250.",
+      "B": "Le 30,000.",
+      "C": "Le 27,750.",
+      "D": "Le 2,250."
+    },
+    "answer": "C",
+    "explanation": "The amount paid Le 30,000 - (Le 30,000×7.5%) = le 30,000 - Le 2,250 = Le 27,750"
+  },
+  {
+    "number": 42,
+    "question": "The proportion of the issued capital to be paid later is",
+    "options": {
+      "A": "called-up capital.",
+      "B": "authorized capital.",
+      "C": "uncalled-up capital.",
+      "D": "paid-up capital."
+    },
+    "answer": "C",
+    "explanation": "uncalled capital is the amount of the capital which the company has not mandated to be paid now."
+  },
+  {
+    "number": 43,
+    "question": "One of the columns in a single column cash book is",
+    "options": {
+      "A": "bank.",
+      "B": "discount allowed.",
+      "C": "discount received.",
+      "D": "particulars."
+    },
+    "answer": "D",
+    "explanation": "Single column cash book only records cash transactions. Thus, the \"particular\" must show as it is shown in other columns cash book."
+  },
+  {
+    "number": 44,
+    "question": "Use the following information to answer this question. D Purchases of motor van 370,000 Building of laboratories 760,000 Purchase of drugs 110,000 Electricity 26,000 Repair of equipment 10,000 The amount of recurrent expenditure is",
+    "options": {
+      "A": "D 146,000.",
+      "B": "D 136,000.",
+      "C": "D 120,000.",
+      "D": "D 110,000."
+    },
+    "answer": "A",
+    "explanation": "Recurrent expenditure: = D110,000+D26,000+D10,000 = D146, 000"
+  },
+  {
+    "number": 45,
+    "question": "Use the following information to answer this question. D Purchases of motor van 370,000 Building of laboratories 760,000 Purchase of drugs 110,000 Electricity 26,000 Repair of equipment 10,000 The capital expenditure is",
+    "options": {
+      "A": "D 1.140,000.",
+      "B": "D 1,130,000",
+      "C": "D 870,000.",
+      "D": "D 760,000."
+    },
+    "answer": "B",
+    "explanation": "capital expenditure: = D 370,000+D 760,000 = D 1,130,000"
+  },
+  {
+    "number": 46,
+    "question": "Shares which are issued at no cost to existing shareholders in proportion to existing shares held are",
+    "options": {
+      "A": "founders' shares.",
+      "B": "preference shares.",
+      "C": "deferred shares.",
+      "D": "bonus shares."
+    },
+    "answer": "D",
+    "explanation": "Bonus issue of shares occurred when shares are issued to existing share holders for free. This is a way of pacifying them not receiving dividend."
+  },
+  {
+    "number": 47,
+    "question": "Which of the following items will be recorded on the credit side of a club's income and expenditure account?",
+    "options": {
+      "A": "Donation to children's home",
+      "B": "Donations received",
+      "C": "Honoraria paid to guest speakers",
+      "D": "Meeting expenses."
+    },
+    "answer": "B",
+    "explanation": "Donations received is an income to the organization. All incomes appear on the credit side of income and expenditure account."
+  },
+  {
+    "number": 48,
+    "question": "Where the head office maintains all books of account, the cost of goods returned is credited to",
+    "options": {
+      "A": "Goods Sent to Branch Account",
+      "B": "Branch Stock Account.",
+      "C": "Branch Head Office Current Account.",
+      "D": "Branch Debtors Account"
+    },
+    "answer": "A",
+    "explanation": "Since it is the head office that maintains accounts, all good returned will be deducted from cost of Goods sent to the branch."
+  },
+  {
+    "number": 49,
+    "question": "Distribution of dividends to shareholders are made from profit",
+    "options": {
+      "A": "on sale of fixed assets",
+      "B": "before tax.",
+      "C": "after tax.",
+      "D": "on purchase of business."
+    },
+    "answer": "C",
+    "explanation": "It is after the taxes have been deducted from profits be- fore dividend can be shared to shareholders."
+  },
+  {
+    "number": 50,
+    "question": "The debit side of a trial balance total is GH¢ 2,000 more than the credit side. Which of the following errors would account for the difference?",
+    "options": {
+      "A": "A receipt of GH¢ 2,000 for rent has been omitted from the books",
+      "B": "Carriage inwards of GH¢ 2,000 has been debited to carriage outwards account",
+      "C": "Petty cash balance of GH¢ 1,000 has been omitted from the books",
+      "D": "Discount received of GH¢ 1,000 has been debited to discount allowed account"
+    },
+    "answer": "A",
+    "explanation": "GH¢ 2,000 received from rent is an income that should have appeared in the credit side of the trial balance. This error of omission would definitely make the debit side to be GH¢ 2,000 higher than the credit side."
+  }
+]

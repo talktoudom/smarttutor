@@ -1,0 +1,275 @@
+[
+  {
+    "number": 1,
+    "question": "Flaccidity in plants is associated with",
+    "options": { "A": "cessation of photosynthesis", "B": "wilting", "C": "turgidity", "D": "discolouration of leaves" },
+    "answer": "B"
+  },
+  {
+    "number": 2,
+    "question": "Which of the following substances is not usually present in the urine of a healthy person?",
+    "options": { "A": "Urea", "B": "Mineral salts", "C": "Glucose", "D": "Water" },
+    "answer": "C"
+  },
+  {
+    "number": 3,
+    "question": "Lateral meristem in flowering plants is found in the",
+    "options": { "A": "cortex", "B": "pericycle", "C": "cambium", "D": "pith" },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "The cells and tissues of the nose, throat, chest diaphragm and lungs form the",
+    "options": { "A": "circulatory system", "B": "respiratory system", "C": "transport system", "D": "digestive system" },
+    "answer": "B"
+  },
+  {
+    "number": 5,
+    "question": "The exchange of gases between the environment and the respiratory organs of vertebrates is referred to as",
+    "options": { "A": "inhalation", "B": "respiration", "C": "expiration", "D": "breathing" },
+    "answer": "D"
+  },
+  {
+    "number": 6,
+    "question": "The maintenance of a constant internal environment in an organism is known as",
+    "options": { "A": "homeostasis", "B": "homoiothermy", "C": "diuresis", "D": "dialysis" },
+    "answer": "A"
+  },
+  {
+    "number": 7,
+    "question": "Which of the following organs is responsible for the production of insulin?",
+    "options": { "A": "Spleen", "B": "Adrenal gland", "C": "Thyroid gland", "D": "Pancreas" },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "Which of the following actions is NOT a voluntary action?",
+    "options": { "A": "Stealing", "B": "Sneezing", "C": "Fighting", "D": "Cheating" },
+    "answer": "B"
+  },
+  {
+    "number": 9,
+    "question": "Which of the following parts of the ear does NOT contain endolymph?",
+    "options": { "A": "Semi-circular canals", "B": "Utriculus", "C": "Tympanum", "D": "Sacculus" },
+    "answer": "A"
+  },
+  {
+    "number": 10,
+    "question": "The steps below are involved in the testing of a leaf for starch. Study them carefully and answer the question: I. Decolorize the leaf II. Dip decolorized leaf in warm water III. Place leaf in boiling water IV. Add iodine solution. The correct order for the test is",
+    "options": { "A": "I, II, III, IV", "B": "I, III, II, IV", "C": "II, III, I, IV", "D": "III, I, II, IV" },
+    "answer": "D"
+  },
+  {
+    "number": 11,
+    "question": "The best time to pluck the leaf for the starch test is",
+    "options": { "A": "after being exposed to sunlight", "B": "three hours after sunset", "C": "before sunrise", "D": "six hours after sunset" },
+    "answer": "A"
+  },
+  {
+    "number": 12,
+    "question": "The best time to pluck the leaf for the starch experiment is",
+    "options": { "A": "after being exposed to sunlight", "B": "three hours after sunset", "C": "before sunrise", "D": "six hours after sunset" },
+    "answer": "A"
+  },
+  {
+    "number": 13,
+    "question": "In which plant tissue are guard cells located?",
+    "options": { "A": "Epidermis", "B": "Mesophyll", "C": "Vascular bundles", "D": "Meristems" },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "The association between two organisms in which one gains and the other loses is referred to as",
+    "options": { "A": "saprophytism", "B": "commensalism", "C": "mutualism", "D": "parasitism" },
+    "answer": "D"
+  },
+  {
+    "number": 15,
+    "question": "The function of the villi in the alimentary canal is to",
+    "options": { "A": "secrete gastric juice", "B": "curdle milk", "C": "emulsify fat", "D": "increase surface area for absorption" },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "Which of the following structures is not an organ of the digestive system?",
+    "options": { "A": "Oesophagus", "B": "Pancreas", "C": "Stomach", "D": "Kidney" },
+    "answer": "D"
+  },
+  {
+    "number": 20,
+    "question": "In ecology, a community refers to",
+    "options": { "A": "a number of individuals of a given species", "B": "groups of different organisms living in a habitat", "C": "existing species in an abandoned farmland", "D": "the dominant species in a habitat" },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "The direction of wind is determined by",
+    "options": { "A": "an anemometer", "B": "a Secchi disc", "C": "a wind vane", "D": "a barometer" },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "Food webs are complex because",
+    "options": { "A": "the number of producers are large", "B": "many animals feed directly on producers", "C": "they include primary, secondary and tertiary consumers", "D": "some animals form part of several food chains" },
+    "answer": "D"
+  },
+  {
+    "number": 23,
+    "question": "Special modification which enables an organism to survive in its habitat is known as",
+    "options": { "A": "adaptation", "B": "tolerance", "C": "mimicry", "D": "colouration" },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "Overcrowding in a population does not result in",
+    "options": { "A": "death", "B": "commensalism", "C": "competition", "D": "migration" },
+    "answer": "B"
+  },
+  {
+    "number": 26,
+    "question": "A pandemic is an outbreak of disease that",
+    "options": { "A": "is confined to a town", "B": "is widespread", "C": "will not spread", "D": "has limited spread" },
+    "answer": "B"
+  },
+  {
+    "number": 27,
+    "question": "The rational and prudent use of natural resources is known as",
+    "options": { "A": "preservation", "B": "conservation", "C": "utilization", "D": "management" },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "question": "Which of the following natural resources cannot be conserved?",
+    "options": { "A": "Soil", "B": "Water", "C": "Wildlife", "D": "Air" },
+    "answer": "D"
+  },
+  {
+    "number": 30,
+    "question": "A noticeable physical appearance of individuals of the same species is called",
+    "options": { "A": "physical variation", "B": "morphological variation", "C": "physiological variation", "D": "discontinuous variation" },
+    "answer": "B"
+  },
+  {
+    "number": 32,
+    "question": "A sick baby was successfully transfused with blood from the father who has blood group AB. What is the likely group of the baby?",
+    "options": { "A": "A", "B": "B", "C": "AB", "D": "O" },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "A cross between two parents produced offspring with blood groups AB, BB, BO and AO. What is the blood group of their parents?",
+    "options": { "A": "AA and BO", "B": "BB and AO", "C": "AB and BO", "D": "AB and AO" },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "Scientists who study genetics are known as",
+    "options": { "A": "genealogists", "B": "geneticists", "C": "mendalists", "D": "genescientists" },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "Which of the following scientists did not contribute to the development of genetics?",
+    "options": { "A": "Wilhelm Johannsen", "B": "Felix Dujardin", "C": "Thomas Morgan", "D": "Gregor Mendel" },
+    "answer": "B"
+  },
+  {
+    "number": 36,
+    "question": "Which of the following terms is associated with natural selection?",
+    "options": { "A": "adaptive radiation", "B": "differential reproduction", "C": "population variability", "D": "survival of the fittest" },
+    "answer": "D"
+  },
+  {
+    "number": 37,
+    "question": "In which of the following insects is group instinct not displayed?",
+    "options": { "A": "Soldier ants", "B": "Cockroaches", "C": "Honey bees", "D": "Termites" },
+    "answer": "B"
+  },
+  {
+    "number": 38,
+    "question": "The inability of an organism to adapt to its habitat can lead to",
+    "options": { "A": "dormancy", "B": "adaptation", "C": "extinction", "D": "survival" },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "image": "biology2016_q39.jpg",
+    "question": "The source of the nitrates in the diagram is termed",
+    "options": { "A": "root nodules of legumes", "B": "cloud", "C": "fertilizers", "D": "organic matter" },
+    "answer": "C"
+  },
+  {
+    "number": 40,
+    "image": "biology2016_q40.jpg",
+    "question": "The phenomenon shown in the diagram is termed",
+    "options": { "A": "denitrification", "B": "conservation", "C": "eutrophication", "D": "global warming" },
+    "answer": "C"
+  },
+  {
+    "number": 41,
+    "image": "biology2016_q41.jpg",
+    "question": "Another cause that could lead to the phenomenon in the diagram is",
+    "options": { "A": "exhaust from cars", "B": "oil spillage", "C": "dumping of sewage", "D": "excess rainfall" },
+    "answer": "C"
+  },
+  {
+    "number": 42,
+    "image": "biology2016_q42.png",
+    "question": "What is the genotype ratio of carrier females to normal males in the cross?",
+    "options": { "A": "1:1", "B": "2:3", "C": "3:4", "D": "4:1" },
+    "answer": "A"
+  },
+  {
+    "number": 43,
+    "image": "biology2016_q43.png",
+    "question": "Which of the genotypes are carriers of colour blindness?",
+    "options": { "A": "I and II only", "B": "I and III only", "C": "II and III only", "D": "I, II and III only" },
+    "answer": "A"
+  },
+  {
+    "number": 44,
+    "image": "biology2016_q44.jpg",
+    "question": "The type of placentation illustrated in the diagram is",
+    "options": { "A": "marginal", "B": "parietal", "C": "axile", "D": "basal" },
+    "answer": "D"
+  },
+  {
+    "number": 45,
+    "image": "biology2016_q45.png",
+    "question": "The term that can be used to describe what happened to Plant A after seven hours is",
+    "options": { "A": "wilting", "B": "competition", "C": "transpiration", "D": "osmosis" },
+    "answer": "A"
+  },
+  {
+    "number": 46,
+    "image": "biology2016_q46.png",
+    "question": "The environmental factors responsible for the condition in Plant B are",
+    "options": { "A": "low humidity and low temperature", "B": "high humidity and low temperature", "C": "low humidity and high temperature", "D": "high humidity and high temperature" },
+    "answer": "C"
+  },
+  {
+    "number": 47,
+    "image": "biology2016_q47.png",
+    "question": "A decrease in the number of II (cells) will result in",
+    "options": { "A": "an increase in urine production", "B": "an increase in energy production", "C": "a decreased population", "D": "decreased immunity" },
+    "answer": "D"
+  },
+  {
+    "number": 48,
+    "question": "The major problem experienced by organisms living in small water bodies is",
+    "options": { "A": "drying up", "B": "oxygen deficiency", "C": "scarcity of food", "D": "wave action" },
+    "answer": "A"
+  },
+  {
+    "number": 49,
+    "question": "The capillarity of soil refers to",
+    "options": { "A": "the particle size of soil", "B": "how easily water passes through soil", "C": "how well water rises up in soil", "D": "the proportion of water a soil holds" },
+    "answer": "C"
+  },
+  {
+    "number": 50,
+    "question": "An organism at the start of a food chain which provides the total input energy into an ecosystem is the",
+    "options": { "A": "sun", "B": "producer", "C": "consumer", "D": "decomposer" },
+    "answer": "B"
+  }
+]

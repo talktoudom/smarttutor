@@ -1,0 +1,542 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following is NOT a major role of OPEC in production, and marketing of petroleum?",
+    "options": {
+      "A": "Coordinating and unifying petroleum policies of member countries",
+      "B": "Ensuring efficient and regular supply of oil to the two market",
+      "C": "Raising the revenue of member countries from oil through price increase",
+      "D": "Refining of petroleum products in member countries",
+      "E": "Stabilizing oil prices putting a production ceiling"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "A business formation with a minimum of two and maximum of twenty persons is called",
+    "options": {
+      "A": "cooperative society",
+      "B": "joint stock company",
+      "C": "one man business",
+      "D": "partnership",
+      "E": "public corporation"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 3,
+    "question": "Which of the following is NOT a function of the IMF?",
+    "options": {
+      "A": "assisting member countries in printing and issuing their currency",
+      "B": "Exchange rate stabilization",
+      "C": "Promoting international monetary cooperation",
+      "D": "Providing financial aid to members experiencing balance of payment difficulties",
+      "E": "Serving as a clearing house f member countries"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 4,
+    "question": "In the equation Q = a - bp + e; Q and P are.... Variables respectively.",
+    "options": {
+      "A": "constant and dependent",
+      "B": "dependent and independent",
+      "C": "error term and independent",
+      "D": "independent and constant",
+      "E": "independent and dependent"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 5,
+    "question": "ECOWAS secretariat is located in",
+    "options": {
+      "A": "Abuja, Nigeria",
+      "B": "Accra, Ghana",
+      "C": "Conakry, Guinea",
+      "D": "Freetown, Sierra Leone",
+      "E": "Monrovia, Liberia V"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 6,
+    "question": "Persistent fail In the general price level Is known as",
+    "options": {
+      "A": "deflation",
+      "B": "devaluation",
+      "C": "general price Increase",
+      "D": "inflation",
+      "E": "price index"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 7,
+    "question": "An economy in which decision of what to produce is taken partly by private individuals and state is referred to as Economy.",
+    "options": {
+      "A": "capitalist",
+      "B": "communist",
+      "C": "mixed",
+      "D": "socialist",
+      "E": "welfarist"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 8,
+    "question": "The 2nd National Development plan in Nigeria was between",
+    "options": {
+      "A": "1962 — 1968",
+      "B": "1970 — 1974",
+      "C": "1975 — 1980",
+      "D": "1980 — 1985",
+      "E": "1985 — 1990"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 9,
+    "question": "An industry operating in a perfect competitive market situation will maximum profit when",
+    "options": {
+      "A": "DD = SS",
+      "B": "DD < SS",
+      "C": "MC > AC",
+      "D": "MC < AR",
+      "E": "MC = MR"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 10,
+    "question": "The satisfaction derived from Die consumption of a commodity is referred o as",
+    "options": {
+      "A": "consumption",
+      "B": "demand",
+      "C": "production",
+      "D": "utility",
+      "E": "utilization"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 11,
+    "question": "The demand for factors of production is said to be",
+    "options": {
+      "A": "competitive",
+      "B": "complementary",
+      "C": "composite",
+      "D": "derived",
+      "E": "joint"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 12,
+    "question": "Which of the following is a disadvantage of localization of industries?",
+    "options": {
+      "A": "Aiding cooperation among firms",
+      "B": "Creating structural unemployment",
+      "C": "Encouraging subsidiary industries",
+      "D": "Encouraging the growth of skilled labour",
+      "E": "Reducing cost of production"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "At the equilibrium price,",
+    "options": {
+      "A": "demand is greater than supply",
+      "B": "demand equates supply",
+      "C": "demand is less than supply",
+      "D": "price is equal to demand only",
+      "E": "price is equal to supply only"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 14,
+    "question": "Which of the following is the correct order in the chain of distribution?",
+    "options": {
+      "A": "Consumer —> Distributor → Retailer → Producer",
+      "B": "Producer → Consumer → Retailer → Wholesaler",
+      "C": "Producer → Wholesaler → Retailer → Consumer",
+      "D": "Retailer → Consumer → Producer → Wholesaler",
+      "E": "Wholesaler → Retailer → Producer → Consume"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 15,
+    "question": "The following are rewards for factors of production EXCEPT",
+    "options": {
+      "A": "interest",
+      "B": "profit",
+      "C": "rent",
+      "D": "subsidy",
+      "E": "wages"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 16,
+    "question": "Under perfect competition, a profit maximizing firm will hire labour up to the point where the last unit of labor adds",
+    "options": {
+      "A": "as much to TR as to TC",
+      "B": "less to TR as to TC",
+      "C": "less to TC than to TR",
+      "D": "more to TC than to TR",
+      "E": "more to TR than to T"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 17,
+    "question": "The use of tax and expenditure policy to regulate the economy is known as",
+    "options": {
+      "A": "deregulation",
+      "B": "fiscal policy",
+      "C": "monetary policy",
+      "D": "physical measures",
+      "E": "structural adjustment"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 18,
+    "question": "If the population of a school is 600 and 60% are In JSS, how many students are in SSS?",
+    "options": {
+      "A": "204",
+      "B": "224",
+      "C": "240",
+      "D": "244",
+      "E": "248"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 19,
+    "question": "Which of the following is NOT associated with minimum price legislation?",
+    "options": {
+      "A": "Black market",
+      "B": "Excess demand",
+      "C": "Excess supply",
+      "D": "Unattainable equilibrium",
+      "E": "Unemployment"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "The following are problems of development planning in Nigeria EXCEPT",
+    "options": {
+      "A": "death of skilled manpower",
+      "B": "inadequate capital",
+      "C": "inadequate statistical data",
+      "D": "poor implementation of economic planning",
+      "E": "under-population"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 21,
+    "question": "Which of the following is NOT included in-measuring the National income through the income approach?",
+    "options": {
+      "A": "Allowance given to an aged mother by a civil servant",
+      "B": "Income earned by a bricklayer",
+      "C": "Profit earned by Nigerian bottling company plc",
+      "D": "profit earned by NITEL plc",
+      "E": "Salary earned by a doctor"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 22,
+    "question": "A major characteristics of a firm operating at a long-run equilibrium position is that",
+    "options": {
+      "A": "all costs can be varied",
+      "B": "average variable cost is fixed",
+      "C": "fixed cost can not be changed",
+      "D": "marginal cost is fixed",
+      "E": "only variable cost changes"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 23,
+    "question": "The problem of \"how to produce\" in any economy is solved by",
+    "options": {
+      "A": "adopting the least cost method of production",
+      "B": "combining capital and labour intensive methods of production",
+      "C": "employing the services of a manager",
+      "D": "using capital intensive method of production",
+      "E": "using labour intensive method of production"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 24,
+    "question": "Which of the following is NOT an objective of Economic planning?",
+    "options": {
+      "A": "Achieving economic self reliance",
+      "B": "Achieving economic growth",
+      "C": "Creating employment",
+      "D": "Equitable allocation of resources",
+      "E": "Widening the income gap"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 25,
+    "question": "The following will occur when maximum price is fixed below the free market price EXCEPT that",
+    "options": {
+      "A": "black market will be encouraged",
+      "B": "excess demand will occur",
+      "C": "excess supply will occur",
+      "D": "rationing of commodities will occur",
+      "E": "scarcity of goods will occur"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "The following determine the level of consumption EXCEPT",
+    "options": {
+      "A": "expectation of price changes",
+      "B": "level of income",
+      "C": "savings",
+      "D": "the rate of taxes paid",
+      "E": "the political climate"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 27,
+    "question": "If the standard deviation of a set of numbers is 3.6, what is the variance?",
+    "options": {
+      "A": "12.49",
+      "B": "12.69",
+      "C": "12.9",
+      "D": "12.96",
+      "E": "12.98"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 28,
+    "question": "The recent revolution of Cassava from ordinary food crop to export crop will lead to",
+    "options": {
+      "A": "decrease in price of cassava flour",
+      "B": "decrease In production of cassava",
+      "C": "decrease In production of local starch",
+      "D": "increase In production of other crops",
+      "E": "increase in the prices of cassava products"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 29,
+    "question": "The formular (N + 1)/2 is used to determine the",
+    "options": {
+      "A": "mean",
+      "B": "median",
+      "C": "mode",
+      "D": "standard deviation",
+      "E": "mean deviation"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "When the total product starts falling, then the marginal product is",
+    "options": {
+      "A": "constant",
+      "B": "increasing",
+      "C": "maximum",
+      "D": "negative",
+      "E": "zero"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 31,
+    "question": "The variance of a given set of numbers is defined as the",
+    "options": {
+      "A": "absolute value of the standard deviation",
+      "B": "square of the standard deviation",
+      "C": "square root of the standard deviation",
+      "D": "square of the mean deviation",
+      "E": "square root of the mean deviation"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 32,
+    "question": "The following can be used to improve a country's balance of payment EXCEPT",
+    "options": {
+      "A": "anti-dumping policies",
+      "B": "decreasing taxation on personal income",
+      "C": "granting subsidies to export producers",
+      "D": "increasing import duties",
+      "E": "removing export duties"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 33,
+    "question": "Which of the following is NOT a function of marketing boards in Nigeria?",
+    "options": {
+      "A": "Fixing of prices for farm produce",
+      "B": "Grading of farm produce",
+      "C": "Importation of farm produce",
+      "D": "Marketing of farm produce",
+      "E": "Price stabilization"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "The trade-off between two commodities along the Production Possibility Curve (PPC) shows",
+    "options": {
+      "A": "opportunity cost principle",
+      "B": "scarcity principle",
+      "C": "transferable output",
+      "D": "unattainable combination",
+      "E": "under utilization of resources"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 35,
+    "question": "Economic problem arises as a result of",
+    "options": {
+      "A": "choice",
+      "B": "money cost",
+      "C": "opportunity cost",
+      "D": "scarcity",
+      "E": "scale of preference"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 36,
+    "question": "When an increase in the price of a commodity lead to a fall In the demand for aNOTher, the demand for the two commodities are said to be",
+    "options": {
+      "A": "abnormal",
+      "B": "competitive",
+      "C": "composite",
+      "D": "derived",
+      "E": "joint"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 37,
+    "question": "Production is said to be complete when goods and services gets to the",
+    "options": {
+      "A": "consumers",
+      "B": "distributors",
+      "C": "retailers",
+      "D": "warehouses",
+      "E": "wholesalers"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 38,
+    "question": "An industry engaged in the extraction of raw materials and its conversion into semi-finished goods is called industry.",
+    "options": {
+      "A": "construction",
+      "B": "conversion",
+      "C": "manufacturing",
+      "D": "mining",
+      "E": "processing"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "If two bags of rice were sold for N1,250 a mouth ago and two weeks later, the same amount was used to procure one bag. This simply means that the value of money is",
+    "options": {
+      "A": "constant",
+      "B": "decreasing",
+      "C": "fluctuating",
+      "D": "increasing",
+      "E": "proportional"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 40,
+    "question": "The following are the objectives of agricultural policies in Nigeria EXCEPT",
+    "options": {
+      "A": "provision of food",
+      "B": "provision of agricultural raw materials to industrial sectors",
+      "C": "increasing prices of agricultural Inputs",
+      "D": "creation of rural employment"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 41,
+    "question": "Stock exchange market deals with",
+    "options": {
+      "A": "exchange of commodities",
+      "B": "exchange of stock fish for stock",
+      "C": "exchange of treasury bills",
+      "D": "sales of foreign exchange",
+      "E": "sales of second hand securities"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 42,
+    "question": "Which of the following will NOT bring about an increase in Labour force?",
+    "options": {
+      "A": "Better medical services",
+      "B": "Decrease in death rate",
+      "C": "Emigration",
+      "D": "Immigration",
+      "E": "Increase in birth rate"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 43,
+    "question": "Range is NOT the best method of measuring dispersion because it considers only the",
+    "options": {
+      "A": "first number",
+      "B": "first two numbers",
+      "C": "frequently occurred number",
+      "D": "middle number",
+      "E": "two extreme number"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 44,
+    "question": "The system of farming which involves the use of a large hectare of land planted with economic crops is known as",
+    "options": {
+      "A": "cooperative farming",
+      "B": "mechanized farming",
+      "C": "peasant farming",
+      "D": "plantation farming",
+      "E": "tree planting"
+    },
+    "answer": "D",
+    "explanation": "Plantation farming typically focuses on cash crops grown for commercial purposes on large areas of land."
+  },
+  {
+    "number": 45,
+    "question": "Which of the following is NOT a positive contribution a petroleum to Nigeria economy?",
+    "options": {
+      "A": "Development of bat infrastructures",
+      "B": "Increase in National income",
+      "C": "Major employer of labour",
+      "D": "Major foreign exchange earned",
+      "E": "Turning the nation to mono-product economy"
+    },
+    "answer": "E"
+  }
+]

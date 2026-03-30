@@ -1,0 +1,433 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following statements about the properties of the electric field produced by charged parallel plates is not correct?",
+    "options": {
+      "A": "The electric field in the region outside the parallel plate is zero, except for the edge effects",
+      "B": "The magnitude of the electric field strength at any point between the plates, except near the edges, depends on the magnitude of the charge on each plate.",
+      "C": "The magnitude of the electric field strength at any point between the plates is directly proportional to the magnitude of the charge on each plate.",
+      "D": "The electric field is uniform everywhere in the space between the parallel plates"
+    },
+    "answer": "C",
+    "explanation": "Between parallel plates, the field E is proportional to surface charge density σ (charge per unit area), not simply to the total charge on each plate. Changing plate area at fixed charge changes σ and hence E."
+  },
+  {
+    "number": 2,
+    "question": "The diagram illustrates a mode of vibration of a wire of length 125 cm. The speed of the waves along the wire is 120 m s⁻¹. Determine the wavelength of the waves.",
+    "options": { "A": "1.00 m", "B": "0.75 m", "C": "0.25 m", "D": "0.50 m" },
+    "answer": "D",
+    "explanation": "The 125 cm length contains 5/2 wavelengths, so λ = 1.25 m ÷ (5/2) = 0.50 m.",
+    "image": "public/data/images/physics2023_q2.png"
+  },
+  {
+    "number": 3,
+    "question": "Using the same diagram as in Question 2, determine the frequency of the waves if the speed along the wire is 120 m s⁻¹.",
+    "options": { "A": "240 Hz", "B": "24 Hz", "C": "192 Hz", "D": "286 Hz" },
+    "answer": "A",
+    "explanation": "v = fλ ⇒ f = 120 / 0.50 = 240 Hz.",
+    "image": "public/data/images/physics2023_q3.png"
+  },
+  {
+    "number": 4,
+    "question": "Which diagram correctly illustrates the mode of oscillation of air in a tube for the first overtone?",
+    "options": { "A": "A", "B": "B", "C": "C", "D": "D" },
+    "answer": "B",
+    "explanation": "For an open pipe, the first overtone corresponds to a full wavelength in the tube (l = λ).",
+    "image": "public/data/images/physics2023_q4.png"
+  },
+  {
+    "number": 5,
+    "question": "The process of producing electric current by a changing magnetic field is referred to as",
+    "options": { "A": "magnet induction", "B": "electromagnetic induction", "C": "flux linkage", "D": "electrostatic induction" },
+    "answer": "B",
+    "explanation": "A time-varying magnetic field induces an emf (Faraday’s law), producing current — electromagnetic induction."
+  },
+  {
+    "number": 6,
+    "question": "In a controlled thermal fission reactor, the use of control rods will not affect the",
+    "options": { "A": "energy generated in the nuclear reactor", "B": "rate of production of the neutrons", "C": "speed of the neutrons released on fission", "D": "amount of radiation produced in the nuclear reactor" },
+    "answer": "C",
+    "explanation": "Control rods absorb excess neutrons to control the reaction rate; they don’t change the speed of the neutrons produced in the fission events."
+  },
+  {
+    "number": 7,
+    "question": "A body starts with an initial velocity of 20 m s⁻¹ and moves with uniform acceleration a for 15 s. Which equation represents the distance S travelled?",
+    "options": {
+      "A": "300 + 56 a/2",
+      "B": "300 + (225 a)/2",
+      "C": "300 + 225/(2a)",
+      "D": "300a + 225/2"
+    },
+    "answer": "B",
+    "explanation": "S = ut + ½at² = 20(15) + ½a(15²) = 300 + 225a/2."
+  },
+  {
+    "number": 8,
+    "question": "In a mass spectrometer, an ion of charge q and mass m moves in a circular path of radius r in a field of flux density B. Its speed is",
+    "options": {
+      "A": "qBr/m",
+      "B": "mr/(qB)",
+      "C": "(qm)/(Br)",
+      "D": "(mq)/r"
+    },
+    "answer": "A",
+    "explanation": "Centripetal force: mv²/r = qvB ⇒ v = qBr/m."
+  },
+  {
+    "number": 9,
+    "question": "Increasing the frequency of a sound wave produces a sound with",
+    "options": { "A": "higher pitch", "B": "longer wavelength", "C": "more overtones", "D": "reduced loudness" },
+    "answer": "A",
+    "explanation": "Pitch is determined by frequency; higher frequency ⇒ higher pitch."
+  },
+  {
+    "number": 10,
+    "question": "A planet has mass M and radius R. If the universal gravitational constant is G, the escape velocity on the planet is",
+    "options": {
+      "A": "√(G R)/2",
+      "B": "√(2GM)/R",
+      "C": "√(2G)/R",
+      "D": "√(GM)/R"
+    },
+    "answer": "B",
+    "explanation": "v_e = √(2GM/R)."
+  },
+  {
+    "number": 11,
+    "question": "An atom in an excited state is one whose",
+    "options": {
+      "A": "electrons are in the conduction band",
+      "B": "potential energy is minimum",
+      "C": "potential energy is maximum",
+      "D": "electrons have moved to a higher energy level"
+    },
+    "answer": "D",
+    "explanation": "Excited state = one or more electrons promoted to higher energy levels."
+  },
+  {
+    "number": 12,
+    "question": "The most appropriate fuse for a kettle rated 220 V, 1.06 kW is",
+    "options": { "A": "3 A", "B": "6 A", "C": "5 A", "D": "4 A" },
+    "answer": "C",
+    "explanation": "I = P/V = 1060/220 ≈ 4.82 A ⇒ choose 5 A fuse."
+  },
+  {
+    "number": 13,
+    "question": "A 100 kg device is pulled up a plane inclined at 30° with a force of 1000 N. If the coefficient of friction is 0.25, determine the total force opposing the motion. (g = 10 m s⁻²)",
+    "options": { "A": "283.5 N", "B": "975.0 N", "C": "216.5 N", "D": "716.5 N" },
+    "answer": "D",
+    "explanation": "Opposition = mgsinθ + μmgcosθ = 1000(0.5 + 0.25×0.866) ≈ 716.5 N.",
+    "image": "public/data/images/physics2023_q13explanation.png"
+  },
+  {
+    "number": 14,
+    "question": "A solenoid is wound on a long tube carrying a steady DC. Which action will not increase the magnetic field strength of the solenoid? Inserting a",
+    "options": { "A": "steel rod", "B": "nickel rod", "C": "brass rod", "D": "soft iron rod" },
+    "answer": "C",
+    "explanation": "Brass is non-magnetic; ferromagnetics (iron, steel, nickel) increase μ and B."
+  },
+  {
+    "number": 15,
+    "question": "Advantages of inserting a solid dielectric between capacitor plates include all except that it",
+    "options": {
+      "A": "increases the maximum potential difference the capacitor can withstand",
+      "B": "increases the electrical conduction of the capacitor",
+      "C": "increases capacitance compared with vacuum for the same geometry",
+      "D": "keeps the plates at fixed separation"
+    },
+    "answer": "B",
+    "explanation": "Dielectrics are insulators; they reduce conduction, not increase it."
+  },
+  {
+    "number": 16,
+    "question": "Which device is used to compare the relative magnitudes of charges on two bodies?",
+    "options": { "A": "Ebonite rod", "B": "Proof plane", "C": "Gold-leaf electroscope", "D": "Electrophorus" },
+    "answer": "C",
+    "explanation": "Leaf divergence indicates relative charge magnitude."
+  },
+  {
+    "number": 17,
+    "question": "The instrument used to measure relative humidity is a",
+    "options": { "A": "hygrometer", "B": "barometer", "C": "hydrometer", "D": "manometer" },
+    "answer": "A",
+    "explanation": "Hygrometers measure atmospheric humidity."
+  },
+  {
+    "number": 18,
+    "question": "A 0.8 kg ball is dropped from height H. Just before impact its speed is 5.0 m s⁻¹. Determine H. (g = 10 m s⁻²)",
+    "options": { "A": "1.25 m", "B": "4.00 m", "C": "6.25 m", "D": "1.60 m" },
+    "answer": "A",
+    "explanation": "v² = 2gH ⇒ H = 25/20 = 1.25 m."
+  },
+  {
+    "number": 19,
+    "question": "About a towing vehicle pulling a bus: which statement(s) is/are correct?",
+    "options": {
+      "A": "II, III and IV",
+      "B": "II only",
+      "C": "I, II and III only",
+      "D": "I only"
+    },
+    "answer": "B",
+    "explanation": "Newton’s 3rd law: the force on the bus by the tow vehicle equals the force on the tow vehicle by the bus (II)."
+  },
+  {
+    "number": 20,
+    "question": "Which statement about a ferromagnetic material is correct? It",
+    "options": { "A": "has a high susceptibility", "B": "attracts non-magnetic materials", "C": "has low relative permeability", "D": "repels other magnetic materials" },
+    "answer": "A",
+    "explanation": "Ferromagnets have very high χ and μ_r."
+  },
+  {
+    "number": 21,
+    "question": "The type of mirror used by dentists to inspect teeth is a",
+    "options": { "A": "plane", "B": "cylindrical", "C": "concave", "D": "convex" },
+    "answer": "C",
+    "explanation": "Concave mirror gives a magnified upright image when object is within focal length."
+  },
+  {
+    "number": 22,
+    "question": "In an RLC series circuit at resonance, the voltages across the resistor and inductor are 30 V and 40 V respectively. The voltage across the capacitor is",
+    "options": { "A": "50 V", "B": "30 V", "C": "70 V", "D": "40 V" },
+    "answer": "D",
+    "explanation": "At resonance, X_L = X_C and the inductor and capacitor voltage magnitudes are equal."
+  },
+  {
+    "number": 23,
+    "question": "From the velocity–time graph, determine the distance between X and Y.",
+    "options": { "A": "80.0 m", "B": "160.0 m", "C": "40.0 m", "D": "10.0 m" },
+    "answer": "B",
+    "explanation": "Area under graph between 4 s and 8 s at 40 m s⁻¹: 40 × 4 = 160 m.",
+    "image": "public/data/images/physics2023_q23.png"
+  },
+  {
+    "number": 24,
+    "question": "A sound of frequency 512 Hz travels in air at 331 m s⁻¹. What is its wavelength?",
+    "options": { "A": "1.550 m", "B": "0.646 m", "C": "5.120 m", "D": "0.195 m" },
+    "answer": "B",
+    "explanation": "λ = v/f = 331/512 ≈ 0.646 m."
+  },
+  {
+    "number": 25,
+    "question": "A charge of 10 C is transferred across a potential difference of 220 V. Determine the work done.",
+    "options": { "A": "22 J", "B": "2200 J", "C": "210 J", "D": "230 J" },
+    "answer": "B",
+    "explanation": "W = QV = 10 × 220 = 2200 J."
+  },
+  {
+    "number": 26,
+    "question": "The ratio of maximum range to maximum height of a projectile is 4. Determine the angle of projection.",
+    "options": { "A": "30°", "B": "60°", "C": "45°", "D": "0°" },
+    "answer": "C",
+    "explanation": "R = u²sin2θ/g, H = u²sin²θ/(2g). R/H = 4 ⇒ (2sinθcosθ)/(½sin²θ)=4 ⇒ cotθ=1 ⇒ θ=45°."
+  },
+  {
+    "number": 27,
+    "question": "Infrared waves have wavelengths in the range 10⁻³ m to 10⁻⁶ m. The wavelength of the radiation is",
+    "options": { "A": "longer than 10⁻⁶ m", "B": "shorter than 10⁻⁶ m", "C": "shorter than 10³ m", "D": "longer than 10³ m" },
+    "answer": "A",
+    "explanation": "IR wavelengths are > 10⁻⁶ m (and < 10⁻³ m)."
+  },
+  {
+    "number": 28,
+    "question": "An electron moves from −8.6 eV to −3.5 eV. Determine the frequency of the absorbed radiation. (1 eV = 1.6×10⁻19 J, h = 6.6×10⁻34 J s)",
+    "options": { "A": "2.93×10¹⁵ Hz", "B": "3.59×10¹⁶ Hz", "C": "5.39×10¹⁵ Hz", "D": "1.24×10¹⁵ Hz" },
+    "answer": "D",
+    "explanation": "ΔE = 5.1 eV = 8.16×10⁻19 J; f = ΔE/h ≈ 1.24×10¹⁵ Hz."
+  },
+  {
+    "number": 29,
+    "question": "A liquid left in an open dish reduces in volume after several days because",
+    "options": {
+      "A": "the most energetic molecules leave the surface and escape into the air",
+      "B": "the least energetic molecules leave the surface and escape into air",
+      "C": "the most energetic molecules leave the surface and return",
+      "D": "the least energetic molecules leave the surface and return"
+    },
+    "answer": "A",
+    "explanation": "Evaporation: higher-energy molecules escape the surface."
+  },
+  {
+    "number": 30,
+    "question": "The specific latent heat of vaporization of lead is 8.7×10⁵ J kg⁻¹. This means that 8.7×10⁵ J is required to change",
+    "options": {
+      "A": "a given mass of molten lead to vapour at constant temperature and pressure",
+      "B": "1 kg of molten lead to vapour at constant temperature and pressure",
+      "C": "1 kg of solid lead to vapour at constant temperature and pressure",
+      "D": "1 kg of molten lead to vapour for every degree rise in temperature"
+    },
+    "answer": "B",
+    "explanation": "Definition of specific latent heat: energy per kilogram at constant T and p."
+  },
+  {
+    "number": 31,
+    "question": "A car P at 30 m s⁻¹ travels in the same direction as car Q at 20 m s⁻¹. The velocity of P relative to Q is",
+    "options": { "A": "50 m s⁻¹", "B": "45 m s⁻¹", "C": "20 m s⁻¹", "D": "10 m s⁻¹" },
+    "answer": "D",
+    "explanation": "v_P/Q = v_P − v_Q = 30 − 20 = 10 m s⁻¹."
+  },
+  {
+    "number": 32,
+    "question": "A light body and a massive body are acted upon by the same force for the same time. The",
+    "options": { "A": "massive body has a higher momentum", "B": "massive body builds up a higher velocity", "C": "lighter body has a higher momentum", "D": "momenta of both bodies remain the same" },
+    "answer": "D",
+    "explanation": "Impulse Ft = Δp. Same F and t ⇒ same change in momentum."
+  },
+  {
+    "number": 33,
+    "question": "A cell of emf 2 V has internal resistance 0.5 Ω. A current of 0.4 A passes through an external resistor P. Determine P.",
+    "options": { "A": "4.5 Ω", "B": "5 Ω", "C": "1 Ω", "D": "4 Ω" },
+    "answer": "A",
+    "explanation": "E = I(R + r) ⇒ R = E/I − r = 2/0.4 − 0.5 = 5 − 0.5 = 4.5 Ω."
+  },
+  {
+    "number": 34,
+    "question": "A hot metal is suspended at the centre of a closed uniform box. Thermometers E, F, G and H contact four sides. Which registers the highest temperature?",
+    "options": { "A": "G", "B": "F", "C": "H", "D": "E" },
+    "answer": "D",
+    "explanation": "The hot metal is suspended from side E, so that side warms most directly.",
+    "image": "public/data/images/physics2023_q34.png"
+  },
+  {
+    "number": 35,
+    "question": "A direct current cannot pass through a parallel-plate capacitor because",
+    "options": {
+      "A": "the plates are non-conducting",
+      "B": "the dielectric between the plates is non-conducting",
+      "C": "there is a leakage of charge from the plates",
+      "D": "the plates have equal but opposite charges"
+    },
+    "answer": "B",
+    "explanation": "The dielectric is an insulator; DC cannot flow through it."
+  },
+  {
+    "number": 36,
+    "question": "The sagging of overhead electrical wires is caused by",
+    "options": { "A": "radiation of heat", "B": "rough handling", "C": "gravitational attraction", "D": "linear expansion" },
+    "answer": "D",
+    "explanation": "Heating causes wires to expand in length and sag."
+  },
+  {
+    "number": 37,
+    "question": "The property that determines the direction of heat flow between bodies in contact is",
+    "options": { "A": "heat capacity", "B": "mass", "C": "power", "D": "temperature" },
+    "answer": "D",
+    "explanation": "Heat flows from higher temperature to lower temperature."
+  },
+  {
+    "number": 38,
+    "question": "In the visible spectrum, the colours with the shortest and longest wavelengths respectively are",
+    "options": { "A": "red and blue", "B": "indigo and violet", "C": "violet and red", "D": "yellow and blue" },
+    "answer": "C",
+    "explanation": "Shortest λ: violet; longest λ: red."
+  },
+  {
+    "number": 39,
+    "question": "Ball P is released from a roof while ball Q is thrown straight up from the ground at the same instant. Which statement is correct?",
+    "options": {
+      "A": "Acceleration of P is greater than Q; both same direction",
+      "B": "Acceleration of P is less than Q; both same direction",
+      "C": "Accelerations are equal and in the same direction",
+      "D": "Accelerations are equal and in opposite directions"
+    },
+    "answer": "C",
+    "explanation": "Both undergo acceleration g downward (ignoring air resistance)."
+  },
+  {
+    "number": 40,
+    "question": "A 0.05 kg lead bullet at 200 m s⁻¹ embeds in a 0.95 kg lead block at rest. The block moves after impact. Determine its kinetic energy.",
+    "options": { "A": "150 J", "B": "200 J", "C": "50 J", "D": "100 J" },
+    "answer": "C",
+    "explanation": "Perfectly inelastic: v = (0.05×200)/(1.00) = 10 m s⁻¹. KE = ½(1.00)(10²) = 50 J."
+  },
+  {
+    "number": 41,
+    "question": "Rutherford’s α-particle scattering showed that the atomic nucleus",
+    "options": {
+      "A": "is positively charged and concentrated in a tiny volume",
+      "B": "contains protons and electrons distributed in a tiny volume",
+      "C": "is concentrated in a tiny volume and contains α-particles",
+      "D": "is distributed in a tiny volume and emits α-particles"
+    },
+    "answer": "A",
+    "explanation": "Large deflections require a small, massive, positively charged nucleus."
+  },
+  {
+    "number": 42,
+    "question": "The force of attraction between nucleons in a nucleus is called the",
+    "options": { "A": "gravitational force", "B": "electrostatic force", "C": "magnetic force", "D": "nuclear force" },
+    "answer": "D",
+    "explanation": "The strong nuclear force binds protons and neutrons."
+  },
+  {
+    "number": 43,
+    "question": "When an electron jumps directly from n = 4 to n = 2,",
+    "options": { "A": "a photon is absorbed", "B": "a photon is emitted", "C": "two photons are emitted", "D": "two photons are absorbed" },
+    "answer": "B",
+    "explanation": "Downward transition releases energy as one photon."
+  },
+  {
+    "number": 44,
+    "question": "Two objects A and B accelerate from rest at uniform rates. B’s acceleration is twice A’s. Compared to A, B travels",
+    "options": { "A": "the same distance", "B": "six times as far", "C": "two times as far", "D": "three times as far" },
+    "answer": "C",
+    "explanation": "In time t, s = ½at². With 2a, B covers twice A’s distance."
+  },
+  {
+    "number": 45,
+    "question": "Two objects A and B accelerate from rest at uniform rates. B accelerates twice as much as A. Compared to A, B travels",
+    "options": { "A": "the same distance", "B": "six times as far", "C": "two times as far", "D": "three times as far" },
+    "answer": "C",
+    "explanation": "s ∝ a for same time from rest; doubling a doubles the distance."
+  },
+  {
+    "number": 46,
+    "question": "Which part of the human eye performs the same function as the diaphragm in a camera?",
+    "options": { "A": "Choroid", "B": "Retina", "C": "Iris", "D": "Cornea" },
+    "answer": "C",
+    "explanation": "The iris controls pupil size, regulating light entry like a diaphragm."
+  },
+  {
+    "number": 47,
+    "question": "Which of the following equations is not a correct mirror/lens relation? (Symbols have their usual meanings.)",
+    "options": {
+      "A": "N = 360/θ − 1",
+      "B": "1/f = 1/u + 1/v",
+      "C": "m = v/u",
+      "D": "f = 1/D"
+    },
+    "answer": "D",
+    "explanation": "f = 1/D is not a standard mirror/lens formula (D sometimes denotes power: P = 1/f)."
+  },
+  {
+    "number": 48,
+    "question": "Which device is associated with alternating currents only?",
+    "options": { "A": "Step-up transformer", "B": "Induction coil", "C": "Moving-coil galvanometer", "D": "Lead-acid accumulator" },
+    "answer": "A",
+    "explanation": "Transformers operate on changing magnetic flux (AC)."
+  },
+  {
+    "number": 49,
+    "question": "The conclusive test for magnetism in a steel bar suspended horizontally at its midpoint is when the bar",
+    "options": {
+      "A": "always settles in the magnetic N–S direction",
+      "B": "is repelled by a magnet",
+      "C": "always settles in the magnetic E–W direction",
+      "D": "is attracted by a magnet"
+    },
+    "answer": "A",
+    "explanation": "A freely suspended magnet aligns along Earth’s N–S field."
+  },
+  {
+    "number": 50,
+    "question": "The purpose of commutators in a DC motor is to",
+    "options": {
+      "A": "reverse the current direction after every half-rotation",
+      "B": "increase the number of rotations per second",
+      "C": "enable a uniform couple to act on the coil",
+      "D": "increase the efficiency of the motor"
+    },
+    "answer": "A",
+    "explanation": "Commutators reverse current every half-turn so torque remains in the same rotational sense."
+  }
+]

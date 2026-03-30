@@ -1,0 +1,602 @@
+[
+  {
+    "number": 1,
+    "question": "A novel that features spiritual apparitions as major character is",
+    "options": {
+      "A": "Epistolary",
+      "B": "Gothic",
+      "C": "Historical",
+      "D": "Sociological"
+    },
+    "answer": "B",
+    "explanation": "Gothic literature often involves supernatural elements such as ghosts, spirits and unexplained phenomena."
+  },
+  {
+    "number": 2,
+    "question": "The literary term describing individuals in a work of literature is",
+    "options": {
+      "A": "characters",
+      "B": "protagonist",
+      "C": "narrator",
+      "D": "villain"
+    },
+    "answer": "A",
+    "explanation": "Protagonist, narrator and villain are all types of characters in literature."
+  },
+  {
+    "number": 3,
+    "question": "Several hands stretched out for free meals at the refugee camp illustrates",
+    "options": {
+      "A": "Antithesis",
+      "B": "Euphemism",
+      "C": "Litotes",
+      "D": "Synecdoche"
+    },
+    "answer": "D",
+    "explanation": "Synecdoche uses a part (hands) to represent the whole (people)."
+  },
+  {
+    "number": 4,
+    "question": "A short play performed between the acts of a bigger play for entertainment is",
+    "options": {
+      "A": "in media res",
+      "B": "interlude",
+      "C": "incantation",
+      "D": "deus ex machina"
+    },
+    "answer": "B",
+    "explanation": "An interlude is a short performance between acts of a longer play."
+  },
+  {
+    "number": 5,
+    "question": "In literature, the two components of diction are",
+    "options": {
+      "A": "sentence construction and punctuation",
+      "B": "vocabulary and punctuation",
+      "C": "syntax and sentence construction",
+      "D": "vocabulary and syntax"
+    },
+    "answer": "D",
+    "explanation": "Diction consists of vocabulary (word choice) and syntax (sentence arrangement)."
+  },
+  {
+    "number": 6,
+    "question": "A story with elements that have both literal and figurative meanings is",
+    "options": {
+      "A": "an allegory",
+      "B": "a fable",
+      "C": "a novella",
+      "D": "an epistle"
+    },
+    "answer": "A",
+    "explanation": "Allegory operates on both literal and symbolic levels."
+  },
+  {
+    "number": 7,
+    "question": "My bounty is as boundless as the sea my love as deep. The above lines illustrate",
+    "options": {
+      "A": "apostrophe",
+      "B": "epigram",
+      "C": "hyperbole",
+      "D": "euphemism"
+    },
+    "answer": "C",
+    "explanation": "Hyperbole involves deliberate exaggeration for emphasis."
+  },
+  {
+    "number": 8,
+    "question": "In drama, catharsis is the",
+    "options": {
+      "A": "change of setting",
+      "B": "conflict between two characters",
+      "C": "resolution of conflict",
+      "D": "purgation of emotion from tension"
+    },
+    "answer": "D",
+    "explanation": "Catharsis refers to emotional release experienced by the audience."
+  },
+  {
+    "number": 9,
+    "question": "The poem beginning with 'A little learning is a dangerous thing' is",
+    "options": {
+      "A": "allegoric",
+      "B": "didactic",
+      "C": "metaphysical",
+      "D": "romantic"
+    },
+    "answer": "B",
+    "explanation": "The poem teaches a moral lesson, making it didactic."
+  },
+  {
+    "number": 10,
+    "question": "The tone of the poet is",
+    "options": {
+      "A": "jocular",
+      "B": "harsh",
+      "C": "mournful",
+      "D": "sombre"
+    },
+    "answer": "D",
+    "explanation": "The tone reflects seriousness and reflection."
+  },
+  {
+    "number": 11,
+    "question": "Lines 3 and 4 of the poem illustrate",
+    "options": {
+      "A": "antithesis",
+      "B": "oxymoron",
+      "C": "anti-climax",
+      "D": "metonymy"
+    },
+    "answer": "A",
+    "explanation": "Contrasting ideas are placed side by side."
+  },
+  {
+    "number": 12,
+    "question": "A word or phrase repeated at regular intervals in a poem or play is a",
+    "options": {
+      "A": "dirge",
+      "B": "refrain",
+      "C": "lullaby",
+      "D": "verse"
+    },
+    "answer": "B",
+    "explanation": "A refrain is repeated to emphasize an idea or rhythm."
+  },
+  {
+    "number": 13,
+    "question": "The warriors conquered my men and my country illustrates",
+    "options": {
+      "A": "Paradox",
+      "B": "Litotes",
+      "C": "Parallelism",
+      "D": "Zeugma"
+    },
+    "answer": "D",
+    "explanation": "Zeugma applies one verb to two different objects with different meanings."
+  },
+  {
+    "number": 14,
+    "question": "Disguise in drama mostly portrays the theme of",
+    "options": {
+      "A": "known identity",
+      "B": "plain identity",
+      "C": "unknown identity",
+      "D": "mistaken identity"
+    },
+    "answer": "D",
+    "explanation": "Disguise often leads to mistaken identity."
+  },
+  {
+    "number": 15,
+    "question": "Men swift to see things done, do not run their commanding. The words in italics exemplify",
+    "options": {
+      "A": "pun",
+      "B": "end rhyme",
+      "C": "internal rhyme",
+      "D": "paradox"
+    },
+    "answer": "C",
+    "explanation": "Internal rhyme occurs within a line of poetry."
+  },
+  {
+    "number": 16,
+    "question": "An aside in drama is used mostly to create a sense of",
+    "options": {
+      "A": "admiration",
+      "B": "conspiracy",
+      "C": "greatness",
+      "D": "superiority"
+    },
+    "answer": "B",
+    "explanation": "Asides share secret thoughts with the audience."
+  },
+  {
+    "number": 17,
+    "question": "More haste, less speed illustrates the use of",
+    "options": {
+      "A": "anaphora",
+      "B": "paradox",
+      "C": "litotes",
+      "D": "synecdoche"
+    },
+    "answer": "B",
+    "explanation": "A paradox presents an apparent contradiction that makes sense."
+  },
+  {
+    "number": 18,
+    "question": "Poetry gets bored of being alone. It wants to go outdoors to chew the winds. The mental picture evoked is",
+    "options": {
+      "A": "smell and touch",
+      "B": "sight and hearing",
+      "C": "taste and touch",
+      "D": "sight and taste"
+    },
+    "answer": "D",
+    "explanation": "Outdoors suggests sight, while chew suggests taste."
+  },
+  {
+    "number": 19,
+    "question": "A novel that recounts the adventures of a likeable rogue is",
+    "options": {
+      "A": "panegyric",
+      "B": "gothic",
+      "C": "picaresque",
+      "D": "grotesque"
+    },
+    "answer": "C",
+    "explanation": "Picaresque novels follow the adventures of a rogue hero."
+  },
+  {
+    "number": 20,
+    "question": "At the fall of their house, the widow lost her husband, her sewing machine and her earrings illustrates",
+    "options": {
+      "A": "bathos",
+      "B": "epigram",
+      "C": "pathos",
+      "D": "oxymoron"
+    },
+    "answer": "A",
+    "explanation": "Bathos is an anticlimax that moves from serious to trivial."
+  },
+  {
+    "number": 21,
+    "question": "The narrative technique used in the passage about Akpatse is",
+    "options": {
+      "A": "first person",
+      "B": "dialogue",
+      "C": "third person",
+      "D": "stream of consciousness"
+    },
+    "answer": "C",
+    "explanation": "The narrator refers to Akpatse using third-person pronouns."
+  },
+  {
+    "number": 22,
+    "question": "The feeling is conveyed by the",
+    "options": {
+      "A": "mouldings on the door",
+      "B": "boys' actions",
+      "C": "tender care of his mother",
+      "D": "little girl's taunts"
+    },
+    "answer": "C",
+    "explanation": "The nostalgic feeling is conveyed mainly through the tender care and affection shown by the mother."
+  },
+  {
+    "number": 23,
+    "question": "The dominant literary device in the passage is",
+    "options": {
+      "A": "personification",
+      "B": "antithesis",
+      "C": "litotes",
+      "D": "parallelism"
+    },
+    "answer": "D",
+    "explanation": "The passage uses repeated sentence structures to describe events, which is parallelism."
+  },
+  {
+    "number": 24,
+    "question": "'...and he had rushed at them, scattering them as some shrieked and some laughed' illustrates",
+    "options": {
+      "A": "onomatopoeia",
+      "B": "climax",
+      "C": "metaphor",
+      "D": "metonymy"
+    },
+    "answer": "A",
+    "explanation": "Words like 'shrieked' imitate sound, which is onomatopoeia."
+  },
+  {
+    "number": 25,
+    "question": "The main character is",
+    "options": {
+      "A": "playful",
+      "B": "inquisitive",
+      "C": "sad",
+      "D": "humorous"
+    },
+    "answer": "B",
+    "explanation": "The character frequently asks questions, showing curiosity."
+  },
+  {
+    "number": 26,
+    "question": "The poem is about",
+    "options": {
+      "A": "debtors",
+      "B": "dreams",
+      "C": "costumes",
+      "D": "appearances"
+    },
+    "answer": "D",
+    "explanation": "The poem discusses hiding true feelings behind false appearances."
+  },
+  {
+    "number": 27,
+    "question": "The poet's tone is",
+    "options": {
+      "A": "supplicatory",
+      "B": "defiant",
+      "C": "conciliatory",
+      "D": "compliant"
+    },
+    "answer": "D",
+    "explanation": "The speaker accepts the painful reality and continues wearing the mask."
+  },
+  {
+    "number": 28,
+    "question": "The rhyme scheme of the first stanza is",
+    "options": {
+      "A": "aabcc",
+      "B": "ababac",
+      "C": "aabbc",
+      "D": "abbac"
+    },
+    "answer": "C",
+    "explanation": "The end sounds follow the aabbc pattern."
+  },
+  {
+    "number": 29,
+    "question": "The dominant mood is one of",
+    "options": {
+      "A": "sadness",
+      "B": "fear",
+      "C": "joy",
+      "D": "optimism"
+    },
+    "answer": "A",
+    "explanation": "Imagery of pain and suffering creates a sad mood."
+  },
+  {
+    "number": 30,
+    "question": "'We wear the mask that grins and lies' illustrates",
+    "options": {
+      "A": "irony",
+      "B": "personification",
+      "C": "synecdoche",
+      "D": "alliteration"
+    },
+    "answer": "B",
+    "explanation": "The mask is given human qualities like grinning and lying."
+  },
+  {
+    "number": 31,
+    "question": "Speaker X is",
+    "options": {
+      "A": "Hermia",
+      "B": "Philostrate",
+      "C": "Demetrius",
+      "D": "Lysander"
+    },
+    "answer": "C",
+    "explanation": "The speech is made by Demetrius."
+  },
+  {
+    "number": 32,
+    "question": "Speaker Y is",
+    "options": {
+      "A": "Titania",
+      "B": "Peaseblossom",
+      "C": "Hippolyta",
+      "D": "Helena"
+    },
+    "answer": "D",
+    "explanation": "The response comes from Helena."
+  },
+  {
+    "number": 33,
+    "question": "Speaker X sees Speaker Y",
+    "options": {
+      "A": "as a pretender",
+      "B": "as a past lover",
+      "C": "for the first time",
+      "D": "for the last time"
+    },
+    "answer": "B",
+    "explanation": "Demetrius once loved Helena but abandoned her."
+  },
+  {
+    "number": 34,
+    "question": "Both speakers are in the woods",
+    "options": {
+      "A": "to hide from each other",
+      "B": "to spy on each other",
+      "C": "for different reasons",
+      "D": "for the same reason"
+    },
+    "answer": "C",
+    "explanation": "Demetrius searches for Hermia while Helena follows Demetrius."
+  },
+  {
+    "number": 35,
+    "question": "Night evokes in the speakers'",
+    "options": {
+      "A": "huge responsibilities",
+      "B": "contracting feelings",
+      "C": "despairing thoughts",
+      "D": "erotic feelings"
+    },
+    "answer": "B",
+    "explanation": "Night heightens emotional tension and feelings."
+  },
+  {
+    "number": 36,
+    "question": "The speaker is",
+    "options": {
+      "A": "Bottom",
+      "B": "Peaseblossom",
+      "C": "Quince",
+      "D": "Puck"
+    },
+    "answer": "C",
+    "explanation": "Peter Quince speaks as the director of the actors."
+  },
+  {
+    "number": 37,
+    "question": "The speaker is addressing",
+    "options": {
+      "A": "artists",
+      "B": "painters",
+      "C": "actors",
+      "D": "writers"
+    },
+    "answer": "C",
+    "explanation": "He is addressing fellow actors rehearsing a play."
+  },
+  {
+    "number": 38,
+    "question": "They intend to rehearse",
+    "options": {
+      "A": "A Midsummer Night's Dream",
+      "B": "Pyramus and Thisbe",
+      "C": "The Tragedy of Lovers",
+      "D": "The Battle of Royal"
+    },
+    "answer": "B",
+    "explanation": "The mechanicals rehearse Pyramus and Thisbe."
+  },
+  {
+    "number": 39,
+    "question": "The rehearsal is in preparation for",
+    "options": {
+      "A": "Egeus' acceptance of Lysander",
+      "B": "the dance of the fairies",
+      "C": "Theseus' wedding",
+      "D": "Titania waking from sleep"
+    },
+    "answer": "C",
+    "explanation": "The play is to be performed at Theseus' wedding."
+  },
+  {
+    "number": 40,
+    "question": "The main actors will be",
+    "options": {
+      "A": "Snug and Snout",
+      "B": "Philostrate and Starveling",
+      "C": "Mustardseed",
+      "D": "Quince and Bottom"
+    },
+    "answer": "D",
+    "explanation": "Quince and Bottom play the major roles."
+  },
+  {
+    "number": 41,
+    "question": "Speaker X is",
+    "options": {
+      "A": "Titania",
+      "B": "Hippolyta",
+      "C": "Snout",
+      "D": "Oberon"
+    },
+    "answer": "A",
+    "explanation": "Titania speaks after waking under the spell."
+  },
+  {
+    "number": 42,
+    "question": "Speaker X has just",
+    "options": {
+      "A": "escaped from the city",
+      "B": "fallen into dreams",
+      "C": "woken from an induced sleep",
+      "D": "abandoned a loved one"
+    },
+    "answer": "C",
+    "explanation": "Titania wakes up under the influence of magic."
+  },
+  {
+    "number": 43,
+    "question": "Speaker Y is",
+    "options": {
+      "A": "Quince",
+      "B": "Lysander",
+      "C": "Demetrius",
+      "D": "Bottom"
+    },
+    "answer": "D",
+    "explanation": "Bottom responds after being transformed."
+  },
+  {
+    "number": 44,
+    "question": "Speaker Y is a member of",
+    "options": {
+      "A": "Theseus' retinue",
+      "B": "Titania's retinue",
+      "C": "the group of actors",
+      "D": "the group of lovers"
+    },
+    "answer": "C",
+    "explanation": "Bottom is one of the mechanical actors."
+  },
+  {
+    "number": 45,
+    "question": "Speaker X's speech can be described as a",
+    "options": {
+      "A": "satire",
+      "B": "conceit",
+      "C": "paradox",
+      "D": "parody"
+    },
+    "answer": "D",
+    "explanation": "The exaggerated love speech is humorous and parodic."
+  },
+  {
+    "number": 46,
+    "question": "The speaker is",
+    "options": {
+      "A": "Flute",
+      "B": "Quince",
+      "C": "Bottom",
+      "D": "Philostrate"
+    },
+    "answer": "B",
+    "explanation": "Peter Quince delivers the prologue."
+  },
+  {
+    "number": 47,
+    "question": "The speech is part of the",
+    "options": {
+      "A": "prologue",
+      "B": "epilogue",
+      "C": "exposition",
+      "D": "lyric"
+    },
+    "answer": "A",
+    "explanation": "It introduces the play."
+  },
+  {
+    "number": 48,
+    "question": "The speaker is involved in putting on",
+    "options": {
+      "A": "a scene",
+      "B": "a skit",
+      "C": "an act",
+      "D": "a play"
+    },
+    "answer": "D",
+    "explanation": "They are staging a full play."
+  },
+  {
+    "number": 49,
+    "question": "The occasion is",
+    "options": {
+      "A": "the celebration of a royal marriage",
+      "B": "the banishment of Hermia",
+      "C": "Oberon's threat",
+      "D": "Titania's enchantment"
+    },
+    "answer": "A",
+    "explanation": "The performance celebrates Theseus' wedding."
+  },
+  {
+    "number": 50,
+    "question": "The speech is",
+    "options": {
+      "A": "romantic",
+      "B": "satiric",
+      "C": "comic",
+      "D": "tragic"
+    },
+    "answer": "C",
+    "explanation": "The misuse of language makes it humorous."
+  }
+]

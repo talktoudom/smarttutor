@@ -1,0 +1,507 @@
+[
+  {
+    "number": 1,
+    "question": "Choose from the options lettered A - E the one that contains the sound segment represented by the given phonetic symbol /θ/",
+    "options": {
+      "A": "tank",
+      "B": "teethe",
+      "C": "thank",
+      "D": "they",
+      "E": "this"
+    },
+    "answer": "C",
+    "explanation": "The word 'thank' contains the /θ/ sound."
+  },
+  {
+    "number": 2,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'gear'.",
+    "options": {
+      "A": "badge",
+      "B": "bridge",
+      "C": "jeer",
+      "D": "large",
+      "E": "leg"
+    },
+    "answer": "C",
+    "explanation": "The word 'jeer' has the same vowel sound as 'gear'."
+  },
+  {
+    "number": 3,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'may'.",
+    "options": {
+      "A": "car",
+      "B": "man",
+      "C": "mark",
+      "D": "mean",
+      "E": "shake"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 4,
+    "question": "Choose from the options lettered A - E the one that is nearest in meaning to the word underlined. My principal gives his candid opinion on every issue brought before him.",
+    "options": {
+      "A": "complete",
+      "B": "fatherly",
+      "C": "frank",
+      "D": "honest",
+      "E": "vague"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 5,
+    "question": "Choose from the options lettered A - E the one that has the same stress with the word given. In each word, only one syllable has the main/primary stress and the syllable is written in capital letters. desegregate",
+    "options": {
+      "A": "DE-seg-re-gate",
+      "B": "de-SEG-re-gate",
+      "C": "de-seg-RE-gate",
+      "D": "de-seg-re-GATE",
+      "E": "DE-seg-re-GATE"
+    },
+    "answer": "B",
+    "explanation": "The stress pattern matches de-SEG-re-gate."
+  },
+  {
+    "number": 6,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. Olu has returned the pencil he________him.",
+    "options": {
+      "A": "handed",
+      "B": "borrowed",
+      "C": "dashed",
+      "D": "lent",
+      "E": "given"
+    },
+    "answer": "D",
+    "explanation": "The correct sentence is 'Olu has returned the pencil he lent him.'"
+  },
+  {
+    "number": 7,
+    "question": "Choose from the options lettered A - E the one that has the same consonant sound as the one represented by the underlined letter(s) in 'thin'.",
+    "options": {
+      "A": "bathe",
+      "B": "day",
+      "C": "there",
+      "D": "they",
+      "E": "tooth"
+    },
+    "answer": "E",
+    "explanation": "Both 'thin' and 'tooth' contain the /θ/ sound."
+  },
+  {
+    "number": 8,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. Ifeanyi, the captain, boasted that our team, though inexperienced, would thrash our opponents and truly______ we.",
+    "options": {
+      "A": "did",
+      "B": "do",
+      "C": "has",
+      "D": "have",
+      "E": "should"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "Choose from the options lettered A - E the question that is best answered by the statement containing the stressed word written in CAPITAL letters. The speaker AND his deputy attended the ceremony.",
+    "options": {
+      "A": "Did the governor and his deputy attend the ceremony?",
+      "B": "Did the speaker and his boss attend the ceremony?",
+      "C": "Did the speaker and his deputy attend the meeting?",
+      "D": "Did the speaker and my deputy attend the ceremony?",
+      "E": "Did the speaker or his deputy attend the ceremony?"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 10,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. The patient’s condition has gone from bad to___________",
+    "options": {
+      "A": "better",
+      "B": "good",
+      "C": "weak",
+      "D": "worse",
+      "E": "worst"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 11,
+    "question": "Choose from the options lettered A - E the interpretation you consider most appropriate for each expression. Shehu decided to take the bull by the horns and go to the Principal. This means that Shehu___________",
+    "options": {
+      "A": "decided not to fear the principal",
+      "B": "invited the principal to intervene",
+      "C": "put the matter boldly to the principal",
+      "D": "was afraid of the bull and sought help from the principal",
+      "E": "wrote a protest letter to the principal"
+    },
+    "answer": "C",
+    "explanation": "To take the bull by the horns means to deal boldly with a difficult situation."
+  },
+  {
+    "number": 12,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. Zainab is scared to be taken to a place she is not accustomed_____________",
+    "options": {
+      "A": "about",
+      "B": "by",
+      "C": "in",
+      "D": "to",
+      "E": "with"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 13,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. I am playing host to my ........ this weekend.",
+    "options": {
+      "A": "parent in-law",
+      "B": "parents in-laws",
+      "C": "parent’s in-law",
+      "D": "parents-in-law"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 14,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. __________ are not allowed into the premises.",
+    "options": {
+      "A": "Passer’s by",
+      "B": "Passers’ by",
+      "C": "Passers by’s",
+      "D": "Passers by",
+      "E": "Passer by’s"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 15,
+    "question": "Choose from the options lettered A - E the one that has a different stress pattern from the others.",
+    "options": {
+      "A": "Favour",
+      "B": "country",
+      "C": "Mother",
+      "D": "impartial"
+    },
+    "answer": "D",
+    "explanation": "'Impartial' has stress on the second syllable, unlike the others."
+  },
+  {
+    "number": 16,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. The man could not simply bring himself ......... up all he had worked and lived for.",
+    "options": {
+      "A": "giving",
+      "B": "to be giving",
+      "C": "to giving",
+      "D": "to have given",
+      "E": "to give"
+    },
+    "answer": "E",
+    "explanation": "The correct infinitive expression is 'to give up'."
+  },
+  {
+    "number": 17,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. Bisi is a girl who can be relied_________",
+    "options": {
+      "A": "in",
+      "B": "onto",
+      "C": "out",
+      "D": "through",
+      "E": "upon"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 18,
+    "question": "Choose from the options lettered A - E the one that rhymes with the word given. tease",
+    "options": {
+      "A": "cheese",
+      "B": "piece",
+      "C": "kiss",
+      "D": "prize",
+      "E": "rise"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 19,
+    "question": "Choose from the options lettered A - E the one that contains the sound segment represented by the given phonetic symbol /g/",
+    "options": {
+      "A": "biology",
+      "B": "foreign",
+      "C": "good",
+      "D": "sign",
+      "E": "sing"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 20,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. Several ....... attended the three-day summit.",
+    "options": {
+      "A": "heads of state",
+      "B": "head of state",
+      "C": "heads of states",
+      "D": "head of states",
+      "E": "heads of the states"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 21,
+    "question": "Choose from the options lettered A - E the one that rhymes with the word given. sought",
+    "options": {
+      "A": "cloth",
+      "B": "court",
+      "C": "cut",
+      "D": "hut",
+      "E": "pot"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 22,
+    "question": "Choose from the options lettered A - E the one that contains the sound segment represented by the given phonetic symbol /u:/",
+    "options": {
+      "A": "book",
+      "B": "choke",
+      "C": "put",
+      "D": "rude",
+      "E": "rug"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 23,
+    "question": "Choose from the options lettered A - E the one that contains the sound segment represented by the given phonetic symbol /əʊ/",
+    "options": {
+      "A": "bough",
+      "B": "month",
+      "C": "mower",
+      "D": "spouse",
+      "E": "towel"
+    },
+    "answer": "C",
+    "explanation": "The word 'mower' contains the /əʊ/ sound."
+  },
+  {
+    "number": 24,
+    "question": "Choose from the options lettered A - E the interpretation you consider most appropriate for each expression. 'I wish you more power to your elbow'. This means that the speaker wishes the listener___________",
+    "options": {
+      "A": "a higher position",
+      "B": "good health",
+      "C": "greater attempts",
+      "D": "more muscles",
+      "E": "more strength"
+    },
+    "answer": "E",
+    "explanation": "The expression means the speaker wishes the listener more strength or ability."
+  },
+  {
+    "number": 25,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. The evidence she gave was fraught________exaggerations.",
+    "options": {
+      "A": "again",
+      "B": "by",
+      "C": "in",
+      "D": "on",
+      "E": "with"
+    },
+    "answer": "E",
+    "explanation": "The correct collocation is 'fraught with'."
+  },
+  {
+    "number": 26,
+    "question": "Choose from the options lettered A - E the one that contains the sound segment represented by the given phonetic symbol /ʃ/",
+    "options": {
+      "A": "chalet",
+      "B": "chronic",
+      "C": "church",
+      "D": "source",
+      "E": "starch"
+    },
+    "answer": "A",
+    "explanation": "The word 'chalet' contains the /ʃ/ sound."
+  },
+  {
+    "number": 27,
+    "question": "Choose from the options lettered A - E the one that is nearest in meaning to the word in italics. His performance was adequate for promotion to the next class but not good enough for a scholarship.",
+    "options": {
+      "A": "acceptable",
+      "B": "excellent",
+      "C": "not satisfactory",
+      "D": "stormily",
+      "E": "heavily"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "Choose from the options lettered A - E the one that is nearest in meaning to the word in italics. What made his erstwhile friends turn against him is still not clear to anybody.",
+    "options": {
+      "A": "cheerful",
+      "B": "former",
+      "C": "intimate",
+      "D": "several",
+      "E": "supportive"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "Choose from the options lettered A - E the one that has the same consonant sound as the one represented by the underlined letter(s) in 'wing'.",
+    "options": {
+      "A": "sin",
+      "B": "thin",
+      "C": "thine",
+      "D": "tongue",
+      "E": "win"
+    },
+    "answer": "D",
+    "explanation": "Both 'wing' and 'tongue' contain the /ŋ/ sound."
+  },
+  {
+    "number": 30,
+    "question": "Choose from the options lettered A - E the interpretation you consider most appropriate for each expression. The continuous hike in the prices of petroleum products makes many people live from hand to mouth. This means they",
+    "options": {
+      "A": "are comfortable",
+      "B": "cannot make ends meet",
+      "C": "eat a great deal",
+      "D": "eat well but have no left-over",
+      "E": "eat with their fingers"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 31,
+    "question": "Choose from the options lettered A - E the one that has the same consonant sound as the one represented by the underlined letter(s) in 'river'.",
+    "options": {
+      "A": "barn",
+      "B": "bird",
+      "C": "cart",
+      "D": "girl",
+      "E": "piracy"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 32,
+    "question": "Complete this statement with the most appropriate of the options lettered A - E. The suspect was to be_________in police custody until his case would come up for hearing",
+    "options": {
+      "A": "arraigned",
+      "B": "concealed",
+      "C": "condemned",
+      "D": "incarcerated",
+      "E": "remanded"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 33,
+    "question": "Choose from the options lettered A - E the one that is most nearly opposite in meaning to the expressions in italics. My boss is strict with the children but ........ with the workers.",
+    "options": {
+      "A": "callous",
+      "B": "calm",
+      "C": "forceful",
+      "D": "latent",
+      "E": "lenient"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 34,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. You think I'm being funny ......... ?",
+    "options": {
+      "A": "am I",
+      "B": "aren’t I",
+      "C": "don’t you",
+      "D": "isn’t it",
+      "E": "wasn’t it"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 35,
+    "question": "Choose from the options lettered A - E the one that has the same stress with the word given. In each word, only one syllable has the main/primary stress and the syllable is written in capital letters. underprivileged",
+    "options": {
+      "A": "un-der-PRI-vileged",
+      "B": "UN-der-pri-vi-leged",
+      "C": "un-der-pri-vi-LEGED",
+      "D": "unDER-pri-vi-leged",
+      "E": "un-der-pri-VI-leged"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "Choose from the options lettered A - E the interpretation you consider most appropriate for each expression. It was said that Njoku's father kicked the bucket yesterday. This means that Njoku’s father was________",
+    "options": {
+      "A": "a bit careless",
+      "B": "angry",
+      "C": "dead",
+      "D": "in a hurry",
+      "E": "impatient"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 37,
+    "question": "Choose from the options lettered A - E the one that most appropriately completes each sentence. Paul together with his younger brother______discharged and acquitted by the magistrate last week.",
+    "options": {
+      "A": "are",
+      "B": "have been",
+      "C": "is",
+      "D": "were",
+      "E": "was"
+    },
+    "answer": "E",
+    "explanation": "The subject is 'Paul', which is singular, so 'was' is correct."
+  },
+  {
+    "number": 38,
+    "question": "Choose from the options lettered A - E the one that rhymes with the word given. course",
+    "options": {
+      "A": "coarse",
+      "B": "corps",
+      "C": "corpse",
+      "D": "cause",
+      "E": "force"
+    },
+    "answer": "A",
+    "explanation": "'Course' and 'coarse' have the same pronunciation."
+  },
+  {
+    "number": 39,
+    "question": "Choose from the options lettered A - E the one that is nearest in meaning to the word in italics. The governor was suspended from office by the state legislature.",
+    "options": {
+      "A": "expelled",
+      "B": "impeached",
+      "C": "removed permanently",
+      "D": "removed temporarily",
+      "E": "rusticated"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 40,
+    "question": "Choose from the options lettered A - E the one that has the same stress with the word given. In each word, only one syllable has the main/primary stress and the syllable is written in capital letters. impenetrability",
+    "options": {
+      "A": "IM-pe-ne-tra-bi-li-ty",
+      "B": "im-PE-ne-tra-bi-li-ty",
+      "C": "im-pe-ne-TRA-bi-li-ty",
+      "D": "im-pe-NE-tra-bi-li-ty",
+      "E": "im-pe-ne-tra-BI-li-ty"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 41,
+    "question": "Choose from the options lettered A - E the one that contains the sound segment represented by the given phonetic symbol /tʃ/",
+    "options": {
+      "A": "chauffeur",
+      "B": "cheap",
+      "C": "chef",
+      "D": "sheep",
+      "E": "ship"
+    },
+    "answer": "B"
+  }
+]

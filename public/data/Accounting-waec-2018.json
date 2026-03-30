@@ -1,0 +1,586 @@
+[
+  {
+    "number": 1,
+    "question": "Investors in a business are mainly interested in firm's--------",
+    "options": {
+      "A": "liquidity",
+      "B": "debt",
+      "C": "management",
+      "D": "profitability"
+    },
+    "answer": "D",
+    "explanation": "The most important thing investors want to see in a firm it invested in is the return on their investment, investors are mostly interested in how profitable a business venture is."
+  },
+  {
+    "number": 2,
+    "question": "One of the characteristics of useful accounting information is--------",
+    "options": {
+      "A": "profitability",
+      "B": "comparability",
+      "C": "efficiency",
+      "D": "liquidity"
+    },
+    "answer": "B",
+    "explanation": "The four major qualitative characteristics of useful accounting information are comparability, verifiability, timeliness, and understandability."
+  },
+  {
+    "number": 3,
+    "question": "Which of the following items is found on the debit side of the trial balance?",
+    "options": {
+      "A": "provision for doubtful debts",
+      "B": "discount allowed",
+      "C": "discount received",
+      "D": "returns outwards"
+    },
+    "answer": "B",
+    "explanation": "It has our assets, expenses, and drawings on the left (the debit side). The discount allowed is an expense and it is posted on the debit side of the trial balance."
+  },
+  {
+    "number": 4,
+    "question": "Which of the following transactions is a revenue expenditure?",
+    "options": {
+      "A": "purchase of plant",
+      "B": "purchase of a new engine",
+      "C": "construction of office wall",
+      "D": "purchase of fuel for vehicle"
+    },
+    "answer": "D",
+    "explanation": "Revenue expenditures are short-term expenses used in the current period or typically within one year. It includes expenses required to meet the ongoing operational costs of running a business."
+  },
+  {
+    "number": 5,
+    "question": "Credit notes received are source documents for.........",
+    "options": {
+      "A": "returns inwards journal",
+      "B": "returns outwards journal",
+      "C": "purchase journal",
+      "D": "sales journal"
+    },
+    "answer": "A",
+    "explanation": "Credit notes are given to a buyer/customer by the seller for goods returned. Since the goods are returned to the seller, it is recorded in the returns inwards journal."
+  },
+  {
+    "number": 6,
+    "question": "A document forwarded to a supplier showing unsatisfactory goods is................................",
+    "options": {
+      "A": "debit note",
+      "B": "credit note",
+      "C": "invoice",
+      "D": "waybill"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 7,
+    "question": "The claim of a proprietor of a business entity on its assets is................",
+    "options": {
+      "A": "laibilities",
+      "B": "capital",
+      "C": "drawings",
+      "D": "funds"
+    },
+    "answer": "C",
+    "explanation": "Drawings is the money withdrawn from a business by its owners for personal use. A drawing account is used primarily for businesses that are taxed as sole proprietorships or partnerships."
+  },
+  {
+    "number": 8,
+    "question": "The apportionment of the cost of a fixed asset to the profit and loss account is termed?",
+    "options": {
+      "A": "expense",
+      "B": "depreciation",
+      "C": "loss",
+      "D": "appreciation"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 9,
+    "question": "Entries in the purchase journal are transferred to the .............",
+    "options": {
+      "A": "receivable ledger",
+      "B": "payable ledger",
+      "C": "general ledger",
+      "D": "private ledger"
+    },
+    "answer": "B",
+    "explanation": "The purchase journal records all credit purchases. All the entries are then moved to the accounts payable. Accounts payable are amounts due to vendors or suppliers for goods or services received that have not yet been paid for."
+  },
+  {
+    "number": 10,
+    "question": "A reduction in price to encourage prompt payment is........",
+    "options": {
+      "A": "trade discount",
+      "B": "quantity discount",
+      "C": "cash discount",
+      "D": "seasonal discount"
+    },
+    "answer": "C",
+    "explanation": "Cash discounts refer to an incentive that a seller offers to a buyer in return for paying a bill before the scheduled due date."
+  },
+  {
+    "number": 11,
+    "question": "Tei Ltd offered 1,560 units of magazines at N60 each. Trade discount is 10%  and cash discount is 10% within 30 days and 5% within 60 days. The cash discount allowed on the 50th day is?",
+    "options": {
+      "A": "9360",
+      "B": "8,424",
+      "C": "4680",
+      "D": "4212"
+    },
+    "answer": "C",
+    "explanation": "Unit cost = 60 × 1560 = 93,600. Cash discount = 5/100 × 93,600 = 4680"
+  },
+  {
+    "number": 12,
+    "question": "The amount payable if payment is made on the 40th day is...........",
+    "options": {
+      "A": "88,920",
+      "B": "84,240",
+      "C": "80,028",
+      "D": "72,025"
+    },
+    "answer": "A",
+    "explanation": "Total cost = 60 × 1560 = 93,600. Cash discount = 5% = 4,680. Amount payable = 93,600 - 4,680 = 88,920"
+  },
+  {
+    "number": 13,
+    "question": "An amount of Le2000 received from a customer, Koffi has been credited to another customer, Kofigo's account. This is an error of?",
+    "options": {
+      "A": "principle",
+      "B": "commission",
+      "C": "original entry",
+      "D": "complete reversal"
+    },
+    "answer": "B",
+    "explanation": "Error of commission occurs when a correct amount is entered in the wrong account."
+  },
+  {
+    "number": 14,
+    "question": "The current assets less current liabilities is",
+    "options": {
+      "A": "working capital",
+      "B": "capital employed",
+      "C": "fluctuating capital",
+      "D": "fixed capital"
+    },
+    "answer": "A",
+    "explanation": "The working capital is the difference between current assets and current liabilities."
+  },
+  {
+    "number": 15,
+    "question": "A debit balance of N420 on the purchase ledger control account means that as at that date............",
+    "options": {
+      "A": "trade creditors have been paid by N420",
+      "B": "trade creditors are owed N420",
+      "C": "goods returned to trade creditors amounted to N420",
+      "D": "total supplies from trade creditors amounted to N420"
+    },
+    "answer": "A",
+    "explanation": "A debit balance indicates overpayment or that creditors have been paid more than due."
+  },
+  {
+    "number": 16,
+    "question": "Sales and purchases ledger are used in a business to keep records of?",
+    "options": {
+      "A": "the owner's capital and cash transactions",
+      "B": "accounts of individual customers and suppliers",
+      "C": "current assets and fixed assets",
+      "D": "current liabilities and long term liabilities"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 17,
+    "question": "Which of the following activities will increase profits?",
+    "options": {
+      "A": "depreciation charges",
+      "B": "reduction in provision for doubtful debts",
+      "C": "undervalued closing stock",
+      "D": "returns inwards"
+    },
+    "answer": "B",
+    "explanation": "Reducing the provision for doubtful debts increases the reported profit."
+  },
+  {
+    "number": 18,
+    "question": "The concept that implies that a business will operate for an indefinitely long period of time is...............",
+    "options": {
+      "A": "going concern concept",
+      "B": "accrual concept",
+      "C": "business entity concept",
+      "D": "periodicity concept"
+    },
+    "answer": "A",
+    "explanation": "The going concern concept states a business will continue operations in the foreseeable future."
+  },
+  {
+    "number": 19,
+    "question": "The consistency concept aims at?",
+    "options": {
+      "A": "ensuring that all expenses are matched against revenue",
+      "B": "reducing cost",
+      "C": "comparability of accounting records",
+      "D": "suppressing profits to be declared"
+    },
+    "answer": "C",
+    "explanation": "Consistency ensures accounting methods are applied consistently for comparability."
+  },
+  {
+    "number": 20,
+    "question": "The concept which states that revenue is recognized when goods are sold is",
+    "options": {
+      "A": "realization concept",
+      "B": "going concern concept",
+      "C": "matching concept",
+      "D": "periodically concept"
+    },
+    "answer": "A",
+    "explanation": "Revenue is recognized when goods or services are delivered or sold."
+  },
+  {
+    "number": 21,
+    "question": "Cost of goods sold is calculated as...................",
+    "options": {
+      "A": "opening stock + purchase - closing",
+      "B": "opening stock + sales - closing stock",
+      "C": "opening stock + purchase + closing stock",
+      "D": "opening stock + sales + closing stock"
+    },
+    "answer": "A",
+    "explanation": "Starting inventory + purchases − ending inventory = cost of goods sold"
+  },
+  {
+    "number": 22,
+    "question": "The wages of an office cleaner is classified as",
+    "options": {
+      "A": "direct labour cost",
+      "B": "direct expenses",
+      "C": "factory overhead",
+      "D": "administrative overhead"
+    },
+    "answer": "D",
+    "explanation": "Administrative overhead is those costs not involved in the development or production of goods or services."
+  },
+  {
+    "number": 23,
+    "question": "Use the information below to answer the question that follows\n\nSales: 120,000\nPurchase: 100,000\nOpening stock: 10,000\nClosing stock: 20,000\n\nThe cost of goods sold is-----------",
+    "options": {
+      "A": "Le 120,000",
+      "B": "Le 110,000",
+      "C": "Le 90,000",
+      "D": "Le 30,000"
+    },
+    "answer": "C",
+    "explanation": "Cost of goods sold = opening stock + purchase - closing stock = 10,000 + 100,000 - 20,000 = 90,000"
+  },
+  {
+    "number": 24,
+    "question": "Use the information above. The gross profit or loss is?",
+    "options": {
+      "A": "Le 30,000 profit",
+      "B": "Le 20,000 profit",
+      "C": "Le 10,000 loss",
+      "D": "Le 30,000 loss"
+    },
+    "answer": "A",
+    "explanation": "Gross profit = Sales - Cost of goods sold = 120,000 - 90,000 = 30,000"
+  },
+  {
+    "number": 25,
+    "question": "The amount set aside out of profits to strengthen the financial position of the business is",
+    "options": {
+      "A": "position",
+      "B": "reserve",
+      "C": "depreciation",
+      "D": "surplus"
+    },
+    "answer": "B",
+    "explanation": "A reserve is profits appropriated for a particular purpose, such as purchasing assets, paying expected liabilities, or strengthening financial position."
+  },
+  {
+    "number": 26,
+    "question": "A fall in the value of a fixed asset due to technological changes is described as?",
+    "options": {
+      "A": "superfluity",
+      "B": "wear and tear",
+      "C": "obsolescence",
+      "D": "depletion"
+    },
+    "answer": "C",
+    "explanation": "Obsolescence occurs when a fixed asset becomes outdated due to changes in technology."
+  },
+  {
+    "number": 27,
+    "question": "A credit entry is made in the plant and machinery account for the ......................",
+    "options": {
+      "A": "purchase of an additional plant and machinery",
+      "B": "sale of plant and machinery",
+      "C": "maintenance of plant and machinery",
+      "D": "appreciation of plant and machinery"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "question": "In a manufacturing account, royalties paid",
+    "options": {
+      "A": "debited to the trading account",
+      "B": "credited to the profit and loss account",
+      "C": "credited to the manufacturing account",
+      "D": "debited to the manufacturing account"
+    },
+    "answer": "D",
+    "explanation": "Royalty paid on the basis of output (manufacturing) is debited to the manufacturing account as normal business expenditure."
+  },
+  {
+    "number": 29,
+    "question": "One of the components of factory overhead is............",
+    "options": {
+      "A": "raw materials consumed",
+      "B": "manufacturing wages",
+      "C": "carriage inwards",
+      "D": "depreciation of plant and machinery"
+    },
+    "answer": "D",
+    "explanation": "Factory overhead includes costs supporting production but not direct materials or labor, e.g., depreciation of plant and machinery."
+  },
+  {
+    "number": 30,
+    "question": "Use the following information to answer the question that follows\nDirect material used: 64,000\nDirect labour: 30,000\nProduction overheads: 22,000\nWork-in-progress at beginning: 9,000\nWork-in-progress at close: 14,000\n\nPrime cost of production is?",
+    "options": {
+      "A": "N64,000",
+      "B": "N94,000",
+      "C": "N111,000",
+      "D": "N116,000"
+    },
+    "answer": "B",
+    "explanation": "Prime cost = Direct materials + Direct labor = 64,000 + 30,000 = 94,000"
+  },
+  {
+    "number": 31,
+    "question": "The total cost of production is?",
+    "options": {
+      "A": "94,000",
+      "B": "106,000",
+      "C": "111,000",
+      "D": "116,000"
+    },
+    "answer": "D",
+    "explanation": "Total cost = Direct material + Direct labour + Production overheads = 64,000 + 30,000 + 22,000 = 116,000"
+  },
+  {
+    "number": 32,
+    "question": "The balance on the sales ledger control account at the end of the accounting year represents a total.........",
+    "options": {
+      "A": "trade debtors at the end of the year",
+      "B": "cash sales for the year",
+      "C": "credit sales for the year",
+      "D": "amount transferred from the sales journal"
+    },
+    "answer": "A",
+    "explanation": "A sales ledger control account shows how much customers owe the company at year end."
+  },
+  {
+    "number": 33,
+    "question": "Credit sales for 2016 is? (Trade debtors: 01/01/16 = 80,000; 31/12/16 = 100,000; Cheques received = 350,000)",
+    "options": {
+      "A": "530,000",
+      "B": "370,000",
+      "C": "350,000",
+      "D": "330,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 34,
+    "question": "Credit purchase for 2016 is? (Trade creditors: 01/01/16 = 30,000; 31/12/16 = 40,000; Payment to creditors = 220,000)",
+    "options": {
+      "A": "290,000",
+      "B": "230,000",
+      "C": "220,000",
+      "D": "210,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "The excess of assets over liabilities in a not for profit organization is--------------",
+    "options": {
+      "A": "surplus",
+      "B": "deficit",
+      "C": "working capital",
+      "D": "accumulated fund"
+    },
+    "answer": "D",
+    "explanation": "Accumulated fund is the excess of assets over liabilities in a non-profit organization."
+  },
+  {
+    "number": 36,
+    "question": "The parties who are paid last in the event of winding-up are",
+    "options": {
+      "A": "preference shareholders",
+      "B": "debenture holders",
+      "C": "ordinary shareholders",
+      "D": "trade creditors"
+    },
+    "answer": "C",
+    "explanation": "Ordinary shareholders are paid last after all other claims have been settled."
+  },
+  {
+    "number": 37,
+    "question": "An event that will not require a change in the profit-sharing ratio of partners in a firm is when",
+    "options": {
+      "A": "a partner dies",
+      "B": "a partner retires",
+      "C": "a new partner is admitted",
+      "D": "partners assets value appreciates"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 38,
+    "question": "The total income received for the year is? (Receipt and payments info provided)",
+    "options": {
+      "A": "2,180",
+      "B": "1,890",
+      "C": "2,640",
+      "D": "1,690"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "The surplus for the year is-----------",
+    "options": {
+      "A": "1,970",
+      "B": "1,890",
+      "C": "1,690",
+      "D": "1,390"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 40,
+    "question": "Taiwo's share of profit is------ (Net profit 17,460; Profit ratio 3:2 for Taiwo:Obi)",
+    "options": {
+      "A": "8,960",
+      "B": "7,404",
+      "C": "4,936",
+      "D": "3,296"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 41,
+    "question": "Obi's share of profit is---------------",
+    "options": {
+      "A": "8,960",
+      "B": "7,404",
+      "C": "4,936",
+      "D": "3,296"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 42,
+    "question": "The accounting entry for cash realized from the sale of assets on the dissolution of a partnership is debit------",
+    "options": {
+      "A": "cash account, credit partners capital account",
+      "B": "asset account; credit cash account",
+      "C": "cash account; credit realization account",
+      "D": "realization account; credit cash account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 43,
+    "question": "The process of distributing shares to successful applicants is------.",
+    "options": {
+      "A": "allocation",
+      "B": "apportionment",
+      "C": "allotment",
+      "D": "application"
+    },
+    "answer": "C",
+    "explanation": "An allotment of shares is when a company distributes newly bought shares to applicants."
+  },
+  {
+    "number": 44,
+    "question": "Interim dividend paid in the year is--------",
+    "options": {
+      "A": "debited to the profit and loss account",
+      "B": "debited to the income surplus account",
+      "C": "credited to the profit and loss account",
+      "D": "credited to the income surplus account"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 45,
+    "question": "The basis of apportionment of insurance on building in departmental accounts is--------",
+    "options": {
+      "A": "floor space occupied by the department",
+      "B": "purchase cost of the building",
+      "C": "value of the building",
+      "D": "number of offices in the building"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 46,
+    "question": "Under the cost method in branch accounting, branch gross profit is disclosed in the-------",
+    "options": {
+      "A": "goods sent to branch account",
+      "B": "branch debtors account",
+      "C": "branch stock account",
+      "D": "branch stock adjustment account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 47,
+    "question": "Equity holders fund is------------- (Ordinary share 70,000 + Retained earnings 31,142)",
+    "options": {
+      "A": "112,471",
+      "B": "111,834",
+      "C": "101,142",
+      "D": "14,027"
+    },
+    "answer": "C",
+    "explanation": "Ordinary share + Retained earnings = 70,000 + 31,142 = 101,142"
+  },
+  {
+    "number": 48,
+    "question": "Net book value of fixed assets is----",
+    "options": {
+      "A": "22,480",
+      "B": "21,136",
+      "C": "14,354",
+      "D": "14,027"
+    },
+    "answer": "C",
+    "explanation": "Motor vehicle at cost + furniture and fittings at cost - depreciation = 21,136 + 1,334 - (7,109 + 1,007) = 14,354"
+  },
+  {
+    "number": 49,
+    "question": "The authority to incur expenditure in the public sector is-------------",
+    "options": {
+      "A": "warrant",
+      "B": "vote",
+      "C": "budget",
+      "D": "voucher"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 50,
+    "question": "''Below the line'' item in public sector accounting means such an item is--------",
+    "options": {
+      "A": "not budgeted for in the current fiscal year",
+      "B": "less than what is budgeted for",
+      "C": "budgeted for in the current fiscal year",
+      "D": "to be carried forward to the next fiscal year"
+    },
+    "answer": "A",
+    "explanation": "In public sector accounting, a 'below the line' item does not affect the profit or loss from normal operations in the current accounting period."
+  }
+]

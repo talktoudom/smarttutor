@@ -1,0 +1,359 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following quantities is not an example of force?",
+    "options": { "A": "Mass", "B": "Tension", "C": "Weight", "D": "Friction" },
+    "answer": "A",
+    "explanation": "Mass measures amount of matter; it’s not a force."
+  },
+  {
+    "number": 2,
+    "question": "The reason for laminating the soft iron core of a transformer is to",
+    "options": { "A": "reduce eddy current", "B": "reduce magnetic flux", "C": "increase the magnetic flux", "D": "reduce its efficiency" },
+    "answer": "A",
+    "explanation": "Lamination increases core resistance and suppresses eddy currents."
+  },
+  {
+    "number": 3,
+    "question": "Formation of hydrogen bubbles at the copper plate of a primary cell is called",
+    "options": { "A": "polarization", "B": "back e.m.f.", "C": "electrolysis", "D": "local action" },
+    "answer": "A",
+    "explanation": "Hydrogen bubbles form a film that raises internal resistance—polarization."
+  },
+  {
+    "number": 4,
+    "question": "Which factor does NOT affect the rate of evaporation of a liquid?",
+    "options": { "A": "temperature", "B": "volume", "C": "wind", "D": "surface area" },
+    "answer": "B",
+    "explanation": "Rate depends on temperature, humidity/wind and surface area, not total volume."
+  },
+  {
+    "number": 5,
+    "question": "Opening in the eye through which light passes to the retina is the",
+    "options": { "A": "pupil", "B": "cornea", "C": "iris", "D": "optic nerve" },
+    "answer": "A",
+    "explanation": "The pupil is the aperture that controls light entry."
+  },
+  {
+    "number": 6,
+    "question": "A heat-sensitive resistor made of a semiconductor is a",
+    "options": { "A": "thermometer", "B": "thermostat", "C": "thermistor", "D": "thermopile" },
+    "answer": "C",
+    "explanation": "Thermistors are temperature-dependent resistors."
+  },
+  {
+    "number": 7,
+    "question": "An electric motor primarily converts",
+    "options": { "A": "electrical energy to chemical energy", "B": "kinetic energy to potential energy", "C": "electrical energy to mechanical energy", "D": "electrical energy to heat energy" },
+    "answer": "C",
+    "explanation": "Motors convert electrical to mechanical energy."
+  },
+  {
+    "number": 8,
+    "question": "Which statement about molecules of solids and liquids is correct? They both",
+    "options": { "A": "have weak attraction", "B": "have wide separations", "C": "exhibit random motion", "D": "exhibit vibratory motion" },
+    "answer": "D",
+    "explanation": "In both states particles vibrate about mean positions; in solids more restricted."
+  },
+  {
+    "number": 9,
+    "question": "The distance between a node and its adjacent antinode of a transverse wave equals",
+    "options": { "A": "half the wavelength", "B": "the wavelength", "C": "thrice the wavelength", "D": "a quarter of the wavelength" },
+    "answer": "D",
+    "explanation": "Successive node–antinode separation is λ/4."
+  },
+  {
+    "number": 10,
+    "question": "Which graph shows the correct variation of gravitational force F_g between two objects with distance d between their centres?",
+    "image": "sandbox:/mnt/data/physics2021_q10.jpg",
+    "options": { "A": "Graph A", "B": "Graph B", "C": "Graph C", "D": "Graph D" },
+    "answer": "B",
+    "explanation": "Newton’s law: F ∝ 1/d², a hyperbolic decay from high to low → Graph B."
+  },
+  {
+    "number": 11,
+    "question": "Which actions increase capacitance of a parallel-plate capacitor?",
+    "options": { "A": "I and III only", "B": "II and III only", "C": "I and IV", "D": "III and IV only" },
+    "answer": "A",
+    "explanation": "C = εA/d; decreasing plate separation (I) and increasing area (III) raise C."
+  },
+  {
+    "number": 12,
+    "question": "A metallic sphere is heated from 27°C to 200°C (no change of state). Which change occurs?",
+    "options": { "A": "No change in volume and density", "B": "Volume increases; density increases", "C": "Volume increases; density decreases", "D": "Volume increases; density unchanged" },
+    "answer": "C",
+    "explanation": "Thermal expansion increases volume; mass constant → density decreases."
+  },
+  {
+    "number": 13,
+    "question": "The acceleration of a moving object can be determined from the",
+    "options": { "A": "slope of its distance–time graph", "B": "area under its distance–time graph", "C": "slope of its velocity–time graph", "D": "area under its velocity–time graph" },
+    "answer": "C",
+    "explanation": "a = dv/dt → gradient of v–t graph."
+  },
+  {
+    "number": 14,
+    "question": "To measure potential difference across a resistor with a galvanometer G, what else is needed?",
+    "options": { "A": "High-value resistor in parallel with G", "B": "Low-value resistor in parallel with G", "C": "Low-value resistor in series with G", "D": "High-value resistor in series with G" },
+    "answer": "D",
+    "explanation": "A voltmeter is made by putting a high series resistance with a galvanometer."
+  },
+  {
+    "number": 15,
+    "question": "A screw jack has handle length 35 cm and pitch 0.5 cm. What force at the handle lifts a 2000 N load if efficiency is 30%? (π=22/7)",
+    "options": { "A": "152.0 N", "B": "132.0 N", "C": "15.2 N", "D": "440.0 N" },
+    "answer": "C",
+    "explanation": "VR=2πr/p=440; MA=η·VR=0.3×440=132; Effort=W/MA=2000/132≈15.2 N."
+  },
+  {
+    "number": 16,
+    "question": "Inductive reactance is 1 Ω at 100 Hz. Find the inductance. (π=3.14)",
+    "options": { "A": "2.00×10⁻³ H", "B": "1.59×10⁻³ H", "C": "1.09×10⁻³ H", "D": "6.28×10⁻³ H" },
+    "answer": "B",
+    "explanation": "X_L=2πfL ⇒ L=X_L/(2πf)=1/(2π×100)≈1.59×10⁻³ H."
+  },
+  {
+    "number": 17,
+    "question": "The v–t graph of a body is shown. Calculate the distance covered.",
+    "image": "sandbox:/mnt/data/physics2021_q17.png",
+    "options": { "A": "15 m", "B": "84 m", "C": "72 m", "D": "48 m" },
+    "answer": "C",
+    "explanation": "Distance = area under graph = 4×4 + ½(4+10)×8 = 16 + 56 = 72 m."
+  },
+  {
+    "number": 18,
+    "question": "An atom that emits an α-particle",
+    "options": { "A": "may become a different element", "B": "becomes a different isotope", "C": "becomes a daughter with increased mass", "D": "always becomes a daughter of a different element" },
+    "answer": "A",
+    "explanation": "α emission reduces Z by 2, A by 4 → often a different element."
+  },
+  {
+    "number": 19,
+    "question": "Which unit is equivalent to the unit of electric current?",
+    "options": { "A": "C s⁻¹", "B": "W", "C": "J s⁻¹", "D": "C" },
+    "answer": "A",
+    "explanation": "I=Q/t → coulomb per second."
+  },
+  {
+    "number": 20,
+    "question": "A ball is swung in a horizontal circle with constant speed. Direction of its acceleration?",
+    "options": { "A": "Away from centre O", "B": "Along the circumference", "C": "Toward centre O", "D": "Along a tangent" },
+    "answer": "C",
+    "explanation": "Centripetal acceleration points to the centre."
+  },
+  {
+    "number": 21,
+    "question": "Compressing gas molecules at constant temperature causes",
+    "image": "sandbox:/mnt/data/physics2021_q21.jpg",
+    "options": { "A": "pressure to decrease", "B": "molecules to gain kinetic energy", "C": "more impacts per second on container walls", "D": "molecules to increase in size" },
+    "answer": "C",
+    "explanation": "Smaller volume → more frequent collisions → higher pressure (Boyle’s law)."
+  },
+  {
+    "number": 22,
+    "question": "In the a.c. circuit shown, calculate the reactance of the capacitor.",
+    "image": "sandbox:/mnt/data/physics2021_q21.jpg",
+    "options": { "A": "2016 Ω", "B": "2000 Ω", "C": "200 Ω", "D": "4000 Ω" },
+    "answer": "C",
+    "explanation": "X_C=1/(2πfC)=1/[(2π)(500/π)(5×10⁻⁶)] = 200 Ω."
+  },
+  {
+    "number": 23,
+    "question": "A current of 2 A passes through a 4 Ω wire for 3 minutes. Calculate the energy lost.",
+    "options": { "A": "960 J", "B": "1440 J", "C": "2880 J", "D": "48 J" },
+    "answer": "C",
+    "explanation": "P=I²R=4×4=16 W; t=180 s; E=Pt=16×180=2880 J."
+  },
+  {
+    "number": 24,
+    "question": "Which statement about the universal gravitational constant G is true?",
+    "options": { "A": "It is a fundamental quantity", "B": "It has dimension M⁻¹L³T⁻²", "C": "Its SI unit is N m² kg", "D": "It is a vector quantity" },
+    "answer": "B",
+    "explanation": "Dimensional formula of G is M⁻¹L³T⁻²; it’s scalar; SI unit N·m²·kg⁻²."
+  },
+  {
+    "number": 25,
+    "question": "The progressive wave sketched has period 0.125 s. Determine amplitude and wavelength respectively.",
+    "image": "sandbox:/mnt/data/physics2021_q25.png",
+    "options": { "A": "8 cm; 27 cm", "B": "8 cm; 9 cm", "C": "4 cm; 9 cm", "D": "16 cm; 27 cm" },
+    "answer": "B",
+    "explanation": "Total vertical span 16 cm → amplitude 8 cm; 3λ=27 cm → λ=9 cm."
+  },
+  {
+    "number": 26,
+    "question": "Determine the speed of the wave in Q25.",
+    "image": "sandbox:/mnt/data/physics2021_q26.jpg",
+    "options": { "A": "64 cm s⁻¹", "B": "32 cm s⁻¹", "C": "24 cm s⁻¹", "D": "72 cm s⁻¹" },
+    "answer": "D",
+    "explanation": "f=1/T=8 s⁻¹; v=fλ=8×9=72 cm s⁻¹."
+  },
+  {
+    "number": 27,
+    "question": "Which curved surfaces can produce a real image?",
+    "options": { "A": "I and III only", "B": "I, II and IV only", "C": "II, III and V only", "D": "I and IV only" },
+    "answer": "D",
+    "explanation": "Concave mirror and converging (convex) lens form real images for object beyond f."
+  },
+  {
+    "number": 28,
+    "question": "Vectors Q and R have components (−3.0, 5.5) and (9.2, 4.4). Determine components of Q + R.",
+    "options": { "A": "(3.7, 7.4)", "B": "(6.2, 9.9)", "C": "(2.5, −4.8)", "D": "(14.7, 1.4)" },
+    "answer": "D",
+    "explanation": "Add components: (−3.0+9.2, 5.5+4.4) = (6.2, 9.9)."
+  },
+  {
+    "number": 29,
+    "question": "Which arrangement shows decreasing order of wavelengths?",
+    "options": { "A": "X-rays > radio waves > infrared", "B": "Radio waves > infrared > X-rays", "C": "Infrared > radio waves > X-rays", "D": "X-rays > infrared > radio waves" },
+    "answer": "B",
+    "explanation": "λ_radio > λ_IR > λ_X-ray."
+  },
+  {
+    "number": 30,
+    "question": "An electric iron uses an insulated wire that gets very hot. Heat generation can be minimized by replacing with a wire of",
+    "options": { "A": "thinner insulation", "B": "greater diameter", "C": "smaller diameter", "D": "thicker insulation" },
+    "answer": "B",
+    "explanation": "Greater diameter → lower resistance → less I²R heating."
+  },
+  {
+    "number": 31,
+    "question": "In the circuit shown (440 V a.c., 2.0 A), find the cost of keeping the bulb on for two days at $0.40 per kWh.",
+    "image": "sandbox:/mnt/data/physics2021_q31.jpg",
+    "options": { "A": "$16.90", "B": "$84.48", "C": "$1690.00", "D": "$8.48" },
+    "answer": "A",
+    "explanation": "P=IV=880 W; E=880×48 h=42.24 kWh; cost=42.24×0.40≈$16.90."
+  },
+  {
+    "number": 32,
+    "question": "A wire has area 2π×10⁻⁸ m², resistivity 1.1×10⁻⁸ Ωm, resistance 21 Ω. Calculate its length. (π=22/7)",
+    "options": { "A": "180 m", "B": "140 m", "C": "120 m", "D": "240 m" },
+    "answer": "C",
+    "explanation": "R=ρL/A ⇒ L=RA/ρ=21×(2π×10⁻⁸)/1.1×10⁻⁸≈120 m."
+  },
+  {
+    "number": 33,
+    "question": "Which best describes particles in a solid at room temperature?",
+    "options": { "A": "Far apart and moving randomly", "B": "Close together and vibrating", "C": "Close together and stationary", "D": "Close together and moving randomly" },
+    "answer": "B",
+    "explanation": "They vibrate about fixed positions."
+  },
+  {
+    "number": 34,
+    "question": "A man (weight 200 N) runs up a 9 m staircase in 5 s. Calculate his power.",
+    "options": { "A": "1000 W", "B": "360 W", "C": "40 W", "D": "1800 W" },
+    "answer": "B",
+    "explanation": "Power = work/time = (200×9)/5 = 360 W."
+  },
+  {
+    "number": 35,
+    "question": "A rotating disc with 20 holes gives a 480 Hz note when an air jet hits the holes. Find the rotation speed.",
+    "options": { "A": "10 rev/s", "B": "20 rev/s", "C": "24 rev/s", "D": "8 rev/s" },
+    "answer": "C",
+    "explanation": "Each revolution passes 20 holes: f = 20×rev/s ⇒ rev/s = 480/20 = 24."
+  },
+  {
+    "number": 36,
+    "question": "A 10 N force raises kinetic energy from 20 J to 60 J. Find the distance moved.",
+    "options": { "A": "200 m", "B": "40 m", "C": "4 m", "D": "400 m" },
+    "answer": "C",
+    "explanation": "Work = ΔKE = 40 J = F·s ⇒ s = 40/10 = 4 m."
+  },
+  {
+    "number": 37,
+    "question": "An electric circuit has a resistor, battery and key. If battery voltage increases, there is an increase in",
+    "options": { "A": "current and resistance only", "B": "current, resistance and temperature", "C": "current and temperature only", "D": "resistance and temperature only" },
+    "answer": "C",
+    "explanation": "Higher V ⇒ higher I (Ohm’s law); heating increases temperature; R assumed constant initially."
+  },
+  {
+    "number": 38,
+    "question": "A radioactive material has half-life 1.0 h. If 200 g is present at 6 a.m., how many grams have decayed by 9 a.m.?",
+    "options": { "A": "175.0 g", "B": "150.0 g", "C": "100.0 g", "D": "187.5 g" },
+    "answer": "A",
+    "explanation": "3 half-lives → remaining = 200×(1/2)³ = 25 g; decayed = 200−25 = 175 g."
+  },
+  {
+    "number": 39,
+    "question": "Which statement about a loudspeaker is FALSE?",
+    "options": { "A": "It contains a permanent magnet", "B": "Sound signal converted to varying current enters the speech coil", "C": "Current in the speech coil creates a magnetic force on the coil", "D": "The magnetic force on the speech coil is uni-directional" },
+    "answer": "D",
+    "explanation": "Force reverses with current, driving the cone back and forth."
+  },
+  {
+    "number": 40,
+    "question": "An ice cube of mass 20 g at −5°C is raised to 0°C. Compute the energy required. (c_ice=2.1 J g⁻¹ °C⁻¹)",
+    "options": { "A": "105 J", "B": "100 J", "C": "42 J", "D": "210 J" },
+    "answer": "D",
+    "explanation": "Q=mcΔT=20×2.1×5=210 J."
+  },
+  {
+    "number": 41,
+    "question": "A stone is thrown horizontally at 15 m/s from a tower 20 m high. Time to reach ground? (g=10 m/s²)",
+    "options": { "A": "2 s", "B": "4 s", "C": "5 s", "D": "1 s" },
+    "answer": "A",
+    "explanation": "Vertical motion: y=½gt² ⇒ 20=5t² ⇒ t=2 s."
+  },
+  {
+    "number": 42,
+    "question": "Which is NOT a characteristic of a plane progressive wave?",
+    "options": { "A": "Energy travels through the medium", "B": "Neighboring points have different amplitudes", "C": "Neighboring points have same amplitude", "D": "Neighboring particles vibrate with different phase" },
+    "answer": "B",
+    "explanation": "In a progressive wave amplitude is the same along a given profile; phase varies."
+  },
+  {
+    "number": 43,
+    "question": "Electrons in a cathode-ray tube are produced by",
+    "options": { "A": "heating a metal filament", "B": "ionization of air", "C": "applying magnetic field to y-plates", "D": "applying electric field to x-plates" },
+    "answer": "A",
+    "explanation": "Thermionic emission from a heated cathode."
+  },
+  {
+    "number": 44,
+    "question": "Which statement about distance and displacement is NOT correct?",
+    "options": { "A": "Displacement is a vector quantity", "B": "Distance has dimension", "C": "Displacement is measured in metres", "D": "Distance is a vector quantity" },
+    "answer": "D",
+    "explanation": "Distance is scalar; displacement is vector."
+  },
+  {
+    "number": 45,
+    "question": "A note from one instrument is distinguished from a similar note from another by the",
+    "options": { "A": "intensity", "B": "pitch", "C": "overtones", "D": "loudness" },
+    "answer": "C",
+    "explanation": "Quality/timbre depends on harmonic content (overtones)."
+  },
+  {
+    "number": 46,
+    "question": "According to Pascal’s principle, pressure in a fluid is",
+    "options": { "A": "dependent on density", "B": "partially distributed", "C": "transmitted equally in all directions", "D": "increasing with height" },
+    "answer": "C",
+    "explanation": "External pressure applied to an enclosed fluid is transmitted undiminished."
+  },
+  {
+    "number": 47,
+    "question": "Which set contains only vectors?",
+    "options": { "A": "Pressure, energy, force", "B": "Force, displacement, momentum", "C": "Distance, acceleration, work", "D": "Density, volume, weight" },
+    "answer": "B",
+    "explanation": "Force, displacement and momentum are vectors; others include scalars."
+  },
+  {
+    "number": 48,
+    "question": "If relative humidity increases, the rate of evaporation of sweat from the human body",
+    "options": { "A": "decreases", "B": "remains the same", "C": "increases then decreases", "D": "increases" },
+    "answer": "A",
+    "explanation": "High humidity reduces vapour pressure gradient → slower evaporation."
+  },
+  {
+    "number": 49,
+    "question": "Which factor does NOT determine the resistance of a wire?",
+    "options": { "A": "mass", "B": "cross-sectional area", "C": "length", "D": "material" },
+    "answer": "A",
+    "explanation": "R=ρL/A depends on material (ρ), length, and area; not mass directly."
+  },
+  {
+    "number": 50,
+    "question": "Which scientist suggested that moving particles exhibit wave properties?",
+    "options": { "A": "Isaac Newton", "B": "Ernest Rutherford", "C": "Louis de Broglie", "D": "J. J. Thomson" },
+    "answer": "C",
+    "explanation": "De Broglie proposed matter waves (λ=h/p)."
+  }
+]

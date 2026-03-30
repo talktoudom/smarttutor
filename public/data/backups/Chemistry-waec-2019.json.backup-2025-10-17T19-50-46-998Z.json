@@ -1,0 +1,599 @@
+[
+  {
+    "number": 1,
+    "question": "The periodic table is an arrangement of elements according to their?",
+    "options": {
+      "A": "Oxidation number",
+      "B": "Atomic number",
+      "C": "Mass number",
+      "D": "Number of neutrons"
+    },
+    "answer": "B",
+    "explanation": "Elements are arranged in order of increasing atomic number."
+  },
+  {
+    "number": 2,
+    "question": "A solid with higher melting and boiling points is likely to be?",
+    "options": {
+      "A": "Covalent compound",
+      "B": "A Dative compound",
+      "C": "An Electrovalent compound",
+      "D": "A Non-metal"
+    },
+    "answer": "C",
+    "explanation": "Ionic (electrovalent) compounds have high melting and boiling points."
+  },
+  {
+    "number": 3,
+    "question": "Which of the following metals reacts slowly with cold water?",
+    "options": {
+      "A": "Iron",
+      "B": "Silver",
+      "C": "Calcium",
+      "D": "Potassium"
+    },
+    "answer": "C",
+    "explanation": "Calcium reacts slowly with cold water."
+  },
+  {
+    "number": 4,
+    "question": "Which of the following elements has the highest ionization energy?",
+    "options": {
+      "A": "Calcium",
+      "B": "Chlorine",
+      "C": "Fluorine",
+      "D": "Magnesium"
+    },
+    "answer": "C",
+    "explanation": "Ionization energy increases across the period; fluorine has the highest among the choices."
+  },
+  {
+    "number": 5,
+    "question": "The bleaching action of chlorine is through the process?",
+    "options": {
+      "A": "Hydration",
+      "B": "Hydrolysis",
+      "C": "Reduction",
+      "D": "Oxidation"
+    },
+    "answer": "D",
+    "explanation": "The bleaching action of chlorine is due to oxidation (formation of oxochlorate species)."
+  },
+  {
+    "number": 6,
+    "question": "If 6.5 g of magnesium ribbon reacts completely with hydrochloric acid, how many grams of hydrogen gas would be liberated? Mg + 2HCl → MgCl2 + H2 (H=1.0, Mg=24.0)",
+    "options": {
+      "A": "0.54 g",
+      "B": "0.70 g",
+      "C": "1.08 g",
+      "D": "1.40 g"
+    },
+    "answer": "A",
+    "explanation": "24 g Mg liberates 2 g H2, so 6.5 g Mg → (6.5×2)/24 ≈ 0.5416 g H2."
+  },
+  {
+    "number": 7,
+    "question": "Calcium and magnesium belong to the same group of the periodic table because both?",
+    "options": {
+      "A": "are metals",
+      "B": "form cations",
+      "C": "form colourless salts",
+      "D": "have same number of valence electrons"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "Which of the substances is non-polar?",
+    "options": {
+      "A": "Bromine",
+      "B": "Ammonia",
+      "C": "Water",
+      "D": "Hydrogen bromide"
+    },
+    "answer": "A",
+    "explanation": "Br2 is nonpolar because both atoms have the same electronegativity and charge distribution."
+  },
+  {
+    "number": 9,
+    "question": "Which of the following pairs of components have the same molecular mass? (H=1.0, C=12.0, O=16.0)",
+    "options": {
+      "A": "Ethene and Ethyne",
+      "B": "Ethane and Ethene",
+      "C": "Carbon (II) oxide and Ethene",
+      "D": "Carbon (IV) oxide and Ethyne"
+    },
+    "answer": "C",
+    "explanation": "Ethene (C2H4) = 28; Carbon(II) oxide (CO) ×2 = 28 (CO has 28 for CO2? — here intended pair: CO (28) and C2H4 (28))."
+  },
+  {
+    "number": 10,
+    "question": "When an equilibrium is established between dissolved and undissolved solute, the solution is said to be?",
+    "options": {
+      "A": "Saturated",
+      "B": "Unsaturated",
+      "C": "Concentrated",
+      "D": "Diluted"
+    },
+    "answer": "A",
+    "explanation": "A saturated solution contains as much solute as it can hold at that temperature; dissolved and undissolved solute are in equilibrium."
+  },
+  {
+    "number": 11,
+    "question": "How many moles of carbon(IV) oxide contain 16.0 g of oxygen? (C=12.0, O=16.0)",
+    "options": {
+      "A": "0.20 mol",
+      "B": "0.25 mol",
+      "C": "0.40 mol",
+      "D": "0.50 mol"
+    },
+    "answer": "D",
+    "explanation": "CO2 has 32 g O per mole (actually O2 in CO2 is 32 g total O). 16 g O corresponds to 0.5 mol CO2 (half of 32 g)."
+  },
+  {
+    "number": 12,
+    "question": "Stoichiometry is based on the law?",
+    "options": {
+      "A": "Multiple proportion",
+      "B": "Constant composition",
+      "C": "Conservation of energy",
+      "D": "Conservation of mass"
+    },
+    "answer": "D",
+    "explanation": "Stoichiometry relies on conservation of mass — atoms are neither created nor destroyed in a chemical reaction."
+  },
+  {
+    "number": 13,
+    "question": "What is the percentage by mass of H in CH3COOH?",
+    "options": {
+      "A": "1.7%",
+      "B": "5.0%",
+      "C": "6.7%",
+      "D": "7.1%"
+    },
+    "answer": "C",
+    "explanation": "Molar mass ≈ 60; 4 H atoms ⇒ (4/60)×100 ≈ 6.7%."
+  },
+  {
+    "number": 14,
+    "question": "Which of the following compounds has coordinate bonds in its structure?",
+    "options": {
+      "A": "Al2Cl6",
+      "B": "MgCl2",
+      "C": "AgCl",
+      "D": "NaCl"
+    },
+    "answer": "A",
+    "explanation": "Al2Cl6 (dimeric aluminium chloride) contains dative (coordinate) bonds between Al and bridging Cl atoms."
+  },
+  {
+    "number": 15,
+    "question": "The name of the compound CH3C(CH3)2CH2CH2CH3 is",
+    "options": {
+      "A": "2-methyl butane",
+      "B": "2,2-dimethyl butane",
+      "C": "2-methyl pentane",
+      "D": "2,2-dimethyl pentane"
+    },
+    "answer": "D",
+    "explanation": "Longest chain is five carbons (pentane) with two methyl groups on carbon-2 → 2,2-dimethylpentane."
+  },
+  {
+    "number": 16,
+    "question": "The properties of a good primary standard solution include the following except?",
+    "options": {
+      "A": "High molecular mass",
+      "B": "Low molecular mass",
+      "C": "High degree of purity",
+      "D": "Readily available"
+    },
+    "answer": "B",
+    "explanation": "A good primary standard has high equivalent weight (high molecular mass helps), high purity, stability and availability; low molecular mass is not a desired property."
+  },
+  {
+    "number": 17,
+    "question": "What is the solubility of a salt X at 25°C if the saturated solution contains 0.28 g in 100 cm³ of solution in mol·dm⁻³? (Molar mass X = 56.0 g)",
+    "options": {
+      "A": "0.05",
+      "B": "0.10",
+      "C": "2.60",
+      "D": "2.80"
+    },
+    "answer": "A",
+    "explanation": "Moles in 100 cm³ = 0.28 / 56 = 0.005 mol. Per dm³ = 0.005 × 10 = 0.05 mol·dm⁻³."
+  },
+  {
+    "number": 18,
+    "question": "Vinegar is an aqueous solution of?",
+    "options": {
+      "A": "Hydrochloric acid",
+      "B": "Ethanedioc acid",
+      "C": "Ethanoic acid",
+      "D": "Hydrofluoric acid"
+    },
+    "answer": "C",
+    "explanation": "Vinegar is aqueous ethanoic (acetic) acid."
+  },
+  {
+    "number": 19,
+    "question": "Which of the following one-mole-per-dm³ solutions would have the lowest pH?",
+    "options": {
+      "A": "Ethanoic acid",
+      "B": "Hydrochloric acid",
+      "C": "Sodium chloride",
+      "D": "Sodium hydrogentrioxocarbonate(IV)"
+    },
+    "answer": "B",
+    "explanation": "HCl is a strong acid and will give the lowest pH among the choices."
+  },
+  {
+    "number": 20,
+    "question": "A sample of air bubbled into water changed the pH from 7 to 6. Which gas caused the change?",
+    "options": {
+      "A": "Carbon(IV) oxide",
+      "B": "Carbon(II) oxide",
+      "C": "Nitrogen",
+      "D": "Oxygen"
+    },
+    "answer": "A",
+    "explanation": "CO2 dissolves to form carbonic acid, lowering pH."
+  },
+  {
+    "number": 21,
+    "question": "The most suitable indicator for the reaction between NaOH and HCOOH is?",
+    "options": {
+      "A": "Bromocresol",
+      "B": "Methyl orange",
+      "C": "Methyl red",
+      "D": "Phenolphthalein"
+    },
+    "answer": "D",
+    "explanation": "Phenolphthalein is suitable for titrations between a strong base and a weak acid."
+  },
+  {
+    "number": 22,
+    "question": "Consider: 2Al(OH)3 + 3H2SO4 → Al2(SO4)3 + 6H2O. How many moles of H2SO4 are needed to produce 0.5 mol Al2(SO4)3?",
+    "options": {
+      "A": "0.5",
+      "B": "1.0",
+      "C": "1.5",
+      "D": "3.0"
+    },
+    "answer": "C",
+    "explanation": "Reaction stoichiometry: 3 mol H2SO4 produce 1 mol Al2(SO4)3. For 0.5 mol product: 3 × 0.5 = 1.5 mol H2SO4."
+  },
+  {
+    "number": 23,
+    "question": "Which pair has the highest heat of neutralization?",
+    "options": {
+      "A": "Strong acid and strong base",
+      "B": "Weak acid and weak base",
+      "C": "Strong acid and weak base",
+      "D": "Weak acid and strong base"
+    },
+    "answer": "A",
+    "explanation": "A strong acid with a strong base gives the largest heat of neutralization (complete neutralization to water)."
+  },
+  {
+    "number": 24,
+    "question": "When quicklime (CaO) dissolves in water?",
+    "options": {
+      "A": "Heat is absorbed",
+      "B": "Heat is evolved",
+      "C": "Oxygen is liberated",
+      "D": "Hydrogen is given off"
+    },
+    "answer": "B",
+    "explanation": "The reaction CaO + H2O → Ca(OH)2 is exothermic (heat evolved)."
+  },
+  {
+    "number": 25,
+    "question": "If ΔH is positive for a reaction, the reaction is?",
+    "options": {
+      "A": "Exothermic",
+      "B": "Endothermic",
+      "C": "Spontaneous",
+      "D": "Slow"
+    },
+    "answer": "B",
+    "explanation": "Positive ΔH indicates the reaction absorbs heat from the surroundings (endothermic)."
+  },
+  {
+    "number": 26,
+    "question": "Which compound is formed by oxidation of ethanol?",
+    "options": {
+      "A": "C2H4CO2H",
+      "B": "C2H5CO2H",
+      "C": "CH3OH",
+      "D": "CH3CO2H"
+    },
+    "answer": "D",
+    "explanation": "Oxidation of ethanol yields ethanoic acid (CH3CO2H)."
+  },
+  {
+    "number": 27,
+    "question": "What is the characteristic of the gas liberated when dilute HCl is added to FeS?",
+    "options": {
+      "A": "Turns lime water milky",
+      "B": "Decolorizes bromine water",
+      "C": "Gives a pop sound",
+      "D": "Turns lead(II) ethanoate paper black"
+    },
+    "answer": "D",
+    "explanation": "FeS + 2HCl → FeCl2 + H2S; H2S reacts with lead(II) acetate to give lead sulfide (black)."
+  },
+  {
+    "number": 28,
+    "question": "An organic compound contains 72% C, 12% H and 16% O by mass. What is the empirical formula? (C=12, H=1, O=16)",
+    "options": {
+      "A": "C3H8O",
+      "B": "C6H12O",
+      "C": "C6H12O2",
+      "D": "C12H12O11"
+    },
+    "answer": "B",
+    "explanation": "Convert % to moles: C 72/12=6; H 12/1=12; O 16/16=1 → ratio 6:12:1 → empirical formula C6H12O."
+  },
+  {
+    "number": 29,
+    "question": "When excess chlorine is mixed with ethane at room temperature, the product formed is?",
+    "options": {
+      "A": "1,2-dichloroethane",
+      "B": "1,2-dichloroethene",
+      "C": "1,1-dichloroethane",
+      "D": "1,1-dichloroethene"
+    },
+    "answer": "A",
+    "explanation": "Chlorination of ethane under certain conditions yields 1,2-dichloroethane (ethylene dichloride)."
+  },
+  {
+    "number": 30,
+    "question": "Which reagent could be used to distinguish between propan-1-ol and propan-2-ol?",
+    "options": {
+      "A": "H+ / K2Cr2O7",
+      "B": "I2 / OH-",
+      "C": "CH3COOH",
+      "D": "NaCl"
+    },
+    "answer": "A",
+    "explanation": "Acidified dichromate oxidizes primary alcohols to aldehydes/acids but oxidizes secondary alcohols to ketones, allowing differentiation."
+  },
+  {
+    "number": 31,
+    "question": "If a catalyst is added to a system at constant temperature and pressure, there is no effect on the?",
+    "options": {
+      "A": "Activation energy of the reaction",
+      "B": "Rate of the reaction",
+      "C": "Rate of the reverse reaction",
+      "D": "Heat of reaction"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 32,
+    "question": "Consider: 2NH3 + 3Cl2 → N2 + 6HCl. NH3 is acting as?",
+    "options": {
+      "A": "A reducing agent",
+      "B": "A dehydrating agent",
+      "C": "A drying agent",
+      "D": "An oxidizing agent"
+    },
+    "answer": "A",
+    "explanation": "NH3 donates electrons (is oxidized) while reducing Cl2; it acts as a reducing agent."
+  },
+  {
+    "number": 33,
+    "question": "The oxidation state of chromium in Cr2O7^2- is?",
+    "options": {
+      "A": "+4",
+      "B": "+5",
+      "C": "+6",
+      "D": "+7"
+    },
+    "answer": "C",
+    "explanation": "For Cr2O7^2-: 2Cr + 7(-2) = -2 → 2Cr = +12 → Cr = +6."
+  },
+  {
+    "number": 34,
+    "question": "The process by which alkanoic acid reacts reversibly with alkanols is known as?",
+    "options": {
+      "A": "Saponification",
+      "B": "Esterification",
+      "C": "Carboxylation",
+      "D": "Halogenation"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "If the oxidation potentials of Mg and Al are +2.37 V and +1.66 V respectively, then Mg would?",
+    "options": {
+      "A": "Not replace Al",
+      "B": "Be replaced by Al",
+      "C": "Remain in the solution",
+      "D": "Replace Al"
+    },
+    "answer": "D",
+    "explanation": "A metal with lower (more negative) standard potential is more reactive and will replace a less reactive metal; here Mg will replace Al."
+  },
+  {
+    "number": 36,
+    "question": "For 2SO2 + O2 ⇌ 2SO3, a decrease in pressure would",
+    "options": {
+      "A": "Decrease concentration of SO2",
+      "B": "Have no effect",
+      "C": "Shift equilibrium to the left",
+      "D": "Shift equilibrium to the right"
+    },
+    "answer": "C",
+    "explanation": "Decrease in pressure favors the side with more gas molecules (left side has 3 moles vs 2 on right), so equilibrium shifts left."
+  },
+  {
+    "number": 37,
+    "question": "In a mixture of non-reacting gases, the pressure of an individual gas is the?",
+    "options": {
+      "A": "Atmospheric pressure",
+      "B": "Vapour pressure",
+      "C": "Total pressure",
+      "D": "Partial pressure"
+    },
+    "answer": "D",
+    "explanation": "Each gas exerts its own partial pressure in a mixture."
+  },
+  {
+    "number": 38,
+    "question": "Biotechnology is applied in the?",
+    "options": {
+      "A": "Treatment of sewage",
+      "B": "Treatment of water",
+      "C": "Purification of chemicals",
+      "D": "Purification of metals"
+    },
+    "answer": "A",
+    "explanation": "Biotechnology (microbial processes) is widely used in sewage/wastewater treatment (activated sludge, biofilters, etc.)."
+  },
+  {
+    "number": 39,
+    "question": "Which organic compound has the lowest boiling point?",
+    "options": {
+      "A": "C6H14",
+      "B": "C5H12",
+      "C": "C4H10",
+      "D": "(CH3)3 (branching indicated)"
+    },
+    "answer": "D",
+    "explanation": "Highly branched isomers have lower boiling points than straight-chain isomers due to reduced surface contact and weaker van der Waals forces."
+  },
+  {
+    "number": 40,
+    "question": "Consider hydrogenation: C2H2 + H2 → X ; then X + H2 → Y. X and Y respectively are?",
+    "options": {
+      "A": "Ethane and Ethene",
+      "B": "Ethene and Ethane",
+      "C": "Ethyne and Ethene",
+      "D": "Ethane and Ethyne"
+    },
+    "answer": "B",
+    "explanation": "Hydrogenation of ethyne (C2H2) gives ethene (C2H4) first, and further hydrogenation gives ethane (C2H6)."
+  },
+  {
+    "number": 41,
+    "question": "Which of the following substances can be classified as heavy chemicals?",
+    "options": {
+      "A": "CaOCl2",
+      "B": "H2SO4",
+      "C": "AgNO3",
+      "D": "CaO"
+    },
+    "answer": "B",
+    "explanation": "Sulfuric acid is a bulk (heavy) chemical produced in large quantities."
+  },
+  {
+    "number": 42,
+    "question": "In Boyle's law?",
+    "options": {
+      "A": "T is constant, P varies directly with V",
+      "B": "P is constant, V varies inversely with T",
+      "C": "V is constant, P varies directly with T",
+      "D": "T is constant, V varies inversely with P"
+    },
+    "answer": "D",
+    "explanation": "Boyle's law: at constant temperature, pressure and volume are inversely proportional (PV = constant)."
+  },
+  {
+    "number": 43,
+    "question": "Which apparatus is NOT used in volumetric analysis?",
+    "options": {
+      "A": "Pipette",
+      "B": "Burette",
+      "C": "Desiccator",
+      "D": "Conical flask"
+    },
+    "answer": "C",
+    "explanation": "Desiccators are not typically used in titrations/volumetric analysis; pipettes, burettes and conical flasks are."
+  },
+  {
+    "number": 44,
+    "question": "One deduction from Rutherford's alpha scattering experiment is that?",
+    "options": {
+      "A": "Electrons are negatively charged",
+      "B": "Electrons have negligible mass",
+      "C": "Nuclei of atoms are positively charged",
+      "D": "Protons are positively charged"
+    },
+    "answer": "C",
+    "explanation": "Rutherford concluded atoms have a small, dense, positively charged nucleus due to large-angle alpha deflections."
+  },
+  {
+    "number": 45,
+    "question": "The atoms of 64_29 Cu and 65_30 Zn have the same number of?",
+    "options": {
+      "A": "Nucleons",
+      "B": "Electrons",
+      "C": "Neutrons",
+      "D": "Protons"
+    },
+    "answer": "C",
+    "explanation": "64Cu has 29 protons and 35 neutrons; 65Zn has 30 protons and 35 neutrons — they have the same number of neutrons (35)."
+  },
+  {
+    "number": 46,
+    "question": "The number of electrons in the 3d orbital of 24Cr is",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "answer": "D",
+    "explanation": "Chromium has ground-state configuration [Ar] 4s1 3d5, so 3d contains 5 electrons."
+  },
+  {
+    "number": 47,
+    "question": "The method used to collect a gas in the laboratory depends on its: I. boiling point II. density III. smell IV. solubility in water",
+    "options": {
+      "A": "I and II only",
+      "B": "II and IV only",
+      "C": "III and IV",
+      "D": "I, II, III and IV"
+    },
+    "answer": "B",
+    "explanation": "Gas collection methods depend on density (relative to air) and solubility in water; smell is not a reliable criterion for collection method."
+  },
+  {
+    "number": 48,
+    "question": "Which of the following methods is NOT used for separation of mixtures?",
+    "options": {
+      "A": "Chromatography",
+      "B": "Crystallization",
+      "C": "Distillation",
+      "D": "Electrolysis"
+    },
+    "answer": "D",
+    "explanation": "Electrolysis is not a general separation method for mixtures; it is used for extraction/refining of metals and electrochemical processes."
+  },
+  {
+    "number": 49,
+    "question": "The group to which an element belongs in the periodic table is determined by the number of?",
+    "options": {
+      "A": "Electrons",
+      "B": "Core electrons",
+      "C": "Valence shells",
+      "D": "Valence electrons"
+    },
+    "answer": "D",
+    "explanation": "Group number corresponds to the number of valence electrons (especially for main-group elements)."
+  },
+  {
+    "number": 50,
+    "question": "Kipp's apparatus can be used to prepare?",
+    "options": {
+      "A": "H2",
+      "B": "NH3",
+      "C": "O2",
+      "D": "H2S"
+    },
+    "answer": "D",
+    "explanation": "Kipp's apparatus is commonly used in the lab to prepare small amounts of gases such as hydrogen sulfide (H2S)."
+  }
+]

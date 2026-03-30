@@ -1,0 +1,971 @@
+{
+  "title": "English-waec-2017",
+  "notes": "UK English conventions. Passage inserted before Q71 for cloze items 71–80.",
+  "items": [
+    {
+      "number": 1,
+      "question": "Binetou's inquisitiveness is in sharp contrast with her sister's ________.",
+      "options": {
+        "A": "indifference",
+        "B": "noisiness",
+        "C": "calmness",
+        "D": "dullness"
+      },
+      "answer": "A",
+      "explanation": "Inquisitiveness = eagerness to know; the opposite is indifference = lack of interest or concern."
+    },
+    {
+      "number": 2,
+      "question": "Though at first it appeared an insignificant idea, it turned out to be quite ________.",
+      "options": {
+        "A": "outstanding",
+        "B": "successful",
+        "C": "remarkable",
+        "D": "interesting"
+      },
+      "answer": "C",
+      "explanation": "Insignificant = unimportant; remarkable = worthy of notice."
+    },
+    {
+      "number": 3,
+      "question": "After grasping the fundamental aspects of his job, Kwesi had to cope with more ________ procedures.",
+      "options": {
+        "A": "advanced",
+        "B": "academic",
+        "C": "subsidiary",
+        "D": "secondary"
+      },
+      "answer": "A",
+      "explanation": "Fundamental ↔ advanced (by complexity)."
+    },
+    {
+      "number": 4,
+      "question": "The youth prefer discussing contemporary issues to ______ ones.",
+      "options": {
+        "A": "archaic",
+        "B": "uninteresting",
+        "C": "stale",
+        "D": "political"
+      },
+      "answer": "A",
+      "explanation": "Contemporary = modern; opposite is archaic = ancient."
+    },
+    {
+      "number": 5,
+      "question": "As erroneous as it might sound, the headmaster's assumption was quite _______.",
+      "options": {
+        "A": "wise",
+        "B": "correct",
+        "C": "precise",
+        "D": "faulty"
+      },
+      "answer": "B",
+      "explanation": "Erroneous = wrong; opposite is correct."
+    },
+    {
+      "number": 6,
+      "question": "Halima likes to dwell on trivial, rather than _______ matters.",
+      "options": {
+        "A": "strong",
+        "B": "popular",
+        "C": "weighty",
+        "D": "heavy"
+      },
+      "answer": "C",
+      "explanation": "Trivial ↔ weighty."
+    },
+    {
+      "number": 7,
+      "question": "We all know that Bola is insolent whereas Ade is ________.",
+      "options": {
+        "A": "cowardly",
+        "B": "respectful",
+        "C": "humble",
+        "D": "modest"
+      },
+      "answer": "B",
+      "explanation": "Insolent = disrespectful; opposite is respectful."
+    },
+    {
+      "number": 8,
+      "question": "A few days after Musa's ________, his sister longed for his departure.",
+      "options": {
+        "A": "coming",
+        "B": "entrance",
+        "C": "arrival",
+        "D": "welcome"
+      },
+      "answer": "C",
+      "explanation": "Opposite of departure is arrival."
+    },
+    {
+      "number": 9,
+      "question": "Algebra seems complicated, but with practice it becomes ________.",
+      "options": {
+        "A": "solved",
+        "B": "simple",
+        "C": "accessible",
+        "D": "achievable"
+      },
+      "answer": "B",
+      "explanation": "Complicated ↔ simple."
+    },
+    {
+      "number": 10,
+      "question": "Mrs. Agide is unassuming whereas her twin sister is ________.",
+      "options": {
+        "A": "cheerful",
+        "B": "boastful",
+        "C": "loud",
+        "D": "rude"
+      },
+      "answer": "B",
+      "explanation": "Unassuming = modest; opposite is boastful."
+    },
+    {
+      "number": 11,
+      "question": "At Christmas, employees of the Sugar Factory receive huge ________.",
+      "options": {
+        "A": "benefits",
+        "B": "dividends",
+        "C": "bonuses",
+        "D": "salaries"
+      },
+      "answer": "C",
+      "explanation": "Bonuses are extra payments in addition to salary."
+    },
+    {
+      "number": 12,
+      "question": "The exposed milk in the container has turned _______.",
+      "options": {
+        "A": "sour",
+        "B": "putrid",
+        "C": "mouldy",
+        "D": "stale"
+      },
+      "answer": "A",
+      "explanation": "Milk turns sour."
+    },
+    {
+      "number": 13,
+      "question": "Not all activists champion ________ causes.",
+      "options": {
+        "A": "worthy",
+        "B": "real",
+        "C": "concrete",
+        "D": "favourable"
+      },
+      "answer": "A",
+      "explanation": "Worthy = deserving/noble."
+    },
+    {
+      "number": 14,
+      "question": "The Mayor gave a glowing ________ at the funeral of the city's only curator.",
+      "options": {
+        "A": "citation",
+        "B": "statement",
+        "C": "tribute",
+        "D": "commendation"
+      },
+      "answer": "C",
+      "explanation": "A tribute is a speech of praise at a funeral."
+    },
+    {
+      "number": 15,
+      "question": "At the end of the _______. the National Anthem is played on our radio station.",
+      "options": {
+        "A": "programming",
+        "B": "production",
+        "C": "transition",
+        "D": "transmission"
+      },
+      "answer": "D",
+      "explanation": "Broadcasting context: transmission."
+    },
+    {
+      "number": 16,
+      "question": "The defence counsel was unable to convince the ______ of John's innocence.",
+      "options": {
+        "A": "plaintiff",
+        "B": "witness",
+        "C": "panel",
+        "D": "jury"
+      },
+      "answer": "D",
+      "explanation": "A jury decides a defendant’s guilt/innocence."
+    },
+    {
+      "number": 17,
+      "question": "Unfortunately, corruption is the _______ of most African countries.",
+      "options": {
+        "A": "venom",
+        "B": "bane",
+        "C": "disaster",
+        "D": "backbone"
+      },
+      "answer": "B",
+      "explanation": "Bane = source of ruin."
+    },
+    {
+      "number": 18,
+      "question": "The _______ results proved that the patient had hepatitis.",
+      "options": {
+        "A": "investigation",
+        "B": "diagnosis",
+        "C": "probe",
+        "D": "test"
+      },
+      "answer": "B",
+      "explanation": "Diagnosis = medical determination of illness."
+    },
+    {
+      "number": 19,
+      "question": "The new book has beautiful _______ which make it attractive.",
+      "options": {
+        "A": "illustrations",
+        "B": "demonstrations",
+        "C": "illuminations",
+        "D": "compositions"
+      },
+      "answer": "A",
+      "explanation": "Illustrations = pictures/drawings in a book."
+    },
+    {
+      "number": 20,
+      "question": "Their marriage was finally _____ after years of hostility.",
+      "options": {
+        "A": "cancelled",
+        "B": "annulled",
+        "C": "broken",
+        "D": "separated"
+      },
+      "answer": "C",
+      "explanation": "Provided answer retained: ‘broken’."
+    },
+    {
+      "number": 21,
+      "question": "Can you imagine Oka behaving as if he has all the knowledge in the world? This means that Oka ______.",
+      "options": {
+        "A": "does not really know anything",
+        "B": "knows so much more than we think",
+        "C": "is admired by everybody",
+        "D": "respects other people"
+      },
+      "answer": "A",
+      "explanation": "He’s acting like a know‑all; implication: he doesn’t truly know everything."
+    },
+    {
+      "number": 22,
+      "question": "Akin is too full of himself. This means that Akin ______.",
+      "options": {
+        "A": "talks too much",
+        "B": "eats too much",
+        "C": "is too proud",
+        "D": "is quite annoying"
+      },
+      "answer": "C",
+      "explanation": "Full of oneself = conceited."
+    },
+    {
+      "number": 23,
+      "question": "She slogged her guts out for the examinations. This means that she ______.",
+      "options": {
+        "A": "failed despite working hard",
+        "B": "passed without working hard",
+        "C": "used unfair means",
+        "D": "worked very hard"
+      },
+      "answer": "D",
+      "explanation": "‘Slog your guts out’ = work extremely hard."
+    },
+    {
+      "number": 24,
+      "question": "I admire Modou: very few people can stomach all of Adaeze's insults. This means that Modou ______.",
+      "options": {
+        "A": "tolerated Adaeze's insults",
+        "B": "was a weakling",
+        "C": "had no answer to the insults",
+        "D": "did the right thing by remaining silent"
+      },
+      "answer": "A",
+      "explanation": "To stomach = to tolerate/endure."
+    },
+    {
+      "number": 25,
+      "question": "After months of battling with stroke, he is now a shadow of his former self. This means that he ______.",
+      "options": {
+        "A": "is now frail",
+        "B": "is vulnerable",
+        "C": "is hopeless",
+        "D": "has almost recovered"
+      },
+      "answer": "A",
+      "explanation": "Much weaker/frail."
+    },
+    {
+      "number": 26,
+      "question": "Kura, you can't be too careful when dealing with Wang. This means that Kura ______.",
+      "options": {
+        "A": "has no reason to be suspicious",
+        "B": "can fully rely on Wang",
+        "C": "has to be very careful",
+        "D": "may feel free in Wang’s company"
+      },
+      "answer": "C",
+      "explanation": "‘Can’t be too careful’ = extreme care is advisable."
+    },
+    {
+      "number": 27,
+      "question": "Don't tell me another cock and bull story. This means that the speaker does not want to ______.",
+      "options": {
+        "A": "be further baffled",
+        "B": "hear the same old story",
+        "C": "hear another drab story",
+        "D": "be further deceived"
+      },
+      "answer": "D",
+      "explanation": "Cock‑and‑bull story = made‑up/deceitful tale."
+    },
+    {
+      "number": 28,
+      "question": "Had he confessed much earlier, she would have trusted him. This means that he ______.",
+      "options": {
+        "A": "had confessed earlier and wasn’t trusted",
+        "B": "had confessed earlier and was trusted",
+        "C": "hadn’t confessed earlier and was trusted",
+        "D": "hadn’t confessed earlier and wasn’t trusted"
+      },
+      "answer": "D",
+      "explanation": "Counterfactual implies he didn’t confess earlier, so trust didn’t occur."
+    },
+    {
+      "number": 29,
+      "question": "Kola: You really worked hard to win the case. / Didia: You don't know the half of it. This means that ______.",
+      "options": {
+        "A": "it wasn’t as difficult as Kola thought",
+        "B": "Kola’s statement was incorrect",
+        "C": "it was even more difficult than Kola imagined",
+        "D": "winning didn’t mean much to Kola"
+      },
+      "answer": "C",
+      "explanation": "It was far more than you realise."
+    },
+    {
+      "number": 30,
+      "question": "Femi is too clever by half. This means that Femi ______.",
+      "options": {
+        "A": "displays his cleverness in an annoying way",
+        "B": "is not as clever as he thinks",
+        "C": "pleases everyone he meets",
+        "D": "hides how clever he is"
+      },
+      "answer": "A",
+      "explanation": "Too clever by half = overly clever in an irritating way."
+    },
+    {
+      "number": 31,
+      "question": "He was such a brilliant footballer!",
+      "options": {
+        "A": "an inspired",
+        "B": "an intelligent",
+        "C": "a dazzling",
+        "D": "skillful"
+      },
+      "answer": "D",
+      "explanation": "Provided key: ‘skillful’."
+    },
+    {
+      "number": 32,
+      "question": "The politician is a fluent speaker.",
+      "options": {
+        "A": "an eloquent",
+        "B": "a superficial",
+        "C": "an insightful",
+        "D": "a persuasive"
+      },
+      "answer": "A",
+      "explanation": "Fluent ≈ eloquent."
+    },
+    {
+      "number": 33,
+      "question": "Everyone has the urge to succeed in life.",
+      "options": {
+        "A": "compulsion",
+        "B": "desire",
+        "C": "need",
+        "D": "courage"
+      },
+      "answer": "B",
+      "explanation": "Urge = strong desire/impulse."
+    },
+    {
+      "number": 34,
+      "question": "When he heard the gunshot, he ran into a thick forest.",
+      "options": {
+        "A": "tight",
+        "B": "deep",
+        "C": "dense",
+        "D": "close"
+      },
+      "answer": "C",
+      "explanation": "Thick = dense (vegetation)."
+    },
+    {
+      "number": 35,
+      "question": "That was a timely intervention.",
+      "options": {
+        "A": "suitable",
+        "B": "accurate",
+        "C": "prompt",
+        "D": "major"
+      },
+      "answer": "C",
+      "explanation": "Timely = at the right time; prompt."
+    },
+    {
+      "number": 36,
+      "question": "David is not only hardworking but also scrupulous.",
+      "options": {
+        "A": "painstaking",
+        "B": "ambitious",
+        "C": "pleasant",
+        "D": "daring"
+      },
+      "answer": "A",
+      "explanation": "Scrupulous = very careful; painstaking."
+    },
+    {
+      "number": 37,
+      "question": "We really have to be careful because the situation is rather tricky.",
+      "options": {
+        "A": "deceitful",
+        "B": "trivial",
+        "C": "unexpected",
+        "D": "difficult"
+      },
+      "answer": "D",
+      "explanation": "Tricky = difficult to handle."
+    },
+    {
+      "number": 38,
+      "question": "I think that his essay is impeccable.",
+      "options": {
+        "A": "erroneous",
+        "B": "correct",
+        "C": "satisfactory",
+        "D": "faultless"
+      },
+      "answer": "D",
+      "explanation": "Impeccable = faultless."
+    },
+    {
+      "number": 39,
+      "question": "There has been a marked change in her study habit.",
+      "options": {
+        "A": "significant",
+        "B": "real",
+        "C": "full",
+        "D": "complete"
+      },
+      "answer": "A",
+      "explanation": "Marked = significant."
+    },
+    {
+      "number": 40,
+      "question": "He was directed to write the letter.",
+      "options": {
+        "A": "advised",
+        "B": "instructed",
+        "C": "persuaded",
+        "D": "forced"
+      },
+      "answer": "B",
+      "explanation": "Directed ≈ instructed."
+    },
+    {
+      "number": 41,
+      "question": "Every one of the students _______ to be excited about the excursion.",
+      "options": {
+        "A": "was seeming",
+        "B": "is seeming",
+        "C": "seem",
+        "D": "seems"
+      },
+      "answer": "D",
+      "explanation": "‘Every one ... seems’ (singular)."
+    },
+    {
+      "number": 42,
+      "question": "We should assist the poor, ________ ?",
+      "options": {
+        "A": "shall we",
+        "B": "isn't it",
+        "C": "shouldn't we",
+        "D": "we shouldn't"
+      },
+      "answer": "C",
+      "explanation": "Positive statement → negative tag."
+    },
+    {
+      "number": 43,
+      "question": "Either he or you ______ to clean up the mess.",
+      "options": {
+        "A": "has",
+        "B": "have",
+        "C": "were",
+        "D": "was"
+      },
+      "answer": "B",
+      "explanation": "Verb agrees with the nearer subject (‘you have’)."
+    },
+    {
+      "number": 44,
+      "question": "If Musa had woken up earlier, he ______ breakfast.",
+      "options": {
+        "A": "would not have missed",
+        "B": "ought not to miss",
+        "C": "shall have missed",
+        "D": "may have missed"
+      },
+      "answer": "A",
+      "explanation": "Third conditional."
+    },
+    {
+      "number": 45,
+      "question": "He would rather appeal the decision _______ defeat.",
+      "options": {
+        "A": "instead of accepting",
+        "B": "than accepting",
+        "C": "than accepts",
+        "D": "than accept"
+      },
+      "answer": "D",
+      "explanation": "Would rather ... than + bare infinitive."
+    },
+    {
+      "number": 46,
+      "question": "The student complained that he ______ the teacher.",
+      "options": {
+        "A": "was not hearing",
+        "B": "could not hear",
+        "C": "does not hear",
+        "D": "is not hearing"
+      },
+      "answer": "B",
+      "explanation": "Reported ability: could not hear."
+    },
+    {
+      "number": 47,
+      "question": "My brother ______ in Lagos for the past ten years.",
+      "options": {
+        "A": "is living",
+        "B": "lived",
+        "C": "will lived",
+        "D": "has been living"
+      },
+      "answer": "D",
+      "explanation": "Present perfect continuous for ongoing action."
+    },
+    {
+      "number": 48,
+      "question": "I am totally disappointed _______ such poor grades.",
+      "options": {
+        "A": "from",
+        "B": "with",
+        "C": "for",
+        "D": "on"
+      },
+      "answer": "B",
+      "explanation": "Disappointed with results/grades."
+    },
+    {
+      "number": 49,
+      "question": "He is a doctor but he dabbles _______ politics now and then.",
+      "options": {
+        "A": "in",
+        "B": "through",
+        "C": "on",
+        "D": "into"
+      },
+      "answer": "A",
+      "explanation": "Dabble in."
+    },
+    {
+      "number": 50,
+      "question": "_______ arrived before the manager.",
+      "options": {
+        "A": "Neither he nor I",
+        "B": "Neither me nor him",
+        "C": "Either I nor him",
+        "D": "Neither me nor him"
+      },
+      "answer": "A",
+      "explanation": "Subject pronouns with ‘neither ... nor’."
+    },
+    {
+      "number": 51,
+      "question": "The evening was rounded _____ with a dance.",
+      "options": {
+        "A": "off",
+        "B": "up",
+        "C": "out",
+        "D": "down"
+      },
+      "answer": "A",
+      "explanation": "Round off = finish."
+    },
+    {
+      "number": 52,
+      "question": "I _______ have done the dishes but I haven't had the time.",
+      "options": {
+        "A": "will",
+        "B": "should",
+        "C": "might",
+        "D": "shall"
+      },
+      "answer": "B",
+      "explanation": "Should have done = obligation/expectation."
+    },
+    {
+      "number": 53,
+      "question": "I have heard all _______ you've said.",
+      "options": {
+        "A": "what",
+        "B": "which",
+        "C": "that",
+        "D": "whatever"
+      },
+      "answer": "C",
+      "explanation": "All that ..."
+    },
+    {
+      "number": 54,
+      "question": "Life in the city is ________ challenging for the lazy.",
+      "options": {
+        "A": "too much",
+        "B": "so much",
+        "C": "very much",
+        "D": "much too"
+      },
+      "answer": "D",
+      "explanation": "Much too + adjective."
+    },
+    {
+      "number": 55,
+      "question": "It is always ________ that gets the blame.",
+      "options": {
+        "A": "me",
+        "B": "I",
+        "C": "myself",
+        "D": "mine"
+      },
+      "answer": "B",
+      "explanation": "After ‘be’, subject form: It is I."
+    },
+    {
+      "number": 56,
+      "question": "He spends a ______ deal of his time studying.",
+      "options": {
+        "A": "large",
+        "B": "great",
+        "C": "big",
+        "D": "huge"
+      },
+      "answer": "B",
+      "explanation": "Collocation: a great deal."
+    },
+    {
+      "number": 57,
+      "question": "I guess he holds _______ sensitive position in the company.",
+      "options": {
+        "A": "some kind",
+        "B": "many kind of",
+        "C": "some kind of",
+        "D": "many kind"
+      },
+      "answer": "C",
+      "explanation": "Some kind of + singular."
+    },
+    {
+      "number": 58,
+      "question": "He always gives ______ for coming late to school.",
+      "options": {
+        "A": "one excuse or another",
+        "B": "one excuse or the other",
+        "C": "some excuse or another",
+        "D": "some excuse or the other"
+      },
+      "answer": "B",
+      "explanation": "Provided key retained."
+    },
+    {
+      "number": 59,
+      "question": "___________ you turn down the volume of the radio? I am trying to read!",
+      "options": {
+        "A": "may",
+        "B": "will",
+        "C": "would",
+        "D": "should"
+      },
+      "answer": "B",
+      "explanation": "Will you ...? (polite request)."
+    },
+    {
+      "number": 60,
+      "question": "I know it's a secret, so I _____ tell anyone.",
+      "options": {
+        "A": "couldn't",
+        "B": "shan't",
+        "C": "needn't",
+        "D": "mightn't"
+      },
+      "answer": "B",
+      "explanation": "Promise/refusal: shan't."
+    },
+    {
+      "number": 61,
+      "question": "At the last minute, Amidu backed _____ of the plan.",
+      "options": {
+        "A": "up",
+        "B": "off",
+        "C": "out",
+        "D": "down"
+      },
+      "answer": "C",
+      "explanation": "Back out = withdraw."
+    },
+    {
+      "number": 62,
+      "question": "He ______ be very handsome but I don't like him.",
+      "options": {
+        "A": "shall",
+        "B": "will",
+        "C": "might",
+        "D": "can"
+      },
+      "answer": "C",
+      "explanation": "Hedged opinion: might."
+    },
+    {
+      "number": 63,
+      "question": "During her early days in school, she ______ study for hours.",
+      "options": {
+        "A": "would",
+        "B": "may",
+        "C": "can",
+        "D": "shall"
+      },
+      "answer": "A",
+      "explanation": "‘Would’ for past habit."
+    },
+    {
+      "number": 64,
+      "question": "He _______ this morning in a dazzling white shirt.",
+      "options": {
+        "A": "turned off",
+        "B": "turned in",
+        "C": "turned by",
+        "D": "turned out"
+      },
+      "answer": "D",
+      "explanation": "Turned out = appeared/dressed."
+    },
+    {
+      "number": 65,
+      "question": "The police have _________ a warning to all residents of the area.",
+      "options": {
+        "A": "put on",
+        "B": "put in",
+        "C": "put off",
+        "D": "put out"
+      },
+      "answer": "D",
+      "explanation": "Put out = issue/broadcast."
+    },
+    {
+      "number": 66,
+      "question": "My parents taught me a lot of lessons, most of ______ are difficult to forget.",
+      "options": {
+        "A": "which",
+        "B": "what",
+        "C": "who",
+        "D": "whom"
+      },
+      "answer": "A",
+      "explanation": "Relative pronoun for ‘lessons’ → which."
+    },
+    {
+      "number": 67,
+      "question": "Sani ______ on a banana peel and fell down.",
+      "options": {
+        "A": "slide",
+        "B": "slid",
+        "C": "had slid",
+        "D": "was sliding"
+      },
+      "answer": "B",
+      "explanation": "Simple past: slid."
+    },
+    {
+      "number": 68,
+      "question": "I look forward to _________ from you.",
+      "options": {
+        "A": "hear",
+        "B": "hearing",
+        "C": "be hearing",
+        "D": "have heard"
+      },
+      "answer": "B",
+      "explanation": "Look forward to + gerund."
+    },
+    {
+      "number": 69,
+      "question": "I have made remarkable progress ______ learning French.",
+      "options": {
+        "A": "by",
+        "B": "at",
+        "C": "in",
+        "D": "for"
+      },
+      "answer": "C",
+      "explanation": "Progress in (a subject)."
+    },
+    {
+      "number": 70,
+      "question": "The beans have not been properly ________.",
+      "options": {
+        "A": "grind",
+        "B": "ground",
+        "C": "grinding",
+        "D": "grounded"
+      },
+      "answer": "B",
+      "explanation": "Past participle of grind → ground."
+    },
+    {
+      "type": "passage",
+      "range": "71-80",
+      "text": "An entrepreneur is a person who organises and manages any business enterprise, or one who combines the other factors of ___71___ to start a business and make profit. He possesses considerable initiative and is willing to take ___72___. An entrepreneur can be a farmer, a dressmaker, a factory owner, a wholesaler or a ___73___. More often than not, it is best for an entrepreneur to start a business from scratch rather than ___74___ in or buy an existing business. One advantage is that he would be independent and not become a ___75___ or get to inherit some bad debt. The ___76___ of a good entrepreneur must include hard work, innovation and creativity. He must be well‑informed and confident to make worthwhile decisions. As it takes a great deal of energy, time and money to operate one's own business, entrepreneurs must seek to possess good managerial ___77___ in order to manage their business successfully.\n\nBut how useful is the entrepreneur to the society? He is an innovator who develops new ___78___ and services to make life easier and more comfortable. He plans, organises, directs and ___79___ his business activities effectively, thus minimizing wastage of limited ___80___ and enhancing productivity. Also, he creates employment and contributes to the generation of revenue for the government by paying taxes."
+    },
+    {
+      "number": 71,
+      "question": "Choose the word that is most suitable to fill number 71 in the passage.",
+      "options": {
+        "A": "creation",
+        "B": "provision",
+        "C": "construction",
+        "D": "production"
+      },
+      "answer": "D",
+      "explanation": "Factors of production."
+    },
+    {
+      "number": 72,
+      "question": "Choose the word that is most suitable to fill number 72 in the passage.",
+      "options": {
+        "A": "debts",
+        "B": "pitfalls",
+        "C": "risks",
+        "D": "problems"
+      },
+      "answer": "C",
+      "explanation": "Entrepreneurs take risks."
+    },
+    {
+      "number": 73,
+      "question": "Choose the word that is most suitable to fill number 73 in the passage.",
+      "options": {
+        "A": "hawker",
+        "B": "peddler",
+        "C": "retailer",
+        "D": "trader"
+      },
+      "answer": "C",
+      "explanation": "Retailer fits the list."
+    },
+    {
+      "number": 74,
+      "question": "Choose the word that is most suitable to fill number 74 in the passage.",
+      "options": {
+        "A": "plunge",
+        "B": "invest",
+        "C": "break",
+        "D": "delve"
+      },
+      "answer": "B",
+      "explanation": "Invest in or buy a business."
+    },
+    {
+      "number": 75,
+      "question": "Choose the word that is most suitable to fill number 75 in the passage.",
+      "options": {
+        "A": "colleague",
+        "B": "comrade",
+        "C": "fellow",
+        "D": "partner"
+      },
+      "answer": "D",
+      "explanation": "Buying in makes one a partner."
+    },
+    {
+      "number": 76,
+      "question": "Choose the word that is most suitable to fill number 76 in the passage.",
+      "options": {
+        "A": "tendencies",
+        "B": "properties",
+        "C": "attributes",
+        "D": "features"
+      },
+      "answer": "C",
+      "explanation": "Attributes of a good entrepreneur."
+    },
+    {
+      "number": 77,
+      "question": "Choose the word that is most suitable to fill number 77 in the passage.",
+      "options": {
+        "A": "skills",
+        "B": "talents",
+        "C": "knack",
+        "D": "foresight"
+      },
+      "answer": "A",
+      "explanation": "Managerial skills."
+    },
+    {
+      "number": 78,
+      "question": "Choose the word that is most suitable to fill number 78 in the passage.",
+      "options": {
+        "A": "outputs",
+        "B": "yields",
+        "C": "products",
+        "D": "materials"
+      },
+      "answer": "C",
+      "explanation": "Products and services."
+    },
+    {
+      "number": 79,
+      "question": "Choose the word that is most suitable to fill number 79 in the passage.",
+      "options": {
+        "A": "controls",
+        "B": "checks",
+        "C": "restrains",
+        "D": "bridles"
+      },
+      "answer": "A",
+      "explanation": "Plans, organises, directs and controls."
+    },
+    {
+      "number": 80,
+      "question": "Choose the word that is most suitable to fill number 80 in the passage.",
+      "options": {
+        "A": "assets",
+        "B": "wealth",
+        "C": "stock",
+        "D": "resources"
+      },
+      "answer": "D",
+      "explanation": "Limited resources."
+    }
+  ]
+}

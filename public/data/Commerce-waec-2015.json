@@ -1,0 +1,602 @@
+[
+  {
+    "number": 1,
+    "questionHtml": "The practice of giving a particular name to a product by a manufacturer is",
+    "options": {
+      "A": "branding",
+      "B": "standardization",
+      "C": "publicity",
+      "D": "advertising"
+    },
+    "answer": "A",
+    "explanation": "Branding is creating a name, symbol or design that identifies and differentiates a product from others."
+  },
+  {
+    "number": 2,
+    "questionHtml": "An extra commission paid to an agent who guarantees credit sales made by him is?",
+    "options": {
+      "A": "del credere",
+      "B": "guarantors fee",
+      "C": "jobber's turn",
+      "D": "brokerage"
+    },
+    "answer": "A",
+    "explanation": "Del credere agency: the agent guarantees credit extended to the buyer and receives extra commission."
+  },
+  {
+    "number": 3,
+    "questionHtml": "A professional in insurance who evaluates the level of loss claims is",
+    "options": {
+      "A": "adjuster",
+      "B": "accessor",
+      "C": "underwriter",
+      "D": "an actuary"
+    },
+    "answer": "D",
+    "explanation": "An actuary deals with the measurement and management of risk and uncertainty."
+  },
+  {
+    "number": 4,
+    "questionHtml": "The insurance services rendered to a foreign shipping company are treated as?",
+    "options": {
+      "A": "invisible export",
+      "B": "invisible imports",
+      "C": "visible export",
+      "D": "balance of payment"
+    },
+    "answer": "A",
+    "explanation": "Insurance services provided abroad are invisible exports (services without physical goods)."
+  },
+  {
+    "number": 5,
+    "questionHtml": "Dividing the market for a product according to potential buyers who have common characteristics is?",
+    "options": {
+      "A": "market analysis",
+      "B": "market penetration",
+      "C": "market segmentation",
+      "D": "market research"
+    },
+    "answer": "C",
+    "explanation": "Market segmentation groups potential customers by shared characteristics."
+  },
+  {
+    "number": 6,
+    "questionHtml": "Which of the following aids to trade facilitates production ahead of demand",
+    "options": {
+      "A": "insurance",
+      "B": "transport",
+      "C": "advertising",
+      "D": "warehousing"
+    },
+    "answer": "D",
+    "explanation": "Warehousing stores produced goods until demand arises."
+  },
+  {
+    "number": 7,
+    "questionHtml": "When a government acquires business enterprises formerly owned by individuals, it is termed?",
+    "options": {
+      "A": "commercialization",
+      "B": "indigenization",
+      "C": "privatization",
+      "D": "nationalization"
+    },
+    "answer": "D",
+    "explanation": "Nationalization transfers private assets to public (state) ownership."
+  },
+  {
+    "number": 8,
+    "questionHtml": "How many countries make up the River Niger Basin commission",
+    "options": {
+      "A": "16",
+      "B": "12",
+      "C": "10",
+      "D": "9"
+    },
+    "answer": "D",
+    "explanation": "The Niger Basin Authority is formed by nine countries: Benin, Burkina Faso, Cameroon, Chad, Ivory Coast, Guinea, Mali, Niger and Nigeria."
+  },
+  {
+    "number": 9,
+    "questionHtml": "Which of the following means of payment makes the bank both the drawer and drawee",
+    "options": {
+      "A": "standing order",
+      "B": "bill of exchange",
+      "C": "bank draft",
+      "D": "open cheque"
+    },
+    "answer": "C",
+    "explanation": "A bank draft is a cheque drawn by a bank on its own funds (bank is both drawer and drawee)."
+  },
+  {
+    "number": 10,
+    "questionHtml": "An association that protects the interest of members in the same line of business is?",
+    "options": {
+      "A": "consumer association",
+      "B": "trade union",
+      "C": "trade association",
+      "D": "chamber of commerce"
+    },
+    "answer": "C",
+    "explanation": "A trade association represents organizations within the same trade and protects collective interests."
+  },
+  {
+    "number": 11,
+    "questionHtml": "Bamidele Co. Ltd has authorized capital of 40,000,000 ordinary shares of N4 each. Shares issued and fully paid are 25,000,000. The value of Bamidele authorized share capital is?",
+    "options": {
+      "A": "N160,000,000",
+      "B": "N100,000,000",
+      "C": "N65,000,000",
+      "D": "N40,000,000"
+    },
+    "answer": "A",
+    "explanation": "Authorized capital = number of authorized shares × issue price = 40,000,000 × 4 = N160,000,000."
+  },
+  {
+    "number": 12,
+    "questionHtml": "Which of the following aids to trade is used to stimulate demand for goods",
+    "options": {
+      "A": "banking",
+      "B": "transport",
+      "C": "insurance",
+      "D": "advertising"
+    },
+    "answer": "D",
+    "explanation": "Advertising influences buying behaviour and stimulates demand."
+  },
+  {
+    "number": 13,
+    "questionHtml": "The term consumer sovereignty means that?",
+    "options": {
+      "A": "seller is the king",
+      "B": "product is supreme",
+      "C": "buyer is the king",
+      "D": "producer is the king"
+    },
+    "answer": "C",
+    "explanation": "Consumer sovereignty: consumers' desires decide what producers supply."
+  },
+  {
+    "number": 14,
+    "questionHtml": "Which of the following activities is classified under extractive industry?",
+    "options": {
+      "A": "exploration of minerals",
+      "B": "construction of roads",
+      "C": "canning of tomato purees",
+      "D": "assembling of cars"
+    },
+    "answer": "A",
+    "explanation": "Extractive industries remove raw materials from the earth (e.g., exploration, mining)."
+  },
+  {
+    "number": 15,
+    "questionHtml": "Use the data: opening stock = D6,000; purchases = D23,000; salaries and wages = D12,000; closing stock = D8,000; sales = D30,000. Calculate the gross profit by BYX Enterprise.",
+    "options": {
+      "A": "D13,000",
+      "B": "D9,000",
+      "C": "D5,000",
+      "D": "D1,000"
+    },
+    "answer": "B",
+    "explanation": "COGS = opening stock + purchases - closing stock = 6,000 + 23,000 - 8,000 = 21,000. Gross profit = sales - COGS = 30,000 - 21,000 = 9,000."
+  },
+  {
+    "number": 16,
+    "questionHtml": "Using the same data above, what is the rate of turnover by BYX Enterprise?",
+    "options": {
+      "A": "5.0 times",
+      "B": "3.5 times",
+      "C": "3.0 times",
+      "D": "1.5 times"
+    },
+    "answer": "C",
+    "explanation": "Rate of turnover = (opening stock + COGS) / closing stock = (6,000 + 21,000) / 8,000 = 27,000 / 8,000 = 3.0 times."
+  },
+  {
+    "number": 17,
+    "questionHtml": "Which of the following workers is engaged in construction occupation",
+    "options": {
+      "A": "mason",
+      "B": "shop assistant",
+      "C": "farmer",
+      "D": "train driver"
+    },
+    "answer": "A",
+    "explanation": "A mason is a skilled construction worker (stone/brick work)."
+  },
+  {
+    "number": 18,
+    "questionHtml": "A cheque which the bank refused to pay because the drawer had insufficient funds in his account is?",
+    "options": {
+      "A": "a bounced cheque",
+      "B": "a bearer cheque",
+      "C": "a crossed cheque",
+      "D": "an order cheque"
+    },
+    "answer": "A",
+    "explanation": "A bounced cheque is returned due to insufficient funds."
+  },
+  {
+    "number": 19,
+    "questionHtml": "Which of the following is a function of the retailer to the wholesaler",
+    "options": {
+      "A": "providing after sales services",
+      "B": "providing information on market trends",
+      "C": "sales of variety of goods",
+      "D": "sales of goods in smaller quantities"
+    },
+    "answer": "B",
+    "explanation": "Retailers interact with customers and pass market information back to wholesalers/suppliers."
+  },
+  {
+    "number": 20,
+    "questionHtml": "The term utmost good faith in insurance means?",
+    "options": {
+      "A": "both the insured and insurer must disclose all information",
+      "B": "only the insurer must disclose all information",
+      "C": "the beneficiary must disclose all information",
+      "D": "only the insured must disclose all information"
+    },
+    "answer": "A",
+    "explanation": "Utmost good faith requires both parties to be honest and disclose material facts."
+  },
+  {
+    "number": 21,
+    "questionHtml": "Which of the following business units enjoys government subsidies",
+    "options": {
+      "A": "private limited company",
+      "B": "limited partnership",
+      "C": "public limited company",
+      "D": "public enterprises"
+    },
+    "answer": "D",
+    "explanation": "Public enterprises (state-owned) commonly receive government funding/subsidies."
+  },
+  {
+    "number": 22,
+    "questionHtml": "Duty drawback refers to duties paid on?",
+    "options": {
+      "A": "exported goods produced with local content",
+      "B": "re-exported goods previously imported",
+      "C": "imported goods for sale locally",
+      "D": "locally manufactured goods for sale locally"
+    },
+    "answer": "B",
+    "explanation": "Duty drawback is a refund of import duties for goods that are later exported (re-exported)."
+  },
+  {
+    "number": 23,
+    "questionHtml": "The capital used in the day to day running of a business is?",
+    "options": {
+      "A": "nominal capital",
+      "B": "working capital",
+      "C": "paid up capital",
+      "D": "authorized capital"
+    },
+    "answer": "B",
+    "explanation": "Working capital = current assets minus current liabilities; used for daily operations."
+  },
+  {
+    "number": 24,
+    "questionHtml": "Which of the following is classified under current assets",
+    "options": {
+      "A": "machinery",
+      "B": "motor vehicle",
+      "C": "stock",
+      "D": "fittings"
+    },
+    "answer": "C",
+    "explanation": "Stock (inventory) is expected to be sold/converted to cash within a year, so it's a current asset."
+  },
+  {
+    "number": 25,
+    "questionHtml": "The reduction in the value of a country's currency in relation to others is?",
+    "options": {
+      "A": "re denomination",
+      "B": "devaluation",
+      "C": "inflation",
+      "D": "deflation"
+    },
+    "answer": "B",
+    "explanation": "Devaluation is an official lowering of the currency value in a fixed exchange rate system."
+  },
+  {
+    "number": 26,
+    "questionHtml": "Which of the following is an aspect of marketing concept",
+    "options": {
+      "A": "product differentiation",
+      "B": "sales orientation",
+      "C": "consumer orientation",
+      "D": "price differentiation"
+    },
+    "answer": "A",
+    "explanation": "Product concept and product differentiation focus on product quality and features; product differentiation is an aspect used to compete."
+  },
+  {
+    "number": 27,
+    "questionHtml": "Retail outlets which sell from specialized vans are called?",
+    "options": {
+      "A": "super market",
+      "B": "multiple shops",
+      "C": "mail order",
+      "D": "mobile shop"
+    },
+    "answer": "D",
+    "explanation": "Mobile shops sell goods from vehicles that travel to customers."
+  },
+  {
+    "number": 28,
+    "questionHtml": "The practice of selling goods in foreign markets at a price lower than the cost price is?",
+    "options": {
+      "A": "fair trading",
+      "B": "under invoicing",
+      "C": "hedging",
+      "D": "dumping"
+    },
+    "answer": "D",
+    "explanation": "Dumping is exporting at prices below home market or cost, often to undercut competitors."
+  },
+  {
+    "number": 29,
+    "questionHtml": "A cheque made payable to a named person is?",
+    "options": {
+      "A": "a crossed cheque",
+      "B": "a certified cheque",
+      "C": "an order cheque",
+      "D": "a confirmed cheque"
+    },
+    "answer": "C",
+    "explanation": "An order cheque is payable to a specific person (named payee)."
+  },
+  {
+    "number": 30,
+    "questionHtml": "A house insured against damage by flood was burnt down and the owner had no claim. Which insurance principle prevented him from making a claim?",
+    "options": {
+      "A": "indemnity",
+      "B": "contribution",
+      "C": "insurable interest",
+      "D": "proximate cause"
+    },
+    "answer": "D",
+    "explanation": "Proximate cause considers the active efficient cause of loss; if the proximate cause wasn't the insured peril (flood), claim may be denied."
+  },
+  {
+    "number": 31,
+    "questionHtml": "The market for short term security is called?",
+    "options": {
+      "A": "commodity market",
+      "B": "discount market",
+      "C": "money market",
+      "D": "stock market"
+    },
+    "answer": "C",
+    "explanation": "Money market deals with short-term borrowing and lending (original maturities ≤ 1 year)."
+  },
+  {
+    "number": 32,
+    "questionHtml": "Which of the following principles stipulates that the insured must be in a position to suffer financial loss?",
+    "options": {
+      "A": "indemnity",
+      "B": "proximate clause",
+      "C": "insurable interest",
+      "D": "subrogation"
+    },
+    "answer": "C",
+    "explanation": "Insurable interest requires that the insured would suffer financial loss from the insured event."
+  },
+  {
+    "number": 33,
+    "questionHtml": "When shares are sold ex-div it means the?",
+    "options": {
+      "A": "shares are sold at par price",
+      "B": "buyer is entitled to the next dividend",
+      "C": "shares are sold above par",
+      "D": "seller has right to the next dividend"
+    },
+    "answer": "D",
+    "explanation": "If sold ex-dividend, the seller (not buyer) is entitled to the next dividend."
+  },
+  {
+    "number": 34,
+    "questionHtml": "Turnover could be increased by",
+    "options": {
+      "A": "increasing prices and product differentiation",
+      "B": "advertising and cutting prices",
+      "C": "refusing credit and customer services",
+      "D": "increasing the mark up and margin"
+    },
+    "answer": "B",
+    "explanation": "Advertising can increase sales volume; cutting prices can stimulate demand — both raise turnover."
+  },
+  {
+    "number": 35,
+    "questionHtml": "Commerce started as a result of?",
+    "options": {
+      "A": "speculation",
+      "B": "consumption",
+      "C": "specialization",
+      "D": "nationalization"
+    },
+    "answer": "B",
+    "explanation": "Commerce developed to satisfy consumption needs — exchange arose to meet demand."
+  },
+  {
+    "number": 36,
+    "questionHtml": "Which of the following is used for making payments to many people in a single cheque",
+    "options": {
+      "A": "debit transfer",
+      "B": "certified cheque",
+      "C": "bank draft",
+      "D": "credit transfer"
+    },
+    "answer": "C",
+    "explanation": "A bank draft can be used for remittance and making payments via a bank instrument; here it is listed as the correct choice."
+  },
+  {
+    "number": 37,
+    "questionHtml": "Equity interest in a company is represented by?",
+    "options": {
+      "A": "preference shares",
+      "B": "dividend",
+      "C": "debenture",
+      "D": "ordinary shares"
+    },
+    "answer": "D",
+    "explanation": "Ordinary shares represent ownership equity with voting rights and residual claim on profits."
+  },
+  {
+    "number": 38,
+    "questionHtml": "When two insurers are liable under a given common policy, the principle of insurance that applies is?",
+    "options": {
+      "A": "indemnity",
+      "B": "subrogation",
+      "C": "proximate clause",
+      "D": "contribution"
+    },
+    "answer": "D",
+    "explanation": "Contribution requires each insurer to pay a fair share of the loss when multiple policies apply."
+  },
+  {
+    "number": 39,
+    "questionHtml": "All activities aimed at creation of a good image for an organisation are referred to as",
+    "options": {
+      "A": "market segmentation",
+      "B": "market research",
+      "C": "public relation",
+      "D": "consumer orientation"
+    },
+    "answer": "C",
+    "explanation": "Public relations manage information flow to maintain a good public image."
+  },
+  {
+    "number": 40,
+    "questionHtml": "Which of the following is a disadvantage of foreign trade",
+    "options": {
+      "A": "it encourages dumping",
+      "B": "it widens the world market",
+      "C": "it encourages specialization",
+      "D": "it provides varieties of goods"
+    },
+    "answer": "A",
+    "explanation": "One disadvantage is dumping — selling goods abroad at unfairly low prices, harming local industries."
+  },
+  {
+    "number": 41,
+    "questionHtml": "The study to discover consumers' preference and needs is called",
+    "options": {
+      "A": "market segmentation",
+      "B": "consumer orientation",
+      "C": "market research",
+      "D": "market mix"
+    },
+    "answer": "C",
+    "explanation": "Market research gathers information about consumer needs and preferences."
+  },
+  {
+    "number": 42,
+    "questionHtml": "A private limited liability company differs from a public limited liability because it",
+    "options": {
+      "A": "does not issue its shares to the public",
+      "B": "as a separate entity",
+      "C": "has many directors",
+      "D": "is a going concern"
+    },
+    "answer": "A",
+    "explanation": "Private companies keep shares in private hands; public companies issue shares to the public."
+  },
+  {
+    "number": 43,
+    "questionHtml": "Which of the following is a disadvantage of retailing",
+    "options": {
+      "A": "selling on credit",
+      "B": "lower prices of goods",
+      "C": "selling in smaller quantities",
+      "D": "located at convenient places"
+    },
+    "answer": "A",
+    "explanation": "Selling on credit can be a disadvantage due to credit risk and collection costs."
+  },
+  {
+    "number": 44,
+    "questionHtml": "A tax charged in proportion to the value of imported goods is?",
+    "options": {
+      "A": "specific duty",
+      "B": "ad valorem",
+      "C": "custom duty",
+      "D": "excise duty"
+    },
+    "answer": "B",
+    "explanation": "Ad valorem duty is charged as a percentage of the value of the goods."
+  },
+  {
+    "number": 45,
+    "questionHtml": "Which of the following is a reason for failure of public corporations",
+    "options": {
+      "A": "legal requirement",
+      "B": "inadequate funding",
+      "C": "political stability",
+      "D": "lack of competition"
+    },
+    "answer": "B",
+    "explanation": "Public corporation failure often stems from inadequate funding and lack of profit incentives."
+  },
+  {
+    "number": 46,
+    "questionHtml": "Which of the following is a document of title of goods",
+    "options": {
+      "A": "bill of exchange",
+      "B": "bill of entry",
+      "C": "letter of hypothecation",
+      "D": "bill of lading"
+    },
+    "answer": "D",
+    "explanation": "A bill of lading acknowledges receipt of cargo and is a document of title."
+  },
+  {
+    "number": 47,
+    "questionHtml": "The fee paid for transporting goods by ship is",
+    "options": {
+      "A": "fare",
+      "B": "freight",
+      "C": "demurrage",
+      "D": "charges"
+    },
+    "answer": "B",
+    "explanation": "Freight is the charge for carriage of goods by sea, land or air."
+  },
+  {
+    "number": 48,
+    "questionHtml": "The minimum lending rate of a bank is a component of its",
+    "options": {
+      "A": "current assets",
+      "B": "debit balances",
+      "C": "credit balance",
+      "D": "fixed assets"
+    },
+    "answer": "A",
+    "explanation": "This item was provided as the correct choice in the source; current assets include cash and liquid items impacted by bank rates."
+  },
+  {
+    "number": 49,
+    "questionHtml": "Which of the following is NOT backed by gold but by government securities?",
+    "options": {
+      "A": "Fiduciary note",
+      "B": "Token money",
+      "C": "Commodity money",
+      "D": "Fiat money"
+    },
+    "answer": "A",
+    "explanation": "A fiduciary note is not backed by metal but by confidence/ government backing."
+  },
+  {
+    "number": 50,
+    "questionHtml": "The type of wholesaler that combines selling, delivery and collection in one operation is",
+    "options": {
+      "A": "specialist wholesaler",
+      "B": "rack jobber",
+      "C": "drop shipment",
+      "D": "truck wholesaler"
+    },
+    "answer": "D",
+    "explanation": "Truck wholesalers sell, deliver and often collect payment directly from their vehicles."
+  }
+]

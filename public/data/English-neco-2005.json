@@ -1,0 +1,466 @@
+[
+  {
+    "number": 1,
+    "question": "The students mainly ..............to school in the past",
+    "options": {
+      "A": "are walking",
+      "B": "have walked",
+      "C": "walk",
+      "D": "walked",
+      "E": "walks"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "The old politician is held in high regard by members of his community. This means the politician is highly",
+    "options": {
+      "A": "dreaded",
+      "B": "feared",
+      "C": "honored",
+      "D": "recommended",
+      "E": "respected"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 3,
+    "question": "He ............... great confidence that he would win even when his opponent seemed to be gaining the upper hand.",
+    "options": {
+      "A": "asserted",
+      "B": "exerted",
+      "C": "explored",
+      "D": "expounded",
+      "E": "exuded"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 4,
+    "question": "My friend was lucky to secure the first appointment he ............... for.",
+    "options": {
+      "A": "applied",
+      "B": "asked",
+      "C": "demanded",
+      "D": "registered",
+      "E": "requested"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 5,
+    "question": "The man was advised to always watch his tongue whenever he speaks in the public. This means he should always",
+    "options": {
+      "A": "avoid addressing a large crowd",
+      "B": "be careful about what he said in order not to offend somebody",
+      "C": "be sincere in his public utterances",
+      "D": "be specific while addressing many people",
+      "E": "say only what he was sure of"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 6,
+    "question": "The Radio Station promised to________ a commentary of the football match.",
+    "options": {
+      "A": "announce",
+      "B": "arrange",
+      "C": "cover",
+      "D": "produce",
+      "E": "relay"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 7,
+    "question": "I always wonder why many married men are so reluctant to accept their............... as parents.",
+    "options": {
+      "A": "commitments",
+      "B": "functions",
+      "C": "obligations",
+      "D": "responses",
+      "E": "responsibilities"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 8,
+    "question": "The suspects did not know that the security agents were ..............their trail.",
+    "options": {
+      "A": "about",
+      "B": "after",
+      "C": "in",
+      "D": "on",
+      "E": "with"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 9,
+    "question": "The same power that relegated him can still ………… him if he is repentant.",
+    "options": {
+      "A": "uphold",
+      "B": "humiliate",
+      "C": "escalate",
+      "D": "elevate",
+      "E": "defend"
+    },
+    "answer": "D",
+    "explanation": "The word \"relegate\" means to consign to a lower rank or position. Its opposite here is \"elevate.\""
+  },
+  {
+    "number": 10,
+    "question": "The boy was given____________",
+    "options": {
+      "A": "a lot of meats",
+      "B": "a meat",
+      "C": "a piece of meat",
+      "D": "meats",
+      "E": "some meats"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "The foreign investor was advised to stop...............and take a firm decision at once.",
+    "options": {
+      "A": "contemplating",
+      "B": "differing",
+      "C": "dithering",
+      "D": "meditating",
+      "E": "procrastinating"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 12,
+    "question": "Action has to be ............... on the construction work if the project will be completed on schedule.",
+    "options": {
+      "A": "activated",
+      "B": "expedited",
+      "C": "gingered",
+      "D": "provided",
+      "E": "supplied"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "Nobody as extravagant as my uncle should realistically expect to be rich",
+    "options": {
+      "A": "extraordinary",
+      "B": "flamboyant",
+      "C": "prodigal",
+      "D": "rascally",
+      "E": "temperamental"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 14,
+    "question": "The man was convalescing at home after his discharge from the hospital",
+    "options": {
+      "A": "enjoying",
+      "B": "recuperating",
+      "C": "rejuvenating",
+      "D": "relaxing",
+      "E": "resting"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "Children are not________ to be rude to elders",
+    "options": {
+      "A": "allowed",
+      "B": "conditioned",
+      "C": "imagined",
+      "D": "intended",
+      "E": "supposed"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 16,
+    "question": "The______student has been________punished.",
+    "options": {
+      "A": "offending/duly",
+      "B": "offending/duely",
+      "C": "offending/merely",
+      "D": "offensive/duly",
+      "E": "offensive/duely"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "We had no doubt about the sufficiency of our grains to see us through the rainy season.",
+    "options": {
+      "A": "accuracy",
+      "B": "adequacy",
+      "C": "availability",
+      "D": "efficacy",
+      "E": "efficiency"
+    },
+    "answer": "B",
+    "explanation": "Sufficiency is nearest in meaning to adequacy."
+  },
+  {
+    "number": 18,
+    "question": "We should all imbibe the spirit of forgiveness for peace to reign.",
+    "options": {
+      "A": "acknowledge",
+      "B": "adopt",
+      "C": "conjure",
+      "D": "embrace",
+      "E": "emulate"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "The witness insisted he had seen the accused ..............the money from the complainants pocket.",
+    "options": {
+      "A": "being taken",
+      "B": "take",
+      "C": "taken",
+      "D": "takes",
+      "E": "took"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "Her promotion letter was found in a file after a _________search.",
+    "options": {
+      "A": "composite",
+      "B": "concrete",
+      "C": "diligent",
+      "D": "fluent",
+      "E": "through"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 21,
+    "question": "People respect my aunt because she is very industrious.",
+    "options": {
+      "A": "faithful",
+      "B": "hardworking",
+      "C": "skillful",
+      "D": "upright",
+      "E": "versatile"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 22,
+    "question": "My confidence in humanity suddenly began to wane.",
+    "options": {
+      "A": "develop",
+      "B": "diminish",
+      "C": "disappear",
+      "D": "intensify",
+      "E": "remove"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 23,
+    "question": "I saw James in Lagos .............. last year.",
+    "options": {
+      "A": "at a time",
+      "B": "one time",
+      "C": "sometime",
+      "D": "some time",
+      "E": "sometimes"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 24,
+    "question": "The man who was__________ to have died, was seen strolling about.",
+    "options": {
+      "A": "announced",
+      "B": "certified",
+      "C": "confirmed",
+      "D": "declared",
+      "E": "rumored"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 25,
+    "question": "He asked what I would do if I .............. a jackpot.",
+    "options": {
+      "A": "had won",
+      "B": "have won",
+      "C": "was winning",
+      "D": "win",
+      "E": "won"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 26,
+    "question": "It’s important for you and ..............to be there.",
+    "options": {
+      "A": "himself",
+      "B": "I",
+      "C": "me",
+      "D": "myself",
+      "E": "they"
+    },
+    "answer": "C",
+    "explanation": "The pronoun is the object of the preposition 'for', so 'me' is correct."
+  },
+  {
+    "number": 27,
+    "question": "Most rich men prefer travelling by air…………travelling by road.",
+    "options": {
+      "A": "against",
+      "B": "from",
+      "C": "over",
+      "D": "than",
+      "E": "to"
+    },
+    "answer": "E",
+    "explanation": "The correct structure is 'prefer A to B'."
+  },
+  {
+    "number": 28,
+    "question": "He undertook the journey without a second thought for the risks involved. This means he did it without.......... of the risks",
+    "options": {
+      "A": "a clear understanding",
+      "B": "a re-assessment",
+      "C": "a recollection",
+      "D": "a proper consideration",
+      "E": "any previous knowledge"
+    },
+    "answer": "D",
+    "explanation": "Without a second thought means without proper consideration."
+  },
+  {
+    "number": 29,
+    "question": "What belongs to_________belongs to nobody",
+    "options": {
+      "A": "anybody",
+      "B": "everybody",
+      "C": "no one",
+      "D": "somebody",
+      "E": "someone"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "We need fortitude to survive this trying period.",
+    "options": {
+      "A": "capability",
+      "B": "courage",
+      "C": "resilience",
+      "D": "vigilance",
+      "E": "wisdom"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 31,
+    "question": "All the illegal structures within the school compound will soon be demolished.",
+    "options": {
+      "A": "pulled down",
+      "B": "pushed clown",
+      "C": "put down",
+      "D": "put off",
+      "E": "taken down"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 32,
+    "question": "We now have refugees flooding into our country from the warring neighboring countries.",
+    "options": {
+      "A": "deportees",
+      "B": "fugitives",
+      "C": "immigrants",
+      "D": "invaders",
+      "E": "mercenaries"
+    },
+    "answer": "B",
+    "explanation": "Here, 'fugitives' is the nearest in meaning among the options provided."
+  },
+  {
+    "number": 33,
+    "question": "Surprisingly enough, Sola though a teenager behaved like a..............man",
+    "options": {
+      "A": "mature",
+      "B": "matured",
+      "C": "maturedly",
+      "D": "matures",
+      "E": "maturing"
+    },
+    "answer": "A",
+    "explanation": "An adjective is needed to qualify 'man', so 'mature' is correct."
+  },
+  {
+    "number": 34,
+    "question": "The eagerness with which the passenger takes instructions shows that he will perform his duties without___________",
+    "options": {
+      "A": "complaint",
+      "B": "disrespect",
+      "C": "hindrance",
+      "D": "protesting",
+      "E": "reluctance"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 35,
+    "question": "My neighbor owns twenty__________",
+    "options": {
+      "A": "head of cattles",
+      "B": "head of cattle",
+      "C": "heads of cattles",
+      "D": "herds of cattle",
+      "E": "herds of cattles"
+    },
+    "answer": "B",
+    "explanation": "'Cattle' is already plural, and the correct counting expression is 'head of cattle'."
+  },
+  {
+    "number": 36,
+    "question": "The man was advised to abstain from smoking .............. he refused.",
+    "options": {
+      "A": "and",
+      "B": "but",
+      "C": "so",
+      "D": "then",
+      "E": "yet"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 37,
+    "question": "My friends were lucky .............. the scene before the accident happened.",
+    "options": {
+      "A": "they have left",
+      "B": "to be leaving",
+      "C": "to had left",
+      "D": "to have left",
+      "E": "to leave"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 38,
+    "question": "If my children were older, I would emigrate. This means",
+    "options": {
+      "A": "children below a certain age are not allowed to emigrate",
+      "B": "I would emigrate though my children are young",
+      "C": "I would not emigrate no matter my children’s ages",
+      "D": "it’s wrong to emigrate with young children",
+      "E": "my children are too young now for me to emigrate"
+    },
+    "answer": "E"
+  }
+]

@@ -1,0 +1,367 @@
+[
+  {
+    "number": 1,
+    "question": "The cell as the basic unit of life consists of",
+    "options": {"A":"cell wall and vacuole","B":"nucleus and cell wall","C":"cytoplasm and nucleus","D":"cytoplasm and vacuole"},
+    "correct_answer": "C",
+    "explanation": "A typical cell has cytoplasm bounded by a membrane and contains a nucleus."
+  },
+  {
+    "number": 2,
+    "question": "Use the following Classes of Arthropoda to answer the question: I. Crustacea II. Insecta III. Arachnida IV. Chilopoda. Which members live mainly in an aquatic habitat?",
+    "options": {"A":"I","B":"II","C":"III","D":"IV"},
+    "correct_answer": "A",
+    "explanation": "Crustaceans (e.g., crabs, shrimps) are predominantly aquatic."
+  },
+  {
+    "number": 3,
+    "question": "Use the following Classes of Arthropoda to answer the question: I. Crustacea II. Insecta III. Arachnida IV. Chilopoda. Which class is characterized by two pairs of antennae?",
+    "options": {"A":"I","B":"II","C":"III","D":"IV"},
+    "correct_answer": "A",
+    "explanation": "Crustaceans possess two pairs of antennae."
+  },
+  {
+    "number": 4,
+    "question": "The organism with spiral chloroplasts and nucleus suspended by cytoplasmic strands is",
+    "options": {"A":"Volvox","B":"Spirogyra","C":"Paramecium","D":"Euglena"},
+    "correct_answer": "B",
+    "explanation": "Spirogyra has characteristic spiral chloroplasts."
+  },
+  {
+    "number": 5,
+    "question": "The network of double membrane that conveys materials through the cytoplasm is the",
+    "options": {"A":"plasma membrane","B":"nuclear membrane","C":"mitochondrion","D":"endoplasmic reticulum"},
+    "correct_answer": "D",
+    "explanation": "The endoplasmic reticulum forms channels for transport within cells."
+  },
+  {
+    "number": 6,
+    "question": "The diagram shows the longitudinal section of a plant organ. Food is stored in the part labelled ____.",
+    "options": {"A":"I","B":"II","C":"III","D":"IV"},
+    "correct_answer": "B",
+    "explanation": "An onion bulb stores food in its fleshy scale leaves.",
+    "image": "smarttutor/public/data/image/biology2020_q6.jpg"
+  },
+  {
+    "number": 7,
+    "question": "The diagram is a longitudinal section of a plant organ. The plant is a",
+    "options": {"A":"stem tuber","B":"bulb","C":"stolon","D":"runner"},
+    "correct_answer": "B",
+    "explanation": "An onion is a bulb: reduced stem with fleshy storage leaves.",
+    "image": "smarttutor/public/data/image/biology2020_q7.jpg"
+  },
+  {
+    "number": 8,
+    "question": "In the plant organ shown, the part labelled I is the",
+    "options": {"A":"apical bud","B":"scale leaf","C":"adventitious root","D":"fleshy leaf"},
+    "correct_answer": "B",
+    "explanation": "The dry outer scales are modified protective leaves.",
+    "image": "smarttutor/public/data/image/biology2020_q8.png"
+  },
+  {
+    "number": 9,
+    "question": "Which of the following materials is not a living semi-permeable membrane?",
+    "options": {"A":"pig's bladder","B":"Unripe pawpaw fruit","C":"Yam tuber","D":"Sheet of cellophane"},
+    "correct_answer": "D",
+    "explanation": "Cellophane is a non-living semipermeable membrane."
+  },
+  {
+    "number": 10,
+    "question": "Mould and yeast cells were kept in low oxygen. After a few days, mould died but yeast survived. Why?",
+    "options": {"A":"Yeast carried out photosynthesis","B":"Photosynthesis needs oxygen","C":"Respiration can occur in yeast without oxygen","D":"Mould does not respire"},
+    "correct_answer": "C",
+    "explanation": "Yeast can respire anaerobically (fermentation)."
+  },
+  {
+    "number": 11,
+    "question": "Which of these tissues does not provide support in flowering plants?",
+    "options": {"A":"Collenchyma","B":"Parenchyma","C":"Xylem","D":"Phloem"},
+    "correct_answer": "D",
+    "explanation": "Phloem transports photosynthates; the others contribute to support."
+  },
+  {
+    "number": 12,
+    "question": "The apparatus illustrated directly measures",
+    "options": {"A":"transpiration of water by the shoot","B":"evaporation from leaves","C":"absorption of water by the shoot","D":"loss of mineral salts from leaves"},
+    "correct_answer": "A",
+    "explanation": "A potometer measures the rate of transpiration.",
+    "image": "smarttutor/public/data/image/biology2020_q12.png"
+  },
+  {
+    "number": 13,
+    "question": "The setup shown can compare the rate of",
+    "options": {"A":"evaporation from leaves on one shoot under different conditions","B":"salt uptake by shoots of different plants","C":"transpiration of a single shoot under different conditions","D":"water uptake by roots of different plants"},
+    "correct_answer": "C",
+    "explanation": "Changing conditions (light, wind, humidity) alters transpiration rate in a potometer.",
+    "image": "smarttutor/public/data/image/biology2020_q13.jpg"
+  },
+  {
+    "number": 14,
+    "question": "The respiratory organ of a cockroach is the",
+    "options": {"A":"air sac","B":"trachea","C":"lung book","D":"lung"},
+    "correct_answer": "B",
+    "explanation": "Insects breathe through a tracheal system."
+  },
+  {
+    "number": 15,
+    "question": "The excretory product of some reptiles, birds and insects is",
+    "options": {"A":"urea","B":"urine","C":"ammonia","D":"uric acid"},
+    "correct_answer": "D",
+    "explanation": "Uric acid conserves water."
+  },
+  {
+    "number": 16,
+    "question": "The part of the mammalian kidney that stores urine is the",
+    "options": {"A":"capsule","B":"medulla","C":"pelvis","D":"bladder"},
+    "correct_answer": "D",
+    "explanation": "Urine ultimately collects and is stored in the urinary bladder."
+  },
+  {
+    "number": 17,
+    "question": "Properties of the endocrine system include all except",
+    "options": {"A":"secretion of hormones","B":"transport by blood to target organs","C":"having specific effects","D":"release into ducts"},
+    "correct_answer": "D",
+    "explanation": "Endocrine glands are ductless."
+  },
+  {
+    "number": 18,
+    "question": "The part of the central nervous system that controls unconscious actions in humans is the",
+    "options": {"A":"cerebellum","B":"cerebrum","C":"spinal cord","D":"optic nerves"},
+    "correct_answer": "C",
+    "explanation": "Spinal reflexes mediate many unconscious actions."
+  },
+  {
+    "number": 19,
+    "question": "When the ciliary muscles of the eye contract, the",
+    "options": {"A":"lens becomes more concave","B":"lens becomes more convex","C":"lens gets a longer focal length","D":"suspensory ligament becomes tight"},
+    "correct_answer": "B",
+    "explanation": "Contraction reduces tension on suspensory ligaments so the lens rounds up (more convex)."
+  },
+  {
+    "number": 20,
+    "question": "The diagram is part of a flower. The function of the part labelled I is to",
+    "options": {"A":"receive pollen grain","B":"attract pollinators","C":"germinate pollen grain","D":"site of double fertilization"},
+    "correct_answer": "B",
+    "explanation": "Petals attract pollinators.",
+    "image": "smarttutor/public/data/image/biology2020_q20.jpg"
+  },
+  {
+    "number": 21,
+    "question": "In the same flower diagram, the part labelled II is the",
+    "options": {"A":"unfused stigma","B":"fused style","C":"fused ovaries","D":"unfused anther"},
+    "correct_answer": "C",
+    "explanation": "Label II indicates a compound (fused) ovary.",
+    "image": "smarttutor/public/data/image/biology2020_q21.jpg"
+  },
+  {
+    "number": 22,
+    "question": "The reagent used in testing for carbon(IV) oxide is",
+    "options": {"A":"copper sulphate solution","B":"lime water","C":"hydrochloric acid","D":"sodium hydroxide solution"},
+    "correct_answer": "B",
+    "explanation": "CO₂ turns lime water milky."
+  },
+  {
+    "number": 23,
+    "question": "Oxygen comes out of the stomata during photosynthesis through",
+    "options": {"A":"diffusion","B":"transpiration pull","C":"osmosis","D":"active transport"},
+    "correct_answer": "A",
+    "explanation": "Gases move by diffusion along concentration gradients."
+  },
+  {
+    "number": 24,
+    "question": "The first stable product of photosynthesis is",
+    "options": {"A":"starch","B":"fructose","C":"glucose","D":"sucrose"},
+    "correct_answer": "C",
+    "explanation": "Glucose is produced first and can be converted to starch/sucrose."
+  },
+  {
+    "number": 25,
+    "question": "An example of a trace element is",
+    "options": {"A":"potassium","B":"calcium","C":"magnesium","D":"copper"},
+    "correct_answer": "D",
+    "explanation": "Copper is required in minute amounts."
+  },
+  {
+    "number": 26,
+    "question": "Which statement about a mixture of a protein-digesting enzyme and starch solution is correct?",
+    "options": {"A":"It has no effect on the starch solution","B":"It produces amino acids","C":"It produces glucose","D":"It digests the starch"},
+    "correct_answer": "A",
+    "explanation": "Proteases act on proteins, not starch."
+  },
+  {
+    "number": 27,
+    "question": "Mutualism differs from parasitism because in mutualism",
+    "options": {"A":"both organisms benefit","B":"none benefits or is harmed","C":"both harm each other","D":"only one is harmed"},
+    "correct_answer": "A",
+    "explanation": "Mutualism is a +/+ interaction."
+  },
+  {
+    "number": 28,
+    "question": "The table shows numbers of organisms in habitats W and Y. What type of habitat is W?",
+    "options": {"A":"Rainforest","B":"Pond","C":"Desert","D":"Ocean"},
+    "correct_answer": "B",
+    "explanation": "Presence of plankton, water flea, Tilapia, frog indicates an aquatic pond habitat.",
+    "image": "smarttutor/public/data/image/biology2020_q28.png"
+  },
+  {
+    "number": 29,
+    "question": "From the same table, which statement about habitat W is correct?",
+    "options": {"A":"Absence of lions and antelopes shows W is terrestrial","B":"Presence of Tilapia and plankton shows W is not aquatic","C":"Organisms present indicate W is aquatic","D":"Absence of grasses indicates W is terrestrial"},
+    "correct_answer": "C",
+    "explanation": "Aquatic fauna/flora dominate in W.",
+    "image": "smarttutor/public/data/image/biology2020_q29.jpg.png"
+  },
+  {
+    "number": 30,
+    "question": "From the table, the numbers of lions and antelopes in habitat Y show that the lion",
+    "options": {"A":"is the prey and antelope the predator","B":"is the predator and antelope the prey","C":"and antelope prey on each other","D":"and antelope are both predators"},
+    "correct_answer": "B",
+    "explanation": "Lions (predators) feed on antelopes (prey).",
+    "image": "smarttutor/public/data/image/biology2020_q30.png"
+  },
+  {
+    "number": 31,
+    "question": "The diagram illustrates an ecological instrument. A disadvantage of the abiotic factor it measures is that it",
+    "options": {"A":"is an agent of pollination","B":"is necessary for germination","C":"leads to flooding when in excess","D":"is used for irrigation"},
+    "correct_answer": "C",
+    "explanation": "A rain gauge measures rainfall; excessive rain can cause flooding.",
+    "image": "smarttutor/public/data/image/biology2020_q31.png"
+  },
+  {
+    "number": 32,
+    "question": "When the instrument shown is in use, it is usually",
+    "options": {"A":"placed slightly above soil level","B":"placed on a table","C":"suspended in air","D":"suspended to moving water"},
+    "correct_answer": "A",
+    "explanation": "Rain gauges are set on level ground with the rim above ground to avoid splash-in/out.",
+    "image": "smarttutor/public/data/image/biology2020_q32.jpg"
+  },
+  {
+    "number": 33,
+    "question": "Soil with the finest texture is",
+    "options": {"A":"silt","B":"clay","C":"sand","D":"gravel"},
+    "correct_answer": "B",
+    "explanation": "Clay has the smallest particle size (finest texture)."
+  },
+  {
+    "number": 34,
+    "question": "The position occupied by an organism in a food chain is the",
+    "options": {"A":"energy level","B":"niche","C":"trophic level","D":"biomass"},
+    "correct_answer": "C",
+    "explanation": "Trophic level denotes feeding position."
+  },
+  {
+    "number": 35,
+    "question": "Depletion of the ozone layer will result in the earth’s surface receiving more",
+    "options": {"A":"gamma rays","B":"infra-red rays","C":"ultraviolet rays","D":"X-rays"},
+    "correct_answer": "C",
+    "explanation": "Stratospheric ozone absorbs harmful UV."
+  },
+  {
+    "number": 36,
+    "question": "Use the list: I. Cotton stainer II. Honeybee III. Termite IV. Weevil. The insects whose activities are both beneficial and harmful to humans are",
+    "options": {"A":"I and II","B":"II and III","C":"II and IV","D":"III and IV"},
+    "correct_answer": "B",
+    "explanation": "Honeybees pollinate (benefit) but can sting; termites recycle nutrients but damage wood."
+  },
+  {
+    "number": 37,
+    "question": "From the same list, which insect destroys grains?",
+    "options": {"A":"I","B":"II","C":"III","D":"IV"},
+    "correct_answer": "D",
+    "explanation": "Weevils are notorious grain pests."
+  },
+  {
+    "number": 38,
+    "question": "Conservation of natural resources does not",
+    "options": {"A":"maintain a balanced ecosystem","B":"preserve the beauty of nature","C":"attract tourists","D":"threaten the survival of species"},
+    "correct_answer": "D",
+    "explanation": "Conservation protects species rather than threatening them."
+  },
+  {
+    "number": 39,
+    "question": "A company was prohibited from producing bags made from natural leopard skin. This conserves",
+    "options": {"A":"land","B":"water","C":"wildlife","D":"minerals"},
+    "correct_answer": "C",
+    "explanation": "Ban protects endangered wildlife."
+  },
+  {
+    "number": 40,
+    "question": "Which of the following substances is not a conservable natural resource?",
+    "options": {"A":"Mineral","B":"Air","C":"Soil","D":"Water"},
+    "correct_answer": "A",
+    "explanation": "Mineral deposits are non-renewable and once extracted are consumed; context here contrasts with cyclical resources like air/water/soil in ecosystems."
+  },
+  {
+    "number": 41,
+    "question": "A child that can receive blood donation from anybody belongs to blood group",
+    "options": {"A":"O","B":"A","C":"B","D":"AB"},
+    "correct_answer": "D",
+    "explanation": "AB is the universal recipient."
+  },
+  {
+    "number": 42,
+    "question": "Variation which exhibits a wide range from one extreme to the other is",
+    "options": {"A":"phenotypic variation","B":"discontinuous variation","C":"continuous variation","D":"genotypic variation"},
+    "correct_answer": "C",
+    "explanation": "Continuous variation shows a spectrum (e.g., height)."
+  },
+  {
+    "number": 43,
+    "question": "Measurements of height and weight of students in a class show",
+    "options": {"A":"discontinuous variation","B":"continuous variation","C":"shortness is more prevalent","D":"fatness is less prevalent"},
+    "correct_answer": "B",
+    "explanation": "Both traits vary continuously."
+  },
+  {
+    "number": 44,
+    "question": "Which statement about chromosomes is correct?",
+    "options": {"A":"All chromosomes of a species are the same shape","B":"The number present in a species is constant","C":"They are neatly arranged in cytoplasm","D":"They bear ribosomes on outer membranes"},
+    "correct_answer": "B",
+    "explanation": "Chromosome number is species-specific (in somatic cells)."
+  },
+  {
+    "number": 45,
+    "question": "Which of the following diseases can be inherited?",
+    "options": {"A":"Pneumonia","B":"Whooping cough","C":"Sickle-cell anaemia","D":"Malaria"},
+    "correct_answer": "C",
+    "explanation": "Sickle-cell anaemia is genetic (autosomal recessive)."
+  },
+  {
+    "number": 46,
+    "question": "The diagram shows a cross between plants A and B. If the F1 generation are plants with high yield and resistance, the genotype of F1 is",
+    "options": {"A":"YYRR","B":"YyRr","C":"yyRr","D":"yyrr"},
+    "correct_answer": "B",
+    "explanation": "Cross of YYrr × yyRR gives YyRr (all hybrids) showing dominant high yield (Y) and resistance (R).",
+    "image": "smarttutor/public/data/image/biology2020_q46.png",
+    "extra_images": ["smarttutor/public/data/image/biology2020_q46explanation.png"]
+  },
+  {
+    "number": 47,
+    "question": "The process that gave rise to the F1 generation in the cross shown is",
+    "options": {"A":"self-fertilization","B":"cross-fertilization","C":"out-breeding","D":"test cross"},
+    "correct_answer": "B",
+    "explanation": "Pollen from one plant fertilized ovules of another (cross).",
+    "image": "smarttutor/public/data/image/biology2020_q47.png"
+  },
+  {
+    "number": 48,
+    "question": "Replication of DNA molecules is catalysed by the enzyme",
+    "options": {"A":"polymerase","B":"ptyalin","C":"pepsin","D":"amylase"},
+    "correct_answer": "A",
+    "explanation": "DNA polymerases synthesize new DNA strands."
+  },
+  {
+    "number": 49,
+    "question": "Who proposed the theory of evolution by natural selection?",
+    "options": {"A":"Darwin","B":"Lamarck","C":"Aristotle","D":"Linnaeus"},
+    "correct_answer": "A",
+    "explanation": "Charles Darwin (with Alfred Wallace) proposed natural selection."
+  },
+  {
+    "number": 50,
+    "question": "Which statement best explains why termites swarm at night?",
+    "options": {"A":"Light is not necessary for swarming","B":"They avoid day-flying birds","C":"Light destroys their wings","D":"They can only see in the dark"},
+    "correct_answer": "B",
+    "explanation": "Night swarming reduces predation risk (e.g., from birds)."
+  }
+]

@@ -1,0 +1,544 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following describes a trial balance?",
+    "options": {
+      "A": "It is a special account",
+      "B": "It is a list of balances in the books",
+      "C": "It reveals the financial position of a business",
+      "D": "It shows all the entries in the books of a business"
+    },
+    "answer": "B",
+    "explanation": "A trial balance is a bookkeeping or accounting report that lists the balances in each of an organization's general ledger accounts."
+  },
+  {
+    "number": 2,
+    "question": "Which of the following is not a feature of accounting information?",
+    "options": {
+      "A": "Affordability",
+      "B": "Timeliness",
+      "C": "Accuracy",
+      "D": "Completeness"
+    },
+    "answer": "A",
+    "explanation": "Relevance: information makes a difference in decision making. Reliability: information is verifiable, factual, and neutral. Comparability: information can be used to compare different entities. Consistency: information is consistently presented from year to year."
+  },
+  {
+    "number": 3,
+    "question": "Which of the following is the equation for determining net profit or loss from the records of a firm?",
+    "options": {
+      "A": "Closing Capital - Drawings - Capital Introduced",
+      "B": "Opening Capital + Drawings - Closing Capital",
+      "C": "Closing Capital + Opening Capital - Drawings",
+      "D": "Closing Capital + Drawings - Opening Capital"
+    },
+    "answer": "C",
+    "explanation": "Net income or net loss equals total revenues minus total expenses for an accounting period. If revenues > expenses, it's net income; otherwise, net loss."
+  },
+  {
+    "number": 4,
+    "question": "Purchase invoice is first entered in the",
+    "options": {
+      "A": "Purchases Account",
+      "B": "Cash Book",
+      "C": "Sales Journal",
+      "D": "Purchases Journal"
+    },
+    "answer": "A",
+    "explanation": "Purchases account is a general ledger account recording inventory purchases. Purchase journal is used only for credit purchases."
+  },
+  {
+    "number": 5,
+    "question": "Assets acquired is recorded by debiting _______?",
+    "options": {
+      "A": "Asset Account, Crediting Cash Account",
+      "B": "Cash Account, Crediting Asset Account",
+      "C": "Purchase of Business Account, Crediting Sale of Business Account",
+      "D": "Asset Account, Crediting Purchase of Business Account"
+    },
+    "answer": "A",
+    "explanation": "Debit the asset account by the asset's cost, credit the cash account by the amount paid."
+  },
+  {
+    "number": 6,
+    "question": "Goods returned to a supplier is",
+    "options": {
+      "A": "Debited to returns outward account",
+      "B": "Credited to returns outwards account",
+      "C": "Debited to returns inwards account",
+      "D": "Credited to returns inwards account"
+    },
+    "answer": "B",
+    "explanation": "Goods returned outwards are credited because they leave the business; first entry debits accounts receivable and credits purchases returns."
+  },
+  {
+    "number": 7,
+    "question": "Which of the following is not a real account?",
+    "options": {
+      "A": "Plant account",
+      "B": "Salaries account",
+      "C": "Creditors account",
+      "D": "Trading account"
+    },
+    "answer": "B",
+    "explanation": "Real accounts include Cash, Accounts Receivable, Fixed Assets, Accounts Payable, Retained Earnings. Salaries account is nominal."
+  },
+  {
+    "number": 8,
+    "question": "The accounting ledger for goods sold on credit are debit",
+    "options": {
+      "A": "debtors account, credit sales account",
+      "B": "creditors account, credit sales account",
+      "C": "sales account, credit debtors account",
+      "D": "sales account, credit creditors account"
+    },
+    "answer": "A",
+    "explanation": "For credit sales: debit debtors (increase in receivables), credit sales account (increase in revenue)."
+  },
+  {
+    "number": 9,
+    "question": "Which of the following is not a book of original entry?",
+    "options": {
+      "A": "Sales journal",
+      "B": "Purchases account",
+      "C": "Cash account",
+      "D": "Return inwards journal"
+    },
+    "answer": "B",
+    "explanation": "Books of original entry include Sales journal, Purchases journal, Returns inwards/outwards, Cash book, General ledger. Purchases account is a ledger account."
+  },
+  {
+    "number": 10,
+    "question": "What is a ledger entry for the sale of plant and machinery on credit to Wilson?",
+    "options": {
+      "A": "Credit sales account and debit cash account",
+      "B": "Credit plant and machinery account and debit Wilson's account",
+      "C": "Credit sales account and debit Wilson's Account",
+      "D": "Credit plant and machinery account and debit cash account"
+    },
+    "answer": "C",
+    "explanation": "Credit sales account and debit debtor account (Wilson) records sale on credit."
+  },
+  {
+    "number": 11,
+    "question": "Discount received account is a",
+    "options": {
+      "A": "Real account",
+      "B": "Personal account",
+      "C": "Nominal account",
+      "D": "Profit and loss account"
+    },
+    "answer": "C",
+    "explanation": "Nominal accounts relate to losses, expenses, income or gains, and are closed at year-end."
+  },
+  {
+    "number": 12,
+    "question": "Which of the following accounts has a credit balance?",
+    "options": {
+      "A": "Capital",
+      "B": "Cash",
+      "C": "Drawings",
+      "D": "Premises"
+    },
+    "answer": "A",
+    "explanation": "Liabilities and capital normally have credit balances; assets have debit balances."
+  },
+  {
+    "number": 13,
+    "question": "The accounting entry to correct sales day book overcast is?",
+    "options": {
+      "A": "Debit sales account and credit debtors account",
+      "B": "Debit suspense account and credit sales account",
+      "C": "Debit debtors account and credit suspense account",
+      "D": "Debit sales account and credit suspense account"
+    },
+    "answer": "D",
+    "explanation": "An overcast in sales day book: debit sales account and credit suspense account to correct the error temporarily."
+  },
+  {
+    "number": 14,
+    "question": "Which of the following expresses the accounting equation?",
+    "options": {
+      "A": "Capital + assets = liabilities",
+      "B": "Assets - liabilities = Capital",
+      "C": "Liabilities + Current Assets = Fixed assets",
+      "D": "Liabilities - Capital = Current assets"
+    },
+    "answer": "B",
+    "explanation": "Basic accounting equation: Assets - Liabilities = Capital."
+  },
+  {
+    "number": 15,
+    "question": "When the invoice of a customer is overcast, the supplier will send to him a",
+    "options": {
+      "A": "Cheque",
+      "B": "Payment voucher",
+      "C": "Debit note",
+      "D": "Credit note"
+    },
+    "answer": "D",
+    "explanation": "A credit note notifies the customer of an excess payment due to an overcast invoice."
+  },
+  {
+    "number": 16,
+    "question": "Unpresented cheques are cheques_________",
+    "options": {
+      "A": "That have been recorded in the cash book but not by the bank",
+      "B": "That have been received by the bank, but not recorded in the cash book",
+      "C": "Returned by the bank",
+      "D": "Written but not handed over to customers"
+    },
+    "answer": "A",
+    "explanation": "Unpresented cheques: issued by the business and recorded in cash book but not yet cleared by the bank."
+  },
+  {
+    "number": 17,
+    "question": "The cost of putting goods into a saleable condition is charged to",
+    "options": {
+      "A": "Balance sheet",
+      "B": "Trial balance",
+      "C": "Profit and loss account",
+      "D": "Trading account"
+    },
+    "answer": "C",
+    "explanation": "Profit and loss account includes costs of materials, labor, and expenses to make goods saleable."
+  },
+  {
+    "number": 18,
+    "question": "Which of the following is not a method of depreciating fixed assets?",
+    "options": {
+      "A": "Revaluation",
+      "B": "Straight Line",
+      "C": "Diminishing balance",
+      "D": "Obsolescence"
+    },
+    "answer": "D",
+    "explanation": "Depreciation methods include Straight-line, Double declining balance, Units of production, Sum of years digits, Revaluation."
+  },
+  {
+    "number": 19,
+    "question": "In preparing a profit and loss account, a decrease in provision for doubtful debts accounts is treated as",
+    "options": {
+      "A": "Current liability",
+      "B": "Expenses",
+      "C": "Income",
+      "D": "Current asset"
+    },
+    "answer": "C",
+    "explanation": "Decrease in provision for doubtful debts is added as income in the profit and loss account."
+  },
+  {
+    "number": 20,
+    "question": "The process of using sales ledger balance to cancel off purchases ledger balance is",
+    "options": {
+      "A": "Balancing",
+      "B": "Set off",
+      "C": "Reconciliation",
+      "D": "Cancelling"
+    },
+    "answer": "B",
+    "explanation": "Set-off is the settlement of mutual debt between creditor and debtor through offsetting transaction claims."
+  },
+  {
+    "number": 21,
+    "question": "Which of the following items is found in the sales ledger control account?",
+    "options": {
+      "A": "Discount received",
+      "B": "Total credit purchases",
+      "C": "Discount allowed",
+      "D": "Returns outwards"
+    },
+    "answer": "C",
+    "explanation": "Discount allowed is granted to buyers and appears in the sales ledger control account."
+  },
+  {
+    "number": 22,
+    "question": "The total of the returns outwards journal is posted to the",
+    "options": {
+      "A": "Credit side of the returns outwards book",
+      "B": "Debit side of the returns outwards account",
+      "C": "Debit side of the purchases returns book",
+      "D": "Credit side of the returns outwards account"
+    },
+    "answer": "D",
+    "explanation": "Returns outwards journal totals are credited to the returns outwards account to record goods leaving the business."
+  },
+  {
+    "number": 23,
+    "question": "Which of the following is not revealed by a firm's accounting records?",
+    "options": {
+      "A": "Profit of a period",
+      "B": "Quality of labour force",
+      "C": "Credit worthiness",
+      "D": "Value of assets"
+    },
+    "answer": "B",
+    "explanation": "Accounting records include records of assets, liabilities, monetary transactions, ledgers, journals, and supporting documents. Quality of labour force is not included."
+  },
+  {
+    "number": 24,
+    "question": "Use the following information: Stock Motor Car Creditors 1/7/10 D1,460 3,600 600 30/6/11 D4,200 3,200 700. Drawings during the year amounted to D1,500. Opening capital is",
+    "options": {
+      "A": "D5,660",
+      "B": "D5,060",
+      "C": "D4,460",
+      "D": "D2,960"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 25,
+    "question": "Use the following information: Stock Motor Car Creditors 1/7/10 D1,460 3,600 600 30/6/11 D4,200 3,200 700. Drawings during the year amounted to D1,500. Closing capital is",
+    "options": {
+      "A": "D8,100",
+      "B": "D7,400",
+      "C": "D6,700",
+      "D": "D5,200"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "Use the following information: Stock Motor Car Creditors 1/7/10 D1,460 3,600 600 30/6/11 D4,200 3,200 700. Drawings during the year amounted to D1,500. Net profit for the year is",
+    "options": {
+      "A": "D12,260",
+      "B": "D3,740",
+      "C": "D2,440",
+      "D": "D2,040"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 27,
+    "question": "In the balance sheet of a social club, subscription owing is treated as a",
+    "options": {
+      "A": "Current liability",
+      "B": "Current asset",
+      "C": "Tangible asset",
+      "D": "Long term liability"
+    },
+    "answer": "B",
+    "explanation": "Outstanding subscription is unpaid amount from previous years, shown on the assets side of the balance sheet."
+  },
+  {
+    "number": 28,
+    "question": "The accounting concept that allows the cost of kitchen cutlery to be expensed, though it will be used for more than one year is",
+    "options": {
+      "A": "Materiality",
+      "B": "Accrual",
+      "C": "Going concern",
+      "D": "Business Entity"
+    },
+    "answer": "A",
+    "explanation": "Materiality allows ignoring minor expenses if the impact on financial statements is negligible."
+  },
+  {
+    "number": 29,
+    "question": "The accounting concept that assumes that a business will continue operating for an indefinite period is",
+    "options": {
+      "A": "Business entity",
+      "B": "Going concern",
+      "C": "Consistency",
+      "D": "Duality"
+    },
+    "answer": "B",
+    "explanation": "Going concern assumes the business will continue operations in the future and not be forced to liquidate."
+  },
+  {
+    "number": 30,
+    "question": "The accounting concept that states that a firm's financial affairs must be separated from that of the owner's private transactions is",
+    "options": {
+      "A": "Business entity",
+      "B": "Going concern",
+      "C": "Consistency",
+      "D": "Duality"
+    },
+    "answer": "A",
+    "explanation": "Business entity concept records business transactions separately from owners' personal transactions."
+  },
+  {
+    "number": 31,
+    "question": "Goodwill is recognized in partnership accounts when",
+    "options": {
+      "A": "The business makes a huge profit",
+      "B": "The business has good customer relationship",
+      "C": "A partner is dormant",
+      "D": "A new partner is admitted"
+    },
+    "answer": "D",
+    "explanation": "Goodwill arises when a new partner is admitted and consideration is paid for the firm's reputation."
+  },
+  {
+    "number": 32,
+    "question": "In which of the following is not stated in the partnership agreement?",
+    "options": {
+      "A": "Profit sharing ratio",
+      "B": "Interest on capital",
+      "C": "Interest on fixed asset",
+      "D": "Purpose of partnership"
+    },
+    "answer": "D",
+    "explanation": "Partnership agreements include ownership, profit division, decision making, but not the purpose of partnership as a fixed item."
+  },
+  {
+    "number": 33,
+    "question": "In which of the following accounts is interest on partners capital found?",
+    "options": {
+      "A": "Profit and Loss",
+      "B": "Trading",
+      "C": "Income surplus",
+      "D": "Profit and Loss appropriation"
+    },
+    "answer": "D",
+    "explanation": "Profit and Loss Appropriation Account shows distribution of profits among partners, including interest on capital."
+  },
+  {
+    "number": 34,
+    "question": "Use the following information: Capital Drawings Ade(N)40,000 10,000 Bola(N)30,000 15,000. Interest on drawing is 5%; profit is shared equally. Ade's share of profit is",
+    "options": {
+      "A": "N5,500",
+      "B": "N4,250",
+      "C": "N2,750",
+      "D": "N1,250"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 35,
+    "question": "Use the following information: Capital Drawings Ade(N)40,000 10,000 Bola(N)30,000 15,000. Interest on drawing is 5%; profit is shared equally. Bola's share of profit is",
+    "options": {
+      "A": "N4,500",
+      "B": "N4,250",
+      "C": "N3,000",
+      "D": "N2,750"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 36,
+    "question": "Mr White acquired Mr Black's business for GH¢ 410,000. The total assets were GH¢ 670,000 and liabilities amounted to GH¢ 320,000. How much was paid for goodwill?",
+    "options": {
+      "A": "GH¢ 350,000",
+      "B": "GH¢ 260,000",
+      "C": "GH¢ 90,000",
+      "D": "GH¢ 60,000"
+    },
+    "answer": "D",
+    "explanation": "Assets minus liabilities = 350,000; purchase price 410,000 minus 350,000 = 60,000 goodwill."
+  },
+  {
+    "number": 37,
+    "question": "The document which sets out the internal arrangement for the proper management of a company is the",
+    "options": {
+      "A": "Prospectus",
+      "B": "Article of association",
+      "C": "Memorandum of association",
+      "D": "Certificate of incorporation"
+    },
+    "answer": "B",
+    "explanation": "Articles of association define regulations for company operations and internal management."
+  },
+  {
+    "number": 38,
+    "question": "A person who has applied to purchase shares in a company is referred to as ?",
+    "options": {
+      "A": "A promoter",
+      "B": "A subscriber",
+      "C": "An allottee",
+      "D": "An underwriter"
+    },
+    "answer": "B",
+    "explanation": "Subscribers apply to buy company shares either publicly or privately."
+  },
+  {
+    "number": 39,
+    "question": "Which of the following expenses is allocated according to the floor area?",
+    "options": {
+      "A": "Wages and Salaries",
+      "B": "Rent and Rates",
+      "C": "Canteen Expenses",
+      "D": "Discount allowed"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 40,
+    "question": "Goods stolen at the branch is debited to",
+    "options": {
+      "A": "Defalcations account",
+      "B": "Branch stock account",
+      "C": "Branch adjustment account",
+      "D": "Branch debtors account"
+    },
+    "answer": "A",
+    "explanation": "Defalcation refers to theft or misappropriation of funds; account records stolen goods."
+  },
+  {
+    "number": 41,
+    "question": "Which of the following is a source of revenue for a local government?",
+    "options": {
+      "A": "Personal income tax",
+      "B": "Company registration fees",
+      "C": "Royalties",
+      "D": "Market tolls"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 42,
+    "question": "The instrument used to release fund which the minister of finance has earlier withheld is",
+    "options": {
+      "A": "Reserve expenditure warrant",
+      "B": "Supplementary general warrant",
+      "C": "Provisional general warrant",
+      "D": "Supplementary statutory warrant"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 43,
+    "question": "Which of the following relates to cash basis of accounting?",
+    "options": {
+      "A": "Accruals and prepayments are considered",
+      "B": "Debtors and creditors are recorded",
+      "C": "Fixed assets are written off in the year of purchase",
+      "D": "Profits are maximized"
+    },
+    "answer": "A",
+    "explanation": "Cash basis records revenue and expenses only when cash is received or paid."
+  },
+  {
+    "number": 44,
+    "question": "Which of the following is found on the credit side of a partnership's appropriation of profit account?",
+    "options": {
+      "A": "Interest on capital",
+      "B": "Interest on drawings",
+      "C": "Share of profit",
+      "D": "Drawings"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 45,
+    "question": "Which of the following is a spreadsheet application?",
+    "options": {
+      "A": "Excel",
+      "B": "Word",
+      "C": "Internet",
+      "D": "Windows"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 46,
+    "question": "The quality of output information depends on the",
+    "options": {
+      "A": "Quality of input data",
+      "B": "Time of processing",
+      "C": "Speed of processing",
+      "D": "Quantity of output service"
+    },
+    "answer": "A",
+    "explanation": "Output quality depends directly on the quality of input data and processing methods."
+  }
+]

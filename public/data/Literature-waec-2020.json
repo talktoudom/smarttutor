@@ -1,0 +1,572 @@
+[
+  {
+    "number": 1,
+    "question": "The Main Character in a Play or Novel is the ____________",
+    "options": {
+      "A": "Protagonist",
+      "B": "Narrator",
+      "C": "Villain",
+      "D": "Antagonist"
+    },
+    "answer": "A",
+    "explanation": "A protagonist is the leading character of a story. The protagonist is at the center of the story, makes key decisions, and experiences the consequences of those decisions."
+  },
+  {
+    "number": 2,
+    "question": "A dramatic performance with ONLY bodily movements and no speech is a _____________",
+    "options": {
+      "A": "Farce",
+      "B": "Mime",
+      "C": "Slapstick",
+      "D": "Burlesque"
+    },
+    "answer": "B",
+    "explanation": "Mime is the art or genre of conveying a story by bodily or facial movements without speech."
+  },
+  {
+    "number": 3,
+    "question": "Before a play is performed, it is ___________",
+    "options": {
+      "A": "Auditioned",
+      "B": "Applauded",
+      "C": "Rehearsed",
+      "D": "Recited"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "A play that moves the audience to pity and fear is a ____________",
+    "options": {
+      "A": "Comedy",
+      "B": "Farce",
+      "C": "Pantomime",
+      "D": "Tragedy"
+    },
+    "answer": "D",
+    "explanation": "Aristotle defined tragedy as a form of drama centered on human suffering to evoke pity and fear."
+  },
+  {
+    "number": 5,
+    "question": "A Sonnet has a final couplet when it has___________",
+    "options": {
+      "A": "A sestet",
+      "B": "An octave",
+      "C": "Two sestets",
+      "D": "Three quatrains"
+    },
+    "answer": "D",
+    "explanation": "The English sonnet consists of three quatrains and a final couplet."
+  },
+  {
+    "number": 6,
+    "question": "He is my most beloved enemy illustrates__________",
+    "options": {
+      "A": "Synecdoche",
+      "B": "Oxymoron",
+      "C": "Metonymy",
+      "D": "Litotes"
+    },
+    "answer": "B",
+    "explanation": "An oxymoron combines contradictory terms, such as 'beloved enemy'."
+  },
+  {
+    "number": 7,
+    "question": "The cast appears at the end of a play for the ___________-",
+    "options": {
+      "A": "Musical",
+      "B": "Curtain Call",
+      "C": "Intermission",
+      "D": "Introduction"
+    },
+    "answer": "B",
+    "explanation": "A curtain call occurs when performers return to the stage to be recognized by the audience."
+  },
+  {
+    "number": 8,
+    "question": "Diction is a writer's choice of___________-",
+    "options": {
+      "A": "Style",
+      "B": "Syntax",
+      "C": "Rhythm",
+      "D": "Words"
+    },
+    "answer": "D",
+    "explanation": "Diction refers to the choice of words used by a writer."
+  },
+  {
+    "number": 9,
+    "question": "A poem which celebrates simple country life is___________",
+    "options": {
+      "A": "A dirge",
+      "B": "An ode",
+      "C": "An epic",
+      "D": "A pastoral"
+    },
+    "answer": "D",
+    "explanation": "A pastoral poem celebrates rural life and nature."
+  },
+  {
+    "number": 10,
+    "question": "The lines illustrate__________",
+    "options": {
+      "A": "Epitaph",
+      "B": "Epigram",
+      "C": "Apostrophe",
+      "D": "Allusion"
+    },
+    "answer": "C",
+    "explanation": "Apostrophe is the addressing of an abstract idea or absent entity."
+  },
+  {
+    "number": 11,
+    "question": "Hamartia, in a literary work refers to a hero's_________",
+    "options": {
+      "A": "Tragic flaw",
+      "B": "Inordinate ambition",
+      "C": "Strength of character",
+      "D": "Good works"
+    },
+    "answer": "A",
+    "explanation": "Hamartia is the tragic flaw that leads to the downfall of a hero."
+  },
+  {
+    "number": 12,
+    "question": "The dominant device used is___________-",
+    "options": {
+      "A": "Paradox",
+      "B": "Pun",
+      "C": "Chiasmus",
+      "D": "Zeugma"
+    },
+    "answer": "B",
+    "explanation": "A pun exploits multiple meanings of a word for effect."
+  },
+  {
+    "number": 13,
+    "question": "A short play perfomed during the pause between the acts of a longer play is____________-",
+    "options": {
+      "A": "An Interlude",
+      "B": "An epilogue",
+      "C": "A prologue",
+      "D": "An interval"
+    },
+    "answer": "A",
+    "explanation": "An interlude is a short performance between acts."
+  },
+  {
+    "number": 14,
+    "question": "Weeping Willow illustrates________",
+    "options": {
+      "A": "Dramatic Monologue",
+      "B": "Pathetic Fallacy",
+      "C": "Transferred epithet",
+      "D": "Dramatic Irony"
+    },
+    "answer": "B",
+    "explanation": "Pathetic fallacy attributes human emotions to nature."
+  },
+  {
+    "number": 15,
+    "question": "The predominant figure of speech in the extract is____________",
+    "options": {
+      "A": "Oxymoron",
+      "B": "Personification",
+      "C": "Contrast",
+      "D": "Paradox"
+    },
+    "answer": "B",
+    "explanation": "Personification gives human qualities to non-human objects."
+  },
+  {
+    "number": 16,
+    "question": "The extract is about____________",
+    "options": {
+      "A": "An earthquake",
+      "B": "A flood",
+      "C": "An explosion",
+      "D": "A storm"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "The effect of the extract is conveyed through the use of___________",
+    "options": {
+      "A": "Antithesis",
+      "B": "Parallelism",
+      "C": "Conceit",
+      "D": "Climax"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 18,
+    "question": "Illustrates_________",
+    "options": {
+      "A": "Oxymoron",
+      "B": "Alliteration",
+      "C": "Synecdoche",
+      "D": "Repetition"
+    },
+    "answer": "B",
+    "explanation": "Alliteration is the repetition of initial consonant sounds."
+  },
+  {
+    "number": 19,
+    "question": "The eight-line part of a Petrarchan sonnet is the________________",
+    "options": {
+      "A": "Quatrain",
+      "B": "Octave",
+      "C": "Octameter",
+      "D": "Quartet"
+    },
+    "answer": "B",
+    "explanation": "The octave is the first eight lines of a Petrarchan sonnet."
+  },
+  {
+    "number": 20,
+    "question": "The metrical beat in the poem is___________",
+    "options": {
+      "A": "Anapaestic",
+      "B": "Dactylic",
+      "C": "Trochaic",
+      "D": "Iambic"
+    },
+    "answer": "D",
+    "explanation": "Iambic meter consists of unstressed followed by stressed syllables."
+  },
+  {
+    "number": 21,
+    "question": "The expression door hugged the couple illustrates_________",
+    "options": {
+      "A": "Euphemism",
+      "B": "Personification",
+      "C": "Litotes",
+      "D": "Onomatopoeia"
+    },
+    "answer": "B",
+    "explanation": "Personification attributes human actions to non-human objects."
+  },
+  {
+    "number": 22,
+    "question": "The narrative technique is___________",
+    "options": {
+      "A": "First person",
+      "B": "Stream of consciousness",
+      "C": "Third person",
+      "D": "Interior monologue"
+    },
+    "answer": "B",
+    "explanation": "Stream of consciousness depicts the continuous flow of thoughts."
+  },
+  {
+    "number": 23,
+    "question": "How would he explain it to himself? exemplifies________",
+    "options": {
+      "A": "Hyperbole",
+      "B": "Parallelism",
+      "C": "Rhetorical question",
+      "D": "Understatement"
+    },
+    "answer": "C",
+    "explanation": "A rhetorical question emphasizes a point without expecting an answer."
+  },
+  {
+    "number": 24,
+    "question": "The writer's attitude towards James is ONE of ______",
+    "options": {
+      "A": "Sympathy",
+      "B": "Distrust",
+      "C": "Support",
+      "D": "Disapproval"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 25,
+    "question": "The setting is_____________",
+    "options": {
+      "A": "The couple's home",
+      "B": "A modern hotel",
+      "C": "The airport",
+      "D": "A school"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 26,
+    "question": "The mood of the persona is one of___________",
+    "options": {
+      "A": "Contempt",
+      "B": "Hilarity",
+      "C": "Despondency",
+      "D": "Hopefulness"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "The theme of the poem is_______",
+    "options": {
+      "A": "Love in the garden",
+      "B": "The acceptance",
+      "C": "The rising moon",
+      "D": "Unrequited Love"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 28,
+    "question": "The envy of the persona's friends is expressed in the __________",
+    "options": {
+      "A": "Avid touch",
+      "B": "Clipped wings",
+      "C": "Green and Frosty eyes",
+      "D": "Song-filled air pocket"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 29,
+    "question": "Line 2 is in iambic___________",
+    "options": {
+      "A": "Trimether",
+      "B": "Tetrameter",
+      "C": "Pentameter",
+      "D": "Hexameter"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 30,
+    "question": "The last line illustrates___________",
+    "options": {
+      "A": "Parallelism",
+      "B": "Contrast",
+      "C": "Hyperbole",
+      "D": "Metaphor"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 31,
+    "question": "Just before this, Iago advises Othello to____________",
+    "options": {
+      "A": "Stay there",
+      "B": "Go in",
+      "C": "Show concern",
+      "D": "Be fair"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 32,
+    "question": "By Janus is_____________",
+    "options": {
+      "A": "Flashback",
+      "B": "Foregrounding",
+      "C": "An allusion",
+      "D": "Euphemism"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "The news Othello receives is that he must___________",
+    "options": {
+      "A": "Set sail for Cyprus",
+      "B": "Reconcile the Brabantio",
+      "C": "Prepare a Military strategy",
+      "D": "Appear before the council"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 34,
+    "question": "Duke is in council that night because of_____________",
+    "options": {
+      "A": "Brabantio's complaint",
+      "B": "Iago's demotion",
+      "C": "The Turkish threat",
+      "D": "Cassio's Dismissal as Lieutenant"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 35,
+    "question": "Later on, Brabantio accuses Othello of___________",
+    "options": {
+      "A": "Being unfair to Iago",
+      "B": "Instigating a brawl",
+      "C": "Stealing his daughter",
+      "D": "Being a Knave"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 36,
+    "question": "The speaker is_________",
+    "options": {
+      "A": "Brabantio",
+      "B": "Duke",
+      "C": "Montano",
+      "D": "Lodovico"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 37,
+    "question": "He is responding to_________",
+    "options": {
+      "A": "Montano",
+      "B": "Iago",
+      "C": "Roderigo",
+      "D": "Brabantio"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 38,
+    "question": "The setting is_____________-",
+    "options": {
+      "A": "A council chamber",
+      "B": "Venice, a street",
+      "C": "Another street outside the Sagittary",
+      "D": "The citadel of cyprus"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 39,
+    "question": "These lovers refers to_________",
+    "options": {
+      "A": "Iago and Emilia",
+      "B": "Cassio and Bianca",
+      "C": "Roderigo and Desdemona",
+      "D": "Othello and Desdemona"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 40,
+    "question": "The expression lay a sentence means _________",
+    "options": {
+      "A": "Decide who is guilty",
+      "B": "Offer criticism",
+      "C": "Give advice",
+      "D": "Speak politely"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 41,
+    "question": "Othello is brought to the scene because___________",
+    "options": {
+      "A": "Iago is drunk",
+      "B": "A bell has been rung",
+      "C": "People are fighting",
+      "D": "Cassio has stabbed Montano"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 42,
+    "question": "The underlined expression refers to the____________",
+    "options": {
+      "A": "Intervention of the storm in the war",
+      "B": "Return of the victorious army to Cyprus",
+      "C": "Killing of Roderigo by Iago",
+      "D": "Stabbing of Montano by Cassio"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 43,
+    "question": "In \"Who began this\" This refers to the ______________",
+    "options": {
+      "A": "Theft",
+      "B": "War",
+      "C": "Bell",
+      "D": "Brawl"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 44,
+    "question": "To Othello, Iago is________________",
+    "options": {
+      "A": "Sincere",
+      "B": "A negligent guard",
+      "C": "Untrustworthy",
+      "D": "A loyal senator"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 45,
+    "question": "The major consequence of the brawl is that___________",
+    "options": {
+      "A": "Montano is killed",
+      "B": "Roderigo demands his money back",
+      "C": "Cassio is dismissed",
+      "D": "Iago is given charge of the city"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 46,
+    "question": "The speaker is__________---",
+    "options": {
+      "A": "Iago",
+      "B": "Desdemona",
+      "C": "Cassio",
+      "D": "Emilia"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 47,
+    "question": "The speaker is addressing__________",
+    "options": {
+      "A": "Othello",
+      "B": "Montano",
+      "C": "Duke",
+      "D": "Roderigo"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 48,
+    "question": "The speech is in response to___________",
+    "options": {
+      "A": "The allegation that the speaker has lied about Desdemona",
+      "B": "Iago's disdain for Othello",
+      "C": "Othello's suspicion that Cassio and Desdemona are lovers",
+      "D": "Brabantio's rejection of his daughter"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 49,
+    "question": "The line \"Remove your thought, It doth abuse your bosom\" Is best paraphrased ______________",
+    "options": {
+      "A": "You are not wise",
+      "B": "Do not kill yourself",
+      "C": "You are ungrateful",
+      "D": "You demean yourself by thinking so"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 50,
+    "question": "The character being spoken of is described as___________",
+    "options": {
+      "A": "Unhappy",
+      "B": "Virtuous",
+      "C": "Generous",
+      "D": "Wretched"
+    },
+    "answer": "B"
+  }
+]

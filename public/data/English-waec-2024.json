@@ -1,0 +1,974 @@
+[
+  {
+    "number": 1,
+    "question": "Abdul's contribution at the meeting was seen by many as invaluable but the chairman said it was ________",
+    "options": {
+      "A": "insincere",
+      "B": "useless",
+      "C": "impossible",
+      "D": "preposterous"
+    },
+    "answer": "B",
+    "explanation": "Invaluable ≈ extremely useful; opposite is ‘useless’."
+  },
+  {
+    "number": 2,
+    "question": "The boy may be culpable but his brother is surely ______.",
+    "options": {
+      "A": "innocent",
+      "B": "ignorant",
+      "C": "accountable",
+      "D": "honest"
+    },
+    "answer": "A",
+    "explanation": "Culpable = deserving blame; opposite is ‘innocent’."
+  },
+  {
+    "number": 3,
+    "question": "Our class teacher used to be rigid in his opinions but he is now ______ of other people's views.",
+    "options": {
+      "A": "wary",
+      "B": "critical",
+      "C": "apprise",
+      "D": "tolerant"
+    },
+    "answer": "D",
+    "explanation": "Rigid = inflexible; opposite is ‘tolerant’."
+  },
+  {
+    "number": 4,
+    "question": "Some workers were quite affable at the meeting but their leader was rather ______.",
+    "options": {
+      "A": "guarded",
+      "B": "caution",
+      "C": "suspicious",
+      "D": "antagonistic"
+    },
+    "answer": "D",
+    "explanation": "Affable = friendly; opposite is ‘antagonistic’."
+  },
+  {
+    "number": 5,
+    "question": "The driver believed he would be castigated by all the passengers but he was ______.",
+    "options": {
+      "A": "encouraged",
+      "B": "exonerated",
+      "C": "commended",
+      "D": "released"
+    },
+    "answer": "C",
+    "explanation": "Castigate = severely criticise; opposite here is ‘commended’ (praised)."
+  },
+  {
+    "number": 6,
+    "question": "The manager was eulogised for his speech while his assistant was ________",
+    "options": {
+      "A": "discouraged",
+      "B": "criticised",
+      "C": "appraised",
+      "D": "denounced"
+    },
+    "answer": "B",
+    "explanation": "Eulogise = praise highly; opposite is ‘criticise’."
+  },
+  {
+    "number": 7,
+    "question": "Some people are generous towards strangers, while others are _______ towards them.",
+    "options": {
+      "A": "indifferent",
+      "B": "sympathetic",
+      "C": "nasty",
+      "D": "mean"
+    },
+    "answer": "D",
+    "explanation": "Generous ↔ mean."
+  },
+  {
+    "number": 8,
+    "question": "The baby who had all along been calm suddenly became ________.",
+    "options": {
+      "A": "restless",
+      "B": "hungry",
+      "C": "angry",
+      "D": "cheerful"
+    },
+    "answer": "A",
+    "explanation": "Calm ↔ restless."
+  },
+  {
+    "number": 9,
+    "question": "While Ade is ______, his wife is quite self-effacing.",
+    "options": {
+      "A": "aggressive",
+      "B": "lousy",
+      "C": "conceited",
+      "D": "unfriendly"
+    },
+    "answer": "C",
+    "explanation": "Self-effacing = modest; opposite is ‘conceited’."
+  },
+  {
+    "number": 10,
+    "question": "Bakary is a prudent husband while Musa is ______.",
+    "options": {
+      "A": "mean",
+      "B": "extravagant",
+      "C": "thoughtful",
+      "D": "mindless"
+    },
+    "answer": "B",
+    "explanation": "Prudent ↔ extravagant (wasteful)."
+  },
+  {
+    "number": 11,
+    "question": "The incumbent chairman won the election by a ______ of twenty votes.",
+    "options": {
+      "A": "surplus",
+      "B": "concensus",
+      "C": "space",
+      "D": "margin"
+    },
+    "answer": "D",
+    "explanation": "Standard collocation: ‘margin of twenty votes’."
+  },
+  {
+    "number": 12,
+    "question": "Since all items on the agenda had been discussed, the meeting was ______.",
+    "options": {
+      "A": "dismissed",
+      "B": "suspended",
+      "C": "adjourned",
+      "D": "dissolved"
+    },
+    "answer": "C",
+    "explanation": "Adjourn = close temporarily after business."
+  },
+  {
+    "number": 13,
+    "question": "The police explained that all the aggrieved persons should seek ______ in the court of law.",
+    "options": {
+      "A": "redress",
+      "B": "litigation",
+      "C": "address",
+      "D": "restoration"
+    },
+    "answer": "A",
+    "explanation": "Seek redress = seek remedy/compensation."
+  },
+  {
+    "number": 14,
+    "question": "Our principal has a large _____ of cows.",
+    "options": {
+      "A": "gang",
+      "B": "herd",
+      "C": "skein",
+      "D": "flock"
+    },
+    "answer": "B",
+    "explanation": "Collective noun for cows: herd."
+  },
+  {
+    "number": 15,
+    "question": "The first storey building in Nigeria stands as a historic ______.",
+    "options": {
+      "A": "effigy",
+      "B": "artefact",
+      "C": "monument",
+      "D": "edifice"
+    },
+    "answer": "C",
+    "explanation": "Monument captures the historic/commemorative sense."
+  },
+  {
+    "number": 16,
+    "question": "I returned from the vacation refreshed and _______.",
+    "options": {
+      "A": "rejuvenated",
+      "B": "revived",
+      "C": "reloaded",
+      "D": "remodelled"
+    },
+    "answer": "A",
+    "explanation": "Rejuvenated best fits ‘refreshed’ from vacation."
+  },
+  {
+    "number": 17,
+    "question": "She was advised to see a _______ because she had an unusual skin disease.",
+    "options": {
+      "A": "cardiologist",
+      "B": "dermatologist",
+      "C": "gynaecologist",
+      "D": "ophthalmologist"
+    },
+    "answer": "B",
+    "explanation": "Skin specialist = dermatologist."
+  },
+  {
+    "number": 18,
+    "question": "The doctor's _____ was that the patient was suffering from cancer.",
+    "options": {
+      "A": "prediction",
+      "B": "prescription",
+      "C": "diagnosis",
+      "D": "analysis"
+    },
+    "answer": "C",
+    "explanation": "Medical determination = diagnosis."
+  },
+  {
+    "number": 19,
+    "question": "Tom's father gave him a valuable gift as an ______ to make him work harder in school.",
+    "options": {
+      "A": "incentive",
+      "B": "attraction",
+      "C": "interest",
+      "D": "offer"
+    },
+    "answer": "A",
+    "explanation": "Incentive = motivation/encouragement."
+  },
+  {
+    "number": 20,
+    "question": "We have not yet heard the weather ______.",
+    "options": {
+      "A": "forecast",
+      "B": "broadcast",
+      "C": "prediction",
+      "D": "announcement"
+    },
+    "answer": "A",
+    "explanation": "Correct term: weather forecast."
+  },
+  {
+    "number": 21,
+    "question": "Ojo was cautioned not to jangle the old man's nerve. This means that Ojo was cautioned not to",
+    "options": {
+      "A": "harass the old man",
+      "B": "annoy the old man",
+      "C": "disturb the old man",
+      "D": "tease the old man"
+    },
+    "answer": "B",
+    "explanation": "To jangle someone’s nerve = to annoy them."
+  },
+  {
+    "number": 22,
+    "question": "Amina was completely swept off her feet the first time she met Gabriel. This means that she",
+    "options": {
+      "A": "fell deeply in love",
+      "B": "was pleasantly surprised",
+      "C": "trusted him completely",
+      "D": "became utterly confused"
+    },
+    "answer": "A",
+    "explanation": "Swept off one’s feet = strongly/romantically attracted."
+  },
+  {
+    "number": 23,
+    "question": "His response showed that he kept abreast of events in the country. This means that he was",
+    "options": {
+      "A": "mindful of events",
+      "B": "involved in events",
+      "C": "well-informed about events",
+      "D": "curious about events"
+    },
+    "answer": "C",
+    "explanation": "Keep abreast of = stay well-informed."
+  },
+  {
+    "number": 24,
+    "question": "Our school is the last but one on that road. This means that the school is",
+    "options": {
+      "A": "the very last building",
+      "B": "one of the last buildings",
+      "C": "the one after the last",
+      "D": "the one before the last"
+    },
+    "answer": "D",
+    "explanation": "Last but one = the one before the last."
+  },
+  {
+    "number": 25,
+    "question": "The new shopping plaza is easy on the eye. This means that the shopping plaza is",
+    "options": {
+      "A": "grandiose",
+      "B": "cool",
+      "C": "attractive",
+      "D": "expensive"
+    },
+    "answer": "C",
+    "explanation": "Easy on the eye = attractive."
+  },
+  {
+    "number": 26,
+    "question": "That nonchalant attitude of Jonah irks me. This means that Jonah's attitude",
+    "options": {
+      "A": "baffles me",
+      "B": "irritates me",
+      "C": "amazes me",
+      "D": "amuses me"
+    },
+    "answer": "B",
+    "explanation": "Irk = irritate/annoy."
+  },
+  {
+    "number": 27,
+    "question": "A good friend is supposed to be with you through thick and thin. This means that a good friend should",
+    "options": {
+      "A": "be prepared for any eventuality",
+      "B": "stand by you in good times and bad times",
+      "C": "accompany you everywhere you go",
+      "D": "always advise you"
+    },
+    "answer": "B",
+    "explanation": "Through thick and thin = in good and bad times."
+  },
+  {
+    "number": 28,
+    "question": "Willy has been under the weather for some days. This means that Willy has been",
+    "options": {
+      "A": "sad",
+      "B": "ill",
+      "C": "in the rain",
+      "D": "outside the country"
+    },
+    "answer": "B",
+    "explanation": "Under the weather = ill/unwell."
+  },
+  {
+    "number": 29,
+    "question": "Taya was beaten at his own game. This means that",
+    "options": {
+      "A": "Taya's strategies were leaked",
+      "B": "Taya missed the target",
+      "C": "Taya forgot his own tactics",
+      "D": "Taya's methods were used to defeat him"
+    },
+    "answer": "D",
+    "explanation": "Beaten at his own game = defeated by his own methods."
+  },
+  {
+    "number": 30,
+    "question": "We never believed that Father would pull through that fever. This means that we did not believe that he would",
+    "options": {
+      "A": "recover from the sickness",
+      "B": "acquire immunity to the fever",
+      "C": "die from the sickness",
+      "D": "suffer for so long"
+    },
+    "answer": "A",
+    "explanation": "Pull through = recover."
+  },
+  {
+    "number": 31,
+    "question": "It is apparent that John damaged the desk.",
+    "options": {
+      "A": "noticed",
+      "B": "evident",
+      "C": "recognised",
+      "D": "acknowledged"
+    },
+    "answer": "B",
+    "explanation": "Apparent ≈ evident/obvious."
+  },
+  {
+    "number": 32,
+    "question": "Some of the merchant's goods were impounded by the customs officers.",
+    "options": {
+      "A": "intercepted",
+      "B": "delayed",
+      "C": "confiscated",
+      "D": "screened"
+    },
+    "answer": "C",
+    "explanation": "Impounded ≈ confiscated (seized by authority)."
+  },
+  {
+    "number": 33,
+    "question": "My trust in Abah suddenly began to wane.",
+    "options": {
+      "A": "dissipate",
+      "B": "disappear",
+      "C": "deteriorate",
+      "D": "decrease"
+    },
+    "answer": "D",
+    "explanation": "Wane = decrease/decline."
+  },
+  {
+    "number": 34,
+    "question": "Some believe it is ominous for the owl to perch on the roof of a house.",
+    "options": {
+      "A": "forbidden",
+      "B": "portentous",
+      "C": "prophetic",
+      "D": "suspicious"
+    },
+    "answer": "B",
+    "explanation": "Ominous ≈ portentous (foreboding)."
+  },
+  {
+    "number": 35,
+    "question": "The new shopping mall is on the fringe of the town.",
+    "options": {
+      "A": "limit",
+      "B": "outside",
+      "C": "middle",
+      "D": "edge"
+    },
+    "answer": "D",
+    "explanation": "Fringe = edge/border."
+  },
+  {
+    "number": 36,
+    "question": "The supervisor spurned the offer of help from the cleaner.",
+    "options": {
+      "A": "rebuffed",
+      "B": "denied",
+      "C": "defied",
+      "D": "refuted"
+    },
+    "answer": "A",
+    "explanation": "Spurn = reject with disdain; rebuff = reject brusquely."
+  },
+  {
+    "number": 37,
+    "question": "I have eventually found the book.",
+    "options": {
+      "A": "actually",
+      "B": "lately",
+      "C": "presently",
+      "D": "finally"
+    },
+    "answer": "D",
+    "explanation": "Eventually = finally (after some time)."
+  },
+  {
+    "number": 38,
+    "question": "It is not good for a child to be unduly inquisitive.",
+    "options": {
+      "A": "naughty",
+      "B": "playful",
+      "C": "curious",
+      "D": "troublesome"
+    },
+    "answer": "C",
+    "explanation": "Inquisitive = curious (overly so)."
+  },
+  {
+    "number": 39,
+    "question": "Kofi is rather audacious; he jumps off high fences.",
+    "options": {
+      "A": "daring",
+      "B": "smart",
+      "C": "active",
+      "D": "agile"
+    },
+    "answer": "A",
+    "explanation": "Audacious = bold/daring."
+  },
+  {
+    "number": 40,
+    "question": "The criminal approached the crowd menacingly.",
+    "options": {
+      "A": "stealthily",
+      "B": "cunningly",
+      "C": "calculatedly",
+      "D": "threateningly"
+    },
+    "answer": "D",
+    "explanation": "Menacingly = threateningly."
+  },
+  {
+    "number": 41,
+    "question": "He said that they ______ painting the house by then.",
+    "options": {
+      "A": "will have finished",
+      "B": "would have finished",
+      "C": "will finish",
+      "D": "would finish"
+    },
+    "answer": "B",
+    "explanation": "Reported speech future perfect → would have finished."
+  },
+  {
+    "number": 42,
+    "question": "I will wear my ______ dress to the dance.",
+    "options": {
+      "A": "blue silk new",
+      "B": "blue new silk",
+      "C": "new blue silk",
+      "D": "silk blue new"
+    },
+    "answer": "C",
+    "explanation": "Order: age → colour → material → noun."
+  },
+  {
+    "number": 43,
+    "question": "If I _____ an eagle, I would fly to distant lands.",
+    "options": {
+      "A": "was",
+      "B": "were",
+      "C": "am",
+      "D": "be"
+    },
+    "answer": "B",
+    "explanation": "Subjunctive ‘were’ for unreal conditionals."
+  },
+  {
+    "number": 44,
+    "question": "The teacher needs ______ to write the note on the chalkboard.",
+    "options": {
+      "A": "chalks",
+      "B": "a chalk",
+      "C": "some chalk",
+      "D": "many chalks"
+    },
+    "answer": "C",
+    "explanation": "‘Chalk’ is uncountable → ‘some chalk’."
+  },
+  {
+    "number": 45,
+    "question": "The man said that he ________.",
+    "options": {
+      "A": "had eaten there the previous day",
+      "B": "ate here yesterday",
+      "C": "has eaten there before",
+      "D": "had eaten there yesterday"
+    },
+    "answer": "A",
+    "explanation": "Reported speech time/tense shift."
+  },
+  {
+    "number": 46,
+    "question": "To be healthy, we need to eat a _______ diet every day.",
+    "options": {
+      "A": "balanced",
+      "B": "complete",
+      "C": "mixed",
+      "D": "delicious"
+    },
+    "answer": "A",
+    "explanation": "Collocation: ‘balanced diet’."
+  },
+  {
+    "number": 47,
+    "question": "I can rustle _____ an omelette – at least.",
+    "options": {
+      "A": "out",
+      "B": "up",
+      "C": "on",
+      "D": "off"
+    },
+    "answer": "B",
+    "explanation": "Phrasal verb: ‘rustle up’ = prepare quickly."
+  },
+  {
+    "number": 48,
+    "question": "Banku was ______ unhappy after the fight.",
+    "options": {
+      "A": "very",
+      "B": "too",
+      "C": "much",
+      "D": "such"
+    },
+    "answer": "A",
+    "explanation": "‘Very unhappy’ is the natural collocation."
+  },
+  {
+    "number": 49,
+    "question": "Everything would be _____ cheaper in the sales.",
+    "options": {
+      "A": "greatly",
+      "B": "considerably",
+      "C": "strongly",
+      "D": "most"
+    },
+    "answer": "B",
+    "explanation": "‘Considerably cheaper’ is idiomatic."
+  },
+  {
+    "number": 50,
+    "question": "The boot of my new car was ______ in the accident.",
+    "options": {
+      "A": "cracked",
+      "B": "dented",
+      "C": "chipped",
+      "D": "marked"
+    },
+    "answer": "B",
+    "explanation": "Car body panels get ‘dented’."
+  },
+  {
+    "number": 51,
+    "question": "Parents should create an environment _____ their children can grow.",
+    "options": {
+      "A": "in which",
+      "B": "what",
+      "C": "from where",
+      "D": "in that"
+    },
+    "answer": "A",
+    "explanation": "‘An environment in which…’."
+  },
+  {
+    "number": 52,
+    "question": "Parents should create an environment _____ their children can grow.",
+    "options": {
+      "A": "in which",
+      "B": "what",
+      "C": "from where",
+      "D": "in that"
+    },
+    "answer": "A",
+    "explanation": "Same as Q51."
+  },
+  {
+    "number": 53,
+    "question": "In spite of their shortcomings, we cannot _____ admire them.",
+    "options": {
+      "A": "yet",
+      "B": "though",
+      "C": "but",
+      "D": "however"
+    },
+    "answer": "C",
+    "explanation": "Fixed phrase: ‘cannot but admire’."
+  },
+  {
+    "number": 54,
+    "question": "Amadi's plan _____ at the last moment.",
+    "options": {
+      "A": "fell down",
+      "B": "fell on",
+      "C": "fell through",
+      "D": "fell off"
+    },
+    "answer": "C",
+    "explanation": "‘Fall through’ = fail."
+  },
+  {
+    "number": 55,
+    "question": "You think I am hungry, ______?",
+    "options": {
+      "A": "am I",
+      "B": "don't you",
+      "C": "aren't I",
+      "D": "isn't I"
+    },
+    "answer": "B",
+    "explanation": "Question tag for ‘You think…’ → ‘don’t you?’"
+  },
+  {
+    "number": 56,
+    "question": "Maria ______ tears when she was told that she failed the final examination.",
+    "options": {
+      "A": "broke to",
+      "B": "broke up",
+      "C": "broke with",
+      "D": "broke into"
+    },
+    "answer": "D",
+    "explanation": "‘Broke into tears’ = suddenly started crying."
+  },
+  {
+    "number": 57,
+    "question": "Jide _____ before I arrived.",
+    "options": {
+      "A": "could have eat",
+      "B": "had eaten",
+      "C": "must had eaten",
+      "D": "have eaten"
+    },
+    "answer": "B",
+    "explanation": "Past perfect before another past action."
+  },
+  {
+    "number": 58,
+    "question": "He claimed to be an expert, but he knew next to ______ about it.",
+    "options": {
+      "A": "anything",
+      "B": "nothing",
+      "C": "something",
+      "D": "everything"
+    },
+    "answer": "B",
+    "explanation": "‘Know next to nothing’."
+  },
+  {
+    "number": 59,
+    "question": "_____ the textbooks, he advised his daughter to face her studies.",
+    "options": {
+      "A": "Having being to buy",
+      "B": "Having bought",
+      "C": "Having buying",
+      "D": "Having been bought"
+    },
+    "answer": "B",
+    "explanation": "Correct participle phrase."
+  },
+  {
+    "number": 60,
+    "question": "Deficiency ____ just one essential vitamin may cause illness.",
+    "options": {
+      "A": "on",
+      "B": "in",
+      "C": "from",
+      "D": "for"
+    },
+    "answer": "B",
+    "explanation": "‘Deficiency in’."
+  },
+  {
+    "number": 61,
+    "question": "This is the ______ he has submitted his assignment since joining the class.",
+    "options": {
+      "A": "early",
+      "B": "later",
+      "C": "earliest",
+      "D": "lately"
+    },
+    "answer": "C",
+    "explanation": "Meaning ‘the very first/soonest time’ → ‘earliest’."
+  },
+  {
+    "number": 62,
+    "question": "It is wise to ______ with what one has rather than go borrowing.",
+    "options": {
+      "A": "make out",
+      "B": "make up",
+      "C": "make do",
+      "D": "make over"
+    },
+    "answer": "C",
+    "explanation": "‘Make do with’."
+  },
+  {
+    "number": 63,
+    "question": "The teacher was _______ hasty in meting out punishment.",
+    "options": {
+      "A": "more",
+      "B": "much",
+      "C": "scarcely",
+      "D": "somewhat"
+    },
+    "answer": "D",
+    "explanation": "‘Somewhat hasty’ fits natural tone."
+  },
+  {
+    "number": 64,
+    "question": "Everybody should treat their parents with respect, _______?",
+    "options": {
+      "A": "should they",
+      "B": "shouldn't they",
+      "C": "shouldn't we",
+      "D": "should we"
+    },
+    "answer": "B",
+    "explanation": "Correct tag is ‘shouldn’t they?’"
+  },
+  {
+    "number": 65,
+    "question": "The experienced clerk found herself at ________.",
+    "options": {
+      "A": "a crossroad",
+      "B": "some crossroads",
+      "C": "a crossroads",
+      "D": "the crossroad"
+    },
+    "answer": "C",
+    "explanation": "Fixed idiom: ‘at a crossroads’."
+  },
+  {
+    "number": 66,
+    "question": "We are playing ____ the problems of the company.",
+    "options": {
+      "A": "off",
+      "B": "up",
+      "C": "out",
+      "D": "down"
+    },
+    "answer": "D",
+    "explanation": "‘Play down’ = minimise."
+  },
+  {
+    "number": 67,
+    "question": "You _______ have walked home alone so late at night.",
+    "options": {
+      "A": "would not",
+      "B": "might not",
+      "C": "ought not to",
+      "D": "need not to"
+    },
+    "answer": "C",
+    "explanation": "Correct structure: ‘ought not to’."
+  },
+  {
+    "number": 68,
+    "question": "Did you notice that the _______ had been removed?",
+    "options": {
+      "A": "price's tag",
+      "B": "price tag",
+      "C": "prices tag",
+      "D": "prices' tag"
+    },
+    "answer": "B",
+    "explanation": "Compound noun without apostrophe."
+  },
+  {
+    "number": 69,
+    "question": "One has to be careful of ____ friends.",
+    "options": {
+      "A": "his",
+      "B": "their",
+      "C": "your",
+      "D": "one's"
+    },
+    "answer": "D",
+    "explanation": "With ‘one’, use possessive ‘one’s’."
+  },
+  {
+    "number": 70,
+    "question": "It is mandatory that consumables should have _____ dates.",
+    "options": {
+      "A": "sell-by",
+      "B": "sell-out",
+      "C": "sell-off",
+      "D": "sell-on"
+    },
+    "answer": "A",
+    "explanation": "Correct term: ‘sell-by date’."
+  },
+  {
+    "number": 71,
+    "question": "The __71__ of the local government chairman would soon elapse.",
+    "options": {
+      "A": "period",
+      "B": "reign",
+      "C": "tenure",
+      "D": "era"
+    },
+    "answer": "C",
+    "explanation": "‘Tenure’ is the period in office. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 72,
+    "question": "This will commence with the selection of __72__ by registered political parties…",
+    "options": {
+      "A": "candidates",
+      "B": "aspirants",
+      "C": "applicants",
+      "D": "competitors"
+    },
+    "answer": "A",
+    "explanation": "Parties select official ‘candidates’. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 73,
+    "question": "…who will present their __73__ to the public…",
+    "options": {
+      "A": "promise",
+      "B": "speech",
+      "C": "mandate",
+      "D": "manifestoes"
+    },
+    "answer": "D",
+    "explanation": "They present ‘manifestoes’. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 74,
+    "question": "The process of __74__ for votes has a timeframe.",
+    "options": {
+      "A": "lobbying",
+      "B": "canvassing",
+      "C": "buying",
+      "D": "driving"
+    },
+    "answer": "B",
+    "explanation": "‘Canvassing’ = soliciting votes. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 75,
+    "question": "Voting is usually done by universal __75__…",
+    "options": {
+      "A": "suffrage",
+      "B": "right",
+      "C": "charter",
+      "D": "declaration"
+    },
+    "answer": "A",
+    "explanation": "Universal ‘suffrage’. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 76,
+    "question": "…which means that every citizen above eighteen is __76__ to vote…",
+    "options": {
+      "A": "recommended",
+      "B": "approved",
+      "C": "eligible",
+      "D": "suitable"
+    },
+    "answer": "C",
+    "explanation": "‘Eligible’ to vote. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 77,
+    "question": "On the day of the election, the voters will go to the polling __77__…",
+    "options": {
+      "A": "booths",
+      "B": "boxes",
+      "C": "stations",
+      "D": "compartments"
+    },
+    "answer": "C",
+    "explanation": "People vote at polling ‘stations’. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 78,
+    "question": "…go through the voter's register for __78__ before casting their votes…",
+    "options": {
+      "A": "endorsement",
+      "B": "accreditation",
+      "C": "validation",
+      "D": "approval"
+    },
+    "answer": "B",
+    "explanation": "‘Accreditation’ = verification. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 79,
+    "question": "The counting of votes will be done by the __79__ under the supervision of party agents.",
+    "options": {
+      "A": "presiding officer",
+      "B": "returning officer",
+      "C": "registration officer",
+      "D": "electoral agent"
+    },
+    "answer": "A",
+    "explanation": "Presiding officer counts at the station. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 80,
+    "question": "At the end of the exercise, the winner will be __80__.",
+    "options": {
+      "A": "chosen",
+      "B": "appointed",
+      "C": "announced",
+      "D": "called"
+    },
+    "answer": "C",
+    "explanation": "The winner is ‘announced’. Election passage context: tenure → candidates → manifestoes → canvassing → universal suffrage → eligible voters → polling stations → accreditation → presiding officer counts → winner announced."
+  },
+  {
+    "number": 81,
+    "question": "Don't judge the boy ______ his past.",
+    "options": {
+      "A": "from",
+      "B": "at",
+      "C": "by",
+      "D": "for"
+    },
+    "answer": "C",
+    "explanation": "Idiom: ‘judge by’ (not from/at/for)."
+  }
+]

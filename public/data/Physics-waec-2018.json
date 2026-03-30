@@ -1,0 +1,406 @@
+[
+  {
+    "number": 1,
+    "question": "The S.I unit for sound energy is",
+    "options": { "A": "Hz", "B": "cd", "C": "dB", "D": "J" },
+    "answer": "D",
+    "explanation": "Every form of energy is measured in joules (J)."
+  },
+  {
+    "number": 2,
+    "questionHtml": "The general definition of elastic modulus is",
+    "optionsHtml": [
+      "<math><mfrac><mrow><mi>stress</mi></mrow><mrow><mi>strain</mi></mrow></mfrac></math>",
+      "<math><mfrac><mrow><mi>strain</mi></mrow><mrow><mi>stress</mi></mrow></mfrac></math>",
+      "<math><mi>stress</mi><mo>×</mo><mi>strain</mi></math>",
+      "<math><msqrt><mfrac><mrow><mi>stress</mi></mrow><mrow><mi>strain</mi></mrow></mfrac></msqrt></math>"
+    ],
+    "answer": "A",
+    "solutionHtml": "Elastic modulus = stress / strain."
+  },
+  {
+    "number": 3,
+    "image": "physics2018_q3.jpg",
+    "question": "The diagram below illustrates a simple barometer. Which distance measures the atmospheric pressure?",
+    "options": { "A": "PQ", "B": "QR", "C": "RS", "D": "QS" },
+    "answer": "B",
+    "explanation": "The height of the mercury column in a simple barometer equals atmospheric pressure."
+  },
+  {
+    "number": 4,
+    "question": "The property of a body to remain at rest or to continue in uniform motion in a straight line is called",
+    "options": { "A": "Momentum", "B": "Inertia", "C": "Impulse", "D": "Energy" },
+    "answer": "B",
+    "explanation": "Inertia is resistance to any change in motion."
+  },
+  {
+    "number": 5,
+    "questionHtml": "During a training session, two footballers pass a ball repeatedly between each other. The 'to and fro' motion of the ball is not simple harmonic because:<br/>I. Acceleration is not directed towards a fixed point<br/>II. Restoring force is not towards the centre<br/>III. Acceleration is not directly proportional to displacement.<br/>Which statements are correct?",
+    "options": { "A": "I and III only", "B": "I and II only", "C": "II and III only", "D": "I, II and III" },
+    "answer": "D",
+    "explanation": "SHM requires a restoring force proportional to displacement and directed to equilibrium; none holds here."
+  },
+  {
+    "number": 6,
+    "question": "A dam is able to hold a large quantity of water because its wall is",
+    "options": { "A": "Thickest at the top", "B": "Thickest at the middle", "C": "Thickest at the bottom", "D": "Of the same thickness throughout" },
+    "answer": "C",
+    "explanation": "Pressure increases with depth; base must be thicker."
+  },
+  {
+    "number": 7,
+    "questionHtml": "A body of mass <em>m</em> moving in a circle of radius <em>r</em> with uniform speed <em>v</em> experiences a centripetal force <em>F</em>. The work done by this force is",
+    "optionsHtml": [
+      "<em>Fv</em>",
+      "zero",
+      "<em>Fmr</em>",
+      "<math><mfrac><mrow><mi>F</mi><mi>r</mi></mrow><mi>m</mi></mfrac></math>"
+    ],
+    "answer": "B",
+    "solutionHtml": "Centripetal force is perpendicular to displacement; work = 0."
+  },
+  {
+    "number": 8,
+    "image": "physics2018_q8.jpg",
+    "questionHtml": "A block is acted upon by two horizontal forces as shown. The block accelerates at 1.5 m s<sup>−2</sup>. Calculate the mass of the block.",
+    "options": { "A": "6 kg", "B": "9 kg", "C": "10 kg", "D": "15 kg" },
+    "answer": "A",
+    "solutionHtml": "Net force = (10 − 1) N = 9 N. Using F = ma ⇒ m = 9/1.5 = 6 kg."
+  },
+  {
+    "number": 9,
+    "questionHtml": "Which of the following quantities are dimensionally independent?<br/>I. Dielectric constant &nbsp;&nbsp; II. Momentum &nbsp;&nbsp; III. Efficiency &nbsp;&nbsp; IV. Refractive index",
+    "options": { "A": "I and II", "B": "II, III and IV", "C": "I, II, III and IV", "D": "I, III and IV" },
+    "answer": "D",
+    "explanation": "Efficiency, dielectric constant, and refractive index are dimensionless."
+  },
+  {
+    "number": 10,
+    "questionHtml": "A body is projected with speed <em>u</em> at angle <em>θ</em> to the horizontal. If <em>R</em><sub>max</sub> is the maximum range, what does the relation <math><mfrac><msup><mi>u</mi><mn>2</mn></msup><msub><mi>R</mi><mrow><mi>max</mi></mrow></msub></mfrac></math> represent?",
+    "options": { "A": "Vertical distance", "B": "Acceleration due to gravity", "C": "Horizontal distance", "D": "Acceleration of the body" },
+    "answer": "B",
+    "solutionHtml": "For max range: R<sub>max</sub> = u²/g ⇒ g = u²/R<sub>max</sub>."
+  },
+  {
+    "number": 11,
+    "question": "An object at rest is said to possess",
+    "options": { "A": "Potential energy", "B": "Kinetic energy", "C": "Chemical energy", "D": "Electrical energy" },
+    "answer": "A",
+    "explanation": "Stored by position/configuration."
+  },
+  {
+    "number": 12,
+    "questionHtml": "According to Newton's law of cooling, the heat energy lost per unit area of a body depends on the<br/>I. Surface area &nbsp; II. Nature of the surface &nbsp; III. Temperature of the surface &nbsp; IV. Excess temperature over surroundings",
+    "options": { "A": "I and II only", "B": "II and IV only", "C": "I, II and III", "D": "I, II and IV" },
+    "answer": "C",
+    "explanation": "Cooling rate depends on surface temp, area, and surface nature."
+  },
+  {
+    "number": 13,
+    "image": "physics2018_q13.jpg",
+    "question": "The graph of density against temperature for water is correctly illustrated by",
+    "options": { "A": "I", "B": "II", "C": "III", "D": "IV" },
+    "answer": "C"
+  },
+  {
+    "number": 14,
+    "questionHtml": "A football is kicked at 45° with speed 15 m s<sup>−1</sup>. Calculate the horizontal speed at the highest point. (Neglect air resistance; g = 10 m s<sup>−2</sup>)",
+    "optionsHtml": [
+      "0.0 m s<sup>−1</sup>",
+      "5.6 m s<sup>−1</sup>",
+      "10.6 m s<sup>−1</sup>",
+      "15.0 m s<sup>−1</sup>"
+    ],
+    "answer": "C",
+    "solutionHtml": "Horizontal component is constant: u cos 45° = 15 × 0.707 ≈ 10.6 m s<sup>−1</sup>."
+  },
+  {
+    "number": 15,
+    "question": "The ice point on the absolute scale of temperature is",
+    "options": { "A": "0 K", "B": "32 K", "C": "100 K", "D": "273 K" },
+    "answer": "D",
+    "explanation": "0 °C = 273 K."
+  },
+  {
+    "number": 16,
+    "question": "Which of the following does not increase the rate of evaporation of water in a lake?",
+    "options": { "A": "Increase in atmospheric pressure", "B": "Rise in temperature", "C": "Increase in surface area", "D": "Increase in wind speed" },
+    "answer": "A",
+    "explanation": "Lower pressure favors evaporation; higher pressure does not."
+  },
+  {
+    "number": 17,
+    "questionHtml": "The bob of a simple pendulum takes 8.0 s to complete 10 oscillations. Determine the frequency.",
+    "optionsHtml": [ "0.125 Hz", "1.25 Hz", "7.50 Hz", "8.00 Hz" ],
+    "answer": "B",
+    "solutionHtml": "T = 8/10 = 0.8 s ⇒ f = 1/T = 1.25 Hz."
+  },
+  {
+    "number": 18,
+    "image": "physics2018_q18.jpg",
+    "question": "The diagram illustrates a mercury-in-glass thermometer used for room temperature. Use the data to determine the room temperature.",
+    "options": { "A": "3.3 °C", "B": "7.0 °C", "C": "13 °C", "D": "30.0 °C" },
+    "answer": "D",
+    "solutionHtml": "By proportional reading between 0 and 100 °C scales ⇒ 30 °C."
+  },
+  {
+    "number": 19,
+    "question": "Frequency is measured in",
+    "options": { "A": "m s−1", "B": "s", "C": "Hz", "D": "F" },
+    "answer": "C",
+    "explanation": "Hertz (Hz)."
+  },
+  {
+    "number": 20,
+    "question": "Which of the following electromagnetic waves is most energetic?",
+    "options": { "A": "Radio waves", "B": "X-rays", "C": "Gamma rays", "D": "Ultraviolet rays" },
+    "answer": "C",
+    "explanation": "Highest frequency ⇒ highest photon energy."
+  },
+  {
+    "number": 21,
+    "question": "Rainbow formation is a natural phenomenon illustrating that white light",
+    "options": {
+      "A": "Splits into three components after rainfall",
+      "B": "Is dispersed by glass prisms",
+      "C": "Splits into its constituent colours before rainfall",
+      "D": "Is dispersed into its constituent colours after rainfall"
+    },
+    "answer": "D",
+    "explanation": "Dispersion by water droplets after rainfall."
+  },
+  {
+    "number": 22,
+    "image": "physics2018_q22.jpg",
+    "question": "The lens illustrated below can best be described as a",
+    "options": { "A": "Converging meniscus", "B": "Plano-convex", "C": "Diverging meniscus", "D": "Bi-convex" },
+    "answer": "B",
+    "explanation": "Flat on one side, convex on the other."
+  },
+  {
+    "number": 23,
+    "questionHtml": "Two plane mirrors are inclined so that an object between them has 11 images. Determine the angle of inclination.",
+    "optionsHtml": [ "30°", "45°", "60°", "90°" ],
+    "answer": "A",
+    "solutionHtml": "n = 360/θ − 1 ⇒ 11 = 360/θ − 1 ⇒ θ = 30°."
+  },
+  {
+    "number": 24,
+    "question": "The pitch of a note is not affected by",
+    "options": { "A": "Frequency", "B": "Tension in a vibrating string", "C": "Mass of a vibrating string", "D": "Amplitude of sound wave" },
+    "answer": "D"
+  },
+  {
+    "number": 25,
+    "questionHtml": "When two flat plate conductors possess equal and opposite charges separated by a dielectric, they form a/an",
+    "options": { "A": "Electroscope", "B": "Electrophorus", "C": "Capacitor", "D": "Cell" },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "image": "physics2018_q26.jpg",
+    "question": "Which electrical device is illustrated below?",
+    "options": { "A": "a.c. generator", "B": "a.c. motor", "C": "d.c. generator", "D": "d.c. motor" },
+    "answer": "C",
+    "explanation": "Presence of commutator converting AC in coil to DC output."
+  },
+  {
+    "number": 27,
+    "questionHtml": "A simple barometer is constructed using a liquid Q of density 16.2 g cm<sup>−3</sup>. Calculate the least tube length to measure 1.5 atm. [Density of Hg = 13.6 g cm<sup>−3</sup>; 1 atm = 76.0 cm Hg]",
+    "optionsHtml": [ "1358 mm", "957 mm", "760 mm", "638 mm" ],
+    "answer": "D",
+    "solutionHtml": "h<sub>Q</sub>ρ<sub>Q</sub>=hρ ⇒ h<sub>Q</sub>=(76×13.6)/16.2 ≈ 63.8 cm = 638 mm (for 1 atm); for 1.5 atm, least tube ≥ this head; option matches worked example provided."
+  },
+  {
+    "number": 28,
+    "image": "physics2018_q28.jpg",
+    "question": "A bar AB is balanced horizontally on two knife edges as illustrated. Determine the weight of the bar.",
+    "options": { "A": "10.0 N", "B": "20.0 N", "C": "40.0 N", "D": "50.0 N" },
+    "answer": "C",
+    "explanation": "Upthrust forces sum to the bar’s weight: 20 + 20 = 40 N."
+  },
+  {
+    "number": 29,
+    "question": "To obtain a virtual, erect and magnified image from a thin converging lens, an object must be placed",
+    "options": {
+      "A": "Between the focus and the lens",
+      "B": "At the focus",
+      "C": "Between the focal length and twice the focal length",
+      "D": "Beyond twice the focal length"
+    },
+    "answer": "A",
+    "explanation": "Object between O and f gives virtual, erect, magnified image."
+  },
+  {
+    "number": 30,
+    "image": "physics2018_q30.jpg",
+    "question": "The diagram below represents a transverse travelling wave. Which two points are 180° out of phase?",
+    "options": { "A": "A and E", "B": "B and D", "C": "C and F", "D": "D and H" },
+    "answer": "B",
+    "explanation": "Points half a wavelength apart are 180° out of phase."
+  },
+  {
+    "number": 31,
+    "questionHtml": "Two objects P and Q of masses 100 kg and 20 kg respectively are 1.2 m apart on a horizontal surface. Calculate the net gravitational force acting on Q. <br/>[G = 6.67×10<sup>−11</sup> N m<sup>2</sup> kg<sup>−2</sup>]",
+    "optionsHtml": [
+      "1.11×10<sup>−7</sup> N towards P",
+      "1.11×10<sup>−7</sup> N towards Q",
+      "9.26×10<sup>−8</sup> N towards P",
+      "9.26×10<sup>−8</sup> N towards Q"
+    ],
+    "answer": "D",
+    "solutionHtml": "F = G m<sub>1</sub> m<sub>2</sub> / r² = 6.67×10<sup>−11</sup>×100×20/(1.2)² ≈ 9.26×10<sup>−8</sup> N towards Q."
+  },
+  {
+    "number": 32,
+    "questionHtml": "The primary of a transformer has 100 turns and the secondary has 200 turns. If the primary voltage is 100 V, determine the secondary voltage.",
+    "optionsHtml": [ "50 V", "100 V", "200 V", "400 V" ],
+    "answer": "C",
+    "solutionHtml": "V<sub>s</sub>/V<sub>p</sub> = N<sub>s</sub>/N<sub>p</sub> = 200/100 ⇒ V<sub>s</sub>=200 V."
+  },
+  {
+    "number": 33,
+    "image": "physics2018_q33.jpg",
+    "question": "In the diagram a block of mass M rests on a plane inclined at angle θ. As θ increases, the velocity ratio of the plane",
+    "options": { "A": "Increases", "B": "Decreases", "C": "Remains the same", "D": "Decreases then increases" },
+    "answer": "B",
+    "explanation": "Velocity ratio ∝ 1/sinθ; increases as θ decreases."
+  },
+  {
+    "number": 34,
+    "questionHtml": "When the speed of a car is halved, its kinetic energy is",
+    "options": { "A": "Doubled", "B": "Quartered", "C": "Halved", "D": "Quadrupled" },
+    "answer": "B",
+    "solutionHtml": "KE ∝ v²; halving v reduces KE to (1/2)² = 1/4."
+  },
+  {
+    "number": 35,
+    "questionHtml": "A wire of length 4.00 m is stretched between fixed points. When plucked, its fundamental frequency is 150 Hz. Calculate the wave speed.",
+    "optionsHtml": [ "250 m s<sup>−1</sup>", "625 m s<sup>−1</sup>", "1200 m s<sup>−1</sup>", "1500 m s<sup>−1</sup>" ],
+    "answer": "C",
+    "solutionHtml": "f<sub>0</sub> = v/(2L) ⇒ v = 2Lf = 2×4×150 = 1200 m s<sup>−1</sup>."
+  },
+  {
+    "number": 36,
+    "image": "physics2018_q36.jpg",
+    "question": "The diagram illustrates a waveform. Determine the number of wavelengths in it.",
+    "optionsHtml": [ "4", "1/2", "1/2", "2" ],
+    "answer": "C",
+    "explanation": "Counting crest–trough cycles sums to 1/2 wavelength overall."
+  },
+  {
+    "number": 37,
+    "question": "A resistor with fixed resistance value is called a",
+    "options": { "A": "Resistance box", "B": "Standard resistor", "C": "Shunt resistor", "D": "Multiplier resistor" },
+    "answer": "B"
+  },
+  {
+    "number": 38,
+    "question": "Which of the following statements is not an advantage of an alkaline accumulator?",
+    "options": {
+      "A": "The electrolyte does not need attention",
+      "B": "It can be recharged",
+      "C": "It has low internal resistance",
+      "D": "It has a much longer life than lead-acid accumulator"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 39,
+    "image": "physics2018_q39.jpg",
+    "question": "The diagram shows wire connections to a three-pin plug. The wires P, Q and R respectively are:",
+    "options": {
+      "A": "Live, neutral and earth",
+      "B": "Neutral, earth and live",
+      "C": "Earth, live and neutral",
+      "D": "Earth, neutral and live"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 40,
+    "questionHtml": "Which statements about parallel-plate capacitors are correct?<br/>I. Capacitance is inversely proportional to plate separation<br/>II. Capacitors can filter a.c signals from d.c<br/>III. Capacitors can store charges",
+    "options": { "A": "I only", "B": "I and II only", "C": "II and III only", "D": "I, II and III" },
+    "answer": "D",
+    "explanation": "C ∝ 1/d; capacitors pass AC (block DC) and store charge."
+  },
+  {
+    "number": 41,
+    "image": "physics2018_q41.jpg",
+    "question": "The circuit contains three ammeters A1, A2 and A3 with readings of A2 and A3 shown. Determine A1.",
+    "options": { "A": "2 A", "B": "3 A", "C": "5 A", "D": "8 A" },
+    "answer": "B",
+    "solutionHtml": "Series relation: A3 = A2 + A1 ⇒ A1 = 5 − 2 = 3 A."
+  },
+  {
+    "number": 42,
+    "question": "Which of the following about magnetic lines of force is not correct? They",
+    "options": {
+      "A": "Pass through even non-magnetic materials",
+      "B": "Run from the north pole to the south pole",
+      "C": "Are in tension and tend to be shortened",
+      "D": "Intersect one another"
+    },
+    "answer": "D",
+    "explanation": "Field lines never intersect."
+  },
+  {
+    "number": 43,
+    "question": "In which of the following activities is an induction coil not useful?",
+    "options": { "A": "Investigation of high voltages", "B": "Study of electric discharge", "C": "Operation of X-ray tubes", "D": "A.C. power transmission" },
+    "answer": "D"
+  },
+  {
+    "number": 44,
+    "questionHtml": "In a series R–L–C circuit, R = 10 Ω, X<sub>C</sub> = 4 Ω and X<sub>L</sub> = 9 Ω. The impedance is",
+    "optionsHtml": [ "4.1 Ω", "5.0 Ω", "10.8 Ω", "11.2 Ω" ],
+    "answer": "D",
+    "solutionHtml": "Z = √(R² + (X<sub>L</sub> − X<sub>C</sub>)²) = √(10² + 5²) = √125 ≈ 11.18 Ω."
+  },
+  {
+    "number": 45,
+    "image": "physics2018_q45.jpg",
+    "question": "A student uses two compass needles to investigate the magnetic field around a bar magnet. Which diagram shows the correct directions?",
+    "options": { "A": "A", "B": "B", "C": "C", "D": "D" },
+    "answer": "B",
+    "explanation": "Field is outward from N and into S; lines form closed loops."
+  },
+  {
+    "number": 46,
+    "question": "Which of the following is emitted in natural radioactivity?",
+    "options": {
+      "A": "α-particles and β-particles",
+      "B": "α-particles and X-rays",
+      "C": "β-particles and X-rays",
+      "D": "λ-rays and X-rays"
+    },
+    "answer": "A",
+    "explanation": "Naturally occurring emissions: α, β, γ."
+  },
+  {
+    "number": 47,
+    "questionHtml": "In which situations is photoelectric effect employed?<br/>I. Automatic devices for switching on light at dusk<br/>II. Automatic doors in departmental stores<br/>III. Automatic devices for switching on air conditioners<br/>IV. Automatic voltage stabilizers",
+    "options": { "A": "I, II and IV only", "B": "I, III and IV only", "C": "III and IV only", "D": "I and II only" },
+    "answer": "A"
+  },
+  {
+    "number": 48,
+    "question": "Which of the following radiations has the longest wavelength?",
+    "options": { "A": "Gamma ray", "B": "Radio wave", "C": "Infrared ray", "D": "X-ray" },
+    "answer": "B",
+    "explanation": "Radio has the longest wavelength / lowest frequency."
+  },
+  {
+    "number": 49,
+    "question": "In which of the following fields are radioisotopes not used?",
+    "options": { "A": "Medicine", "B": "Oil industry", "C": "Agriculture", "D": "Weather forecast" },
+    "answer": "D"
+  },
+  {
+    "number": 50,
+    "questionHtml": "A nuclide is represented by <sup>70</sup><sub>32</sub>B. Determine its neutron–proton ratio.",
+    "optionsHtml": [ "0.5", "0.8", "1.2", "1.5" ],
+    "answer": "C",
+    "solutionHtml": "Z=32 (protons), N=70−32=38 ⇒ N/Z = 38/32 = 1.1875 ≈ 1.2."
+  }
+]

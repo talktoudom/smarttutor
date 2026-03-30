@@ -1,0 +1,555 @@
+[
+  {
+    "number": 1,
+    "question": "A literary work which is intended to teach a moral lesson is __________",
+    "options": {
+      "A": "romantic",
+      "B": "didactic",
+      "C": "mimetic",
+      "D": "moralistic"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 2,
+    "question": "A short account of an interesting event is ________",
+    "options": {
+      "A": "a tale",
+      "B": "an anecdote",
+      "C": "an episode",
+      "D": "a story"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 3,
+    "question": "He is a citizen of no mean city illustrates _________",
+    "options": {
+      "A": "bathos",
+      "B": "euphemism",
+      "C": "metonymy",
+      "D": "litotes"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 4,
+    "question": "The introductory part of a play, a novel or a poem is the ________",
+    "options": {
+      "A": "epilogue",
+      "B": "plot",
+      "C": "setting",
+      "D": "prologue"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 5,
+    "question": "An elegy is a poem of ________",
+    "options": {
+      "A": "mourning",
+      "B": "complain",
+      "C": "hope",
+      "D": "joy"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 6,
+    "question": "The trees bowed their heads in shame illustrates ________",
+    "options": {
+      "A": "personification",
+      "B": "alliteration",
+      "C": "assonance",
+      "D": "paradox"
+    },
+    "answer": "A",
+    "explanation": "Personification is a literary device in which human qualities or emotions are attributed to non-human entities."
+  },
+  {
+    "number": 7,
+    "question": "A character whose actions are predictable in a literary work is _________",
+    "options": {
+      "A": "round character",
+      "B": "a flat character",
+      "C": "the hero",
+      "D": "the villain"
+    },
+    "answer": "B",
+    "explanation": "A flat character is one-dimensional and predictable, showing little or no development."
+  },
+  {
+    "number": 8,
+    "question": "A scene in fiction enacting past events is __________",
+    "options": {
+      "A": "allusion",
+      "B": "foreshadow",
+      "C": "flashback",
+      "D": "interlude"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 9,
+    "question": "Poetic licence is a term applied to a poet's _______",
+    "options": {
+      "A": "choice of word",
+      "B": "choice of characters",
+      "C": "restrictions in the use of language",
+      "D": "freedom in the use of language"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 10,
+    "question": "Milton! thou should'st be living at this hour. The literary device used is _________",
+    "options": {
+      "A": "aside",
+      "B": "apostrophe",
+      "C": "soliloquy",
+      "D": "suspense"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 11,
+    "question": "Here lie I, Martin Eliginbrodde / Have mercy on my soul, Lord God illustrates ______",
+    "options": {
+      "A": "epitaph",
+      "B": "elegy",
+      "C": "ballad",
+      "D": "dirge"
+    },
+    "answer": "A",
+    "explanation": "An epitaph is an inscription on a tombstone commemorating the dead."
+  },
+  {
+    "number": 12,
+    "question": "We live to die, we die to live is an example of _________",
+    "options": {
+      "A": "paradox",
+      "B": "hyperbole",
+      "C": "inversion",
+      "D": "oxymoron"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 13,
+    "question": "The poem beginning 'Here she lies, a pretty bud' is about a/an ___________",
+    "options": {
+      "A": "flower",
+      "B": "old woman",
+      "C": "little child",
+      "D": "traveller"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 14,
+    "question": "The persona's mood is one of ________",
+    "options": {
+      "A": "anger",
+      "B": "admiration",
+      "C": "indifference",
+      "D": "joy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "The rhyme pattern is ______",
+    "options": {
+      "A": "abc abc",
+      "B": "aa bb cc",
+      "C": "ab ab cc",
+      "D": "aa bc bc"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "A play in which characters act through gestures and facial expressions is a _______",
+    "options": {
+      "A": "pantomime",
+      "B": "burlesque",
+      "C": "melodrama",
+      "D": "farce"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "Characterization refers to __________",
+    "options": {
+      "A": "how characters are grouped",
+      "B": "the readers' opinions of the characters",
+      "C": "how characters are depicted",
+      "D": "the roles played by the character"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 18,
+    "question": "In a literary work, the foil is one who ________",
+    "options": {
+      "A": "complements another character",
+      "B": "contrasts with another character",
+      "C": "introduces the conflict",
+      "D": "resolves the conflict"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 19,
+    "question": "Dramatis personae refers to ________",
+    "options": {
+      "A": "audience",
+      "B": "characters",
+      "C": "chorus",
+      "D": "cast"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "A literary device used to enhance sound effect in poetry is __________",
+    "options": {
+      "A": "imagery",
+      "B": "alliteration",
+      "C": "refrain",
+      "D": "symbol"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "The expression 'supine eyes' illustrates _______",
+    "options": {
+      "A": "oxymoron",
+      "B": "paradox",
+      "C": "verbal irony",
+      "D": "synecdoche"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 22,
+    "question": "The term used to describe the message or main idea in a literary work is ________",
+    "options": {
+      "A": "plot",
+      "B": "theme",
+      "C": "setting",
+      "D": "conflict"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 23,
+    "question": "The arrangement of events in a literary work is known as ________",
+    "options": {
+      "A": "structure",
+      "B": "narration",
+      "C": "plot",
+      "D": "theme"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 24,
+    "question": "A story that teaches a moral lesson and often uses animals as characters is a ________",
+    "options": {
+      "A": "myth",
+      "B": "legend",
+      "C": "fable",
+      "D": "folktale"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 25,
+    "question": "The struggle between opposing forces in a literary work is called ________",
+    "options": {
+      "A": "climax",
+      "B": "conflict",
+      "C": "suspense",
+      "D": "resolution"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 26,
+    "question": "The most exciting point in a plot is known as the ________",
+    "options": {
+      "A": "exposition",
+      "B": "rising action",
+      "C": "climax",
+      "D": "denouement"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "The time and place of a literary work constitute its ________",
+    "options": {
+      "A": "plot",
+      "B": "theme",
+      "C": "setting",
+      "D": "structure"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 28,
+    "question": "A dramatic speech delivered by a character alone on stage is a ________",
+    "options": {
+      "A": "dialogue",
+      "B": "aside",
+      "C": "soliloquy",
+      "D": "monologue"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 29,
+    "question": "A statement that appears contradictory but contains a truth is a ________",
+    "options": {
+      "A": "paradox",
+      "B": "oxymoron",
+      "C": "irony",
+      "D": "metaphor"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 30,
+    "question": "The use of words that imitate natural sounds is called ________",
+    "options": {
+      "A": "assonance",
+      "B": "alliteration",
+      "C": "onomatopoeia",
+      "D": "consonance"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 31,
+    "question": "A comparison using 'like' or 'as' is known as a ________",
+    "options": {
+      "A": "metaphor",
+      "B": "simile",
+      "C": "personification",
+      "D": "symbol"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 32,
+    "question": "The central character in a literary work is the ________",
+    "options": {
+      "A": "antagonist",
+      "B": "foil",
+      "C": "protagonist",
+      "D": "narrator"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "A character who opposes the protagonist is the ________",
+    "options": {
+      "A": "hero",
+      "B": "foil",
+      "C": "antagonist",
+      "D": "chorus"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "The repetition of consonant sounds at the beginning of words is ________",
+    "options": {
+      "A": "assonance",
+      "B": "alliteration",
+      "C": "refrain",
+      "D": "rhythm"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "A poem of fourteen lines is known as a ________",
+    "options": {
+      "A": "ballad",
+      "B": "ode",
+      "C": "sonnet",
+      "D": "lyric"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 36,
+    "question": "The term used for the turning point of a drama is ________",
+    "options": {
+      "A": "exposition",
+      "B": "catastrophe",
+      "C": "climax",
+      "D": "resolution"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 37,
+    "question": "A poem that praises a person, place or thing is a/an ________",
+    "options": {
+      "A": "elegy",
+      "B": "ode",
+      "C": "dirge",
+      "D": "ballad"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 38,
+    "question": "The feeling created in the reader by a literary work is known as ________",
+    "options": {
+      "A": "tone",
+      "B": "mood",
+      "C": "theme",
+      "D": "style"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 39,
+    "question": "The author’s attitude to the subject matter is referred to as ________",
+    "options": {
+      "A": "mood",
+      "B": "theme",
+      "C": "tone",
+      "D": "style"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 40,
+    "question": "The recurrence of a line or phrase in a poem is known as a ________",
+    "options": {
+      "A": "chorus",
+      "B": "refrain",
+      "C": "rhyme",
+      "D": "rhythm"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 41,
+    "question": "A narrative poem meant to be sung is called a ________",
+    "options": {
+      "A": "ode",
+      "B": "lyric",
+      "C": "ballad",
+      "D": "sonnet"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 42,
+    "question": "A story passed down orally from generation to generation is a ________",
+    "options": {
+      "A": "myth",
+      "B": "legend",
+      "C": "folktale",
+      "D": "epic"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 43,
+    "question": "An exaggerated statement used for emphasis is known as ________",
+    "options": {
+      "A": "irony",
+      "B": "hyperbole",
+      "C": "paradox",
+      "D": "sarcasm"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 44,
+    "question": "The sudden discovery by a character is referred to as ________",
+    "options": {
+      "A": "recognition",
+      "B": "reversal",
+      "C": "conflict",
+      "D": "resolution"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 45,
+    "question": "A tragedy usually ends in ________",
+    "options": {
+      "A": "celebration",
+      "B": "death",
+      "C": "marriage",
+      "D": "victory"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 46,
+    "question": "The downfall of the tragic hero is caused mainly by his ________",
+    "options": {
+      "A": "villain",
+      "B": "background",
+      "C": "tragic flaw",
+      "D": "friends"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 47,
+    "question": "A play meant to amuse and make people laugh is a ________",
+    "options": {
+      "A": "tragedy",
+      "B": "comedy",
+      "C": "farce",
+      "D": "melodrama"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 48,
+    "question": "A long narrative poem that celebrates heroic deeds is an ________",
+    "options": {
+      "A": "ode",
+      "B": "epic",
+      "C": "ballad",
+      "D": "elegy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 49,
+    "question": "The section of a play that provides background information is the ________",
+    "options": {
+      "A": "climax",
+      "B": "resolution",
+      "C": "exposition",
+      "D": "epilogue"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 50,
+    "question": "The language of the extract is best described as ________",
+    "options": {
+      "A": "ironical",
+      "B": "humorous",
+      "C": "hyperbolical",
+      "D": "sarcastic"
+    },
+    "answer": "A"
+  }
+]

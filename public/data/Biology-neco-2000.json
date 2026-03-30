@@ -1,0 +1,525 @@
+[
+  {
+    "number": 1,
+    "question": "The streaming movement of cytoplasm observed in a freshly cut leaf of a water plant is termed",
+    "options": {
+      "A": "amoeboids",
+      "B": "centrifugal motion",
+      "C": "ciliary motion",
+      "D": "cyclosis",
+      "E": "osmosis"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "Which of the following sequences best illustrates a food chain in an aquatic habitat?",
+    "options": {
+      "A": "algae → fungi → toad → snake",
+      "B": "diatoms → tadpole → fish → kingfisher",
+      "C": "grass → grasshopper → toad → whale",
+      "D": "phytoplankton → fish → snake → kingfisher",
+      "E": "zooplankton → tadpoles → fish → kingfisher"
+    },
+    "answer": "B",
+    "explanation": "The food chain diatoms → tadpole → fish → kingfisher illustrates an aquatic food chain, showing energy flow from producers through consumers in a water habitat."
+  },
+  {
+    "number": 3,
+    "question": "The process that ensures that the chromosome number for each species of organism remains constant from generation to generation is called",
+    "options": {
+      "A": "fission",
+      "B": "fusion",
+      "C": "meiosis",
+      "D": "mitosis",
+      "E": "oogenesis"
+    },
+    "answer": "C",
+    "explanation": "Meiosis reduces the chromosome number by half in gametes. Fertilization then restores the normal chromosome number, helping to keep it constant from generation to generation."
+  },
+  {
+    "number": 4,
+    "question": "Which of these pairs best illustrates symbiotic association?",
+    "options": {
+      "A": "dodder on green plants",
+      "B": "ferns growing on palm trees",
+      "C": "lice on hair of mammals",
+      "D": "sea anemone attached to hermit crab",
+      "E": "tick found on body of cow"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 5,
+    "question": "Which statement about decomposers is NOT true?",
+    "options": {
+      "A": "They are saprophytes",
+      "B": "They carry on intra-cellular digestion",
+      "C": "They facilitate the cleansing of the environment",
+      "D": "They facilitate the recycling of nutrients",
+      "E": "They form a link between autotrophs and heterotrophs"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 6,
+    "question": "Root pressure and the transpiration pull are biophysical processes which account for the",
+    "options": {
+      "A": "ascent of water into leaves",
+      "B": "exchange of gases at leaf surfaces",
+      "C": "movement of manufactured food from leaves to storage tissues",
+      "D": "opening and closing of stomata",
+      "E": "release of energy from glucose molecules"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 7,
+    "question": "An organism existing at the colonial level of life is",
+    "options": {
+      "A": "chlamydomonas",
+      "B": "euglena",
+      "C": "paramecium",
+      "D": "spirogyra",
+      "E": "volvox"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 8,
+    "question": "A common characteristic of ALL living things is",
+    "options": {
+      "A": "gametogenesis",
+      "B": "hibernation",
+      "C": "photosynthesis",
+      "D": "phototropism",
+      "E": "respiration"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 9,
+    "question": "When a student suddenly runs into a snake on a pathway, which of these chemical messengers are released?",
+    "options": {
+      "A": "adrenaline",
+      "B": "insulin",
+      "C": "oestrogen",
+      "D": "testosterone",
+      "E": "thyroxine"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 10,
+    "question": "Which of the following agricultural activities has the least harmful effect on the environment?",
+    "options": {
+      "A": "application of fertilizers",
+      "B": "practicing crop rotation",
+      "C": "practicing monocropping",
+      "D": "spraying herbicides",
+      "E": "spraying pesticides"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 11,
+    "question": "Which material is NOT necessary for the manufacture of plant food?",
+    "options": {
+      "A": "carbon(iv)oxide",
+      "B": "chlorophyll",
+      "C": "oxygen",
+      "D": "sunlight",
+      "E": "water"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "Lianas is to tropical rain forest as an extensive root system is to ______ habitat",
+    "options": {
+      "A": "afro-alpine",
+      "B": "estuarine",
+      "C": "fresh-water",
+      "D": "grass-land",
+      "E": "marine"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 13,
+    "question": "Which of these statements is NOT an idea contained in Lamarck’s theory of evolution?",
+    "options": {
+      "A": "acquired characters are inheritable",
+      "B": "changes in the environment result in corresponding changes in the species",
+      "C": "environmental changes cause the organism to acquire new structures as an adjustment to a new prevailing environment",
+      "D": "organisms develop specialized characteristic by use and disuse of organs",
+      "E": "organisms tend to an increase in number at an exponential rate"
+    },
+    "answer": "E",
+    "explanation": "The idea of organisms increasing in number at an exponential rate is associated with Malthus, not Lamarck."
+  },
+  {
+    "number": 14,
+    "question": "The release of sperm through the urethral opening into the vagina is called?",
+    "options": {
+      "A": "copulation",
+      "B": "ejaculation",
+      "C": "fertilization",
+      "D": "spermatogenesis",
+      "E": "urination"
+    },
+    "answer": "B",
+    "explanation": "Ejaculation is the release of semen through the urethra into the vagina."
+  },
+  {
+    "number": 15,
+    "question": "An animal with the dental formula I 0/3 : C 0/1 : P 3/3 : M 3/3 is most likely adapted for ______ nutrition.",
+    "options": {
+      "A": "carnivorous",
+      "B": "herbivorous",
+      "C": "holophytic",
+      "D": "omnivorous",
+      "E": "parasitic"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "Which of the following is NOT a natural source of energy?",
+    "options": {
+      "A": "coal",
+      "B": "electricity",
+      "C": "food",
+      "D": "sun",
+      "E": "water"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 17,
+    "question": "Modern method of classification of living things is based on similarity of?",
+    "options": {
+      "A": "colour",
+      "B": "habitat",
+      "C": "shape",
+      "D": "size",
+      "E": "structure"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 18,
+    "question": "The part of the fruit that serves a protective function is called",
+    "options": {
+      "A": "endocarp",
+      "B": "epicarp",
+      "C": "mesocarp",
+      "D": "pericarp",
+      "E": "testa"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 19,
+    "question": "Two identical twin boys had different finger print. This proves that",
+    "options": {
+      "A": "finger print is a sex-linked character",
+      "B": "the genotypes of the twins are similar",
+      "C": "the phenotypes of the twins are similar",
+      "D": "there are morphological variations",
+      "E": "there are physiological variation in the twins"
+    },
+    "answer": "D",
+    "explanation": "Morphological variation includes differences in outward appearance such as shape, structure, size and pattern."
+  },
+  {
+    "number": 20,
+    "question": "What is the result of placing a red blood cell in a hypertonic solution?",
+    "options": {
+      "A": "crenation",
+      "B": "haemolysis",
+      "C": "osmosis",
+      "D": "plasmolysis",
+      "E": "wilting"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 21,
+    "question": "The most likely mode of nutrition of an organism that possesses an attachment structure, a thin outer surface layer, and the absence of an elaborate digestive tract is",
+    "options": {
+      "A": "autotrophic",
+      "B": "holophytic",
+      "C": "parasitic",
+      "D": "saprophytic",
+      "E": "symbiotic"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "Which one is NOT an excretory product of man?",
+    "options": {
+      "A": "carbon(iv)oxide",
+      "B": "oxygen",
+      "C": "nitrogenous wastes",
+      "D": "salts",
+      "E": "respiration"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 23,
+    "question": "Which structure of the mammalian ear when removed will affect the maintenance of balance?",
+    "options": {
+      "A": "auditory canal",
+      "B": "ear ossicles",
+      "C": "pinna",
+      "D": "semi-circular canals",
+      "E": "tympanium"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 24,
+    "question": "Which of the following agricultural practices will NOT promote soil conservation?",
+    "options": {
+      "A": "afforestation",
+      "B": "bush burning",
+      "C": "crop rotation",
+      "D": "manuring",
+      "E": "mulching"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 25,
+    "question": "The group of micro-organisms that plays a vital role in the baking industry is",
+    "options": {
+      "A": "algae",
+      "B": "bacteria",
+      "C": "fungi",
+      "D": "protozoa",
+      "E": "viruses"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "An instrument of measuring wind speed is called",
+    "options": {
+      "A": "anemometer",
+      "B": "barometer",
+      "C": "hygrometer",
+      "D": "speedometer",
+      "E": "thermometer"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 27,
+    "question": "Which of these traits shows discontinuous variation?",
+    "options": {
+      "A": "ability to roll the tongue",
+      "B": "colour of hair",
+      "C": "height of stem",
+      "D": "size of girth",
+      "E": "weight of organism"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "An example of a conditioned reflex is",
+    "options": {
+      "A": "blinking of the eye-lids",
+      "B": "shout of exclamation",
+      "C": "knee jerk",
+      "D": "riding a bicycle",
+      "E": "twitching of facial muscles"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 29,
+    "question": "Which of these is a limiting factor with respect to human population size?",
+    "options": {
+      "A": "emigration",
+      "B": "high standard of living",
+      "C": "immigration",
+      "D": "improved medicare",
+      "E": "natality"
+    },
+    "answer": "A",
+    "explanation": "Emigration reduces the number of individuals in a population and therefore limits population size in a particular area."
+  },
+  {
+    "number": 30,
+    "question": "An essential element whose deficiency in plants will result in poor growth, particularly of the roots, and is essential for cell wall formation is",
+    "options": {
+      "A": "calcium",
+      "B": "iron",
+      "C": "magnesium",
+      "D": "nitrogen",
+      "E": "phosphorus"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 31,
+    "question": "In a case of disputed paternity the most likely clue to resolving the problem is to match the ______ of the baby with that of the father.",
+    "options": {
+      "A": "blood group",
+      "B": "facial appearance",
+      "C": "finger print",
+      "D": "sex type",
+      "E": "skin color"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 32,
+    "question": "When both alleles in a heterozygous individual are fully expressed in the phenotype of the F1 generation this phenomenon is described as",
+    "options": {
+      "A": "co-dominance",
+      "B": "dominance",
+      "C": "incomplete dominance",
+      "D": "mutation",
+      "E": "recession"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 33,
+    "question": "Which of these is NOT an excretory organ/organelle?",
+    "options": {
+      "A": "flame cell",
+      "B": "kidney",
+      "C": "malpighian tubule",
+      "D": "nephridium",
+      "E": "spiracle"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 34,
+    "question": "An example of sex-linked trait is",
+    "options": {
+      "A": "ability to roll the tongue",
+      "B": "ability to taste PTC",
+      "C": "baldness",
+      "D": "blindness",
+      "E": "blood group"
+    },
+    "answer": "C",
+    "explanation": "In standard biology exam context, baldness is commonly treated as a sex-influenced or sex-linked trait."
+  },
+  {
+    "number": 35,
+    "question": "Which of these organisms is most likely to have the least number if found within the same habitat?",
+    "options": {
+      "A": "grasshopper",
+      "B": "hawk",
+      "C": "lizard",
+      "D": "snake",
+      "E": "toad"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 36,
+    "question": "Which of these agencies do not have anything to do with conservation of natural resources?",
+    "options": {
+      "A": "Family Economics Advancement Programme",
+      "B": "Federal Environmental Protection Agency",
+      "C": "Nigerian Conservation Foundation",
+      "D": "Nigerian Game Reserve Authorities",
+      "E": "World Wildlife Fund for Nature"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 37,
+    "question": "Which of these is NOT a method of asexual reproduction?",
+    "options": {
+      "A": "budding",
+      "B": "fission",
+      "C": "fusion",
+      "D": "fragmentation",
+      "E": "layering"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 38,
+    "question": "Which ONE is not an adaptation for water conservation in plants found in arid region?",
+    "options": {
+      "A": "absence of leaves",
+      "B": "leaves reduced to spines",
+      "C": "raised stomata",
+      "D": "sunken stomata",
+      "E": "thick stems"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "Use the information to answer this question. I. Smoking II. Sun drying III. Freezing IV. Canning V. Salting VI. Pasteurization. A method of food preservation that works on the principle of dehydration is",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "I, II, and V",
+      "D": "II, III, and V",
+      "E": "IV"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 40,
+    "question": "The genetic composition of an organism is termed",
+    "options": {
+      "A": "an allele",
+      "B": "a cross",
+      "C": "a genotype",
+      "D": "a phenotype",
+      "E": "a hybrid"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 41,
+    "question": "Which organisms are NOT autotrophic?",
+    "options": {
+      "A": "algae",
+      "B": "ferns",
+      "C": "fungi",
+      "D": "grasses",
+      "E": "mosses"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 42,
+    "question": "Which of the following statements is NOT true according to the first and second laws of thermodynamics?",
+    "options": {
+      "A": "In all energy conversions a certain amount is always lost as heat",
+      "B": "In any given ecosystem the energy transformations can be classified into catabolic and anabolic processes",
+      "C": "The energy at one trophic level is the same as the next higher or the one below it",
+      "D": "The sun is the ultimate source of energy in the universe",
+      "E": "The total energy in an ecosystem retains constant"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 43,
+    "question": "Which of these allelic pairs represent homozygous dominant trait?",
+    "options": {
+      "A": "TT",
+      "B": "Tt",
+      "C": "tt",
+      "D": "Bb",
+      "E": "bb"
+    },
+    "answer": "A"
+  }
+]

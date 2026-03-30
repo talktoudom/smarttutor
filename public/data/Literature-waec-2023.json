@@ -1,0 +1,552 @@
+[
+  {
+    "number": 1,
+    "question": "The moon looked on the massacre in horror! illustrates",
+    "options": {
+      "A": "pathetic fallacy",
+      "B": "prologue",
+      "C": "epilogue",
+      "D": "transferred epithet"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 2,
+    "question": "A dead metaphor is",
+    "options": {
+      "A": "overused and ineffective",
+      "B": "implied and not funny",
+      "C": "implied and underused",
+      "D": "overused and funny"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 3,
+    "question": "The third stanza of the Shakespearean sonnet is",
+    "options": {
+      "A": "couplet",
+      "B": "sextet",
+      "C": "octave",
+      "D": "quatrain"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 4,
+    "question": "“child of scorn” illustrates",
+    "options": {
+      "A": "euphemism",
+      "B": "metaphor",
+      "C": "contrast",
+      "D": "metonymy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 5,
+    "question": "The metrical structure is predominantly",
+    "options": {
+      "A": "trochaic",
+      "B": "dactylic",
+      "C": "iambic",
+      "D": "spondaic"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 6,
+    "question": "Reading the poem, one notices that the poet is being",
+    "options": {
+      "A": "hyperbolic",
+      "B": "euphemistic",
+      "C": "ironic",
+      "D": "sarcastic"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 7,
+    "question": "In the last stanza, the persona is",
+    "options": {
+      "A": "fantasizing",
+      "B": "angry",
+      "C": "malnourished",
+      "D": "pretending"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 8,
+    "question": "The two stanzas are built on",
+    "options": {
+      "A": "alternate rhyme",
+      "B": "identical rhymes",
+      "C": "couplets",
+      "D": "run-on lines"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "The prevailing atmosphere is",
+    "options": {
+      "A": "pleasant",
+      "B": "drab",
+      "C": "tense",
+      "D": "serene"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "“join in with it, lead it on, but finally veer it from” illustrates",
+    "options": {
+      "A": "allusion",
+      "B": "simile",
+      "C": "parallelism",
+      "D": "personification"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "The attitude of the writer towards Sasu is one of",
+    "options": {
+      "A": "surprise",
+      "B": "anger",
+      "C": "approval",
+      "D": "disdain"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "“rattling like leaves in a storm, fear branded on their faces” illustrates",
+    "options": {
+      "A": "personification and simile",
+      "B": "personification and metaphor",
+      "C": "simile and metaphor",
+      "D": "assonance and simile"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 13,
+    "question": "The last paragraph illustrates",
+    "options": {
+      "A": "anti-climax",
+      "B": "rising action",
+      "C": "suspense",
+      "D": "foreshadowing"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "Letters, journals and diaries are examples of",
+    "options": {
+      "A": "faction",
+      "B": "meta-fiction",
+      "C": "fiction",
+      "D": "non-fiction"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 15,
+    "question": "A dramatic performance with scenes played by body movements without words is known as",
+    "options": {
+      "A": "comedy",
+      "B": "pantomime",
+      "C": "panegyric",
+      "D": "melodrama"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "The speaker is",
+    "options": {
+      "A": "Hippolyta",
+      "B": "Lysander",
+      "C": "Pyramus",
+      "D": "Bottom"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 17,
+    "question": "The character that speaks before the speaker is",
+    "options": {
+      "A": "Demetrius",
+      "B": "Theseus",
+      "C": "Pyramus",
+      "D": "Hippolyta"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 18,
+    "question": "“it is not enough to speak, but to speak true” illustrates",
+    "options": {
+      "A": "parable",
+      "B": "epitaph",
+      "C": "wisecrack",
+      "D": "epigram"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "The character that speaks after the speaker is",
+    "options": {
+      "A": "Lysander",
+      "B": "Demetrius",
+      "C": "Titania",
+      "D": "Hippolyta"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 20,
+    "question": "The character that delivers the prologue is",
+    "options": {
+      "A": "Snug",
+      "B": "Starveling",
+      "C": "Snout",
+      "D": "Quince"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 21,
+    "question": "Exaggerating one's personal features for comic effect is",
+    "options": {
+      "A": "caricature",
+      "B": "lampoon",
+      "C": "contrast",
+      "D": "satire"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 22,
+    "question": "That girl is too young to be put in the family way illustrates",
+    "options": {
+      "A": "euphemism",
+      "B": "hyperbole",
+      "C": "oxymoron",
+      "D": "paradox"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 23,
+    "question": "At the last head count, the population of the school was three thousand is an example of",
+    "options": {
+      "A": "synecdoche",
+      "B": "hyperbole",
+      "C": "metonymy",
+      "D": "pun"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 24,
+    "question": "The speaker is",
+    "options": {
+      "A": "Lysander",
+      "B": "Thisbe",
+      "C": "Egeus",
+      "D": "Titania"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "The speaker is addressing",
+    "options": {
+      "A": "Helena",
+      "B": "Hermia",
+      "C": "Demetrius",
+      "D": "himself"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 26,
+    "question": "The speaker is in",
+    "options": {
+      "A": "the woods",
+      "B": "his apartment",
+      "C": "a street",
+      "D": "the palace"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 27,
+    "question": "“Come, thou gentle day” illustrates",
+    "options": {
+      "A": "apostrophe",
+      "B": "irony",
+      "C": "paradox",
+      "D": "euphemism"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "After the speech, the speaker",
+    "options": {
+      "A": "begins to dance",
+      "B": "laughs uncontrollably",
+      "C": "falls asleep",
+      "D": "starts crying"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 29,
+    "question": "The extract presents the image of",
+    "options": {
+      "A": "enough time",
+      "B": "bright day",
+      "C": "dark night",
+      "D": "calm weather"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 30,
+    "question": "The dominant literary device used in the extract is",
+    "options": {
+      "A": "parallelism",
+      "B": "apostrophe",
+      "C": "personification",
+      "D": "antithesis"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 31,
+    "question": "The speaker is",
+    "options": {
+      "A": "Egeus",
+      "B": "Hermia",
+      "C": "Demetrius",
+      "D": "Helena"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 32,
+    "question": "The speech shows that the speaker is",
+    "options": {
+      "A": "in high spirits",
+      "B": "disappointed",
+      "C": "excited",
+      "D": "in a bad mood"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 33,
+    "question": "The speaker's mood stems from",
+    "options": {
+      "A": "being rejected by the lover",
+      "B": "having to go into the forest",
+      "C": "wanting to punish Hermia",
+      "D": "meeting with Hermia"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 34,
+    "question": "The speaker has just said farewell to",
+    "options": {
+      "A": "Helena",
+      "B": "Demetrius",
+      "C": "Hermia",
+      "D": "Lysander"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 35,
+    "question": "The speaker resolves to tell",
+    "options": {
+      "A": "Lysander of Hermia's infidelity",
+      "B": "Demetrius of Hermia's flight",
+      "C": "Egeus of Hermia's flight",
+      "D": "Theseus of Hermia's infidelity"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 36,
+    "question": "Jonsey's opening speech illustrates",
+    "options": {
+      "A": "epilogue",
+      "B": "soliloquy",
+      "C": "mime",
+      "D": "aside"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 37,
+    "question": "In the Town Hall is the",
+    "options": {
+      "A": "setting",
+      "B": "location",
+      "C": "atmosphere",
+      "D": "stage"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 38,
+    "question": "Bassy is a _____ in the play",
+    "options": {
+      "A": "narrator",
+      "B": "director",
+      "C": "producer",
+      "D": "character"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 39,
+    "question": "Jonsey's speech 'Your mayoral hopeful' is addressed to",
+    "options": {
+      "A": "the audience",
+      "B": "Bassy",
+      "C": "no one",
+      "D": "himself"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 40,
+    "question": "A fable is also known as",
+    "options": {
+      "A": "an apologue",
+      "B": "an epigram",
+      "C": "a farce",
+      "D": "a parody"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 41,
+    "question": "A character built around a single idea is a _____ character",
+    "options": {
+      "A": "heroic",
+      "B": "flat",
+      "C": "choral",
+      "D": "sound"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 42,
+    "question": "Resolution in a literary work is also referred to as",
+    "options": {
+      "A": "events that increase action",
+      "B": "final outcome",
+      "C": "the complication",
+      "D": "event that increases tension"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 43,
+    "question": "The third stanza of the Shakespearean sonnet is",
+    "options": {
+      "A": "quatrain",
+      "B": "octave",
+      "C": "sextet",
+      "D": "couplet"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 44,
+    "question": "A short poem lamenting the death of someone is",
+    "options": {
+      "A": "an ode",
+      "B": "a threnody",
+      "C": "a sonnet",
+      "D": "an epic"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 45,
+    "question": "Seven metrical feet in a line is",
+    "options": {
+      "A": "hexametre",
+      "B": "heptametre",
+      "C": "septet",
+      "D": "triolet"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 46,
+    "question": "The speaker is",
+    "options": {
+      "A": "Hermia",
+      "B": "Helena",
+      "C": "Hippolyta",
+      "D": "Titania"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 47,
+    "question": "The speech is made in",
+    "options": {
+      "A": "Oberon's place",
+      "B": "the woods",
+      "C": "the Queen's palace",
+      "D": "Theseus' palace"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 48,
+    "question": "The speaker and the addressee are",
+    "options": {
+      "A": "father and daughter",
+      "B": "master and servant",
+      "C": "lovers",
+      "D": "friends"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 49,
+    "question": "“Now much beshrew my manners and my pride” illustrates",
+    "options": {
+      "A": "alliteration",
+      "B": "onomatopoeia",
+      "C": "assonance",
+      "D": "personification"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 50,
+    "question": "“Thy love ne'er alter, till thy sweet life end” implies",
+    "options": {
+      "A": "an enduring love",
+      "B": "a family love",
+      "C": "an undying love",
+      "D": "a fickle love"
+    },
+    "answer": "A"
+  }
+]

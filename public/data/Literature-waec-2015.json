@@ -1,0 +1,575 @@
+[
+  {
+    "number": 1,
+    "question": "The expression 'such a rude room of such a poor pair' illustrates",
+    "options": {
+      "A": "onomatopoeia",
+      "B": "pun",
+      "C": "rhyme",
+      "D": "alliteration"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "The setting is",
+    "options": {
+      "A": "dawn",
+      "B": "sunset",
+      "C": "midday",
+      "D": "night"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 3,
+    "question": "The rhyme scheme is",
+    "options": {
+      "A": "aabb ccdd eeff",
+      "B": "abab abab aabb",
+      "C": "abca abbc abab",
+      "D": "abba abca abab"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 4,
+    "question": "The theme of the poem is",
+    "options": {
+      "A": "the love of mother",
+      "B": "invoking the spirit of womanhood",
+      "C": "admiration for women's hard work",
+      "D": "the suffering of women"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 5,
+    "question": "The literary device used in line 7 is",
+    "options": {
+      "A": "conceit",
+      "B": "personification",
+      "C": "hyperbole",
+      "D": "pathos"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 6,
+    "question": "A speech in a play in which a character speaks his or her thoughts alone is",
+    "options": {
+      "A": "a monologue",
+      "B": "an aside",
+      "C": "an epilogue",
+      "D": "a soliloquy"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 7,
+    "question": "In literature, repetition is used essentially for",
+    "options": {
+      "A": "rhyme",
+      "B": "suspense",
+      "C": "allusion",
+      "D": "emphasis"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "The pattern of a poem without reference to its content is referred to as the",
+    "options": {
+      "A": "limerick",
+      "B": "metre",
+      "C": "free verse",
+      "D": "form"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 9,
+    "question": "The performers in a play constitute the",
+    "options": {
+      "A": "chorus",
+      "B": "characters",
+      "C": "audience",
+      "D": "cast"
+    },
+    "answer": "D",
+    "explanation": "The cast refers to the group of performers (actors and actresses) who take on roles in a play."
+  },
+  {
+    "number": 10,
+    "question": "The stanza is an example of",
+    "options": {
+      "A": "appellation",
+      "B": "apostrophe",
+      "C": "euphemism",
+      "D": "elegy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 11,
+    "question": "Pan is used here as",
+    "options": {
+      "A": "an allusion",
+      "B": "symbol",
+      "C": "irony",
+      "D": "metonymy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 12,
+    "question": "The rhyme scheme of the stanza is",
+    "options": {
+      "A": "abcabcc",
+      "B": "ababcdd",
+      "C": "babacc",
+      "D": "bcbccaa"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "A metrical foot in which a stressed syllable is followed by an unstressed syllable is",
+    "options": {
+      "A": "iambic",
+      "B": "spondaic",
+      "C": "trochaic",
+      "D": "dactylic"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 14,
+    "question": "........... Is the location of the action of the plot",
+    "options": {
+      "A": "Setting",
+      "B": "Narrative technique",
+      "C": "Point of view",
+      "D": "Characterization"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 15,
+    "question": "A ballad is essentially a ........... poem",
+    "options": {
+      "A": "descriptive",
+      "B": "dramatic",
+      "C": "pastoral",
+      "D": "narrative"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 16,
+    "question": "The first four lines of the Shakespearian sonnet rhyme",
+    "options": {
+      "A": "abcd",
+      "B": "abba",
+      "C": "abab",
+      "D": "cdcd"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 17,
+    "question": "A story in which characters or actions represent abstract ideas or moral qualities is",
+    "options": {
+      "A": "an epic",
+      "B": "a legend",
+      "C": "an allegory",
+      "D": "a satire"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 18,
+    "question": "The use of imagery in prose or verse",
+    "options": {
+      "A": "appeals to the senses",
+      "B": "develops the plot",
+      "C": "creates confusion",
+      "D": "obscures meaning"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 19,
+    "question": "The lines illustrate",
+    "options": {
+      "A": "soliloquy",
+      "B": "parallelism",
+      "C": "dialogue",
+      "D": "contrast"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "'heads' in the second line is an example of",
+    "options": {
+      "A": "synecdoche",
+      "B": "inversion",
+      "C": "epithet",
+      "D": "conceit"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 21,
+    "question": "A character that develops in the course of a novel or play is described as",
+    "options": {
+      "A": "flat",
+      "B": "antagonist",
+      "C": "round",
+      "D": "protagonist"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "A dirge is a poem sung",
+    "options": {
+      "A": "to send a child to sleep",
+      "B": "to make workers happy",
+      "C": "at a birthday party",
+      "D": "at a funeral"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 23,
+    "question": "In drama, the ............. creates humour",
+    "options": {
+      "A": "hero",
+      "B": "clown",
+      "C": "villain",
+      "D": "chorus"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 24,
+    "question": "'Let me not love thee if I love thee not' illustrates",
+    "options": {
+      "A": "metaphor",
+      "B": "proverb",
+      "C": "paradox",
+      "D": "meiosis"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 25,
+    "question": "...........is a literary device used to express unpleasant in a more acceptable manner",
+    "options": {
+      "A": "Epilogue",
+      "B": "Epigram",
+      "C": "Euphemism",
+      "D": "Eulogy"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "The write's attitude to the couple is one of",
+    "options": {
+      "A": "resignation",
+      "B": "indifference",
+      "C": "patronage",
+      "D": "praise"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 27,
+    "question": "The dominant literary device used in the passage is",
+    "options": {
+      "A": "litotes",
+      "B": "personification",
+      "C": "simle",
+      "D": "paradox"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "question": "The rhetorical question that ends the passage stresses the",
+    "options": {
+      "A": "wickedness of thieves",
+      "B": "poverty of the couple",
+      "C": "security of the hut",
+      "D": "filthiness of the surrounding"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "The poet's tone is one of",
+    "options": {
+      "A": "sadness",
+      "B": "joy",
+      "C": "condemnation",
+      "D": "sarcasm"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "'To bring forth sons and daughters brave'' illustrates",
+    "options": {
+      "A": "paradox",
+      "B": "zeugma",
+      "C": "inversion",
+      "D": "epigram"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 31,
+    "question": "The Speaker is",
+    "options": {
+      "A": "Gonzalo",
+      "B": "Antonio",
+      "C": "Prospero",
+      "D": "Alonso"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 32,
+    "question": "The Speaker is",
+    "options": {
+      "A": "Gonzalo",
+      "B": "Antonio",
+      "C": "Prospero",
+      "D": "Alonso"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 33,
+    "question": "The addressee is",
+    "options": {
+      "A": "Ariel",
+      "B": "Ferdinand",
+      "C": "Caliban",
+      "D": "Miranda"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "The ''impostor'' is",
+    "options": {
+      "A": "Sebastian",
+      "B": "Antonio",
+      "C": "Ferdinand",
+      "D": "Alonso"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 35,
+    "question": "The ''advocate'' and the ''impostor'' are",
+    "options": {
+      "A": "conspirators",
+      "B": "suspicious of each other",
+      "C": "enemies",
+      "D": "attracted to each other"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "The speaker's utterance betrays his",
+    "options": {
+      "A": "anger",
+      "B": "pretence",
+      "C": "hatred",
+      "D": "sorrow"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 37,
+    "question": "The speaker is",
+    "options": {
+      "A": "Gonzalo",
+      "B": "Antonio",
+      "C": "Sebastian",
+      "D": "Alonso"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 38,
+    "question": "''These words'' refer to",
+    "options": {
+      "A": "the shipwreck",
+      "B": "the son's disappearance",
+      "C": "the daughter's wedding",
+      "D": "Prospero's magic"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "Where did the wee\\dding take place?",
+    "options": {
+      "A": "Algiers",
+      "B": "Milan",
+      "C": "Tunis",
+      "D": "Naples"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 40,
+    "question": "The setting is",
+    "options": {
+      "A": "outside Prospero's cell",
+      "B": "on a ship",
+      "C": "in front of Prospero's cell",
+      "D": "another part of the island"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 41,
+    "question": "''.......in my rate'' means",
+    "options": {
+      "A": "I'm very certain",
+      "B": "so far as I can see",
+      "C": "there's no doubt",
+      "D": "as it appears"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 42,
+    "question": "Ariel has 'come' because",
+    "options": {
+      "A": "he has been invited by Prospero",
+      "B": "he wants to make a request",
+      "C": "he desires a meeting",
+      "D": "flying is no problem to him"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 43,
+    "question": "Prospero has actually",
+    "options": {
+      "A": "raised a storm at sea",
+      "B": "punished Miranda",
+      "C": "dismissed Ferdinand",
+      "D": "commanded Ariel to disappear"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 44,
+    "question": "Before Ariel's entry",
+    "options": {
+      "A": "Ferdinand has brought in some wood",
+      "B": "Prospero had put Miranda to sleep",
+      "C": "Caliban had been sweaing at prospero",
+      "D": "Trinculo had discovered Caliban's cloak"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 45,
+    "question": "'Ariel and all his quality' means Ariel and",
+    "options": {
+      "A": "all at his command",
+      "B": "the quality of a spirit",
+      "C": "his band of spirit",
+      "D": "an ability to cause mischief"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 46,
+    "question": "Soon after, Ariel",
+    "options": {
+      "A": "flies off to do his duty",
+      "B": "recounts the confusion on board the ship",
+      "C": "kneels down to worship Prospero",
+      "D": "calls Ceres and another spirit"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 47,
+    "question": "''we two'' are",
+    "options": {
+      "A": "Antonio and Adrian",
+      "B": "Sebastian and Adrian",
+      "C": "Sebastian and Franciso",
+      "D": "Antonio and Sebastian"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 48,
+    "question": "X and Y are",
+    "options": {
+      "A": "Antonio and Alonso",
+      "B": "Sebastian and Alonso",
+      "C": "Antonio and Gonzalo",
+      "D": "Sebastian and Gonzalo"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 49,
+    "question": "X and Y are",
+    "options": {
+      "A": "Antonio and Alonso",
+      "B": "Sebastian and Alonso",
+      "C": "Antonio and Gonzalo",
+      "D": "Sebastian and Gonzalo"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 50,
+    "question": "The situation in the extract is highly",
+    "options": {
+      "A": "satirical",
+      "B": "prophetic",
+      "C": "ironical",
+      "D": "comical"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 51,
+    "question": "What has happened to all the other characters in the scene?",
+    "options": {
+      "A": "They have been made deaf and dumb",
+      "B": "Ariel has put them all to sleep",
+      "C": "They have been sent away",
+      "D": "Prospero has put them to sleep"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 52,
+    "question": "The ''two'' later plot to_______",
+    "options": {
+      "A": "kill all the other characters",
+      "B": "escape from the island",
+      "C": "kill Prospero and Miranda",
+      "D": "kill Alonso and Gonzalo"
+    },
+    "answer": "A"
+  }
+]

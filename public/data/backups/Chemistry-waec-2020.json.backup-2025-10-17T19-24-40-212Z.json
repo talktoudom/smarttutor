@@ -1,0 +1,580 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following substances is an example of a fine chemical?",
+    "options": {
+      "A": "Sodium hydroxide",
+      "B": "Hydrochloric acid",
+      "C": "Ethylene",
+      "D": "Ammonia"
+    },
+    "explanation": "Fine chemicals are complex, single, pure chemical substances, produced in limited quantities. Heavy chemicals (e.g. ammonia, sulfuric acid, sodium hydroxide) are produced in large lots.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 2,
+    "question": "The IUPAC name of the compound represented by the structure below is ?",
+    "options": {
+      "A": "2-chloro but-1,3-diene",
+      "B": "But-1,3-chlorodiene",
+      "C": "2-chloro but-diene",
+      "D": "3-chloro but-1,3-diene"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 3,
+    "question": "Which of the following substances is a polypeptide?",
+    "options": {
+      "A": "Starch",
+      "B": "Glycogen",
+      "C": "Protein",
+      "D": "Fats"
+    },
+    "explanation": "A polypeptide is a polymer of amino acids joined by peptide bonds; proteins are such polymers.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 4,
+    "question": "Which of the following products could be formed during incomplete combustion of a hydrocarbon?",
+    "options": {
+      "A": "I only (Carbon)",
+      "B": "I and II only (Carbon and Hydrogen)",
+      "C": "I and III only (Carbon and Carbon(II) oxide)",
+      "D": "II and III only (Hydrogen and Carbon(II) oxide)"
+    },
+    "explanation": "Incomplete combustion (insufficient oxygen) produces carbon (soot) and carbon monoxide (CO) instead of carbon dioxide; water is still produced.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 5,
+    "question": "What quantity of electrons is lost when one mole of iron(II) ions is oxidized to iron(III)?",
+    "options": {
+      "A": "0 mole",
+      "B": "1 mole",
+      "C": "2 moles",
+      "D": "3 moles"
+    },
+    "explanation": "Fe2+ → Fe3+ involves loss of one electron, so one mole of Fe2+ losing one electron each gives one mole of electrons.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 6,
+    "question": "What is the mass of silver deposited when 24,125 C of electricity is passed through a solution of a silver salt? [Ag = 108, F = 96,500 C mol⁻¹]",
+    "options": {
+      "A": "432 g",
+      "B": "108 g",
+      "C": "54 g",
+      "D": "27 g"
+    },
+    "explanation": "Ag+ + e− → Ag. 1 mol Ag = 108 g deposited by 96,500 C. So mass = 108 × 24125 / 96500 = 27 g.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 7,
+    "question": "Equal masses of calcium trioxocarbonate(IV) were added to dilute HCl at various temperatures and forms. Under which condition would the reaction be slowest?",
+    "options": {
+      "A": "Calcium trioxocarbonate(IV) chips at 20°C",
+      "B": "Calcium trioxocarbonate(IV) chips at 40°C",
+      "C": "Calcium trioxocarbonate(IV) powder at 20°C",
+      "D": "Calcium trioxocarbonate(IV) powder at 40°C"
+    },
+    "explanation": "Lower temperature and lower surface area (chips) give fewer effective collisions; chips at 20°C is slowest.",
+    "answerLetter": "A"
+  },
+  {
+    "number": 8,
+    "question": "The high solubility of ethanol in water is due to?",
+    "options": {
+      "A": "its low boiling point",
+      "B": "its low freezing point",
+      "C": "its covalent nature",
+      "D": "hydrogen bonding"
+    },
+    "explanation": "Ethanol has an -OH group that forms hydrogen bonds with water molecules, promoting solubility.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 9,
+    "question": "Which of the following pairs of properties of alkali metals decreases down the group?",
+    "options": {
+      "A": "First ionization energy and reactivity",
+      "B": "Melting point and atomic radius",
+      "C": "Reactivity and electronegativity",
+      "D": "First ionization energy and melting point"
+    },
+    "explanation": "As you go down the group, first ionization energy decreases and melting point generally decreases for alkali metals.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 10,
+    "question": "The most suitable process of obtaining water from an aqueous solution of sugar is",
+    "options": {
+      "A": "Crystallization",
+      "B": "Distillation",
+      "C": "Filtration",
+      "D": "Decantation"
+    },
+    "explanation": "Distillation separates a solvent (water) from a solution by boiling/condensation; crystallization isolates solute.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 11,
+    "question": "Group VII elements in their combined states are called?",
+    "options": {
+      "A": "Halogens",
+      "B": "Anions",
+      "C": "Halide",
+      "D": "Cations"
+    },
+    "explanation": "A halide is a binary compound of a halogen with another element (i.e. the combined state).",
+    "answerLetter": "C"
+  },
+  {
+    "number": 12,
+    "question": "When an ionic bond is broken, bonding electrons are",
+    "options": {
+      "A": "shared between participating atoms",
+      "B": "gained by the most electropositive atom",
+      "C": "gained by the most electronegative atom",
+      "D": "lost by both participating atoms"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 13,
+    "question": "The oxidation state of chlorine in NaClO3 is?",
+    "options": {
+      "A": "+1",
+      "B": "+3",
+      "C": "+5",
+      "D": "+6"
+    },
+    "explanation": "In NaClO3, Na is +1 and three O are −6 total → Cl = +5.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 14,
+    "question": "A balanced chemical equation is based on the law of?",
+    "options": {
+      "A": "Periodicity",
+      "B": "Constant composition",
+      "C": "Multiple proportion",
+      "D": "Conservation of mass"
+    },
+    "explanation": "Balancing equations ensures mass is conserved—atoms of each element are same on both sides.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 15,
+    "question": "Which pair of elements has the greatest difference in electronegativity?",
+    "options": {
+      "A": "Na and F",
+      "B": "Na and Cl",
+      "C": "Na and Br",
+      "D": "Na and I"
+    },
+    "explanation": "Fluorine (≈4.0) is the most electronegative; sodium is very electropositive, giving the largest difference.",
+    "answerLetter": "A"
+  },
+  {
+    "number": 16,
+    "question": "A factor considered most important when siting a chemical industry is?",
+    "options": {
+      "A": "Nearness to other industrial establishments",
+      "B": "Nearness to raw materials",
+      "C": "Favourable climate conditions",
+      "D": "Availability of storage facilities"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 17,
+    "question": "The boiling point of pentane is higher than that of propane because?",
+    "options": {
+      "A": "Carbon–carbon single bonds are stronger than carbon–hydrogen bonds",
+      "B": "Pentane has more covalent bonds to break",
+      "C": "Pentane does not burn easily as propane",
+      "D": "The intermolecular forces in pentane are stronger than those of propane"
+    },
+    "explanation": "Provided key: Pentane (larger molecule) has stronger cumulative intermolecular forces than propane (explanation indicates stronger intermolecular forces).",
+    "answerLetter": "B"
+  },
+  {
+    "number": 18,
+    "question": "Which of the following solids would not decompose on heating?",
+    "options": {
+      "A": "Ammonium chloride",
+      "B": "Lead(II) trioxonitrate(V)",
+      "C": "Potassium trioxocarbonate(IV)",
+      "D": "Sodium hydrogen trioxocarbonate(IV)"
+    },
+    "explanation": "Alkali carbonates (Na2CO3, K2CO3) are generally stable to heat.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 19,
+    "question": "The following molecules have double covalent bonds between two atoms except?",
+    "options": {
+      "A": "Oxygen (O2)",
+      "B": "Carbon(IV) oxide (CO2)",
+      "C": "Ethene (C2H4)",
+      "D": "Water (H2O)"
+    },
+    "explanation": "O2, CO2 and ethene contain double bonds; water does not.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 20,
+    "question": "The type of isomerism exhibited by cis and trans isomers is?",
+    "options": {
+      "A": "Positional",
+      "B": "Geometrical",
+      "C": "Functional",
+      "D": "Optical"
+    },
+    "explanation": "Cis–trans isomerism is geometric isomerism due to restricted rotation about a bond.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 21,
+    "question": "Which of the following compounds has the lowest boiling point?",
+    "options": {
+      "A": "C4H10",
+      "B": "CH3COOH",
+      "C": "H2O",
+      "D": "C2H5OH"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 22,
+    "question": "An alkanol containing 60% carbon by mass would have molecular formula (H=1, C=12, O=16):",
+    "options": {
+      "A": "CH3OH",
+      "B": "C2H5OH",
+      "C": "C3H7OH",
+      "D": "C4H9OH"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 23,
+    "question": "Which of the following compounds would release hydrogen when reacted with sodium metal? I. CH3COOH II. CH3CH2OH III. CH3COOCH3",
+    "options": {
+      "A": "I only",
+      "B": "I and II only",
+      "C": "II and III only",
+      "D": "I and III only"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 24,
+    "question": "Which of the following substances is not a reducing agent?",
+    "options": {
+      "A": "C",
+      "B": "CO",
+      "C": "O2",
+      "D": "H2"
+    },
+    "explanation": "Oxygen is a strong oxidizing agent rather than a reducing agent.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 25,
+    "question": "Which of the following statements is correct for a reaction at equilibrium?",
+    "options": {
+      "A": "All reactions cease to occur",
+      "B": "The reaction has gone to completion",
+      "C": "The rates of the forward and backward reactions are equal",
+      "D": "The amount of product equals the amount of reactants"
+    },
+    "explanation": "At equilibrium the forward and reverse reaction rates are equal, though the amounts need not be equal.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 26,
+    "question": "Which of the following reactions are always exothermic? I. Neutralization II. Decomposition III. Combustion",
+    "options": {
+      "A": "I and II only",
+      "B": "I and III only",
+      "C": "II and III only",
+      "D": "I, II and III"
+    },
+    "explanation": "Neutralization and combustion are typically exothermic; decomposition may be endothermic or exothermic depending on the reaction.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 27,
+    "question": "Which of the following standard-condition statements about energy changes is not correct?",
+    "options": {
+      "A": "Standard temperature is 298 K",
+      "B": "Standard pressure is 1 atm",
+      "C": "Concentration of solutions must be 1 mol dm−3",
+      "D": "ΔH at 298 K is the activation energy"
+    },
+    "explanation": "ΔH at 298 K is enthalpy change under standard conditions, not the activation energy.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 28,
+    "question": "If 5.0 cm3 of 0.200 mol dm−3 Na2CO3 was diluted to 250 cm3, what is the concentration of the resulting solution?",
+    "options": {
+      "A": "0.004 mol dm−3",
+      "B": "0.020 mol dm−3",
+      "C": "0.200 mol dm−3",
+      "D": "0.400 mol dm−3"
+    },
+    "explanation": "M1V1 = M2V2 → 0.200 × 5 = M2 × 250 → M2 = (0.200×5)/250 = 0.004 mol dm−3.",
+    "answerLetter": "A"
+  },
+  {
+    "number": 29,
+    "question": "The initial volume and pressure of a given mass of gas is V and 3P. What is its pressure if its volume is increased to 2V at constant temperature?",
+    "options": {
+      "A": "3P",
+      "B": "2P",
+      "C": "3P/2",
+      "D": "2P/3"
+    },
+    "explanation": "Boyle's law: P1V1 = P2V2 → (3P)×V = P2×2V → P2 = 3P/2.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 30,
+    "question": "What volume of oxygen at s.t.p is required to burn completely 7.5 dm3 of methane according to CH4 + 2O2 → CO2 + 2H2O?",
+    "options": {
+      "A": "3.75 dm3",
+      "B": "7.50 dm3",
+      "C": "15.0 dm3",
+      "D": "30.0 dm3"
+    },
+    "explanation": "1 vol CH4 reacts with 2 vol O2. So 7.5 dm3 CH4 requires 15.0 dm3 O2.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 31,
+    "question": "When 250 cm3 of a saturated solution of CuSO4 at 30°C was evaporated to dryness, 5.0 g of the salt was obtained. What is the solubility of the salt at 30°C? [CuSO4 = 160]",
+    "options": {
+      "A": "0.031 mol dm−3",
+      "B": "0.125 mol dm−3",
+      "C": "0.640 mol dm−3",
+      "D": "1.560 mol dm−3"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 32,
+    "question": "The bond between NH3 and H+ in NH4+ is?",
+    "options": {
+      "A": "Dative",
+      "B": "Covalent",
+      "C": "Hydrogen",
+      "D": "Electrovalent"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 33,
+    "question": "Which of the following oxides has a giant covalent structure?",
+    "options": {
+      "A": "Al2O3",
+      "B": "Na2O",
+      "C": "P4O10",
+      "D": "SiO2"
+    },
+    "explanation": "SiO2 has a giant covalent network of silicon and oxygen atoms.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 34,
+    "question": "Which of the following hydroxides is not readily soluble in water?",
+    "options": {
+      "A": "NH4OH",
+      "B": "Ca(OH)2",
+      "C": "NaOH",
+      "D": "KOH"
+    },
+    "explanation": "Ca(OH)2 (slaked lime) is only moderately soluble compared with NaOH and KOH.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 35,
+    "question": "Which of the following statements about the solubility of a salt is correct?",
+    "options": {
+      "A": "A salt whose solubility increases with temperature would not crystallize easily on cooling",
+      "B": "A salt whose solubility is independent of temperature would normally crystallize out on cooling",
+      "C": "Crystallization would be efficient in separating out a salt whose solubility increases considerably with temperature",
+      "D": "Solubility of a solid does not affect its crystallization"
+    },
+    "explanation": "If solubility increases with temperature, cooling a saturated hot solution causes crystallization — useful for separation.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 36,
+    "question": "How many moles of H2SO4 are there in 50 cm3 of 0.108 mol dm−3 solution of the acid?",
+    "options": {
+      "A": "5.4 × 10^0",
+      "B": "5.4 × 10^−3",
+      "C": "5.4 × 10^−2",
+      "D": "5.4 × 10^−1"
+    },
+    "explanation": "Moles = concentration × volume (dm3) = 0.108 × 0.050 = 0.0054 = 5.4 × 10⁻³ mol.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 37,
+    "question": "If 20 cm3 of NaOH was neutralized by 20 cm3 of 0.01 mol dm−3 H2SO4, what is the concentration of the NaOH solution?",
+    "options": {
+      "A": "0.010 mol dm−3",
+      "B": "0.020 mol dm−3",
+      "C": "0.100 mol dm−3",
+      "D": "0.150 mol dm−3"
+    },
+    "explanation": "Reaction: 2 NaOH + H2SO4 → Na2SO4 + 2 H2O. Using titration stoichiometry yields [NaOH] = 0.02 mol dm−3.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 38,
+    "question": "\"Electrons always occupy the lowest empty energy level\" is a statement of",
+    "options": {
+      "A": "Aufbau Principle",
+      "B": "Hund's rule",
+      "C": "Pauli Exclusion Principle",
+      "D": "Periodic law"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 39,
+    "question": "Which of the following metals does not react with water to produce hydrogen?",
+    "options": {
+      "A": "Copper",
+      "B": "Potassium",
+      "C": "Sodium",
+      "D": "Zinc"
+    },
+    "explanation": "Copper is below hydrogen in the activity series and will not displace hydrogen from water under normal conditions.",
+    "answerLetter": "A"
+  },
+  {
+    "number": 40,
+    "question": "Which arrangement of elements is in decreasing order of electronegativity?",
+    "options": {
+      "A": "Na, Mg, Al, Si, P",
+      "B": "Na, Al, Mg, P, Si",
+      "C": "P, Mg, Na, Si, Al",
+      "D": "P, Si, Al, Mg, Na"
+    },
+    "explanation": "Electronegativity increases across a period and decreases down a group; P > Si > Al > Mg > Na is descending.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 41,
+    "question": "The metallic bond in magnesium is stronger than that in calcium because magnesium has a",
+    "options": {
+      "A": "Larger atomic size",
+      "B": "Smaller atomic size",
+      "C": "Greater number of valence electrons",
+      "D": "Lower melting point"
+    },
+    "explanation": "Smaller atomic size leads to higher charge density and stronger metallic bonding.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 42,
+    "question": "Consider AgNO3 + NaCl → AgCl + NaNO3. The steps to obtain a pure dry sample of AgCl from the mixture include",
+    "options": {
+      "A": "Heating to saturation and drying",
+      "B": "Filtering and evaporation to dryness",
+      "C": "Filtering, washing and drying",
+      "D": "Crystallizing and allowing to cool"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 43,
+    "question": "How many electrons does ³¹₁₅P³⁻ contain?",
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "16",
+      "D": "18"
+    },
+    "explanation": "Neutral P has 15 electrons; P³⁻ has gained 3 electrons → 18 electrons.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 44,
+    "question": "The atomic number of an atom would be equal to its mass number if it",
+    "options": {
+      "A": "Has a totally filled valence shell",
+      "B": "Has a high charge to mass ratio",
+      "C": "Does not contain neutrons",
+      "D": "Exhibits isotopy"
+    },
+    "explanation": "Mass number = protons + neutrons; if no neutrons are present (e.g. protium), mass number equals atomic number.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 45,
+    "question": "Which of the following processes is not exhibited by atoms in order to attain more stable electron configuration?",
+    "options": {
+      "A": "Gaining of electrons",
+      "B": "Hybridization of orbitals",
+      "C": "Losing electrons",
+      "D": "Sharing electrons"
+    },
+    "explanation": "Atoms attain stable configurations by gaining, losing or sharing electrons; hybridization is a concept for bonding geometry, not a process to attain noble gas configuration.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 46,
+    "question": "Which of the following quantities is a molar quantity?",
+    "options": {
+      "A": "Molarity",
+      "B": "Molar mass",
+      "C": "Mass concentration",
+      "D": "Molality"
+    },
+    "explanation": "Provided key indicates 'mass concentration' as not a molar quantity; molarity, molar mass and molality are molar-related measures.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 47,
+    "question": "Dilution factor is the?",
+    "options": {
+      "A": "Amount of distilled water that is added to the concentrated solution to dilute it",
+      "B": "Quantity of distilled water added to 1 dm3 of the concentrated solution to give the dilute solution",
+      "C": "Number of times the volume of the concentrated solution is diluted to give the dilute solution",
+      "D": "Act of diluting the concentrated solution to obtain the dilute solution"
+    },
+    "explanation": "Dilution factor is the ratio of final to initial volumes — the number of times the stock solution is diluted.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 48,
+    "question": "Calcium chloride is an ionic compound. Which statements account for its ionic character? I. Calcium has high ionization energy. II. Calcium has low ionization energy. III. Chlorine has high electron affinity. IV. Chlorine has high ionization energy.",
+    "options": {
+      "A": "I and II only",
+      "B": "I, II and IV only",
+      "C": "II, III and IV only",
+      "D": "I, II, III and IV"
+    },
+    "explanation": "CaCl2 is ionic because Ca donates electrons (low ionization energy) and Cl readily accepts electrons (high electron affinity); the chosen key groups II, III and IV.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 49,
+    "question": "An example of a biodegradable pollutant is?",
+    "options": {
+      "A": "Plastic",
+      "B": "Sewage",
+      "C": "Carbon(II) oxide",
+      "D": "Hydrogen sulphide"
+    },
+    "explanation": "Sewage is biodegradable (can be broken down by microbes); plastics and many industrial wastes are not readily biodegradable.",
+    "answerLetter": "B"
+  }
+]

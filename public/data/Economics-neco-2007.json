@@ -1,0 +1,556 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following is NOT an advantage of localization of industry?",
+    "options": {
+      "A": "Availability of social amenities",
+      "B": "Development of subsidiary industries",
+      "C": "Highly organized markets",
+      "D": "supply of skilled labour",
+      "E": "traffic De-congestion"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 2,
+    "question": "If the Income flow of a country exceeds the expenditure flow in international transactions, the balance of payment is",
+    "options": {
+      "A": "balanced",
+      "B": "deficit",
+      "C": "restricted",
+      "D": "surplus"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 3,
+    "question": "Which of the following is an advantage of free enterprise economy?",
+    "options": {
+      "A": "Allocates resources better",
+      "B": "Avoids extreme Inequality of income",
+      "C": "Full employment",
+      "D": "It is very competent In providing vital social services",
+      "E": "No need of employing a host of officials to allocate resources"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 4,
+    "question": "A tax system in which the rich pay a higher percentage of income as tax than the poor is known as",
+    "options": {
+      "A": "capital gains tax",
+      "B": "progressive taxation",
+      "C": "proportional taxation",
+      "D": "regressive taxation",
+      "E": "sales tax"
+    },
+    "answer": "B",
+    "explanation": "A progressive tax is a tax system that increases rates as the taxable income goes up. Progressive taxation means higher tax rates for those with higher income or more wealth so that those who earn or have more are taxed at a higher rate."
+  },
+  {
+    "number": 5,
+    "question": "Population density refers to",
+    "options": {
+      "A": "total population",
+      "B": "the total population divided by the total area of land",
+      "C": "the total area of land divided by the total population",
+      "D": "the population ratio of male and female",
+      "E": "optimum Population level"
+    },
+    "answer": "B",
+    "explanation": "Population density simply describes the number of individuals occupying an area in relation to the size of the area they occupy."
+  },
+  {
+    "number": 6,
+    "question": "Unemployment resulting from physical or mental deficiency is known as……………unemployment.",
+    "options": {
+      "A": "cyclical",
+      "B": "disguised",
+      "C": "Frictional",
+      "D": "residual",
+      "E": "Voluntary"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 7,
+    "question": "At the point where total utility begins to decline MU is",
+    "options": {
+      "A": "constant",
+      "B": "decreasing",
+      "C": "increasing",
+      "D": "negative",
+      "E": "zero"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "The difference between Gross National Income and Gross Domestic Product is known as",
+    "options": {
+      "A": "capital consumption",
+      "B": "debt repayments",
+      "C": "Investment abroad",
+      "D": "net income from abroad",
+      "E": "net saving"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 9,
+    "question": "In a solo proprietorship, decisions are made by the",
+    "options": {
+      "A": "board of directors",
+      "B": "government",
+      "C": "management",
+      "D": "owner",
+      "E": "shareholders"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 10,
+    "question": "Find the arithmetic mean of the following set of scores 12, 4, 2, 8, and 14",
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "14",
+      "E": "30"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 11,
+    "question": "The following are advantages of standard deviation EXCEPT that it",
+    "options": {
+      "A": "has greater practical utility In sampling",
+      "B": "is a good measure of dispersion since all the values are used in its calculation",
+      "C": "is important and useful in the analysis of T- Test",
+      "D": "is not a sound mathematical index",
+      "E": "is the most popular measure of dispersion in distribution"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 12,
+    "question": "The difference between bar charts and histograms is that the former",
+    "options": {
+      "A": "are difference between bars adjoined to each other while the latter are separate bars divided Into sections",
+      "B": "are line graphs while the latter are rectangular bars",
+      "C": "are separate bars divided Into sections while the latter are line graphs",
+      "D": "has bars adjoined to each other while the latter has separate bars",
+      "E": "has bars separate from each other while the latter has bars adjoined to each other"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 13,
+    "question": "Agricultural production in Nigeria could be improved through",
+    "options": {
+      "A": "control of plant diseases",
+      "B": "Land Fragmentation",
+      "C": "Payment of excise duty",
+      "D": "the introduction of low yielding crops",
+      "E": "the use of traditional implements"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "Which of these is NOT a bottle neck In the distribution of goods In Nigeria?",
+    "options": {
+      "A": "Adequate transportation network",
+      "B": "Inadequate credit facilities",
+      "C": "Inadequate storage facilities",
+      "D": "poor processing and packaging",
+      "E": "Unnecessary hoarding"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 15,
+    "question": "A change in National Income brought about by a given change in investment Is",
+    "options": {
+      "A": "APC",
+      "B": "APS",
+      "C": "MPC",
+      "D": "MPS",
+      "E": "The multiplier"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 16,
+    "question": "If total Income is N15m and total consumption Is N3m. then the average propensity to consume is",
+    "options": {
+      "A": "0.2",
+      "B": "0.6",
+      "C": "0.7",
+      "D": "5",
+      "E": "10"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "Which of the following is a disadvantage of sole proprietorship?",
+    "options": {
+      "A": "Does not enjoy limited liability",
+      "B": "Decisions are easily made and implemented",
+      "C": "Easy to set up",
+      "D": "Enjoys secrecy",
+      "E": "Maintains dose relationship with workers and customers"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 18,
+    "question": "which of the following measures can be used to control inflation?",
+    "options": {
+      "A": "decrease in bank rate",
+      "B": "Decrease in taxation",
+      "C": "deficit budget",
+      "D": "Export drive",
+      "E": "Increase in government expenditure"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "The following methods are used in calculation of National Income EXCEPT",
+    "options": {
+      "A": "depreciation",
+      "B": "Expenditure",
+      "C": "Income",
+      "D": "Output",
+      "E": "value added"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 20,
+    "question": "A deliberate government policy to exclude foreign participation in certain economic activity is known as",
+    "options": {
+      "A": "commercialization",
+      "B": "indigenization",
+      "C": "liberalization",
+      "D": "localization",
+      "E": "privatization"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "The following measures used to check deflation EXCEPT",
+    "options": {
+      "A": "deficit financing",
+      "B": "improving distribution system",
+      "C": "increasing wages and salaries",
+      "D": "raising the bank rate",
+      "E": "reducing taxation"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 22,
+    "question": "The creation of physical and concrete goods that can be seen and handled Is",
+    "options": {
+      "A": "diminishing returns",
+      "B": "division of labour",
+      "C": "Industrialization",
+      "D": "production",
+      "E": "specialization"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 23,
+    "question": "Which of the following is NOT a contribution of agriculture to industrial development?",
+    "options": {
+      "A": "provision of food for the industrial sector",
+      "B": "Provision of funds for industrial development",
+      "C": "Provision of raw materials",
+      "D": "Supply of labour to the industrial sector",
+      "E": "supply of machinery to the industrial sector"
+    },
+    "answer": "E",
+    "explanation": "The industrial sector is made up of businesses that aid other businesses in manufacturing, shipping, or producing their products. The agricultural sector does not supply machinery to the industrial sector, rather they get their machinery from the industrial sector"
+  },
+  {
+    "number": 24,
+    "question": "Branding and packaging of goods Is the function of",
+    "options": {
+      "A": "brokers",
+      "B": "consumers",
+      "C": "manufactures",
+      "D": "retailers",
+      "E": "wholesalers"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 25,
+    "question": "The solution to problem of how to produce in a capitalist economy is solved by",
+    "options": {
+      "A": "combining aid labour means of production",
+      "B": "the producers involves",
+      "C": "using capital Intensive method of production",
+      "D": "using labour intensive method of production",
+      "E": "using the method of production with the least cost"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 26,
+    "question": "Which of the following is a condition necessary",
+    "options": {
+      "A": "Few sellers and buyers",
+      "B": "Free entry and exist",
+      "C": "Homogeneous goods",
+      "D": "Lack of preferential treatment",
+      "E": "Many callers and buyers"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 27,
+    "question": "Economics is regarded as a social science because It",
+    "options": {
+      "A": "helps people to be acceptable In the society",
+      "B": "Is associated with social dubs",
+      "C": "is used by sociologist",
+      "D": "studies human behavior",
+      "E": "uses controlled experiment"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 28,
+    "question": "If the price Index of export is 140% and import is 200%, what is",
+    "options": {
+      "A": "60",
+      "B": "70",
+      "C": "100",
+      "D": "140",
+      "E": "280"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "Which of the following is NOT a feature of land?",
+    "options": {
+      "A": "Free gift of nature",
+      "B": "Fixed in supply",
+      "C": "Geographically immobile",
+      "D": "Returns on land is wages",
+      "E": "Subject to law of diminishing returns"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 30,
+    "question": "The first oil refinery in Nigeria was established at",
+    "options": {
+      "A": "Alesa Eleme",
+      "B": "Araromi",
+      "C": "Kaduna",
+      "D": "Oloibiri",
+      "E": "Warri"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 31,
+    "question": "The function muv/muz = py/pz represents",
+    "options": {
+      "A": "consumer's average utility level",
+      "B": "diminishing marginal utility",
+      "C": "increasing marginal utility",
+      "D": "marginal theory of price",
+      "E": "utility maximization"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 32,
+    "question": "The theory of absolute advantage was propounded by",
+    "options": {
+      "A": "Adam Smith",
+      "B": "David Ricardo",
+      "C": "Irving Fisher",
+      "D": "JB Kynes",
+      "E": "Thomas Malthus"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 33,
+    "question": "The following are the objectives of economic planning EXCEPT",
+    "options": {
+      "A": "achieving balanced growth",
+      "B": "diversification of the economy",
+      "C": "creation of more employment opportunities",
+      "D": "equitable allocation of resources",
+      "E": "rapid population growth"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 34,
+    "question": "The following are bye-products of crude oil EXCEPT",
+    "options": {
+      "A": "bitumen",
+      "B": "kerosene",
+      "C": "paraffin wax",
+      "D": "perfume",
+      "E": "petrol"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 35,
+    "question": "The following are types of monopolies EXCEPT",
+    "options": {
+      "A": "cartels",
+      "B": "holding companies",
+      "C": "syndicates",
+      "D": "thrifts",
+      "E": "trusts"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 36,
+    "question": "Standard deviation can be determined by the square root of the",
+    "options": {
+      "A": "mean",
+      "B": "mean deviation",
+      "C": "mode",
+      "D": "variance",
+      "E": "variance divided by the mean"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 37,
+    "question": "Which of the following goods are NOT examples of joint supply?",
+    "options": {
+      "A": "Beef and hides",
+      "B": "fuel and kerosene",
+      "C": "Palm oil and kernel",
+      "D": "Tea and coffee",
+      "E": "Wool and Mutton"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 38,
+    "question": "The following countries are members of ECOWAS EXCEPT",
+    "options": {
+      "A": "Angola",
+      "B": "Ghana",
+      "C": "Ivory coast",
+      "D": "Liberia",
+      "E": "Niger Republic"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 39,
+    "question": "A tax system in which the income earner pays a fixed percentage of his income annually is known as …………. tax.",
+    "options": {
+      "A": "direct",
+      "B": "indirect",
+      "C": "progressive",
+      "D": "proportional",
+      "E": "regressive"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 40,
+    "question": "A comprehensive statement of Income and expenditure on international accounts for one financial year is called",
+    "options": {
+      "A": "balance of payments",
+      "B": "balance of trade",
+      "C": "budget",
+      "D": "Index of trade",
+      "E": "terms of trade"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 41,
+    "question": "The African Development Bank was set up in 1964 and has its headquarters in",
+    "options": {
+      "A": "Burkina Faso",
+      "B": "Ivory Coast",
+      "C": "Liberia",
+      "D": "Niger Republic",
+      "E": "Senegal"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 42,
+    "question": "The Industrial strategy of producing locally those goods that could have been imported is known as",
+    "options": {
+      "A": "balance growth",
+      "B": "export promotion",
+      "C": "import substitution",
+      "D": "Industrialization",
+      "E": "urbanization"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 43,
+    "question": "Which of the following Is NOT a function of Merchant Bank",
+    "options": {
+      "A": "Helps public companies to issue new shares",
+      "B": "Provision of medium and long-term loans",
+      "C": "They accept bills of exchange",
+      "D": "They guarantee the buying of shares",
+      "E": "They implement government monetary policies"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 44,
+    "question": "Goods that are useful, scarce and can command price are called …………. goods.",
+    "options": {
+      "A": "capital",
+      "B": "consumer",
+      "C": "economic",
+      "D": "free",
+      "E": "scarce"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 45,
+    "question": "The equation MV PT is known as",
+    "options": {
+      "A": "demand and supply equation",
+      "B": "equilibrium equation",
+      "C": "equation of exchange",
+      "D": "money supply equation",
+      "E": "price index numbers"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 46,
+    "question": "Plantation farming can best be defined as cultivation of",
+    "options": {
+      "A": "crops using hoes and cutlasses for farming",
+      "B": "food crops for personal consumption",
+      "C": "food for use by the family",
+      "D": "large scale farms of cash crops",
+      "E": "livestock for commercial purposes"
+    },
+    "answer": "D"
+  }
+]

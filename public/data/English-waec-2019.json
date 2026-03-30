@@ -1,0 +1,562 @@
+[
+  {
+    "number": 1,
+    "question": "Though my mother was convinced about the success of the business, her manager remained _________.",
+    "options": { "A": "Sceptical", "B": "Serious", "C": "Confused", "D": "Concerned" },
+    "answer": "A",
+    "explanation": "Opposite of convinced is sceptical (doubtful)."
+  },
+  {
+    "number": 2,
+    "question": "Judgement should always be in favour of the innocent and not the _________.",
+    "options": { "A": "Guilty", "B": "Accused", "C": "Weak", "D": "Elderly" },
+    "answer": "A",
+    "explanation": "Opposite of innocent is guilty."
+  },
+  {
+    "number": 3,
+    "question": "Layi is quite reliable but his sister is _________.",
+    "options": { "A": "Unswerving", "B": "Untrustworthy", "C": "Deceptive", "D": "Pretentious" },
+    "answer": "B",
+    "explanation": "Opposite of reliable is untrustworthy."
+  },
+  {
+    "number": 4,
+    "question": "The gullible and not the _________ usually fall prey to tricksters.",
+    "options": { "A": "Unfriendly", "B": "Carefree", "C": "Brave", "D": "Discerning" },
+    "answer": "D",
+    "explanation": "Opposite of gullible is discerning (able to judge well)."
+  },
+  {
+    "number": 5,
+    "question": "Tom's humility contrasts with his brother's _________.",
+    "options": { "A": "Haughtiness", "B": "Stubbornness", "C": "Gentleness", "D": "Quietness" },
+    "answer": "A",
+    "explanation": "Opposite of humility is haughtiness (arrogance)."
+  },
+  {
+    "number": 6,
+    "question": "The life of man appears long but, in reality, it is _________.",
+    "options": { "A": "Brief", "B": "Quick", "C": "Shortened", "D": "Stunted" },
+    "answer": "A",
+    "explanation": "Contrasts long with brief (short)."
+  },
+  {
+    "number": 7,
+    "question": "In the interest of peace, it is better to dialogue than to be _________.",
+    "options": { "A": "Controversial", "B": "Rational", "C": "Confrontational", "D": "Forceful" },
+    "answer": "C",
+    "explanation": "Dialogue vs. confrontation."
+  },
+  {
+    "number": 8,
+    "question": "All the wealth amassed by a greedy father is often _________ by undisciplined children.",
+    "options": { "A": "Destroyed", "B": "Scattered", "C": "Squandered", "D": "Ruined" },
+    "answer": "C",
+    "explanation": "Opposite of amassed (saved) is squandered (wasted)."
+  },
+  {
+    "number": 9,
+    "question": "Many people find cod liver oil disgusting but soldiers find it _________.",
+    "options": { "A": "Refreshing", "B": "Medicinal", "C": "Pleasant", "D": "Bitter" },
+    "answer": "C",
+    "explanation": "Opposite of disgusting is pleasant."
+  },
+  {
+    "number": 10,
+    "question": "The arrival of the riot police at our campus _________ the tension rather than mitigate it.",
+    "options": { "A": "Lengthened", "B": "Heightened", "C": "Prolonged", "D": "Created" },
+    "answer": "B",
+    "explanation": "Opposite of mitigate (reduce) is heighten (increase)."
+  },
+  {
+    "number": 11,
+    "question": "Investigations revealed that the senior students _________ the juniors to throw stones at the Principal's car.",
+    "options": { "A": "Infuriated", "B": "Integrated", "C": "Instigated", "D": "Instituted" },
+    "answer": "C",
+    "explanation": "Instigate = provoke/incite."
+  },
+  {
+    "number": 12,
+    "question": "The Supreme Court _________ the ruling of the lower court.",
+    "options": { "A": "Nullified", "B": "Abused", "C": "Proclaimed", "D": "Cancelled" },
+    "answer": "A",
+    "explanation": "Legal term: nullify = render void."
+  },
+  {
+    "number": 13,
+    "question": "The board has _________ the film because it contains some nude scenes.",
+    "options": { "A": "Edited", "B": "Censored", "C": "Examined", "D": "Isolated" },
+    "answer": "B",
+    "explanation": "Censor = suppress/remove offensive parts."
+  },
+  {
+    "number": 14,
+    "question": "Many young graduates have _________ to the West in search of greener pastures.",
+    "options": { "A": "Hurried", "B": "Emigrated", "C": "Absconded", "D": "Flown" },
+    "answer": "B",
+    "explanation": "Emigrate = leave one’s country to settle elsewhere."
+  },
+  {
+    "number": 15,
+    "question": "The Committee let her go because they considered her explanation _________.",
+    "options": { "A": "Permissible", "B": "Clear", "C": "Plausible", "D": "Necessary" },
+    "answer": "C",
+    "explanation": "Plausible = believable/convincing."
+  },
+  {
+    "number": 16,
+    "question": "The company has paid dividends to its _________.",
+    "options": { "A": "Buyers", "B": "Wholesalers", "C": "Shareholders", "D": "Consumers" },
+    "answer": "C",
+    "explanation": "Dividends go to shareholders."
+  },
+  {
+    "number": 17,
+    "question": "Within one year, that country has _________ its currency five times.",
+    "options": { "A": "Reduced", "B": "Devalued", "C": "Revamped", "D": "Defaced" },
+    "answer": "B",
+    "explanation": "Devalue = officially reduce worth."
+  },
+  {
+    "number": 18,
+    "question": "The man was arrested because he _________ in the repayment of the loan.",
+    "options": { "A": "Paused", "B": "Delayed", "C": "Deferred", "D": "Defaulted" },
+    "answer": "D",
+    "explanation": "Default = fail to pay when due."
+  },
+  {
+    "number": 19,
+    "question": "Many members of political parties _________ to opposing parties just before elections.",
+    "options": { "A": "Depart", "B": "Change", "C": "Defect", "D": "Go" },
+    "answer": "C",
+    "explanation": "Defect = abandon one party for another."
+  },
+  {
+    "number": 20,
+    "question": "The boy must have _________ the disease from the school.",
+    "options": { "A": "Received", "B": "Taken", "C": "Contracted", "D": "Carried" },
+    "answer": "C",
+    "explanation": "Contract (a disease) = become infected."
+  },
+  {
+    "number": 21,
+    "question": "The Class captain got cold feet when he was asked to lead the protest. This means that the class captain became _________.",
+    "options": { "A": "Nervous", "B": "Afraid", "C": "Concerned", "D": "Calm" },
+    "answer": "B",
+    "explanation": "To get cold feet = suddenly become afraid."
+  },
+  {
+    "number": 22,
+    "question": "Street traders often try to palm their customers off with faulty goods. This means that street traders _________.",
+    "options": { "A": "Trick customers into buying faulty goods", "B": "Assist customers in choosing perfect items", "C": "Ask for a lot of money for faulty goods", "D": "Are ready to swap faulty items for good ones" },
+    "answer": "A",
+    "explanation": "Palm off = deceive by passing off inferior goods."
+  },
+  {
+    "number": 23,
+    "question": "He has broken new ground in cancer treatment with his drug. This means that he has _________.",
+    "options": { "A": "Been highly acclaimed", "B": "Introduced a new method in cancer treatment", "C": "Solved all cancer problems", "D": "Thought of a new drug for cancer treatment" },
+    "answer": "B",
+    "explanation": "Break new ground = do something innovative."
+  },
+  {
+    "number": 24,
+    "question": "The Principal stood her ground even when the students revolted. This means that the Principal _________.",
+    "options": { "A": "Maintained her position", "B": "Remained standing", "C": "Refused to listen", "D": "Condemned the protest" },
+    "answer": "A",
+    "explanation": "Stand one’s ground = refuse to change position."
+  },
+  {
+    "number": 25,
+    "question": "Looking after young children can tax one’s patience. This means that looking after children _________.",
+    "options": { "A": "Is pleasant", "B": "Requires endurance", "C": "Is a lot of fun", "D": "Takes time" },
+    "answer": "B",
+    "explanation": "Tax one’s patience = strain/endurance required."
+  },
+  {
+    "number": 26,
+    "question": "When the show was about to begin, we were still at sixes and sevens. This means that we were _________.",
+    "options": { "A": "Confused", "B": "In groups", "C": "Excited", "D": "Far away" },
+    "answer": "A",
+    "explanation": "At sixes and sevens = in disorder/confusion."
+  },
+  {
+    "number": 27,
+    "question": "My aunt's rough driving could make one tear one’s hair out. This means that her driving could make one _________.",
+    "options": { "A": "Lose the hair on one’s head", "B": "Feel very sad", "C": "Get very worried", "D": "Feel like crying" },
+    "answer": "C",
+    "explanation": "Tear one’s hair out = be extremely worried."
+  },
+  {
+    "number": 28,
+    "question": "We never expected that Father would read us the riot act. This means that our father _________.",
+    "options": { "A": "Taught us the riot act", "B": "Cautioned us not to be involved in riots", "C": "Warned us to stop making trouble", "D": "Encouraged us to make trouble" },
+    "answer": "C",
+    "explanation": "Read the riot act = give a stern warning."
+  },
+  {
+    "number": 29,
+    "question": "You will certainly break his heart if you tell him that. This means that telling him that would _________.",
+    "options": { "A": "Make him very sad", "B": "Meet his expectations", "C": "Greatly disappoint him", "D": "Make him confirm his suspicion" },
+    "answer": "A",
+    "explanation": "Break someone’s heart = cause deep sadness."
+  },
+  {
+    "number": 30,
+    "question": "He is at the crossroads of his life. This means that it is time for him to _________.",
+    "options": { "A": "Make a very important decision", "B": "Retrace his steps", "C": "Make peace with everyone", "D": "Take matters seriously" },
+    "answer": "A",
+    "explanation": "At the crossroads = must choose a major path."
+  },
+  {
+    "number": 31,
+    "question": "Amina is fond of making derogatory remarks about her brother.",
+    "options": { "A": "Inconsiderate", "B": "Discreet", "C": "Unnecessary", "D": "Belittling" },
+    "answer": "D",
+    "explanation": "Derogatory ≈ belittling/insulting."
+  },
+  {
+    "number": 32,
+    "question": "His jail terms are to run concurrently.",
+    "options": { "A": "Consistently", "B": "Alternately", "C": "Simultaneously", "D": "Consecutively" },
+    "answer": "C",
+    "explanation": "Concurrently = at the same time."
+  },
+  {
+    "number": 33,
+    "question": "Here's a man who comes from a background of entertainment.",
+    "options": { "A": "An experience", "B": "A place", "C": "A culture", "D": "A mood" },
+    "answer": "C",
+    "explanation": "Background (here) = culture/upbringing."
+  },
+  {
+    "number": 34,
+    "question": "She has always been grateful that you saved her from kidnappers.",
+    "options": { "A": "Content", "B": "Comforted", "C": "Happy", "D": "Thankful" },
+    "answer": "D",
+    "explanation": "Grateful ≈ thankful."
+  },
+  {
+    "number": 35,
+    "question": "The whole place was in turmoil when we got there.",
+    "options": { "A": "Confusion", "B": "Disturbance", "C": "Mourning", "D": "Agitation" },
+    "answer": "A",
+    "explanation": "Turmoil ≈ confusion/disorder."
+  },
+  {
+    "number": 36,
+    "question": "Charles' concern for Anna is affected.",
+    "options": { "A": "Insincere", "B": "Incorrect", "C": "Weak", "D": "Unfair" },
+    "answer": "A",
+    "explanation": "Affected (of feelings) = artificial/insincere."
+  },
+  {
+    "number": 37,
+    "question": "Corporal punishment is meant to be a deterrent to indiscipline.",
+    "options": { "A": "Remedy", "B": "Measure", "C": "Discouragement", "D": "Prevention" },
+    "answer": "C",
+    "explanation": "Deterrent ≈ discouragement."
+  },
+  {
+    "number": 38,
+    "question": "The new bank is fast becoming insolvent.",
+    "options": { "A": "Inactive", "B": "Ineffective", "C": "Bankrupt", "D": "Lax" },
+    "answer": "C",
+    "explanation": "Insolvent = unable to pay debts (bankrupt)."
+  },
+  {
+    "number": 39,
+    "question": "He did all he could to defend his master.",
+    "options": { "A": "Fortify", "B": "Secure", "C": "Protect", "D": "Cover" },
+    "answer": "C",
+    "explanation": "Defend ≈ protect."
+  },
+  {
+    "number": 40,
+    "question": "I hope the Principal would be gracious enough to forgive us.",
+    "options": { "A": "Cordial", "B": "Polite", "C": "Merciful", "D": "Gentle" },
+    "answer": "C",
+    "explanation": "Gracious (here) = kind/merciful."
+  },
+  {
+    "number": 41,
+    "question": "You have no excuse ________ late.",
+    "options": { "A": "in being", "B": "to being", "C": "been", "D": "for being" },
+    "answer": "D",
+    "explanation": "Fixed collocation: excuse for being late."
+  },
+  {
+    "number": 42,
+    "question": "My phone is superior ________ yours.",
+    "options": { "A": "to", "B": "than", "C": "from", "D": "over" },
+    "answer": "A",
+    "explanation": "Superior to."
+  },
+  {
+    "number": 43,
+    "question": "You will surely help me with my work, _________?",
+    "options": { "A": "can you", "B": "won't you", "C": "would you", "D": "you won't" },
+    "answer": "B",
+    "explanation": "Positive statement → negative tag: won’t you?"
+  },
+  {
+    "number": 44,
+    "question": "The trader tried to cash in ________ the customer’s ignorance.",
+    "options": { "A": "by", "B": "at", "C": "on", "D": "with" },
+    "answer": "C",
+    "explanation": "Cash in on = take advantage of."
+  },
+  {
+    "number": 45,
+    "question": "She hates ________ waiting.",
+    "options": { "A": "to have been kept", "B": "having been kept", "C": "being kept", "D": "to be keeping" },
+    "answer": "C",
+    "explanation": "Hates being kept waiting (natural collocation)."
+  },
+  {
+    "number": 46,
+    "question": "He took his share and gave them ______.",
+    "options": { "A": "their", "B": "there's", "C": "there", "D": "theirs" },
+    "answer": "D",
+    "explanation": "Possessive pronoun: theirs."
+  },
+  {
+    "number": 47,
+    "question": "It is advisable to mind your own business and not _________.",
+    "options": { "A": "somebody's else", "B": "somebody else's", "C": "somebody's else's", "D": " somebody else" },
+    "answer": "B",
+    "explanation": "Correct possessive: somebody else’s (business)."
+  },
+  {
+    "number": 48,
+    "question": "Mike was very glad _________ that he had won the lottery.",
+    "options": { "A": "to hear", "B": "for hearing", "C": "at hearing", "D": "on hearing" },
+    "answer": "D",
+    "explanation": "Idiom: glad on hearing (the news)."
+  },
+  {
+    "number": 49,
+    "question": "Mr Kwesi bought _______.",
+    "options": { "A": "a cupboard attractive new", "B": "attractive a new cupboard", "C": "a new attractive cupboard", "D": "an attractive new cupboard" },
+    "answer": "D",
+    "explanation": "Adjective order; ‘an’ before vowel sound."
+  },
+  {
+    "number": 50,
+    "question": "Don't let Jack bully you: stand up ________ him.",
+    "options": { "A": "for", "B": "against", "C": "above", "D": "to" },
+    "answer": "D",
+    "explanation": "Stand up to (someone) = resist."
+  },
+  {
+    "number": 51,
+    "question": "The culprits _______ when we entered the courtroom.",
+    "options": { "A": "were being interrogated", "B": "are being interrogated", "C": "will be interrogated", "D": "would be interrogated" },
+    "answer": "A",
+    "explanation": "Past continuous passive fits ‘when we entered’."
+  },
+  {
+    "number": 52,
+    "question": "The students had no choice _______ to do as they had been commanded.",
+    "options": { "A": "except", "B": "but", "C": "rather", "D": "even" },
+    "answer": "B",
+    "explanation": "Idiom: no choice but to do…"
+  },
+  {
+    "number": 53,
+    "question": "My submission _______ by the Council at the moment.",
+    "options": { "A": "considering", "B": "is being considered", "C": "considers", "D": "is considered" },
+    "answer": "B",
+    "explanation": "Present continuous passive (happening now)."
+  },
+  {
+    "number": 54,
+    "question": "If she had known, she wouldn't have come, _______?",
+    "options": { "A": "could she", "B": "couldn't she", "C": "wouldn't she", "D": "would she" },
+    "answer": "D",
+    "explanation": "Negative main clause → positive tag."
+  },
+  {
+    "number": 55,
+    "question": "Last week's assignment was _________ for me.",
+    "options": { "A": "much too difficult", "B": "too much difficult", "C": "difficult too much", "D": "much difficult too" },
+    "answer": "A",
+    "explanation": "Correct phrase: much too difficult."
+  },
+  {
+    "number": 56,
+    "question": "Could you please _________ a receipt for my purchase?",
+    "options": { "A": "make in", "B": "make out", "C": "make up", "D": "make for" },
+    "answer": "B",
+    "explanation": "Make out a receipt = write/issue."
+  },
+  {
+    "number": 57,
+    "question": "This is an improvement ________ the last report.",
+    "options": { "A": "over", "B": "on", "C": "in", "D": "of" },
+    "answer": "B",
+    "explanation": "Improvement on (something)."
+  },
+  {
+    "number": 58,
+    "question": "You can apply if you agree _______ their terms.",
+    "options": { "A": "upon", "B": "to", "C": "about", "D": "in" },
+    "answer": "B",
+    "explanation": "Agree to terms."
+  },
+  {
+    "number": 59,
+    "question": "When we were in boarding school, my parents usually came to check _________ us every week.",
+    "options": { "A": "with", "B": "on", "C": "over", "D": "for" },
+    "answer": "B",
+    "explanation": "Check on (someone)."
+  },
+  {
+    "number": 60,
+    "question": "It is I who ________ to blame for the lapses.",
+    "options": { "A": "was", "B": "am", "C": "is", "D": "are" },
+    "answer": "B",
+    "explanation": "Verb agrees with ‘I’: am."
+  },
+  {
+    "number": 61,
+    "question": "The holiday came to an end all _________ soon.",
+    "options": { "A": "too", "B": "rather", "C": "much", "D": "more" },
+    "answer": "A",
+    "explanation": "Fixed phrase: all too soon."
+  },
+  {
+    "number": 62,
+    "question": "The research was carried out _________ a sample population.",
+    "options": { "A": "over", "B": "in", "C": "with", "D": "on" },
+    "answer": "D",
+    "explanation": "Research on a population."
+  },
+  {
+    "number": 63,
+    "question": "Though ________ by opposition from his own supporters, the Chairman pressed ahead with his plans.",
+    "options": { "A": "shaking", "B": "shook", "C": "shaken", "D": "was shaken" },
+    "answer": "C",
+    "explanation": "Past participle after ‘Though’. "
+  },
+  {
+    "number": 64,
+    "question": "To avoid trouble, it is best to say very _________ on the case.",
+    "options": { "A": "less", "B": "little", "C": "few", "D": "small" },
+    "answer": "B",
+    "explanation": "Say very little (uncountable)."
+  },
+  {
+    "number": 65,
+    "question": "He offered no explanation, ________ apology.",
+    "options": { "A": "still less an", "B": "and even less an", "C": "not less the", "D": "still less the" },
+    "answer": "A",
+    "explanation": "Idiom: no X, still less an Y."
+  },
+  {
+    "number": 66,
+    "question": "Our school will ________ one hundred and twenty students this year.",
+    "options": { "A": "turn in", "B": "turn on", "C": "turn out", "D": "turn over" },
+    "answer": "C",
+    "explanation": "Turn out = produce/graduate."
+  },
+  {
+    "number": 67,
+    "question": "At the last minute, Amidu _______ of the plan.",
+    "options": { "A": "backed up", "B": "backed for", "C": "backed out", "D": "backed in" },
+    "answer": "C",
+    "explanation": "Back out (of) = withdraw."
+  },
+  {
+    "number": 68,
+    "question": "We need to _______ for lost ground.",
+    "options": { "A": "make in", "B": "make by", "C": "make up", "D": "make through" },
+    "answer": "C",
+    "explanation": "Make up for lost ground."
+  },
+  {
+    "number": 69,
+    "question": "Blood is usually screened _________ transfusion.",
+    "options": { "A": "before", "B": "in", "C": "by", "D": "upon" },
+    "answer": "A",
+    "explanation": "Screened before transfusion."
+  },
+  {
+    "number": 70,
+    "question": "I believe he'll be arrested _________.",
+    "options": { "A": "some days", "B": "many days", "C": "many a day", "D": "some day" },
+    "answer": "D",
+    "explanation": "Some day = at an unspecified future time."
+  },
+  {
+    "number": 71,
+    "question": "The day of the great tournament arrived and ______ trooped into the stadium in their thousands.",
+    "options": { "A": "audience", "B": "spectators", "C": "crowd", "D": "congregation" },
+    "answer": "B",
+    "explanation": "Sports watchers = spectators."
+  },
+  {
+    "number": 72,
+    "question": "Meanwhile, the home team had arrived and was in the ______.",
+    "options": { "A": "pitch", "B": "court", "C": "dressing room", "D": "rest room" },
+    "answer": "C",
+    "explanation": "Teams gather in dressing rooms pre-match."
+  },
+  {
+    "number": 73,
+    "question": "With both teams now around, the referee ______ his whistle and the two teams emerged.",
+    "options": { "A": "signalled", "B": "blew", "C": "sounded", "D": "played" },
+    "answer": "B",
+    "explanation": "Blew his whistle."
+  },
+  {
+    "number": 74,
+    "question": "After this, the captains of both teams came forward for the ______.",
+    "options": { "A": "toss", "B": "kick-off", "C": "offside", "D": "throw-in" },
+    "answer": "A",
+    "explanation": "Coin toss precedes kick-off."
+  },
+  {
+    "number": 75,
+    "question": "The home team won, they then exchanged ______ and shook hands.",
+    "options": { "A": "gloves", "B": "pennants", "C": "jerseys", "D": "memoirs" },
+    "answer": "B",
+    "explanation": "Teams exchange pennants."
+  },
+  {
+    "number": 76,
+    "question": "The supporters were singing and dancing in the ______.",
+    "options": { "A": "stands", "B": "arena", "C": "tracks", "D": "steps" },
+    "answer": "A",
+    "explanation": "Fans sit in the stands."
+  },
+  {
+    "number": 77,
+    "question": "Both teams played very well but ______ a lot of chances.",
+    "options": { "A": "squandered", "B": "lost", "C": "diverted", "D": "dropped" },
+    "answer": "A",
+    "explanation": "Squandered = wasted opportunities."
+  },
+  {
+    "number": 78,
+    "question": "During this brief break, the ______ of both teams came out to warm themselves up.",
+    "options": { "A": "coaches", "B": "supporters", "C": "managers", "D": "substitutes" },
+    "answer": "D",
+    "explanation": "Subs warm up during breaks."
+  },
+  {
+    "number": 79,
+    "question": "A ______ from the half-back at the opponent's goal was ______ into the net.",
+    "options": { "A": "shot", "B": "kick", "C": "play", "D": "dribble" },
+    "answer": "A",
+    "explanation": "Shot at goal."
+  },
+  {
+    "number": 80,
+    "question": "A shot from the half-back at the opponent’s goal was ______ into the net.",
+    "options": { "A": "pushed", "B": "headed", "C": "moved", "D": "swayed" },
+    "answer": "B",
+    "explanation": "Headed into the net."
+  }
+]

@@ -1,0 +1,593 @@
+[
+  {
+    "number": 1,
+    "image": "/data/images/physics2017_q1.jpg",
+    "question": "The diagram below is a micrometer screw gauge. Determine its reading.",
+    "options": {
+      "A": "2.44 mm",
+      "B": "2.46 mm",
+      "C": "2.86 mm",
+      "D": "2.96 mm"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 2,
+    "question": "Which of the following is the dimension for impulse?",
+    "optionsHtml": [
+      "MLT<sup>−1</sup>",
+      "MLT<sup>−2</sup>",
+      "MLT",
+      "ML"
+    ],
+    "answer": "A",
+    "solutionHtml": "Impulse = Force × time. Force has dimension <math><mfrac><mrow><mi>M</mi><mi>L</mi></mrow><msup><mi>T</mi><mn>2</mn></msup></mfrac></math>, so impulse is <math><mfrac><mrow><mi>M</mi><mi>L</mi></mrow><mi>T</mi></mfrac></math> = MLT<sup>−1</sup>."
+  },
+  {
+    "number": 3,
+    "questionHtml": "A body accelerates uniformly from rest at 2 m s<sup>−2</sup>. Calculate its velocity when it has travelled a distance of 9 m.",
+    "optionsHtml": [
+      "3.0 m s<sup>−1</sup>",
+      "4.5 m s<sup>−1</sup>",
+      "6.0 m s<sup>−1</sup>",
+      "18.0 m s<sup>−1</sup>"
+    ],
+    "answer": "C",
+    "solutionHtml": "With <em>u</em>=0, <em>a</em>=2, <em>s</em>=9: <em>v</em><sup>2</sup>=<em>u</em><sup>2</sup>+2<em>as</em>=0+2×2×9=36 ⇒ <em>v</em>=6.0 m s<sup>−1</sup>."
+  },
+  {
+    "number": 4,
+    "question": "Which of the following statements about matter is not correct?",
+    "options": {
+      "A": "Molecules of solids move more freely than molecules of liquids and gases",
+      "B": "Molecules of solids are more closely packed than those of liquids",
+      "C": "Energy is required to break the intermolecular forces of attraction between molecules",
+      "D": "Molecules of liquids move about within the liquid and they are in constant motion"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 5,
+    "question": "A ball is projected horizontally from the top of a tower. Neglecting air resistance, which statement(s) about its motion is/are correct? I. Vertical acceleration decreases as it falls. II. The vertical force remains constant. III. The vertical speed increases as it falls.",
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "I and II only",
+      "D": "II and III only"
+    },
+    "answer": "D",
+    "explanation": "Gravity is constant (II true) and causes vertical speed to increase (III true). I is false."
+  },
+  {
+    "number": 6,
+    "image": "/data/images/physics2017_q6.jpg",
+    "questionHtml": "Two forces 100 N and 60 N act on an object of mass 10 kg as illustrated. Neglecting friction, calculate the acceleration of the object.",
+    "optionsHtml": [
+      "4.0 m s<sup>−2</sup>",
+      "13.4 m s<sup>−2</sup>",
+      "16.0 m s<sup>−2</sup>",
+      "22.6 m s<sup>−2</sup>"
+    ],
+    "answer": "B",
+    "solutionHtml": "Resolve 100 N: 100cos45° ≈ 70.71 N (horizontal), 100sin45° ≈ 70.71 N (vertical). Net horizontal = 70.71 + 60 = 130.71 N; net vertical = 100 − 70.71 = 29.29 N. Resultant ≈ √(130.71²+29.29²) ≈ 133.9 N. a = F/m ≈ 133.9/10 = 13.4 m s<sup>−2</sup>."
+  },
+  {
+    "number": 7,
+    "questionHtml": "A body weighing 14 N in air is partially immersed in water. If the mass of water displaced is 200 g, calculate the upthrust on the body. [g = 10 m s<sup>−2</sup>]",
+    "options": {
+      "A": "2.0 N",
+      "B": "3.0 N",
+      "C": "3.5 N",
+      "D": "7.0 N"
+    },
+    "answer": "A",
+    "solutionHtml": "Upthrust = weight of displaced water = 0.2 kg × 10 m s<sup>−2</sup> = 2.0 N."
+  },
+  {
+    "number": 8,
+    "question": "Which of the following processes is not a surface phenomenon?",
+    "options": {
+      "A": "Condensation",
+      "B": "Evaporation",
+      "C": "Photoemission",
+      "D": "Thermionic emission"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "A chemical balance is used for measuring",
+    "options": {
+      "A": "Volume",
+      "B": "Mass",
+      "C": "Thickness",
+      "D": "Density"
+    },
+    "answer": "B",
+    "explanation": "A chemical balance measures mass with high precision."
+  },
+  {
+    "number": 10,
+    "image": "/data/images/physics2017_q10.jpg",
+    "question": "A body is whirled round a circular path at constant speed. Which diagram correctly indicates the directions of velocity (v) and acceleration (a)?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 11,
+    "questionHtml": "A motorist travelling at 72 km h<sup>−1</sup> shut his eyes for 0.4 s during a sneeze. Calculate the distance covered in this interval.",
+    "optionsHtml": [
+      "50.0 m",
+      "28.8 m",
+      "18.0 m",
+      "8.0 m"
+    ],
+    "answer": "D",
+    "solutionHtml": "72 km h<sup>−1</sup> = 20 m s<sup>−1</sup>. Distance = 20 × 0.4 = 8.0 m."
+  },
+  {
+    "number": 12,
+    "question": "The angle at which a projectile must be fired to cover maximum range is",
+    "options": {
+      "A": "30°",
+      "B": "45°",
+      "C": "60°",
+      "D": "90°"
+    },
+    "answer": "B",
+    "solutionHtml": "Range ∝ sin 2θ is maximum when 2θ = 90°, i.e., θ = 45°."
+  },
+  {
+    "number": 13,
+    "question": "A body can undergo the following types of motion except",
+    "options": {
+      "A": "Random",
+      "B": "Rotational",
+      "C": "Translational",
+      "D": "Relative"
+    },
+    "answer": "D",
+    "explanation": "Relative motion describes motion with respect to another frame; it is not a type of motion."
+  },
+  {
+    "number": 14,
+    "image": "/data/images/physics2017_q14.jpg",
+    "question": "Which graph correctly represents the relationship between the kinetic energy (K.E.) and the displacement (d) from the release point of a swinging pendulum bob?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "questionHtml": "The energy stored in a spring of stiffness constant k = 2000 N m<sup>−1</sup> when extended 4 cm is",
+    "optionsHtml": [
+      "0.16 J",
+      "1.60 J",
+      "16.00 J",
+      "160.00 J"
+    ],
+    "answer": "B",
+    "solutionHtml": "E = (1/2)k x² = 0.5 × 2000 × (0.04)² = 1.6 J."
+  },
+  {
+    "number": 16,
+    "questionHtml": "Ice of mass 50 g at 0 °C was completely melted by 70% of the total heat energy supplied. Calculate the total heat energy supplied. [L<sub>f</sub>(ice) = 336 J g<sup>−1</sup>]",
+    "optionsHtml": [
+      "2400 J",
+      "6800 J",
+      "7251 J",
+      "24000 J"
+    ],
+    "answer": "D",
+    "solutionHtml": "Heat to melt = mL = 50×336 = 16800 J = 70% of total ⇒ total = 16800/0.7 = 24000 J."
+  },
+  {
+    "number": 17,
+    "questionHtml": "A plane is inclined at an angle θ to the horizontal. Its velocity ratio is",
+    "optionsHtml": [
+      "sin θ",
+      "tan θ",
+      "<math><mfrac><mn>1</mn><mrow><mi>sin</mi><mo>&#xA0;</mo><mi>θ</mi></mrow></mfrac></math>",
+      "<math><mfrac><mn>1</mn><mrow><mi>tan</mi><mo>&#xA0;</mo><mi>θ</mi></mrow></mfrac></math>"
+    ],
+    "answer": "C",
+    "solutionHtml": "For an inclined plane, velocity ratio = effort distance / load distance = 1/sin θ."
+  },
+  {
+    "number": 18,
+    "image": "/data/images/physics2017_q18.jpg",
+    "question": "The diagram above illustrates a beaker of water being heated. As the bubbles rise they get bigger in size. The reason is that",
+    "options": {
+      "A": "Water pressure on the bubbles decreases",
+      "B": "Density of water increases with rise in temperature",
+      "C": "Volume of water increases with rise in temperature",
+      "D": "Atmospheric pressure on the bubbles decreases"
+    },
+    "answer": "A",
+    "explanation": "Water pressure decreases with depth, so the external pressure on the bubble falls and its volume increases (Boyle’s law)."
+  },
+  {
+    "number": 19,
+    "question": "Which device converts light energy to electrical energy?",
+    "options": {
+      "A": "Bulb",
+      "B": "Television",
+      "C": "Solar cell",
+      "D": "Light emitting diode (LED)"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 20,
+    "questionHtml": "A motor of a corn mill operates on electrical energy of 1.44×10<sup>5</sup> J. If one-quarter is wasted on sound and heat, determine the efficiency.",
+    "options": {
+      "A": "25%",
+      "B": "36%",
+      "C": "64%",
+      "D": "75%"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 21,
+    "question": "Thermal energy added or removed from a substance that changes its state is called",
+    "options": {
+      "A": "Latent heat",
+      "B": "Heat of reaction",
+      "C": "Calorimetry",
+      "D": "Specific heat"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 22,
+    "question": "The maximum density of water occurs at a temperature of",
+    "options": {
+      "A": "0 °C",
+      "B": "4 °C",
+      "C": "37 °C",
+      "D": "273 °C"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 23,
+    "question": "A vapour whose molecules are in dynamic equilibrium with those of its own liquid is said to be",
+    "options": {
+      "A": "Unsaturated",
+      "B": "Gaseous",
+      "C": "Saturated",
+      "D": "Diffused"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 24,
+    "image": "/data/images/physics2017_q24.jpg",
+    "question": "Two waves of equal amplitudes A and equal frequencies approach each other as shown. When they meet at I (midway), the vertical displacement of the resulting wave will be",
+    "optionsHtml": [
+      "0",
+      "A/2",
+      "A/4",
+      "2A"
+    ],
+    "answer": "D",
+    "explanation": "Constructive interference of equal amplitudes gives resultant amplitude 2A."
+  },
+  {
+    "number": 25,
+    "question": "A rainbow is formed when sunlight is incident on water droplets suspended in the air due to",
+    "options": {
+      "A": "Interference",
+      "B": "Refraction",
+      "C": "Dispersion",
+      "D": "Diffraction"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "Which statement about the 3rd overtone of a vibrating air column of an open pipe is correct? It has",
+    "options": {
+      "A": "4 nodes",
+      "B": "5 nodes",
+      "C": "3 antinodes",
+      "D": "4 antinodes"
+    },
+    "answer": "A",
+    "explanation": "3rd overtone = 4th harmonic in an open pipe: 5 antinodes and 4 nodes."
+  },
+  {
+    "number": 27,
+    "questionHtml": "Consider the wave equation <em>y</em> = 10 sin(<em>x</em> − 50<em>t</em>). What does the number 10 represent?",
+    "options": {
+      "A": "Acceleration",
+      "B": "Speed",
+      "C": "Amplitude",
+      "D": "Wavelength"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 28,
+    "question": "Plane waves through a narrow gap emerge as circular waves. This phenomenon is",
+    "options": {
+      "A": "Interference",
+      "B": "Dispersion",
+      "C": "Refraction",
+      "D": "Diffraction"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 29,
+    "image": "/data/images/physics2017_q29.jpg",
+    "questionHtml": "A ray of light incident at an angle θ in a rectangular prism grazes the surface on emerging. Determine θ. [Refractive index <em>η</em> = 1.5]",
+    "optionsHtml": [
+      "41.8°",
+      "48.2°",
+      "60.8°",
+      "90.0°"
+    ],
+    "answer": "A",
+    "solutionHtml": "<em>η</em> = 1/sin θ ⇒ sin θ = 1/1.5 = 0.667 ⇒ θ ≈ 41.8°."
+  },
+  {
+    "number": 30,
+    "image": "/data/images/physics2017_q30.jpg",
+    "questionHtml": "A wave is set up between two fixed ends 4.0 m apart as shown. If the speed is 1.0 m s<sup>−1</sup>, the wavelength and frequency respectively are",
+    "optionsHtml": [
+      "1 m; 0.25 Hz",
+      "2 m; 0.25 Hz",
+      "2 m; 0.50 Hz",
+      "4 m; 0.50 Hz"
+    ],
+    "answer": "C",
+    "solutionHtml": "Pattern corresponds to L = 2λ ⇒ λ = 2 m. Since v = fλ = 1 = f×2 ⇒ f = 0.5 Hz."
+  },
+  {
+    "number": 31,
+    "image": "/data/images/physics2017_q31.jpg",
+    "questionHtml": "Two plane mirrors are inclined at 20°. Determine the number of images when an object is between them.",
+    "options": {
+      "A": "17",
+      "B": "18",
+      "C": "19",
+      "D": "20"
+    },
+    "answer": "A",
+    "explanation": "n = 360/θ − 1 = 360/20 − 1 = 18 − 1 = 17."
+  },
+  {
+    "number": 32,
+    "questionHtml": "A converging lens of focal length 10 cm forms an erect image three times the size of the object. Calculate the distance between the image and the object.",
+    "optionsHtml": [
+      "6.6 cm",
+      "11.1 cm",
+      "13.3 cm",
+      "20.0 cm"
+    ],
+    "answer": "C",
+    "solutionHtml": "Magnification m = +3 (erect, virtual). Using lens relations gives object–image separation ≈ 13.3 cm."
+  },
+  {
+    "number": 33,
+    "question": "The image of an object formed by a plane mirror is always",
+    "options": {
+      "A": "Real, erect and same size",
+      "B": "Virtual, erect and same size",
+      "C": "Real, inverted and diminished",
+      "D": "Virtual, inverted and magnified"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 34,
+    "image": "/data/images/physics2017_q34.jpg",
+    "question": "Two bar magnets are placed near each other. Which diagram correctly illustrates the magnetic field pattern formed by the pair?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "The force per unit charge experienced at a point in a field is the",
+    "options": {
+      "A": "Gravitational field strength",
+      "B": "Electric potential",
+      "C": "Electric field intensity",
+      "D": "Magnetic field strength"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 36,
+    "question": "Which of the following objects is not a conductor of electricity?",
+    "options": {
+      "A": "The Earth",
+      "B": "Human body",
+      "C": "Iron rod",
+      "D": "Dry wood"
+    },
+    "answer": "D",
+    "explanation": "Dry wood is an insulator."
+  },
+  {
+    "number": 37,
+    "image": "/data/images/physics2017_q37.jpg",
+    "question": "A circuit is set up as shown. When the key is closed, the ammeter reading will be",
+    "options": {
+      "A": "6 A",
+      "B": "4 A",
+      "C": "2 A",
+      "D": "1 A"
+    },
+    "answer": "C",
+    "solutionHtml": "Parallel 1 Ω || 1 Ω ⇒ 0.5 Ω; series with 1 Ω ⇒ 1.5 Ω total. I = V/R = 3/1.5 = 2 A."
+  },
+  {
+    "number": 38,
+    "question": "Which of the following statements is/are correct? I. Gravitational potential due to a mass at distance r is proportional to r². II. Gravitational field strength is a vector quantity. III. Gravitational intensity is proportional to the weight of a unit mass.",
+    "options": {
+      "A": "I, II and III",
+      "B": "III only",
+      "C": "II only",
+      "D": "I only"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 39,
+    "image": "/data/images/physics2017_q39.jpg",
+    "question": "The diagrams above illustrate electrical connections to the element of an electric pressing iron. In which connection is the fuse correctly fixed?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 40,
+    "questionHtml": "A transformer connected to 240 V r.m.s has 3000 turns in its primary and 500 turns in its secondary. Calculate the output voltage.",
+    "optionsHtml": [
+      "4000 V",
+      "400 V",
+      "40 V",
+      "4 V"
+    ],
+    "answer": "C",
+    "solutionHtml": "<mfrac><msub><mi>E</mi><mi>s</mi></msub><msub><mi>E</mi><mi>p</mi></msub></mfrac>=<mfrac><msub><mi>N</mi><mi>s</mi></msub><msub><mi>N</mi><mi>p</mi></msub></mfrac>=500/3000 ⇒ E<sub>s</sub>=240×(500/3000)=40 V."
+  },
+  {
+    "number": 41,
+    "questionHtml": "A lamp rated 100 W, 240 V is lit for 5 hours. Calculate the cost if 1 kWh costs ₦5.",
+    "optionsHtml": [
+      "₦2.50",
+      "₦3.20",
+      "₦6.50",
+      "₦9.60"
+    ],
+    "answer": "A",
+    "solutionHtml": "Energy = 0.1 kW × 5 h = 0.5 kWh. Cost = 0.5 × ₦5 = ₦2.50."
+  },
+  {
+    "number": 42,
+    "image": "/data/images/physics2017_q42.jpg",
+    "questionHtml": "A battery of e.m.f 3.0 V is connected across a potentiometer wire AB of resistance per unit length 10 Ω m<sup>−1</sup>. If the jockey J makes contact at the 30 cm mark, determine the resistance of AJ and the voltage across AJ.",
+    "optionsHtml": [
+      "3.0 Ω; 0.9 V",
+      "3.0 Ω; 3.0 V",
+      "3.3 Ω; 0.3 V",
+      "3.3 Ω; 9.0 V"
+    ],
+    "answer": "A",
+    "solutionHtml": "R/l = 10 Ω m<sup>−1</sup>, l = 0.30 m ⇒ R = 3.0 Ω. Potential division gives V = (0.30/1.00)×3.0 = 0.9 V."
+  },
+  {
+    "number": 43,
+    "question": "The main reason why a.c. is transmitted at very high voltage and low current is that it",
+    "options": {
+      "A": "Flows faster through the conductor",
+      "B": "Can be stepped down",
+      "C": "Is cheaper to generate",
+      "D": "Reduces heat loss"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 44,
+    "image": "/data/images/physics2017_q44.jpg",
+    "question": "Two charged bodies X and Y of charges q and masses m are separated by distance r. Which statement about the electrostatic force Fe and gravitational force Fg between them is correct?",
+    "options": {
+      "A": "Fe is attraction while Fg is repulsion",
+      "B": "Both Fe and Fg are repulsion",
+      "C": "Both Fe and Fg are attraction",
+      "D": "Fe is repulsion while Fg is attraction"
+    },
+    "answer": "D",
+    "explanation": "Like charges repel (Fe), while gravity is always attractive (Fg)."
+  },
+  {
+    "number": 45,
+    "question": "The opposition offered to an alternating current in a C–R series circuit is known as",
+    "options": {
+      "A": "Impedance",
+      "B": "Resistance",
+      "C": "Reactance",
+      "D": "Friction"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 46,
+    "question": "Which pair constitutes complementary variables as expressed by the Heisenberg uncertainty principle?",
+    "options": {
+      "A": "Momentum and time",
+      "B": "Energy and acceleration",
+      "C": "Position and momentum",
+      "D": "Velocity and momentum"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 47,
+    "question": "The nucleon number of an atom is the total number of",
+    "options": {
+      "A": "Electrons and protons",
+      "B": "Electrons and neutrons",
+      "C": "Neutrons minus electrons",
+      "D": "Protons and neutrons"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 48,
+    "image": "/data/images/physics2017_q48.jpg",
+    "question": "The energy levels in the mercury atom are illustrated in the table above. Calculate the ionisation energy of the atom.",
+    "optionsHtml": [
+      "+21.2 eV",
+      "+10.4 eV",
+      "−10.4 eV",
+      "−21.2 eV"
+    ],
+    "answer": "B"
+  },
+  {
+    "number": 49,
+    "question": "Which of the following statements about gamma radiation is correct? Gamma radiation can",
+    "options": {
+      "A": "Be seen by the naked eye",
+      "B": "Not pass through an aluminium foil",
+      "C": "Be present naturally in our surroundings",
+      "D": "Be used as a tracer"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 50,
+    "image": "/data/images/physics2017_q50.jpg",
+    "question": "The table shows components of the electromagnetic spectrum in order of increasing frequency. Which set correctly identifies P, Q, R respectively?",
+    "options": {
+      "A": "Visible, ultraviolet, X-ray",
+      "B": "X-ray, visible, ultraviolet",
+      "C": "Ultraviolet, visible, X-ray",
+      "D": "X-ray, ultraviolet, visible"
+    },
+    "answer": "A"
+  }
+]

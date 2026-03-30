@@ -1,0 +1,118 @@
+[
+  {
+    "label": "Biology WAEC 2015",
+    "file": "Biology-waec-2015.json"
+  },
+  {
+    "label": "Biology WAEC 2016",
+    "file": "Biology-waec-2016.json"
+  },
+  {
+    "label": "Biology WAEC 2017",
+    "file": "Biology-waec-2017.json"
+  },
+  {
+    "label": "Biology WAEC 2018",
+    "file": "Biology-waec-2018.json"
+  },
+  {
+    "label": "Biology WAEC 2019",
+    "file": "Biology-waec-2019.json"
+  },
+  {
+    "label": "Biology WAEC 2020",
+    "file": "Biology-waec-2020.json"
+  },
+  {
+    "label": "Biology WAEC 2021",
+    "file": "Biology-waec-2021.json"
+  },
+  {
+    "label": "Biology WAEC 2022",
+    "file": "Biology-waec-2022.json"
+  },
+  {
+    "label": "Biology WAEC 2023",
+    "file": "Biology-waec-2023.json"
+  },
+  {
+    "label": "Biology WAEC 2024",
+    "file": "Biology-waec-2024.json"
+  },
+  {
+    "label": "Chemistry WAEC 2015",
+    "file": "Chemistry-waec-2015.json"
+  },
+  {
+    "label": "Chemistry WAEC 2016",
+    "file": "Chemistry-waec-2016.json"
+  },
+  {
+    "label": "Chemistry WAEC 2017",
+    "file": "Chemistry-waec-2017.json"
+  },
+  {
+    "label": "English WAEC 2016",
+    "file": "English-waec-2016.json"
+  },
+  {
+    "label": "English WAEC 2017",
+    "file": "English-waec-2017.json"
+  },
+  {
+    "label": "English WAEC 2019",
+    "file": "English-waec-2019.json"
+  },
+  {
+    "label": "English WAEC 2021",
+    "file": "English-waec-2021.json"
+  },
+  {
+    "label": "English WAEC 2023",
+    "file": "English-waec-2023.json"
+  },
+  {
+    "label": "English WAEC 2024",
+    "file": "English-waec-2024.json"
+  },
+  {
+    "label": "Physics WAEC 2015",
+    "file": "Physics-waec-2015.json"
+  },
+  {
+    "label": "Physics WAEC 2016",
+    "file": "Physics-waec-2016.json"
+  },
+  {
+    "label": "Physics WAEC 2017",
+    "file": "Physics-waec-2017.json"
+  },
+  {
+    "label": "Physics WAEC 2018",
+    "file": "Physics-waec-2018.json"
+  },
+  {
+    "label": "Physics WAEC 2019",
+    "file": "Physics-waec-2019.json"
+  },
+  {
+    "label": "Physics WAEC 2020",
+    "file": "Physics-waec-2020.json"
+  },
+  {
+    "label": "Physics WAEC 2021",
+    "file": "Physics-waec-2021.json"
+  },
+  {
+    "label": "Physics WAEC 2022",
+    "file": "Physics-waec-2022.json"
+  },
+  {
+    "label": "Physics WAEC 2023",
+    "file": "Physics-waec-2023.json"
+  },
+  {
+    "label": "Physics WAEC 2024",
+    "file": "Physics-waec-2024.json"
+  }
+]

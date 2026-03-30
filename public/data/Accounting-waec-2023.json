@@ -1,0 +1,597 @@
+[
+  {
+    "number": 1,
+    "question": "Use the following information to answer the question The health department of Banjul Local Government incurred the following expenditure in 2020: Le Construction of hospital wards 200,000 Purchase of hospital beds 20,000 Purchase of stationeries 15,000 Salaries and wages 60,000 Purchase of drugs 50,000 Purchase of x-ray machine 100,000 The capital expenditure for the year is",
+    "options": {
+      "A": "Le 125,000",
+      "B": "Le 320,000",
+      "C": "Le 370,000",
+      "D": "Le 455,000"
+    },
+    "answer": "B",
+    "explanation": "From the given information, the expenditures that are likely to be classified as capital expenditures are: Construction of hospital wards: Le200,000 Purchase of hospital beds: Le20,000 Purchase of x-ray machine: Le100,000 To calculate the capital expenditure for the year, we add these amounts together: Le200,000 + Le20,000 + Le100,000 = Le320,000 Therefore, the capital expenditure for the year is Le320,000."
+  },
+  {
+    "number": 2,
+    "question": "Use the following information to answer the question The health department of Banjul Local Government incurred the following expenditure in 2020: Le Construction of hospital wards 200,000 Purchase of hospital beds 20,000 Purchase of stationeries 15,000 Salaries and wages 60,000 Purchase of drugs 50,000 Purchase of x-ray machine 100,000 The recurrent expenditure for the year is",
+    "options": {
+      "A": "Le 370,000",
+      "B": "Le 125,000",
+      "C": "Le 320,000",
+      "D": "Le 445,000"
+    },
+    "answer": "B",
+    "explanation": "From the given information, the expenditures that are likely to be classified as recurrent expenditures are: Purchase of stationeries: Le15,000 Salaries and wages: Le60,000 Purchase of drugs: Le50,000 To calculate the recurrent expenditure for the year, we add these amounts together: Le15,000 + Le60,000 + Le50,000 = Le125,000 Therefore, the recurrent expenditure for the year is Le125,000."
+  },
+  {
+    "number": 3,
+    "question": "Memoradum branch account is prepared to determine",
+    "options": {
+      "A": "gross profit",
+      "B": "credit sales",
+      "C": "closing stock",
+      "D": "opening stock"
+    },
+    "answer": "A",
+    "explanation": "Memorandum branch account or double column method is prepared to determine the gross profit. They are purely memoradum entries and do not form part of the double entries."
+  },
+  {
+    "number": 4,
+    "question": "Use the following information to answer the question The following transactions were recorded in the cash book of Ibusah for the month of February 2019: D Balance b/f 200,000 Commission received 180,000 Receipts from Ojah 98,000 Electricity bill 40,000 Rent 73,400 Drawings 28,600 Insurance 12,800 The total income for the month is",
+    "options": {
+      "A": "D 278,000",
+      "B": "D 180,000",
+      "C": "D 154,800",
+      "D": "D 306,900"
+    },
+    "answer": "A",
+    "explanation": "To calculate the total income for the month, we add up the commission received: Total Income = Commission received + Receipt Total Income = D180,000 + D 98,000 = D 278,000"
+  },
+  {
+    "number": 5,
+    "question": "Use the following information to answer the question The following transactions were recorded in the cash book of Ibusah for the month of February 2019: D Balance b/f 200,000 Commission received 180,000 Receipts from Ojah 98,000 Electricity bill 40,000 Rent 73,400 Drawings 28,600 Insurance 12,800 The balance brought down at the end of the month is",
+    "options": {
+      "A": "D 278,300",
+      "B": "D 154,800",
+      "C": "D 478,300",
+      "D": "D 323,500"
+    },
+    "answer": "D",
+    "explanation": "Balance Brought Down = Opening Balance + Income - (Expenses + Drawings) Balance Brought Down = (D200,000 + D180,000 + D98,000) - (D40,000 + D73,400 + D28,600 + D12,800) = 478,000 - 154,800"
+  },
+  {
+    "number": 6,
+    "question": "Use the following information to answer the question The following transactions were recorded in the cash book of Ibusah for the month of February 2019: D Balance b/f 200,000 Commission received 180,000 Receipts from Ojah 98,000 Electricity bill 40,000 Rent 73,400 Drawings 28,600 Insurance 12,800 The total expenses for the month is",
+    "options": {
+      "A": "D 278,300",
+      "B": "D 323,500",
+      "C": "D 478,300",
+      "D": "D 154,800"
+    },
+    "answer": "D",
+    "explanation": "Total Expenses = Electricity bill + Rent + Drawings + Insurance Total Expenses = D40,000 + D73,400 + D28,600 + D12,800 Total Expenses = D154,800"
+  },
+  {
+    "number": 7,
+    "question": "Reliability as a quality of accounting information means that accounting",
+    "options": {
+      "A": "rules and guidelines are applied",
+      "B": "information is prepared based on evidence",
+      "C": "information is comprehensive",
+      "D": "report is prepared promptly"
+    },
+    "answer": "B",
+    "explanation": "Information presented in the report can be relied on as the accurate description of the transaction of the enterprise and show a true and fair view."
+  },
+  {
+    "number": 8,
+    "question": "Use the following information to answer the question Ant and Bee withdrew GH⊄ 14,000 and GH⊄ 10,000 respectively at 8% per annum from the partnership. The interest on drawings for Ant is",
+    "options": {
+      "A": "GH⊄ 800",
+      "B": "GH⊄ 1,920",
+      "C": "GH⊄ 1,120",
+      "D": "GH⊄ 700"
+    },
+    "answer": "C",
+    "explanation": "Interest on Drawings for Ant = GH⊄ 14,000 x 8% Interest on Drawings for Ant = GH⊄ 14,000 x 0.08 Interest on Drawings for Ant = GH⊄ 1,120"
+  },
+  {
+    "number": 9,
+    "question": "Use the following information to answer the question Ant and Bee withdrew GH⊄ 14,000 and GH⊄ 10,000 respectively at 8% per annum from the partnership. The total interest on drawings to be charged to profit and loss appropriation account is",
+    "options": {
+      "A": "GH⊄ 1,120",
+      "B": "GH⊄ 1,920",
+      "C": "GH⊄ 700",
+      "D": "GH⊄ 800"
+    },
+    "answer": "B",
+    "explanation": "To calculate the interest on Ant's withdrawal: Interest on Ant's Drawings = Ant's Withdrawal x Interest Rate Interest on Ant's Drawings = GH⊄ 14,000 x 8% = GH⊄ 1,120 To calculate the interest on Bee's withdrawal: Interest on Bee's Drawings = Bee's Withdrawal x Interest Rate Interest on Bee's Drawings = GH⊄ 10,000 x 8% = GH⊄ 800 Total Interest on Drawings = Interest on Ant's Drawings + Interest on Bee's Drawings Total Interest on Drawings = GH⊄ 1,120 + GH⊄ 800 = GH⊄ 1,920"
+  },
+  {
+    "number": 10,
+    "question": "Which of the following items is a tangible asset?",
+    "options": {
+      "A": "Copyright",
+      "B": "Machinery",
+      "C": "Goodwill",
+      "D": "Lease"
+    },
+    "answer": "B",
+    "explanation": "Tangible assets are assets that can be seen or touched such as land, machinery, equipment etc."
+  },
+  {
+    "number": 11,
+    "question": "Use the following information to answer the question Le Capital (01/01/2020) 1,934,600 Capital (31/12/2020) 2,530,000 Expenses 3 45,900 Drawings for 2020 72,500 Additional capital for 2020 250,000 The gross profit for the year is",
+    "options": {
+      "A": "Le 763,800",
+      "B": "Le 595,400",
+      "C": "Le 417,900",
+      "D": "Le 167,900"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "Use the following information to answer the question Le Capital (01/01/2020) 1,934,600 Capital (31/12/2020) 2,530,000 Expenses 346,900 Drawings for 2020 72,500 Additional capital for 2020 250,000 The net profit for 2020 is",
+    "options": {
+      "A": "Le 522,900",
+      "B": "Le 417,900",
+      "C": "Le 595,400",
+      "D": "Le 72,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "Use the following information to answer the question The following transactions relate to Osei Enterprises for the year ended 31st December 2020. D Purchases 160,000 Returns outwards 880 Carriage inwards 740 Returns inwards 620 Sales 195,000 Salaries 27,600 Closing stock 14,100 The cost of goods available for sale is",
+    "options": {
+      "A": "D 175,860",
+      "B": "D 175,380",
+      "C": "D 175, 120",
+      "D": "D 175,460"
+    },
+    "answer": "D",
+    "explanation": "To calculate the cost of goods available for sale, we need to add the purchases, returns inwards, and carriage inwards to the opening stock. The given information states: Purchases: D160,000 Returns inwards: D620 Carriage inwards: D740 Opening stock: D14,100 To calculate the cost of goods available for sale, we add these amounts: D160,000 + D620 + D740 + D14,100 = D175,460 Therefore, the cost of goods available for sale is D175,460."
+  },
+  {
+    "number": 14,
+    "question": "Use the following information to answer the question The following transactions relate to Osei Enterprises for the year ended 31st December 2020. D Purchases 160,000 Returns outwards 880 Carriage inwards 740 Returns inwards 620 Sales 195,000 Salaries 27,600 Closing stock 14,100 The gross profit",
+    "options": {
+      "A": "D 39,360",
+      "B": "D 38, 620",
+      "C": "D 36,360",
+      "D": "D 39,220"
+    },
+    "answer": "C",
+    "explanation": "The given information states: Sales: D195,000 Purchases: D160,000 Returns outwards: D880 Carriage inwards: D740 Returns inwards: D620 To calculate the cost of goods sold, we need to subtract the returns inwards and carriage inwards from the purchases: Cost of Goods Sold = Purchases - Returns Inwards - Carriage Inwards Cost of Goods Sold = D160,000 - D620 - D740 Cost of Goods Sold = D158,640 Gross Profit = Net Sales - Cost of Goods Sold Gross Profit = D195,000 - D158,640 Gross Profit = D36,360"
+  },
+  {
+    "number": 15,
+    "question": "Use the following information to answer the question The following transactions relate to Osei Enterprises for the year ended 31st December 2020. D Purchases 160,000 Returns outwards 880 Carriage inwards 740 Returns inwards 620 Sales 195,000 Salaries 27,600 Closing stock 14,100 The net profit is",
+    "options": {
+      "A": "D 21, 760",
+      "B": "D 18, 260",
+      "C": "D 21, 020",
+      "D": "D 21, 620"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 16,
+    "question": "The source of funds available to a local government/district assembly includes",
+    "options": {
+      "A": "common fund allocation",
+      "B": "none of the above",
+      "C": "excise duties",
+      "D": "road tolls"
+    },
+    "answer": "B",
+    "explanation": "The sources of funds available to a local government/district assembly can vary depending on the specific jurisdiction and country. However, among the options provided, the following are commonly recognized as potential sources of funds for local governments/district assemblies: Common fund allocation: Many countries allocate a portion of national revenue or taxes to local governments/district assemblies through a common fund. This fund ensures that local governments have a guaranteed source of funds to carry out their responsibilities and provide essential services to their communities. Excise duties: Excise duties are taxes imposed on specific goods or services within a country. Local governments may receive a portion of excise duty revenues collected within their jurisdiction as a source of funding for their activities. Road tolls: Local governments may generate revenue by implementing tolls on specific roads or highways within their jurisdiction. The funds collected from road tolls can be used to finance road maintenance, infrastructure development, and other related projects. Foreign loans: Local governments/district assemblies may also have the option to seek external funding through foreign loans. This involves borrowing money from international financial institutions or foreign governments to finance specific projects or initiatives."
+  },
+  {
+    "number": 17,
+    "question": "A reason a business is not able to keep full set of accounting records is that",
+    "options": {
+      "A": "the business does not make profit",
+      "B": "double entry is expensive to maintain",
+      "C": "the business is not a trading concern",
+      "D": "double entry shows the true profit"
+    },
+    "answer": "B",
+    "explanation": "The double entry system is comparatively an expensive way of maintaining the financial accounts. The accountants may charge a handsome amount as fees. Maintaining incomplete records consumes less time."
+  },
+  {
+    "number": 18,
+    "question": "Which of the following items is classified as capital expenditure in public sector accounting?",
+    "options": {
+      "A": "Training and conference cost",
+      "B": "Construction works's cost",
+      "C": "Wages and salaries",
+      "D": "Financial charges"
+    },
+    "answer": "B",
+    "explanation": "Capital expenditure are expenditure incurred on long term project. They usually add to the value of the assets. They are normally paid from development fund."
+  },
+  {
+    "number": 19,
+    "question": "Use the following information to answer the question $ Trade creditors (31/12/2020) 4,000 Paid for purchases in 2021: Cheques 110,000 Carriage inwards 1,000 Trade creditors (31/12/2021) 6,000 The total purchase in 2021 is",
+    "options": {
+      "A": "$121,000",
+      "B": "$113,000",
+      "C": "$117,000",
+      "D": "$111,000"
+    },
+    "answer": "D",
+    "explanation": "To determine the total purchase in 2021, we need to sum up the amounts paid for purchases in 2021 and the carriage inwards. The amounts are as follows: Paid for purchases in 2021 (cheques): $110,000 Carriage inwards: $1,000 Adding these two amounts together gives us: $110,000 + $1,000 = $111,000 Therefore, the total purchase in 2021 is $111,000."
+  },
+  {
+    "number": 20,
+    "question": "Use the following information to answer the question $ Trade creditors (31/12/2020) 4,000 Paid for purchases in 2021: Cheques 110,000 Carriage inwards 1,000 Trade creditors (31/12/2021) 6,000 The balance c/d on trade creditors will be recorded in the balance sheet as",
+    "options": {
+      "A": "current asset",
+      "B": "short-term liability",
+      "C": "long-term liability",
+      "D": "fixed asset"
+    },
+    "answer": "B",
+    "explanation": "The balance c/d on trade creditors will be recorded in the balance sheet as a \"short-term liability.\" Trade creditors represent amounts owed by a business to its suppliers for goods or services that have been purchased on credit. These amounts are typically expected to be paid within a short period, usually within a year. As a result, trade creditors are classified as short-term liabilities on the balance sheet. In the given information, the trade creditors balance on December 31, 2021, is $6,000. This represents the amount that the business still owes to its suppliers at the end of the year. Since it is an amount payable in the short term, it will be recorded as a short-term liability on the balance sheet."
+  },
+  {
+    "number": 21,
+    "question": "In the final account of a limited liability company, debenture interest paid is recorded in the",
+    "options": {
+      "A": "capital account",
+      "B": "profit and loss account",
+      "C": "trading account",
+      "D": "current account"
+    },
+    "answer": "B",
+    "explanation": "Debenture interest is recorded on the debit side of the profit and loss account."
+  },
+  {
+    "number": 22,
+    "question": "Suppliers' personal account are found in the",
+    "options": {
+      "A": "private ledger",
+      "B": "nominal ledger",
+      "C": "purchases ledger",
+      "D": "sales ledger"
+    },
+    "answer": "C",
+    "explanation": "The purchases ledger contains accounts of creditors i.e it is the book for supplier personal account."
+  },
+  {
+    "number": 23,
+    "question": "One of the internal users of accounting information is the",
+    "options": {
+      "A": "management",
+      "B": "government",
+      "C": "creditors",
+      "D": "investors"
+    },
+    "answer": "A",
+    "explanation": "The internal users are the primary users of accounting information and included the following: - Owners (shareholders) of the company - The management of the company - The employees of the company"
+  },
+  {
+    "number": 24,
+    "question": "The accounting concept which is the basis upon which assets of a business are valued is the",
+    "options": {
+      "A": "dual aspect concept",
+      "B": "consistency concept",
+      "C": "accrual concept",
+      "D": "historical concept"
+    },
+    "answer": "D",
+    "explanation": "Historical concept is also known as Cost concept. This cost implies that the accountant determines the value of an asset by reference to the cost of its acquisition and not by the value of returns which are expected to be earned."
+  },
+  {
+    "number": 25,
+    "question": "Profit distributed to ordinary shareholders of a limited liability company is",
+    "options": {
+      "A": "dividend",
+      "B": "interest",
+      "C": "surplus",
+      "D": "reserve"
+    },
+    "answer": "A",
+    "explanation": "Dividend is the proportion of the company's profit which is distributable to the shareholders."
+  },
+  {
+    "number": 26,
+    "question": "The accounts maintained in the nominal ledger are",
+    "options": {
+      "A": "liabilites and capital",
+      "B": "assets and liabilites",
+      "C": "income and capital",
+      "D": "expenses and income"
+    },
+    "answer": "D",
+    "explanation": "Nominal accounts are accounts in which income and expenditure are recorded. It relates to gains, losses, income, expenses e.g discount accounts, sales accounts etc."
+  },
+  {
+    "number": 27,
+    "question": "Beauty started business with ₦40,000, made a profit of ₦50,000 and ended the year with ₦70,000 capital. What would have accounted for the closing capital?",
+    "options": {
+      "A": "Drawings of ₦20,000 was made",
+      "B": "The opening capital of ₦40,000 was invested",
+      "C": "Beauty was paid a salary of ₦90,000",
+      "D": "Cash shortage of ₦30,000 was recorded"
+    },
+    "answer": "C",
+    "explanation": "The calculation for closing capital is as follows: Closing Capital = Initial Capital + Profit + Salary - Drawings - Cash Shortage Closing Capital = ₦40,000 + ₦50,000 + ₦40,000 - ₦20,000 - ₦30,000 Closing Capital = ₦140,000 - ₦20,000 - ₦30,000 Closing Capital = ₦140,000 - ₦50,000 Closing Capital = ₦90,000 Therefore, the closing capital for Beauty would be ₦90,000. Hence, the correct answer is ₦90,000."
+  },
+  {
+    "number": 28,
+    "question": "A partnership is formed by",
+    "options": {
+      "A": "two or more individuals",
+      "B": "only one person",
+      "C": "two individuals only",
+      "D": "two or more companies"
+    },
+    "answer": "A",
+    "explanation": "Section 1 of the Partnership act 1890 defined partnership \" as a relationship which subsists between two to twenty people carrying on a business in common with a view of profit making and the sharing exercise being confined to only members in the partnership deed\"."
+  },
+  {
+    "number": 29,
+    "question": "The purchase day book is used to record",
+    "options": {
+      "A": "purchases returns",
+      "B": "cash purchase",
+      "C": "total purchases",
+      "D": "credit purchase"
+    },
+    "answer": "D",
+    "explanation": "The purchase day book is the book of original entry for recording all of the goods purchased on credit from suppliers. It is sometimes called purchases journal."
+  },
+  {
+    "number": 30,
+    "question": "A business should not lay claim to any profit before it is earned. This is in accordance with the",
+    "options": {
+      "A": "going concern concept",
+      "B": "prudence concept",
+      "C": "dual aspect concept",
+      "D": "consistency concept"
+    },
+    "answer": "B",
+    "explanation": "Prudence also known as conservatism. This principles state that the accountant should not anticipate income and will normally take the figure that will understate rather than overstate the profit."
+  },
+  {
+    "number": 31,
+    "question": "The allocation of funds from treasury to accounting heads in public sector is",
+    "options": {
+      "A": "float",
+      "B": "vote",
+      "C": "virement",
+      "D": "budget"
+    },
+    "answer": "B",
+    "explanation": "When fund is allocated to a head, it is referred to as vote. Vote is the amount for individual items on a government budget."
+  },
+  {
+    "number": 32,
+    "question": "The accumulated fund for a not-for-profit making organization is",
+    "options": {
+      "A": "capital + liabilities",
+      "B": "assets - liabilites",
+      "C": "assets + liabilites",
+      "D": "assets - liabilities + capital"
+    },
+    "answer": "B",
+    "explanation": "The capital of a non-profit making organization is known as Accumulated fund. It is calculated as: Accumulated fund = Total assets - Total liabilities."
+  },
+  {
+    "number": 33,
+    "question": "Use the following information to answer the questions The transactions of All Girls' Social Club for the year 2021 are as follows: Bar sales D 30,000; Bar purchases D 17,000 and Rent D 1,200 31st December 2020 2021 D D Stock at bar 1400 1600 Owing for bar supplies 6500 7300 The value of purchases for the year is",
+    "options": {
+      "A": "D 16,200",
+      "B": "D 17,800",
+      "C": "D 17,000",
+      "D": "D 16,800"
+    },
+    "answer": "B",
+    "explanation": "To determine the value of purchases for the year, you need to consider the opening stock, purchases made during the year, and the closing stock. The formula for calculating purchases is as follows: Purchases = Opening Stock + Purchases Made - Closing Stock According to the information provided: Opening Stock = D1,400 Closing Stock = D1,600 Owing for bar supplies at the end of 2021 = D7,300 Bar purchases = D17,000 Using the formula above: Purchases = D1,400 + D17,000 - D1,600 Purchases = D17,800 Therefore, the value of purchases for the year is D17,800."
+  },
+  {
+    "number": 34,
+    "question": "Use the following information to answer the questions The transactions of All Girls' Social Club for the year 2021 are as follows: Bar sales D 30,000; Bar purchases D 17,000 and Rent D 1,200 31st December 2020 2021 D D Stock at bar 1400 1600 Owing for bar supplies 6500 7300 The net profit on the bar to be transferred to the income an expenditure account for the year ended 31st December 2021 is",
+    "options": {
+      "A": "D 11,600",
+      "B": "D 11,800",
+      "C": "D 13,000",
+      "D": "D 12,400"
+    },
+    "answer": "A",
+    "explanation": "According to the information provided: Bar sales: D30,000 Bar purchases: D17,000 Opening stock: D1,400 Closing stock: D1,600 Rent: D1,200 To calculate the net profit on the bar, you can use the following formula: Net Profit on Bar = Bar Sales - (Bar Purchases + Other Expenses + (Closing Stock - Opening Stock)) Net Profit on Bar = D30,000 - (D17,000 + D1,200 + (D1,600 - D1,400)) Net Profit on Bar = D30,000 - (D17,000 + D1,200 + D200) Net Profit on Bar = D30,000 - D18,400 Net Profit on Bar = D11,600 Therefore, the net profit on the bar to be transferred to the income and expenditure account for the year ended 31st December 2021 is D11,600. Hence, the correct answer is D11,600"
+  },
+  {
+    "number": 35,
+    "question": "The reason for treating carriage inwards in the trading account is because",
+    "options": {
+      "A": "it is an expense on goods sold to customer",
+      "B": "carriage outwards is an expense item in the profit and loss account",
+      "C": "it is an expense on goods purchased",
+      "D": "it does not appear in the balance sheet"
+    },
+    "answer": "C",
+    "explanation": "Carriage inwards is the cost of transportation charged on goods purchased. It must be added to the goods purchased. Carriage inwards is the cost incurred in order to bring the goods purchased to the present location hence it is debited to trading account."
+  },
+  {
+    "number": 36,
+    "question": "The concept which underlines double entry bookkeeping is",
+    "options": {
+      "A": "money measurement concept",
+      "B": "historical cost concept",
+      "C": "accrual concept",
+      "D": "duality concept"
+    },
+    "answer": "D",
+    "explanation": "Dual aspect concept ensures the mathematical accuracy of all records. It states that there are two aspects of accounting: one debit and one credit."
+  },
+  {
+    "number": 37,
+    "question": "Wages of machine operators in manufacturing account are treated as",
+    "options": {
+      "A": "indirect expenses",
+      "B": "direct expenses",
+      "C": "direct labour",
+      "D": "indirect labour"
+    },
+    "answer": "C",
+    "explanation": "Direct labour are cost of labour services which are easily and directly traceable to the creation of a product e.g wages of operators, assembly line workers wages etc."
+  },
+  {
+    "number": 38,
+    "question": "The error that affects the agreement of a trial balance totals is",
+    "options": {
+      "A": "error of commission",
+      "B": "undercasting",
+      "C": "compensating error",
+      "D": "error of principle"
+    },
+    "answer": "B",
+    "explanation": "The errors that will affect the agreement of the trial balance are: one sided omission, two entries on the same side, undercasting or overcasting of balances etc."
+  },
+  {
+    "number": 39,
+    "question": "Which of the following items is found in the profit and loss account of a company?",
+    "options": {
+      "A": "Proposed dividends",
+      "B": "Transfer to general reserves",
+      "C": "Director's remuneration",
+      "D": "Proceeds from issue of shares"
+    },
+    "answer": "A",
+    "explanation": "Proposed dividends (ordinary) is shown on the debit side of the profit and loss appropriation account of a company."
+  },
+  {
+    "number": 40,
+    "question": "Carriage inwards on raw materials is recorded in the",
+    "options": {
+      "A": "balance sheet",
+      "B": "profit and loss account",
+      "C": "trading account",
+      "D": "manufacturing account"
+    },
+    "answer": "D",
+    "explanation": "Carriage inwards on raw materials is recorded in the manufacturing account. It is added to the opening stock of raw materials and purchase of raw materials."
+  },
+  {
+    "number": 41,
+    "question": "If sales is D 12,000 and the gross profit mark -up percentage is 25%. What is the cost of sales?",
+    "options": {
+      "A": "D 2,400",
+      "B": "D 9,000",
+      "C": "D 9,600",
+      "D": "D 3,000"
+    },
+    "answer": "B",
+    "explanation": "Calculate the gross profit using the gross profit mark-up percentage: Gross Profit = Sales Amount * (Gross Profit Mark-up Percentage / 100) Gross Profit = D12,000 * (25 / 100) Gross Profit = D12,000 * 0.25 Gross Profit = D3,000 Calculate the cost of sales by subtracting the gross profit from the sales amount: Cost of Sales = Sales Amount - Gross Profit Cost of Sales = D12,000 - D3,000 Cost of Sales = D9,000 Therefore, the cost of sales is D9,000."
+  },
+  {
+    "number": 42,
+    "question": "Which of the following items are apportioned on the basis of purchases in preparing departmental accounts?",
+    "options": {
+      "A": "Lighting and cooling expenses",
+      "B": "Carriage outwards",
+      "C": "Carriage inwards",
+      "D": "Selling and distribution expenses"
+    },
+    "answer": "C",
+    "explanation": "Carriage inwards, discounts received are suggested basis of allocation for purchases."
+  },
+  {
+    "number": 43,
+    "question": "Use the following information to answer the question Sammy acquired plant an machinery costing ₦120,000 with an estimated useful life of 4 years and residual value of ₦2,000. The sum of the year digits method is used. The depreciation to be charged for the third year will be",
+    "options": {
+      "A": "₦3,000",
+      "B": "₦4,000",
+      "C": "₦1,000",
+      "D": "₦2,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 44,
+    "question": "Use the following information to answer the question Sammy acquired plant an machinery costing ₦120,000 with an estimated useful life of 4 years and residual value of ₦2,000. The sum of the year digits method is used. The value of the asset at the end of the first year is",
+    "options": {
+      "A": "₦5,000",
+      "B": "₦8,000",
+      "C": "₦2,000",
+      "D": "₦3,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 45,
+    "question": "Discount allowed is shown in financial statements as",
+    "options": {
+      "A": "an asset",
+      "B": "an income",
+      "C": "a liability",
+      "D": "an expenses"
+    },
+    "answer": "D",
+    "explanation": "Expenses are total amount paid or to be paid for resources used in the accounting period e.g wages, electricity, discount allowed, carriage outward etc."
+  },
+  {
+    "number": 46,
+    "question": "Use the following information to answer the question Taurus Ltd was incorporated with the legal right to issue five million ordinary shares. The company has issued three million of the shares at GH⊄ 0.60 per share. To date, the company has made calls of GH⊄ 0.40 per share. All calls have been paid by shareholders except for GH⊄ 100,000 owing from one shareholder. The paid up share capital is",
+    "options": {
+      "A": "GH⊄ 300,000",
+      "B": "GH⊄ 250,000",
+      "C": "GH⊄ 500,000",
+      "D": "GH⊄ 600,000"
+    },
+    "answer": "D",
+    "explanation": "The paid-up share capital is the portion of the share capital that has been paid by the shareholders. In this case, Taurus Ltd has issued three million ordinary shares at GH⊄ 0.60 per share. This means that the total value of the issued shares is: 3,000,000 shares * GH⊄ 0.60 per share = GH⊄ 1,800,000 The company has made calls of GH⊄ 0.40 per share, and all calls have been paid by shareholders except for GH⊄ 100,000 owing from one shareholder. So the total amount of calls that have been paid is: 3,000,000 shares * GH⊄ 0.40 per share = GH⊄ 1,200,000 Therefore, the paid-up share capital is the total value of the issued shares minus the total amount of calls paid, which is: GH⊄ 1,800,000 - GH⊄ 1,200,000 = GH⊄ 600,000 Therefore, the correct answer is GH⊄ 600,000."
+  },
+  {
+    "number": 47,
+    "question": "Use the following information to answer the question Taurus Ltd was incorporated with the legal right to issue five million ordinary shares. The company has issued three million of the shares at GH⊄ 0.60 per share. To date, the company has made calls of GH⊄ 0.40 per share. All calls have been paid by shareholders except for GH⊄ 100,000 owing from one shareholder. The authorized number of shares is",
+    "options": {
+      "A": "3,000,000",
+      "B": "8,000,000",
+      "C": "5,000,000",
+      "D": "100,000"
+    },
+    "answer": "C",
+    "explanation": "The authorized number of shares refers to the maximum number of shares a company is legally allowed to issue. According to the information provided, Taurus Ltd was incorporated with the legal right to issue five million ordinary shares. Therefore, the authorized number of shares for Taurus Ltd is 5,000,000. Hence, the correct answer is 5,000,000."
+  },
+  {
+    "number": 48,
+    "question": "Which of the following rules is applicable in the absence of a partnership agreement? Interest is payable",
+    "options": {
+      "A": "on drawings at the rate of 5% per annum",
+      "B": "on any contribution in excess of agreed capital at 5% per annum",
+      "C": "at 5% per annum on the current account balances",
+      "D": "on agreed capital contributed at 5% per annum"
+    },
+    "answer": "B",
+    "explanation": "If no specific agreement is made by the partners, 5% interest a year on loans made by partners in excess of the agreed capitals."
+  },
+  {
+    "number": 49,
+    "question": "The two column cash book records",
+    "options": {
+      "A": "all receipts in cash only and payments by cheque",
+      "B": "receipts and payments in cash only",
+      "C": "all receipts and payments both in cash and by cheque",
+      "D": "receipts and payments by cheque only"
+    },
+    "answer": "C",
+    "explanation": "The two column cash book is a combination of cash account and bank account in one book. It shows the total particulars of all the money received and paid by the firm either in cash or cheque."
+  },
+  {
+    "number": 50,
+    "question": "A crane hired by a building construction company would be classified as",
+    "options": {
+      "A": "a financial cost",
+      "B": "an administration cost",
+      "C": "a direct manufacturing cost",
+      "D": "an overhead cost"
+    },
+    "answer": "D",
+    "explanation": "Overhead costs, also known as indirect costs, are expenses that cannot be directly attributed to a specific product or service. Instead, they are costs incurred to support the overall operations of a business. Examples of overhead costs include rent, utilities, insurance, administrative salaries, and equipment rental fees. In the case of a building construction company, the cost of hiring a crane would be considered an overhead cost because it is not directly associated with the manufacturing or production of a specific building. Instead, the crane is utilized to support various construction activities and is used across multiple projects. While the crane's rental cost is necessary for the construction company's operations, it does not fall under the category of a direct manufacturing cost because it is not directly involved in the transformation of raw materials into finished products. It is also not an administration cost because it is not related to the general administrative expenses of the company, such as office supplies or salaries of administrative staff."
+  }
+]

@@ -1,0 +1,652 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following organelles is common to both plant and animal cells?",
+    "options": {
+      "A": "Cellulose cell wall",
+      "B": "Chlorophyll",
+      "C": "Cell membrane",
+      "D": "Large vacuole"
+    },
+    "answer": "C",
+    "explanation": "Both plant and animal cells possess a plasma (cell) membrane; the cellulose wall and chlorophyll occur only in plants, and a large permanent vacuole is typical of plant cells.",
+    "image": ""
+  },
+  {
+    "number": 2,
+    "question": "The diagrams show different sections of the same fruit. The sections in X and Y respectively are",
+    "options": {
+      "A": "longitudinal and transverse",
+      "B": "transverse and longitudinal",
+      "C": "cross and transverse",
+      "D": "transverse and cross"
+    },
+    "answer": "B",
+    "explanation": "X cuts across the fruit (transverse section); Y is lengthwise (longitudinal section).",
+    "image": "smarttutor/public/data/image?biology2021_q2.jpg"
+  },
+  {
+    "number": 3,
+    "question": "The fruit that has the illustrated sections is a",
+    "options": {
+      "A": "hesperidium",
+      "B": "capsule",
+      "C": "drupe",
+      "D": "cypsela"
+    },
+    "answer": "A",
+    "explanation": "A hesperidium (e.g., orange) shows characteristic segments and juicy vesicles in transverse and longitudinal sections.",
+    "image": "smarttutor/public/data/image?biology2021_q3.jpg"
+  },
+  {
+    "number": 4,
+    "question": "The diagram is a fungus. The structure labelled I is associated with",
+    "options": {
+      "A": "sexual reproduction",
+      "B": "asexual reproduction",
+      "C": "bud formation",
+      "D": "gamete formation"
+    },
+    "answer": "B",
+    "explanation": "Structure I (sporangiophore bearing sporangium) produces spores asexually.",
+    "image": "smarttutor/public/data/image?biology2021_q7.jpg"
+  },
+  {
+    "number": 5,
+    "question": "In the fungus diagram, the structure labelled II is the",
+    "options": {
+      "A": "spore",
+      "B": "stolon",
+      "C": "columella",
+      "D": "sporangium"
+    },
+    "answer": "D",
+    "explanation": "II is the sporangium—the swelling at the tip where spores are formed.",
+    "image": "smarttutor/public/data/image?biology2021_q7.jpg"
+  },
+  {
+    "number": 6,
+    "question": "Which statement about the structure labelled III is correct?",
+    "options": {
+      "A": "Secretes digestive enzymes into the substrate",
+      "B": "Absorbs mineral salts from the soil",
+      "C": "Forms the root hairs of the organism",
+      "D": "Develops into a stolon"
+    },
+    "answer": "A",
+    "explanation": "III represents the mycelial hyphae which secrete enzymes externally to digest substrate and absorb nutrients.",
+    "image": "smarttutor/public/data/image?biology2021_q7.jpg"
+  },
+  {
+    "number": 7,
+    "question": "The diagram is a living organism. The level of organization of the organism is",
+    "options": {
+      "A": "tissue",
+      "B": "cell",
+      "C": "organ",
+      "D": "system"
+    },
+    "answer": "B",
+    "explanation": "It is a single-celled organism (e.g., Euglena); the basic level is a cell.",
+    "image": "smarttutor/public/data/image?biology2021_q8.jpg"
+  },
+  {
+    "number": 8,
+    "question": "The organism belongs to the phylum",
+    "options": {
+      "A": "Rhizopoda",
+      "B": "Ciliophora",
+      "C": "Euglenophyta",
+      "D": "Rhodophyta"
+    },
+    "answer": "C",
+    "explanation": "Euglena is traditionally placed in Euglenophyta/Euglenozoa; features include a flagellum, pellicle and chloroplasts.",
+    "image": "smarttutor/public/data/image?biology2021_q8.jpg"
+  },
+  {
+    "number": 9,
+    "question": "A plant cell placed in a solution with a higher water potential will",
+    "options": {
+      "A": "expand and then shrink",
+      "B": "enlarge and become turgid",
+      "C": "expand and then burst",
+      "D": "decrease in size and become flaccid"
+    },
+    "answer": "B",
+    "explanation": "Water enters by osmosis; the wall prevents bursting, so the cell becomes turgid.",
+    "image": ""
+  },
+  {
+    "number": 10,
+    "question": "Offspring formed by sexual reproduction exhibit more variation than those formed asexually because",
+    "options": {
+      "A": "greater amount of DNA is involved",
+      "B": "gametes of parents have different genetic composition",
+      "C": "genetic materials come from two different species",
+      "D": "sexual reproduction is a lengthy process"
+    },
+    "answer": "B",
+    "explanation": "Meiosis and random fusion of genetically different gametes create variation.",
+    "image": ""
+  },
+  {
+    "number": 11,
+    "question": "Radius and ulna are bones of the",
+    "options": {
+      "A": "pectoral girdle",
+      "B": "upper arm",
+      "C": "pelvic girdle",
+      "D": "lower arm"
+    },
+    "answer": "D",
+    "explanation": "They are the two long bones of the forearm (lower arm).",
+    "image": ""
+  },
+  {
+    "number": 12,
+    "question": "The blood vessel which carries blood from the alimentary canal to the liver is the",
+    "options": {
+      "A": "hepatic artery",
+      "B": "hepatic vein",
+      "C": "hepatic portal vein",
+      "D": "mesenteric artery"
+    },
+    "answer": "C",
+    "explanation": "The hepatic portal vein carries nutrient-rich blood from the gut to the liver.",
+    "image": ""
+  },
+  {
+    "number": 13,
+    "question": "The diagram is the longitudinal section of a mammalian organ. Which labelled part is the cortex?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "answer": "D",
+    "explanation": "IV is the outer region of the kidney—the renal cortex.",
+    "image": "smarttutor/public/data/image?biology2021_q14.jpg"
+  },
+  {
+    "number": 14,
+    "question": "The main function of the organ shown is",
+    "options": {
+      "A": "Excretion",
+      "B": "Respiration",
+      "C": "Reproduction",
+      "D": "Locomotion"
+    },
+    "answer": "A",
+    "explanation": "The kidney excretes nitrogenous wastes and regulates osmoregulation.",
+    "image": "smarttutor/public/data/image?biology2021_q14.jpg"
+  },
+  {
+    "number": 15,
+    "question": "Detoxification of urea takes place in the",
+    "options": {
+      "A": "pancreas",
+      "B": "heart",
+      "C": "liver",
+      "D": "testes"
+    },
+    "answer": "C",
+    "explanation": "The liver converts ammonia to urea (ornithine cycle) and detoxifies many substances.",
+    "image": ""
+  },
+  {
+    "number": 16,
+    "question": "Which hormone is suddenly secreted into the bloodstream of a frightened person?",
+    "options": {
+      "A": "Insulin",
+      "B": "Adrenaline",
+      "C": "Thyroxine",
+      "D": "Parathormone"
+    },
+    "answer": "B",
+    "explanation": "Adrenaline (epinephrine) mediates the 'fight-or-flight' response.",
+    "image": ""
+  },
+  {
+    "number": 17,
+    "question": "The temperature control centre in mammals is located in the",
+    "options": {
+      "A": "skin",
+      "B": "hypothalamus",
+      "C": "pituitary gland",
+      "D": "adrenal gland"
+    },
+    "answer": "B",
+    "explanation": "The hypothalamus contains the thermoregulatory centre that integrates temperature signals.",
+    "image": "smarttutor/public/data/image?biology2021_q17.jpg"
+  },
+  {
+    "number": 18,
+    "question": "The diagram is an eye defect in humans. The defect illustrated is",
+    "options": {
+      "A": "hypermetropia",
+      "B": "astigmatism",
+      "C": "presbyopia",
+      "D": "myopia"
+    },
+    "answer": "D",
+    "explanation": "Rays focus in front of the retina—short-sightedness (myopia).",
+    "image": "smarttutor/public/data/image?biology2021_q18.jpg"
+  },
+  {
+    "number": 19,
+    "question": "The eye defect in Question 18 can be corrected by the use of",
+    "options": {
+      "A": "convex lens",
+      "B": "concave lens",
+      "C": "bifocal lens",
+      "D": "cylindrical lens"
+    },
+    "answer": "B",
+    "explanation": "Diverging (concave) lenses move the focal point back onto the retina.",
+    "image": "smarttutor/public/data/image?biology2021_q18.jpg"
+  },
+  {
+    "number": 20,
+    "question": "How many gametes are produced in the pollen grain of a flowering plant before fertilization?",
+    "options": {
+      "A": "One",
+      "B": "Two",
+      "C": "Three",
+      "D": "Four"
+    },
+    "answer": "B",
+    "explanation": "Mature pollen contains a tube nucleus and two male gametes (sperm cells).",
+    "image": ""
+  },
+  {
+    "number": 21,
+    "question": "Which of the following organisms does NOT undergo incomplete metamorphosis?",
+    "options": {
+      "A": "Locust",
+      "B": "Grasshopper",
+      "C": "Butterfly",
+      "D": "Cockroach"
+    },
+    "answer": "C",
+    "explanation": "Butterfly shows complete metamorphosis (egg–larva–pupa–adult).",
+    "image": ""
+  },
+  {
+    "number": 22,
+    "question": "An enzyme reaction may begin to decline when",
+    "options": {
+      "A": "the optimum temperature is attained",
+      "B": "the pH of the medium is altered",
+      "C": "there is an increase in substrate concentration",
+      "D": "the atmospheric pressure is altered"
+    },
+    "answer": "B",
+    "explanation": "Moving away from the optimum pH denatures the enzyme’s active site and reduces rate.",
+    "image": ""
+  },
+  {
+    "number": 23,
+    "question": "The diagram shows growth of a plant in water culture. After a few days the solution turned green and the plant died. What precaution would prevent the solution turning green?",
+    "options": {
+      "A": "Use a non-green plant",
+      "B": "Aerate the solution daily",
+      "C": "Cover the culture vessel with opaque paper",
+      "D": "Keep cotton wool around the seedling to keep it dry"
+    },
+    "answer": "C",
+    "explanation": "Shielding the solution from light prevents algal growth (which turns it green).",
+    "image": "smarttutor/public/data/image?biology2021_q23.jpg"
+  },
+  {
+    "number": 24,
+    "question": "In the same set-up, the death of the plant was likely caused by",
+    "options": {
+      "A": "excess supply of nutrients",
+      "B": "inadequate supply of water",
+      "C": "algal growth in the solution that used up the nutrients",
+      "D": "inability of the plant to make food due to lack of sunlight"
+    },
+    "answer": "C",
+    "explanation": "Algae competed for nutrients and oxygen, starving the plant.",
+    "image": "smarttutor/public/data/image?biology2021_q24.jpg"
+  },
+  {
+    "number": 25,
+    "question": "Which factor is NOT necessary for photosynthesis?",
+    "options": {
+      "A": "Water",
+      "B": "Carbon (IV) oxide",
+      "C": "Wind",
+      "D": "Sunlight"
+    },
+    "answer": "C",
+    "explanation": "Wind is not a direct requirement; water, CO₂ and light are essential.",
+    "image": ""
+  },
+  {
+    "number": 26,
+    "question": "Autotrophic nutrition is a process whereby an organism obtains food",
+    "options": {
+      "A": "by utilizing its stored energy",
+      "B": "by synthesizing simple substances using energy",
+      "C": "from other organisms in exchange for some products",
+      "D": "in a synthesized form from other living organisms"
+    },
+    "answer": "B",
+    "explanation": "Autotrophs synthesize organic food from inorganic materials using energy (e.g., light).",
+    "image": ""
+  },
+  {
+    "number": 27,
+    "question": "Which process occurs at the light stage of photosynthesis?",
+    "options": {
+      "A": "Splitting of water molecules to form hydrogen ions",
+      "B": "Reduction of carbon (IV) oxide to carbohydrate",
+      "C": "Formation of two molecules of phosphoglyceric acid",
+      "D": "Breaking down of ATP molecules to produce energy"
+    },
+    "answer": "A",
+    "explanation": "Photolysis of water occurs in the light-dependent reactions; CO₂ reduction happens in the dark stage.",
+    "image": ""
+  },
+  {
+    "number": 28,
+    "question": "The diagram shows the foot of an animal. The adaptation of this type of foot is that it is",
+    "options": {
+      "A": "used as a bait to catch fish",
+      "B": "used as a paddle for swimming",
+      "C": "effective in scratching soil for food",
+      "D": "used for killing prey in water"
+    },
+    "answer": "B",
+    "explanation": "Webbed feet provide a broad surface for paddling effectively in water.",
+    "image": "smarttutor/public/data/image?biology2021_q28.jpg"
+  },
+  {
+    "number": 29,
+    "question": "Which of the following organisms is NOT a carnivorous plant?",
+    "options": {
+      "A": "Gloriosa",
+      "B": "Venus flytrap",
+      "C": "Pitcher plant",
+      "D": "Utricularia"
+    },
+    "answer": "A",
+    "explanation": "Gloriosa is not insectivorous; the others trap and digest small animals.",
+    "image": ""
+  },
+  {
+    "number": 30,
+    "question": "Plants and animals of an ecosystem make up a",
+    "options": {
+      "A": "habitat",
+      "B": "succession",
+      "C": "community",
+      "D": "population"
+    },
+    "answer": "C",
+    "explanation": "A community comprises all populations of different species living together in an area.",
+    "image": ""
+  },
+  {
+    "number": 31,
+    "question": "Rabbits cannot survive in an aquatic habitat because they have",
+    "options": {
+      "A": "no scales",
+      "B": "no gills",
+      "C": "fore limbs",
+      "D": "lateral line"
+    },
+    "answer": "B",
+    "explanation": "They lack gills and so cannot extract dissolved oxygen from water.",
+    "image": ""
+  },
+  {
+    "number": 32,
+    "question": "In the food chain Grass → Grasshopper → Domestic fowl → Hawk, what happens if the population of domestic fowl decreases?",
+    "options": {
+      "A": "Grasshoppers would decrease",
+      "B": "Hawks would increase",
+      "C": "Grasshoppers would increase",
+      "D": "Grasses available to grasshoppers would decrease"
+    },
+    "answer": "C",
+    "explanation": "With fewer predators (fowl), grasshopper numbers rise.",
+    "image": ""
+  },
+  {
+    "number": 33,
+    "question": "Which feature is characteristic of aquatic plants?",
+    "options": {
+      "A": "Multiple epidermis",
+      "B": "Heavily lignified tissues",
+      "C": "Finely divided leaves",
+      "D": "Succulent stem"
+    },
+    "answer": "D",
+    "explanation": "Succulent, spongy stems store air/water and aid buoyancy in many hydrophytes.",
+    "image": ""
+  },
+  {
+    "number": 34,
+    "question": "An association where one organism lives on and feeds at the expense of another is",
+    "options": {
+      "A": "mutualism",
+      "B": "commensalism",
+      "C": "parasitism",
+      "D": "predation"
+    },
+    "answer": "C",
+    "explanation": "Parasitism benefits the parasite and harms the host.",
+    "image": ""
+  },
+  {
+    "number": 35,
+    "question": "When a large number of organisms share limited resources, the result is",
+    "options": {
+      "A": "mutualism",
+      "B": "extinction",
+      "C": "commensalism",
+      "D": "competition"
+    },
+    "answer": "D",
+    "explanation": "Competition occurs when demand for a resource exceeds supply.",
+    "image": ""
+  },
+  {
+    "number": 36,
+    "question": "Which behaviour is correctly matched with the corresponding diseases?",
+    "options": {
+      "A": "Smoking cigarette / Liver cirrhosis, lung cancer, AIDS",
+      "B": "Multiple sexual partners / Liver cirrhosis, syphilis, AIDS",
+      "C": "Living near dirty gutter / Lung cancer, syphilis, river blindness",
+      "D": "Eating uncooked food / Dysentery, cholera, food poisoning"
+    },
+    "answer": "D",
+    "explanation": "Contaminated/undercooked food predisposes to dysentery, cholera and food poisoning.",
+    "image": ""
+  },
+  {
+    "number": 37,
+    "question": "Endangered species are organisms that are",
+    "options": {
+      "A": "likely to migrate to other favourable lands",
+      "B": "likely to disappear from the surface of the earth",
+      "C": "reproducing profusely in an area",
+      "D": "dangerous to humans and attack other animals"
+    },
+    "answer": "B",
+    "explanation": "Endangered species face a high risk of extinction in the near future.",
+    "image": ""
+  },
+  {
+    "number": 38,
+    "question": "Which practice is a wildlife conservation method?",
+    "options": {
+      "A": "Use of cover crops",
+      "B": "Crop rotation",
+      "C": "Mulching",
+      "D": "Discouraging poaching"
+    },
+    "answer": "D",
+    "explanation": "Controlling/penalizing poaching helps protect wildlife populations.",
+    "image": ""
+  },
+  {
+    "number": 39,
+    "question": "Which resource cannot be conserved?",
+    "options": {
+      "A": "Forest",
+      "B": "Water",
+      "C": "Soil",
+      "D": "Garbage"
+    },
+    "answer": "D",
+    "explanation": "Garbage is waste; forests, water and soil are natural resources managed by conservation.",
+    "image": ""
+  },
+  {
+    "number": 40,
+    "question": "The diagrams are types of comb found in domestic fowl. They show",
+    "options": {
+      "A": "variation",
+      "B": "inheritance",
+      "C": "cell theory",
+      "D": "courtship behaviour"
+    },
+    "answer": "A",
+    "explanation": "Different comb types in the same species are examples of variation.",
+    "image": "smarttutor/public/data/image?biology2021_q40.jpg"
+  },
+  {
+    "number": 41,
+    "question": "For the comb types in Question 40, which factor is most responsible for the various types?",
+    "options": {
+      "A": "Environment",
+      "B": "Genetics",
+      "C": "Physiology",
+      "D": "Morphology"
+    },
+    "answer": "B",
+    "explanation": "Comb shape is genetically determined.",
+    "image": "smarttutor/public/data/image?biology2021_q40.jpg"
+  },
+  {
+    "number": 42,
+    "question": "Which statement about mitosis is NOT correct?",
+    "options": {
+      "A": "Chiasmata are not formed",
+      "B": "Bivalents are not formed",
+      "C": "It does not lead to variation",
+      "D": "Four daughter cells are produced"
+    },
+    "answer": "D",
+    "explanation": "Mitosis produces two identical diploid daughter cells; four haploid cells occur in meiosis.",
+    "image": ""
+  },
+  {
+    "number": 43,
+    "question": "A mixture of blood with antigen A and blood containing antibody a will",
+    "options": {
+      "A": "lead to agglutination",
+      "B": "facilitate dissolution of clot",
+      "C": "have no effect on blood composition",
+      "D": "change the blood group"
+    },
+    "answer": "A",
+    "explanation": "Anti-A antibodies agglutinate cells bearing antigen A.",
+    "image": ""
+  },
+  {
+    "number": 44,
+    "question": "Plants suitable for genetics experiments must NOT",
+    "options": {
+      "A": "produce numerous seeds within a short time",
+      "B": "have a small number of chromosomes",
+      "C": "have a relatively short life cycle",
+      "D": "produce one generation in a large period"
+    },
+    "answer": "D",
+    "explanation": "Long generation time is undesirable; rapid, prolific breeding is preferred.",
+    "image": ""
+  },
+  {
+    "number": 45,
+    "question": "Which statement about sickle-cell anaemia is correct?",
+    "options": {
+      "A": "It is caused by sex-linked genes",
+      "B": "It is more common in males than females",
+      "C": "Two carrier parents may have a sickling child",
+      "D": "It is caused by dominant genes"
+    },
+    "answer": "C",
+    "explanation": "Sickle-cell disease is autosomal recessive; two HbA/HbS carriers can produce an HbS/HbS child.",
+    "image": ""
+  },
+  {
+    "number": 46,
+    "question": "In humans, pointed eyebrows (B) is dominant over smooth (b). A student and the mother have smooth eyebrows while the father has pointed eyebrows. What is the genotype of the father?",
+    "options": {
+      "A": "BB",
+      "B": "Bb",
+      "C": "bb",
+      "D": "BBbb"
+    },
+    "answer": "B",
+    "explanation": "Since the child is bb (smooth), the father must contribute b, hence Bb (heterozygous pointed).",
+    "image": ""
+  },
+  {
+    "number": 47,
+    "question": "A woman with Rhesus-negative blood was advised not to marry a Rhesus-positive man because",
+    "options": {
+      "A": "it will hinder her from receiving transfusion from her husband",
+      "B": "it may result in sickness and possibly death of the offspring",
+      "C": "her children may all resemble her husband",
+      "D": "it may affect her child-bearing ability"
+    },
+    "answer": "B",
+    "explanation": "An Rh− mother carrying an Rh+ fetus can develop anti-Rh antibodies leading to haemolytic disease in subsequent Rh+ pregnancies.",
+    "image": ""
+  },
+  {
+    "number": 48,
+    "question": "Which of the following organisms exhibits division of labour?",
+    "options": {
+      "A": "Butterfly",
+      "B": "Cockroach",
+      "C": "Termite",
+      "D": "Housefly"
+    },
+    "answer": "C",
+    "explanation": "Termite castes (workers, soldiers, reproductives) show division of labour.",
+    "image": ""
+  },
+  {
+    "number": 49,
+    "question": "Natural selection arises principally as a result of",
+    "options": {
+      "A": "gene mutation",
+      "B": "change of habitat",
+      "C": "reduction in population",
+      "D": "climate change"
+    },
+    "answer": "A",
+    "explanation": "Mutations create heritable variation on which natural selection acts.",
+    "image": ""
+  },
+  {
+    "number": 50,
+    "question": "Which statement is NOT Lamarck’s postulate on evolution?",
+    "options": {
+      "A": "Great environmental changes cause corresponding changes in species",
+      "B": "Frequently used organs become well developed while unused ones become vestigial",
+      "C": "Acquired characters are inheritable",
+      "D": "Survivors in a competitive community must have inherited useful traits"
+    },
+    "answer": "D",
+    "explanation": "D reflects Darwinian natural selection; Lamarck proposed inheritance of acquired characteristics.",
+    "image": ""
+  }
+]

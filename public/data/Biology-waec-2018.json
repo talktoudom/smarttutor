@@ -1,0 +1,310 @@
+[
+  {
+    "number": 1,
+    "question": "The scientist who introduced binomial nomenclature in the classification of organisms was",
+    "options": { "A": "Charles Darwin", "B": "Carolus Linnaeus", "C": "John Ray", "D": "Louis Pasteur" },
+    "answer": "B",
+    "explanation": "Linnaeus formalized binomial nomenclature."
+  },
+  {
+    "number": 2,
+    "question": "Which of the following statements is true about arthropods?",
+    "options": { "A": "Prothorax bears only legs", "B": "Mesothorax bears only legs", "C": "Metathorax bears only wings", "D": "Prothorax bears only wings" },
+    "answer": "A",
+    "explanation": "The prothorax typically carries the first pair of legs."
+  },
+  {
+    "number": 3,
+    "question": "What level of organization is Spirogyra?",
+    "options": { "A": "System", "B": "Organ", "C": "Cell", "D": "Tissue" },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "The streaming movement of cytoplasm within the Paramecium is known as",
+    "options": { "A": "Transpiration", "B": "Digestion", "C": "Cyclosis", "D": "Osmosis" },
+    "answer": "C"
+  },
+  {
+    "number": 5,
+    "question": "Which of the following organelles is found only in plant cells?",
+    "options": { "A": "Mitochondria", "B": "Ribosomes", "C": "Lysosomes", "D": "Plastids" },
+    "answer": "D"
+  },
+  {
+    "number": 6,
+    "question": "Active transport differs from diffusion in that active transport",
+    "options": { "A": "is a very fast process", "B": "allows movement against a concentration gradient", "C": "takes place in light and dark reactions of photosynthesis", "D": "occurs only in animal tissues" },
+    "answer": "B"
+  },
+  {
+    "number": 7,
+    "image": "biology2018_q7.jpg",
+    "question": "The diagrams show an experiment to demonstrate a type of tropic response in plants. The response demonstrated is",
+    "options": { "A": "phototropism", "B": "geotropism", "C": "hydrotropism", "D": "thigmotropism" },
+    "answer": "C",
+    "explanation": "Roots bend towards the water source (porous pot) ⇒ positive hydrotropism."
+  },
+  {
+    "number": 8,
+    "image": "biology2018_q8.jpg",
+    "question": "From the same setup, the conclusion drawn is that",
+    "options": { "A": "shoots are negatively thigmotropic", "B": "shoots are negatively geotropic", "C": "shoots are positively phototropic", "D": "roots are positively hydrotropic" },
+    "answer": "D"
+  },
+  {
+    "number": 9,
+    "question": "The odontoid process is found on the",
+    "options": { "A": "axis vertebra", "B": "atlas vertebra", "C": "thoracic vertebra", "D": "sacral vertebra" },
+    "answer": "A"
+  },
+  {
+    "number": 10,
+    "question": "A seedling stood in red ink for three hours and a transverse stem section was examined. The process being investigated was",
+    "options": { "A": "importance of micro elements", "B": "ascent of water through the xylem", "C": "diffusion of coloured substances", "D": "distribution of food in plants" },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "Which of the following structures would carry out cellular respiration?",
+    "options": { "A": "Germinating seed", "B": "Decolourised leaf", "C": "Dry leaf", "D": "Boiled cowpea" },
+    "answer": "A"
+  },
+  {
+    "number": 12,
+    "question": "Which of the following is NOT an excretory product of animals?",
+    "options": { "A": "Carbon dioxide", "B": "Urea", "C": "Sweat", "D": "Oxygen" },
+    "answer": "D"
+  },
+  {
+    "number": 13,
+    "question": "An example of homeostasis in living organisms is",
+    "options": { "A": "cooling by evaporation of water from the body surface", "B": "root hairs growing towards light", "C": "chameleon colour change to match foliage", "D": "release of phosphorus into the phloem in phosphorus-deficient soil" },
+    "answer": "D"
+  },
+  {
+    "number": 14,
+    "question": "Ultrafiltration in the kidney takes place in the",
+    "options": { "A": "Renal vein", "B": "Medulla", "C": "Loop of Henle", "D": "Bowman's capsule" },
+    "answer": "D"
+  },
+  {
+    "number": 15,
+    "question": "The thyroid gland is found at the base of the",
+    "options": { "A": "Midbrain", "B": "Kidney", "C": "Neck", "D": "Liver" },
+    "answer": "C"
+  },
+  {
+    "number": 16,
+    "question": "Which statement about the response of neurones to stimulus is correct?",
+    "options": { "A": "Neurones respond to any strength of stimulus", "B": "Neurones respond to all rapid successive stimuli", "C": "Response is more rapid during absolute refractory period", "D": "Stimulus intensity must reach threshold to excite neurones" },
+    "answer": "D"
+  },
+  {
+    "number": 17,
+    "question": "Which of the following practices may lead to infection of the eye?",
+    "options": { "A": "Use of contact lenses", "B": "Use of convex lenses", "C": "Use of biconcave lenses", "D": "Use of concave lenses" },
+    "answer": "A"
+  },
+  {
+    "number": 18,
+    "question": "The structures for gaseous exchange in breathing roots are",
+    "options": { "A": "stomata", "B": "lenticels", "C": "cuticle", "D": "mitochondria" },
+    "answer": "B"
+  },
+  {
+    "number": 19,
+    "image": "biology2018_q19.jpg",
+    "question": "The life cycle shown is of an insect. The adult in this cycle is called",
+    "options": { "A": "Housefly", "B": "Butterfly", "C": "Cockroach", "D": "Mosquito" },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "image": "biology2018_q20.jpg",
+    "question": "In the same diagram, the larva is also known as",
+    "options": { "A": "Nymph", "B": "Caterpillar", "C": "Maggot", "D": "Chrysalis" },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "The source of energy required by plants during food production is",
+    "options": { "A": "Photosynthesis", "B": "Chlorophyll", "C": "Sunlight", "D": "Microorganisms" },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "One major difference between plant and animal nutrition is the ability of plants to synthesize",
+    "options": { "A": "Food for plants and animals", "B": "Water for plants", "C": "Water for animals", "D": "Food for plants only" },
+    "answer": "A"
+  },
+  {
+    "number": 23,
+    "question": "By what process is starch converted into maltose?",
+    "options": { "A": "Hydrolysis", "B": "Condensation", "C": "Translocation", "D": "Photosynthesis" },
+    "answer": "A"
+  },
+  {
+    "number": 24,
+    "question": "The ascent of water in tall trees is mainly due to",
+    "options": { "A": "adhesive forces", "B": "transpiration pull", "C": "root pressure", "D": "cohesive forces" },
+    "answer": "B"
+  },
+  {
+    "number": 25,
+    "question": "The duodenum of a person was surgically removed. Which substances would have their digestion affected?",
+    "options": { "A": "Starch and protein only", "B": "Starch and lipids", "C": "Starch, peptones and maltose", "D": "Starch, protein and lipids" },
+    "answer": "D"
+  },
+  {
+    "number": 26,
+    "questionHtml": "Which dental formula represents rabbit dentition?<br/>A. I 2/1, C 0/0, P 3/2, M 3/3<br/>B. I 2/2, C 1/1, P 2/2, M 3/3<br/>C. I 1/2, C 0/0, P 2/3, M 3/3<br/>D. I 2/1, C 0/1, P 3/2, M 3/3",
+    "optionsHtml": [ "A", "B", "C", "D" ],
+    "answer": "A",
+    "solutionHtml": "Rabbit: I<sub>2/1</sub> C<sub>0/0</sub> P<sub>3/2</sub> M<sub>3/3</sub>."
+  },
+  {
+    "number": 27,
+    "image": "biology2018_q27.jpg",
+    "question": "The experiment illustrated demonstrates which property of soil?",
+    "options": { "A": "Particle size", "B": "Capillarity", "C": "Colour", "D": "Texture" },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "image": "biology2018_q27.jpg",
+    "question": "Which observation would be correct at the end of the soil capillarity experiment? Water moves",
+    "options": { "A": "highest in sandy soil", "B": "lowest in loamy soil", "C": "to the same level in all soil types", "D": "highest in clayey soil" },
+    "answer": "D"
+  },
+  {
+    "number": 29,
+    "question": "The most important factor(s) influencing the ecological niche of an organism is/are",
+    "options": { "A": "water, light and predator–prey relationship", "B": "food and water availability", "C": "physical environment", "D": "competition for food and space" },
+    "answer": "D"
+  },
+  {
+    "number": 30,
+    "image": "biology2018_q30jpg.jpeg",
+    "question": "In the airtight aquarium shown, the most important factor needed by the organisms is",
+    "options": { "A": "light energy", "B": "low humidity", "C": "oxygen", "D": "nitrate" },
+    "answer": "A"
+  },
+  {
+    "number": 31,
+    "question": "Which instrument is used to determine the turbidity of water?",
+    "options": { "A": "Hygrometer", "B": "Hydrometer", "C": "Secchi disc", "D": "Rain gauge" },
+    "answer": "C"
+  },
+  {
+    "number": 32,
+    "question": "In an ecosystem, the least efficient energy transfer link is from the",
+    "options": { "A": "secondary consumers to decomposers", "B": "sun to producers", "C": "primary to secondary consumers", "D": "producer to primary consumers" },
+    "answer": "A"
+  },
+  {
+    "number": 33,
+    "question": "Xerophytes have the following characteristics aimed at conserving water except",
+    "options": { "A": "thick cuticle", "B": "broad leaf surfaces", "C": "sunken stomata", "D": "waxy cuticle" },
+    "answer": "B"
+  },
+  {
+    "number": 34,
+    "question": "An association in which one organism lives on and feeds at the expense of another is",
+    "options": { "A": "commensalism", "B": "predation", "C": "parasitism", "D": "mutualism" },
+    "answer": "C"
+  },
+  {
+    "number": 35,
+    "question": "When large numbers of organisms share limited space and resources, the immediate result is",
+    "options": { "A": "extinction", "B": "emigration", "C": "competition", "D": "immigration" },
+    "answer": "C"
+  },
+  {
+    "number": 36,
+    "question": "Which of the following diseases is caused by a bacterium?",
+    "options": { "A": "Ringworm", "B": "Poliomyelitis", "C": "Syphilis", "D": "Malaria" },
+    "answer": "C"
+  },
+  {
+    "number": 37,
+    "question": "Conservation of wildlife is necessary mainly because",
+    "options": { "A": "wild species resist disease better than domesticated ones", "B": "predators help control pests", "C": "it prevents extinction of species", "D": "people enjoy watching wild animals" },
+    "answer": "C"
+  },
+  {
+    "number": 38,
+    "question": "Two unconscious patients X (AO) and Y (AB) received blood from the same donor. X had difficulty breathing; Y showed no reaction. The donor’s likely genotype was",
+    "options": { "A": "OO", "B": "AO", "C": "BO", "D": "AA" },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "What should the hospital have done to prevent X’s reaction?",
+    "options": { "A": "Agglutination test", "B": "Ask for blood group", "C": "HIV screening", "D": "Malaria test" },
+    "answer": "A"
+  },
+  {
+    "number": 40,
+    "question": "The greatest contribution to genetic studies was made by",
+    "options": { "A": "Gregor Mendel", "B": "Thomas Morgan", "C": "Charles Darwin", "D": "Robert Hooke" },
+    "answer": "A"
+  },
+  {
+    "number": 41,
+    "question": "The exchange of genes between homologous chromosomes is called",
+    "options": { "A": "crossing over", "B": "back cross", "C": "test cross", "D": "mutation" },
+    "answer": "A"
+  },
+  {
+    "number": 42,
+    "question": "In a set of crosses for coat colour in mice, parents J, K, L, M and N produced offspring P, Q, R and S. Which offspring are all homozygous?",
+    "options": { "A": "P", "B": "Q", "C": "S", "D": "R" },
+    "answer": "C"
+  },
+  {
+    "number": 43,
+    "question": "Genes that remain linked are those",
+    "options": { "A": "close to each other on the chromosome", "B": "on the same locus", "C": "on homologous chromosomes", "D": "which are an allelic pair" },
+    "answer": "A"
+  },
+  {
+    "number": 44,
+    "question": "A plant cell has 14 chromosomes prior to mitosis. The number of chromosomes in each daughter cell will be",
+    "options": { "A": "14", "B": "56", "C": "28", "D": "7" },
+    "answer": "A"
+  },
+  {
+    "number": 45,
+    "question": "The chemical bond that holds the bases of the two DNA strands together is",
+    "options": { "A": "oxygen bond", "B": "hydrogen bond", "C": "electrovalent bond", "D": "covalent bond" },
+    "answer": "B"
+  },
+  {
+    "number": 46,
+    "image": "biology2018_q46.jpg",
+    "question": "The illustrated theory of evolution (giraffe neck change) was proposed by",
+    "options": { "A": "Louis Pasteur", "B": "Gregor Mendel", "C": "Robert Hooke", "D": "Jean Lamarck" },
+    "answer": "D"
+  },
+  {
+    "number": 47,
+    "image": "biology2018_q46.jpg",
+    "question": "The theory supports",
+    "options": { "A": "natural selection", "B": "struggle for survival", "C": "independent assortment", "D": "use and disuse of body parts" },
+    "answer": "D"
+  },
+  {
+    "number": 48,
+    "image": "biology2018_q48.jpg",
+    "question": "In evolution, fossils are naturally preserved in",
+    "options": { "A": "rocks", "B": "water", "C": "chemicals", "D": "trees" },
+    "answer": "A"
+  },
+  {
+    "number": 49,
+    "question": "Which of the following is NOT a social insect?",
+    "options": { "A": "Termite", "B": "Housefly", "C": "Honeybee", "D": "Ant" },
+    "answer": "B"
+  }
+]

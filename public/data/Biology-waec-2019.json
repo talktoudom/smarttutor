@@ -1,0 +1,655 @@
+{
+  "title": "Biology WAEC 2019",
+  "questions": [
+    {
+      "number": 1,
+      "question": "Which of the following structures will NOT be found in the nucleolus of a cell?",
+      "options": [
+        "DNA",
+        "Nucleolus",
+        "Lysosome",
+        "Centriole"
+      ],
+      "answer": "C",
+      "explanation": "The nucleolus contains rRNA and associated proteins; lysosomes are cytoplasmic organelles.",
+      "image": ""
+    },
+    {
+      "number": 2,
+      "question": "An example of organ level of organization is _______",
+      "options": [
+        "bird",
+        "kidney",
+        "spermatozoon",
+        "xylem"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 3,
+      "question": "A structural similarity between Paramecium and Amoeba is the presence of______",
+      "options": [
+        "one food vacuole",
+        "two contractile vacuoles",
+        "two nuclei",
+        "one gullet"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 4,
+      "question": "The classes of plants the root systems in diagrams I and II represent respectively are______________",
+      "options": [
+        "Dicotyledoneae and Monocotyledoneae",
+        "Monocotyledoneae and Dicotyledoneae",
+        "Dicotyledoneae and Dicotyledoneae",
+        "Monocotyledoneae and Monocotyledoneae"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q4.jpg"
+    },
+    {
+      "number": 5,
+      "question": "The diagram is an illustration of a stage in a biological process. What stage of cell division is illustrated?",
+      "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q5.jpg"
+    },
+    {
+      "number": 6,
+      "question": "In the same diagram, the part labelled I is the________",
+      "options": [
+        "centromere",
+        "spindle fibre",
+        "centriole",
+        "chiasmata"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q5.jpg"
+    },
+    {
+      "number": 7,
+      "question": "The rate of diffusion of molecules between two media will be higher if_?",
+      "options": [
+        "the difference in concentration of the two media is low",
+        "the difference in concentration of the two media is negligible",
+        "the difference in concentration of the two media is high",
+        "there is no difference in the concentration of the two media"
+      ],
+      "answer": "C",
+      "explanation": "The larger the concentration gradient, the faster the diffusion.",
+      "image": ""
+    },
+    {
+      "number": 8,
+      "question": "Anaerobic respiration in the organism illustrated produces carbon dioxide and________",
+      "options": [
+        "ethanol",
+        "water",
+        "oxygen",
+        "glucose"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q8.jpg"
+    },
+    {
+      "number": 9,
+      "question": "Underground storage stems which grow horizontally in the soil are_______",
+      "options": [
+        "bulbs",
+        "runners",
+        "rhizomes",
+        "corms"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 10,
+      "question": "Muscle fatigue in the body of an athlete is due to__________",
+      "options": [
+        "low pH",
+        "high oxygen content",
+        "accumulation of lactic acid",
+        "accumulation of carbonic acid"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 11,
+      "question": "The heart can beat continuously without being fatigued because it is composed of________",
+      "options": [
+        "skeletal muscles",
+        "smooth muscles",
+        "cardiac muscles",
+        "renal muscles"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 12,
+      "question": "The products of tissue respiration are_________",
+      "options": [
+        "glucose, oxygen, and water",
+        "oxygen, water, and energy",
+        "glucose, carbon dioxide, and energy",
+        "water, carbon dioxide, and energy"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 13,
+      "question": "Excretory products in plants responsible for the discoloration of flowers are called__________",
+      "options": [
+        "alkaloids",
+        "tannins",
+        "anthocyanins",
+        "resins"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 14,
+      "question": "The process of maintaining a steady internal environment is known as__________",
+      "options": [
+        "osmoregulation",
+        "equilibration",
+        "homeostasis",
+        "plasmolysis"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 15,
+      "question": "Which of the following statements is not true about hormones?",
+      "options": [
+        "Their responses are voluntary",
+        "They may affect more than one target organ",
+        "They are chemical messengers in animals",
+        "They are transported by the blood to the target organs"
+      ],
+      "answer": "A",
+      "explanation": "Hormonal responses are involuntary; endocrine signals are carried in blood to target organs and can affect multiple tissues.",
+      "image": ""
+    },
+    {
+      "number": 16,
+      "question": "In the diagram of the human brain, the part labelled I is the_________",
+      "options": [
+        "olfactory lobe",
+        "cerebellum",
+        "cerebrum",
+        "medulla oblongata"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q16.jpg"
+    },
+    {
+      "number": 17,
+      "question": "The function of the part labelled II is that it controls_______",
+      "options": [
+        "posture and balance of the body",
+        "all voluntary actions",
+        "temperature and appetite",
+        "many involuntary actions"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q16.jpg"
+    },
+    {
+      "number": 18,
+      "question": "To focus on a distant object, the ciliary muscle of the eye______",
+      "options": [
+        "contracts and the eye lens gets thicker",
+        "relaxes and the eye lens gets thinner",
+        "contracts and the eye lens gets thinner",
+        "relaxes and the eye lens gets thicker"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 19,
+      "question": "The main function of the amniotic fluid is for______________",
+      "options": [
+        "respiration in the foetus",
+        "protection of the foetus from shock",
+        "Lubricating the birth canal foetus",
+        "nourishing the foetus"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 20,
+      "question": "In the longitudinal section of a flower, which part is responsible for the protection of young flower buds?",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q20.jpg"
+    },
+    {
+      "number": 21,
+      "question": "The essential parts of the flower are labelled_______",
+      "options": [
+        "I, II and III",
+        "II, III and IV",
+        "III, V and VI",
+        "IV, V and VI"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q20.jpg"
+    },
+    {
+      "number": 22,
+      "question": "Deficiency in insulin could lead to________",
+      "options": [
+        "cirrhosis",
+        "hepatitis",
+        "diabetes",
+        "nephritis"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 23,
+      "question": "Which of the following forms of energy is utilized during photosynthesis?",
+      "options": [
+        "Potential",
+        "Kinetic",
+        "Solar",
+        "Chemical"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 24,
+      "question": "Light is excluded from a water culture experiment in order to________",
+      "options": [
+        "prevent overheating of the roots",
+        "enable the roots to grow straight down",
+        "prevent ionization of water molecules",
+        "prevent the growth of algae"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 25,
+      "question": "The major mineral present in the shell of Molluscs is________",
+      "options": [
+        "Copper",
+        "Sodium",
+        "Iron",
+        "Calcium"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 26,
+      "question": "The digestion of proteins starts in the______",
+      "options": [
+        "small intestine",
+        "stomach",
+        "large intestine",
+        "mouth"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 27,
+      "question": "Tooth decay is usually caused by___________",
+      "options": [
+        "undigested and absorbed food",
+        "eating a limited amount of sweetened food.",
+        "the bacteria in the mouth that metabolize sugar to acids",
+        "eating a lot of proteinous foods"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 28,
+      "question": "The conversion of ammonium salts into nitrates is called_______",
+      "options": [
+        "putrefaction",
+        "denitrification",
+        "fixation",
+        "nitrification"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 29,
+      "question": "The salinity of a brackish habitat________",
+      "options": [
+        "increases immediately after rainfall",
+        "increases at the end of the rain",
+        "decreases with an increase in the number of organisms",
+        "increases during the dry season"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 30,
+      "question": "If 90 ants are found in a field with a total area of 100 m², what is the population density of the ants?",
+      "options": [
+        "0.09",
+        "0.90",
+        "9.00",
+        "90.00"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 31,
+      "question": "The complex relationship between the members of a community and their physical environment is known as________",
+      "options": [
+        "commensalism",
+        "symbiosis",
+        "saprophytism",
+        "ecology"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 32,
+      "question": "The specific role of a species within its environment is known as its_________",
+      "options": [
+        "habitat",
+        "niche",
+        "trophic level",
+        "biotic community"
+      ],
+      "answer": "B",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 33,
+      "question": "Which of the following soil fertility improvement methods will have the most negative effect on the ecosystem if not controlled?",
+      "options": [
+        "Application of N-P-K fertilizer",
+        "Shifting cultivation",
+        "Mixed farming",
+        "Crop rotation"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 34,
+      "question": "Organisms in an ecosystem are usually grouped according to their trophic level into__________",
+      "options": [
+        "carnivores and omnivores",
+        "consumers and parasites",
+        "producers, and saprophytes",
+        "Producers and consumers"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 35,
+      "question": "In the pyramid of energy, the organism with the least amount of transferred energy is___________",
+      "options": [
+        "Spirogyra",
+        "Tadpole",
+        "Fish",
+        "Bird"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q35.jpg"
+    },
+    {
+      "number": 36,
+      "question": "Tall trees with unbranched trunks which grow above the upper storey of the forest are commonly referred to as _____",
+      "options": [
+        "Emergents",
+        "Herbs",
+        "Lianes",
+        "Shrubs"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 37,
+      "question": "Maize grains are best stored against insect attacks by__________________",
+      "options": [
+        "keeping in a silo",
+        "storing in the room",
+        "leaving them on their cobs",
+        "covering with leaves"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 38,
+      "question": "Cholera is mostly spread by_______",
+      "options": [
+        "air",
+        "soil",
+        "water",
+        "noise"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 39,
+      "question": "Which of the following resources is renewable?",
+      "options": [
+        "Petroleum",
+        "Coal",
+        "Iron",
+        "Trees"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 40,
+      "question": "Which of the following roles is not performed by a government agency responsible for forest maintenance?",
+      "options": [
+        "Regulating the harvest of timber and poaching",
+        "Creating, protecting and managing the forest reserves",
+        "Tracking the movement of timber, wood, and wildlife",
+        "Regulating mining activities in the forest"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 41,
+      "question": "Which of the following factors is not a source of variation in living organisms?",
+      "options": [
+        "Environment",
+        "Inheritance",
+        "Mitosis",
+        "Meiosis"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 42,
+      "question": "Individuals with blood group AB can donate blood to individuals with blood group(s)_?",
+      "options": [
+        "A and B",
+        "A and O",
+        "AB only",
+        "O only"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 43,
+      "question": "The diagram illustrates a process occurring in a living animal cell. The process occurs in the _______",
+      "options": [
+        "Nucleus",
+        "Mitochondrion",
+        "Golgi body",
+        "Cytoplasm"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q43.jpg"
+    },
+    {
+      "number": 44,
+      "question": "The process shown is called_______",
+      "options": [
+        "replication",
+        "cell maturation",
+        "crossing over",
+        "mutation"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": "/mnt/data/biology2019_q43.jpg"
+    },
+    {
+      "number": 45,
+      "question": "Which of the following nucleotides is not found in the DNA molecules?",
+      "options": [
+        "Adenine",
+        "Cytosine",
+        "Guanine",
+        "Uracil"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 46,
+      "question": "In a complete dominance monohybrid cross between a pure breeding yellow-flowered plant Y and a pure breeding white-flowered plant y, the result of the first filial generation is _________",
+      "options": [
+        "50% yellow flowers",
+        "75% yellow flowers",
+        "all yellow flowers",
+        "all white flowers"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 47,
+      "question": "A man whose blood group is heterozygous B is married to a woman whose blood group is also heterozygous B. Which of the following statements is correct about the blood group of their four offspring?",
+      "options": [
+        "Three of them belong to blood group B",
+        "Three of them belong to blood group O",
+        "None of them belongs to blood group O",
+        "Two of them belong to blood group B"
+      ],
+      "answer": "A",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 48,
+      "question": "The cross between RrTt and rrtt where R is a gene for red colour and T for tallness will result in______",
+      "options": [
+        "all the offspring being tall with red fruits",
+        "25% tall with red fruits",
+        "50% tall with red fruits",
+        "75% tall with red fruits"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 49,
+      "question": "The yellow and black stripes on the body of wasps is an example of________",
+      "options": [
+        "mimicry",
+        "courtship behaviour",
+        "camouflage",
+        "warning colouration"
+      ],
+      "answer": "D",
+      "explanation": "",
+      "image": ""
+    },
+    {
+      "number": 50,
+      "question": "The biological importance of the dance by the worker honeybee is that it___________",
+      "options": [
+        "acts as a signal for mating",
+        "serves as a warning signal",
+        "signals the availability of food",
+        "serves as a means of identifying members of the caste"
+      ],
+      "answer": "C",
+      "explanation": "",
+      "image": ""
+    }
+  ]
+}

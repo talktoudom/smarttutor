@@ -1,0 +1,350 @@
+[
+  {
+    "id": 1,
+    "question": "The negatively charged particle in an atom is the",
+    "options": ["Electron", "Neutron", "Positron", "Proton"],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 2,
+    "question": "How many orbits are contained in an atom with atomic number 13?",
+    "options": ["7", "6", "5", "3"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 3,
+    "question": "The Van der waals' forces are dominant intermolecular forces in_______?",
+    "options": ["Ammonium chloride", "Chlorine", "Sodium chloride", "Water"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 4,
+    "question": "The compound formed between 14X and 16Y is _______?",
+    "options": ["XY", "XY2", "X2Y", "X4Y6"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 5,
+    "question": "The shape of a molecule of water is _______?",
+    "options": ["Non-linear", "Octahedral", "Pyramidal", "Tetrahedral"],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 6,
+    "question": "A metallic ion Z2+ with an inert gas structure contains 18 electrons. How many protons are contained in this ion?",
+    "options": ["20", "18", "16", "2"],
+    "correctAnswer": "A",
+    "explanation": "Z²⁺ has 18 electrons. In neutral state, protons = electrons. Since it lost 2 electrons, protons = 18 + 2 = 20."
+  },
+  {
+    "id": 7,
+    "question": "Which of the following pairs of elements forms amphoteric oxides?",
+    "options": ["Be and Mg", "Na and K", "B and Al", "Si and Pb"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 8,
+    "question": "Which of the following pairs of compounds belongs to the same homologous series?",
+    "options": ["C3H8 and C3H6", "C4H10 and C5H10", "C2H4 and C4H10", "C2H6 and C4H10"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 9,
+    "question": "The following transition metal ions would be coloured in aqueous solution except________?",
+    "options": ["Cr3+", "Fe3+", "Mn3+", "Sc3+"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 10,
+    "question": "The gas given off when ethanol reacts with sodium is",
+    "options": ["Carbon(IV)oxide", "Hydrogen", "Methane", "Oxygen"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 11,
+    "question": "Which of the following halogens is solid at room temperature?",
+    "options": ["Bromine", "Chlorine", "Fluorine", "Iodine"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 12,
+    "question": "The alkaline earth metals have similar chemical properties because________?",
+    "options": [
+      "They are in the same period",
+      "Their salts are colourless",
+      "They have the same number of valence electrons",
+      "They are very reactive"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 13,
+    "question": "The number of unpaired electrons in an atom of an element 8Q is _______?",
+    "options": ["2", "4", "6", "8"],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 14,
+    "question": "The bond formed when ammonia reacts with hydrogen ion to form ammonium ion is",
+    "options": ["Covalent", "Dative", "Hydrogen bond", "Ionic"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 15,
+    "question": "To which group and period respectively does an element with 15 electrons belong?",
+    "options": ["3 and 3", "3 and 5", "5 and 3", "5 and 5"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 16,
+    "question": "The shape of a graphite crystal is",
+    "options": ["Tetrahedral", "Pyramidal", "Octahedral", "Hexagonal"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following oxides is ionic?",
+    "options": ["P4O10", "MgO", "Al2O3", "SO2"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 18,
+    "question": "Which of the following substances when boiled with aqueous solution of sodium hydroxide would be hydrolyzed?",
+    "options": ["i. Protein", "ii. Fat", "iii. Polythene", "i and ii"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following trioxonitrate(V) salts would decompose on heating to form a metal?",
+    "options": ["Cu(NO3)2", "AgNO3", "Pb(NO3)2", "KNO3"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 20,
+    "question": "The volume of CO2(g) produced at s.t.p when 0.05 moles of C2H4(g) was burnt in O2(g) is [Molar Volume = 22.4dm3]",
+    "options": ["1.12dm3", "2.24dm3", "3.72dm3", "4.48dm3"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 21,
+    "question": "The number of oxygen molecules present in 16.0g of the gas is ______?",
+    "options": ["6.02 x 10^22", "6.02 x 10^23", "3.01 x 10^23", "1.51 x 10^23"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 22,
+    "question": "SO42-(aq) + 2H+(aq) + ye- → SO42-(aq) + H2O(l). The value of y is",
+    "options": ["2", "3", "4", "6"],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 23,
+    "question": "The general gas equation was derived from______?",
+    "options": [
+      "Boyle's and Gay Lussac's laws",
+      "Boyle's and Graham's laws",
+      "Boyle's and Charles' laws",
+      "Dalton's atomic theory"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 24,
+    "question": "The vapour pressure of a liquid depends on",
+    "options": [
+      "Temperature",
+      "Temperature and rate of condensation",
+      "Temperature and cohesive forces",
+      "Rate of condensation and cohesive forces"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 25,
+    "question": "Which of the following gases will diffuse most rapidly? [H=1, C=12, O=16, S=32, Cl=35.5]",
+    "options": ["Cl2", "SO2", "CH4", "C2H6"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 26,
+    "question": "When a reaction is endothermic,",
+    "options": [
+      "ΔH is negative",
+      "Heat content of product < reactant",
+      "Heat content of reactants < product",
+      "The reaction is non-spontaneous"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following statements about intermolecular distances and cohesive forces between gas molecules is correct?",
+    "options": ["Both large", "Both negligible", "Constant and negligible", "Large and negligible"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 28,
+    "question": "The diagram illustrates the rate curve obtained when Mg reacted with excess dilute HCl. The diagram became horizontal at X because",
+    "options": [
+      "The reaction was slowed down",
+      "All the dilute HCl has reacted",
+      "All the Mg has reacted",
+      "Hydrogen gas is produced at a steady rate"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The plateau indicates completion of the reaction: the limiting reagent (Mg) has been completely consumed, so no more H2 is produced and the measured volume stops increasing.",
+    "images": ["smarttutor/public/data/images/Chemistry2015_q28_explanation.jpg"]
+  },
+  {
+    "id": 29,
+    "question": "An example of an acid salt is",
+    "options": ["CH3COONa", "Mg(OH)Cl", "NaHSO4", "(NH4)2SO4"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 30,
+    "question": "Which of the following oxides can be reduced by hydrogen?",
+    "options": ["Aluminium oxide", "Magnesium oxide", "Sodium oxide", "Silver oxide"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 31,
+    "question": "Solubility is practically applied in",
+    "options": ["Fractional distillation", "The determination of pH", "Saturation in hydrocarbons", "Solvent extraction"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 32,
+    "question": "Which of the following compounds is the least soluble in water?",
+    "options": ["CaCl2", "CaSO4", "NaCl", "Na2SO4"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 33,
+    "question": "A substance which dissolves readily in organic solvent would",
+    "options": [
+      "Be a covalent compound",
+      "Have strong electrostatic forces of attraction",
+      "Have a high melting point",
+      "Conduct electricity in molten state"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 34,
+    "question": "A change in the temperature of a saturated solution disturbs the equilibrium between",
+    "options": [
+      "Undissolved solute and solvent",
+      "Dissolved solute and solvent",
+      "Dissolved solute and undissolved solute",
+      "Dissolved solute and solution"
+    ],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 35,
+    "question": "Which of the following statements about an electrochemical cell is correct? Oxidation occurs",
+    "options": ["At the anode", "At the cathode", "Through the salt bridge", "In the aqueous solution"],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 36,
+    "question": "CuO(s) + H2(g) → Cu(s) + H2O(l). Which substance is oxidized?",
+    "options": ["Cu", "CuO", "H2", "H2O"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 37,
+    "question": "Which of the following metals is the strongest reducing agent?",
+    "options": ["Sodium", "Silver", "Potassium", "Copper"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 38,
+    "question": "The complete hydrogenation of benzene gives",
+    "options": ["Cyclohexene", "Cyclohexane", "Hexene", "Hexane"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 39,
+    "question": "A compound has an empirical formula CH2O and molecular mass of 90. What is its molecular formula?",
+    "options": ["C4H10O2", "C3H10O2", "C3H6O3", "C2H2O4"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 40,
+    "question": "Which of the following reactions would take place when concentrated NaOH solution is added to palm oil?",
+    "options": ["Esterification", "Neutralization", "Polymerization", "Saponification"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 41,
+    "question": "Starch could be converted to glucose by the process of",
+    "options": ["Condensation", "Dehydration", "Fermentation", "Hydrolysis"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 42,
+    "question": "Which of the following compounds is a secondary alkanol?",
+    "options": ["Ethanol", "2-methylbutan-2-ol", "3-methylpentan-2-ol", "Propan-1-ol"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 43,
+    "question": "Which of the following substances is a heavy chemical?",
+    "options": ["Ammonia", "Barium Hydroxide", "Hydrochloric acid", "H2SO4"],
+    "correctAnswer": "D"
+  },
+  {
+    "id": 44,
+    "question": "Which of the following processes does not take place in domestic water treatment?",
+    "options": ["Chlorination", "Flocculation", "Neutralization", "Sedimentation"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 45,
+    "question": "A substance responsible for the sour taste of unripe orange is",
+    "options": ["Alkene", "Alkanol", "Alkanoic acid", "Alkanoate"],
+    "correctAnswer": "C"
+  },
+  {
+    "id": 46,
+    "question": "Which of the following products of biotechnology can be used as a fuel in place of petrol?",
+    "options": ["Butane", "Ethanol", "Ethene", "Propanol"],
+    "correctAnswer": "B"
+  },
+  {
+    "id": 47,
+    "question": "Which of the following polymers is thermosetting?",
+    "options": ["Bakelite", "Nylon", "Polypropene", "Polystyrene"],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 48,
+    "question": "Which of the following gases is monoatomic?",
+    "options": ["Argon", "Chlorine", "Nitrogen", "Oxygen"],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 49,
+    "question": "The correct balanced equation for the reaction between aluminium metal and hot concentrated tetraoxosulphate(VI)acid is?",
+    "options": [
+      "2Al + 6H2SO4 → Al2(SO4)3 + 6H2O + 3SO2",
+      "2Al + 3H2SO4 → Al2(SO4)3 + 6H2O + 3SO2",
+      "2Al + 4H2SO4 → Al2(SO4)3 + 8H2O + 3SO2",
+      "2Al + 5H2SO4 → Al2(SO4)3 + 8H2O + 3SO2"
+    ],
+    "correctAnswer": "A"
+  },
+  {
+    "id": 50,
+    "question": "Consider the equilibrium system: 2SO2(g) + O2(g) ⇌ 2SO3(g). The addition of more O2(g) shifts equilibrium to the",
+    "options": [
+      "Right leading to more SO3",
+      "Right leading to more SO2",
+      "Left leading to more SO2",
+      "Left leading to more SO3"
+    ],
+    "correctAnswer": "A"
+  }
+]

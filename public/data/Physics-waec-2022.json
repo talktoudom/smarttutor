@@ -1,0 +1,355 @@
+[
+  {
+    "number": 1,
+    "question": "The area under a force–time graph represents ________.",
+    "options": { "A": "change in kinetic energy", "B": "change in momentum", "C": "change in work done", "D": "change in internal energy" },
+    "answer": "B",
+    "explanation": "Area under F–t gives impulse; impulse equals the change in momentum (Δp)."
+  },
+  {
+    "number": 2,
+    "question": "From the principle of flotation, a body sinks in a fluid until it displaces a quantity equal to its own ________.",
+    "options": { "A": "density", "B": "mass", "C": "weight", "D": "volume" },
+    "answer": "C",
+    "explanation": "At equilibrium a floating/sinking body displaces fluid whose weight equals the body’s weight (Archimedes’ principle)."
+  },
+  {
+    "number": 3,
+    "question": "The length of a simple pendulum is increased by a factor of four. By what factor is its period increased?",
+    "options": { "A": "0.5π", "B": "2", "C": "2π", "D": "4" },
+    "answer": "B",
+    "explanation": "T ∝ √L, so if L → 4L, then T → 2T."
+  },
+  {
+    "number": 4,
+    "question": "The linear expansivity, α, and cubic expansivity, γ, of a material are related by:",
+    "options": { "A": "γ = α", "B": "γ = 3α", "C": "γ = 2α", "D": "γ = α/3" },
+    "answer": "B",
+    "explanation": "For small expansions: γ ≈ 3α."
+  },
+  {
+    "number": 5,
+    "number": 5,
+    "question": "Three identical steel balls Q, R, and S are placed on an undulating ground as shown. Which ball(s) is/are in neutral equilibrium?",
+    "image": "/mnt/data/physics2022_q5.jpg",
+    "options": { "A": "S only", "B": "Q only", "C": "R only", "D": "Q and S only" },
+    "answer": "C",
+    "explanation": "A body in neutral equilibrium comes to rest in any new position after small displacement. Ball R sits on a flat (neutral) section between crests."
+  },
+  {
+    "number": 6,
+    "question": "Which of the sketched velocity–time graphs represents a body moving with uniform retardation?",
+    "image": "/mnt/data/physics2022_q6.jpg",
+    "options": { "A": "A", "B": "B", "C": "C", "D": "D" },
+    "answer": "D",
+    "explanation": "Uniform retardation (constant negative acceleration) gives a straight line with negative slope on a v–t graph."
+  },
+  {
+    "number": 7,
+    "question": "The correct relationship between displacement s of a particle initially at rest in linear motion and time t is:",
+    "options": { "A": "s ∝ t⁻²", "B": "s ∝ t⁻¹", "C": "s ∝ t", "D": "s ∝ t²" },
+    "answer": "D",
+    "explanation": "With u = 0 and constant a: s = ½at² ⇒ s ∝ t²."
+  },
+  {
+    "number": 8,
+    "question": "The joule is equivalent to:",
+    "options": { "A": "kg m² s⁻¹", "B": "kg² m s⁻²", "C": "kg m² s⁻²", "D": "kg m s⁻1" },
+    "answer": "C",
+    "explanation": "Work = Force × distance = (kg m s⁻²)×m = kg m² s⁻²."
+  },
+  {
+    "number": 9,
+    "question": "A fixed mass of gas is compressed in an inextensible container. Which statements are correct? I. Average molecular speed increases. II. Temperature increases. III. Molecules hit the walls more often.",
+    "options": { "A": "I only", "B": "I and II only", "C": "I, II and III", "D": "I and III only" },
+    "answer": "C",
+    "explanation": "Compression raises collision rate; work done raises temperature; higher T increases average speed."
+  },
+  {
+    "number": 10,
+    "question": "An example of a mechanical wave is ________.",
+    "options": { "A": "water waves", "B": "radio waves", "C": "X-rays", "D": "light rays" },
+    "answer": "A",
+    "explanation": "Mechanical waves require a medium (e.g., water waves, sound). EM waves (radio, light, X-rays) do not."
+  },
+  {
+    "number": 11,
+    "question": "Which description of the image formed by a plane mirror is NOT correct?",
+    "options": { "A": "erect and of the same size as the object", "B": "laterally inverted and of the same size as the object", "C": "erect and bigger than the object", "D": "virtual and of the same size" },
+    "answer": "C",
+    "explanation": "Plane mirrors produce virtual, upright images of equal size at the same distance behind the mirror."
+  },
+  {
+    "number": 12,
+    "question": "A wheel-and-axle has 100% efficiency and wheel:axle radii ratio 5:1. Find the effort required to lift a 20 kg load (g = 10 m s⁻²).",
+    "options": { "A": "20 N", "B": "25 N", "C": "40 N", "D": "100 N" },
+    "answer": "C",
+    "explanation": "VR = 5. With 100% efficiency, MA = VR. Load = 200 N ⇒ MA = L/E = 5 ⇒ E = 200/5 = 40 N."
+  },
+  {
+    "number": 13,
+    "question": "A freely suspended compass needle on the earth’s surface settles in a plane called the ________.",
+    "options": { "A": "geographic meridian", "B": "magnetic meridian", "C": "magnetic declination", "D": "isogonal" },
+    "answer": "B",
+    "explanation": "The needle aligns with the magnetic meridian (toward magnetic poles)."
+  },
+  {
+    "number": 14,
+    "question": "An object is placed at different distances u from a converging lens of focal length 15.0 cm. For which u does the lens act as a microscope?",
+    "options": { "A": "u = 15 cm only", "B": "u = 30 cm only", "C": "u < 15 cm only", "D": "u > 30 cm only" },
+    "answer": "C",
+    "explanation": "A simple microscope uses a converging lens with the object inside the focal length (u < f)."
+  },
+  {
+    "number": 15,
+    "question": "The periodic rise and fall in the intensity of sound when two close frequencies are sounded together is called ________.",
+    "options": { "A": "Doppler effect", "B": "beat", "C": "interference", "D": "resonance" },
+    "answer": "B",
+    "explanation": "Beats arise from interference of two waves with slightly different frequencies."
+  },
+  {
+    "number": 16,
+    "question": "The power of a lens is +2.5 D. What is the radius of curvature (assume a thin symmetrical lens)?",
+    "options": { "A": "2.5 cm", "B": "25.0 cm", "C": "40.0 cm", "D": "80.0 cm" },
+    "answer": "D",
+    "explanation": "P = 1/f (m). f = 1/2.5 = 0.4 m = 40 cm. For a symmetrical thin lens, R ≈ 2f ⇒ ~80 cm."
+  },
+  {
+    "number": 17,
+    "question": "Why does a moving-coil galvanometer have many turns in its coil?",
+    "options": { "A": "To make deflection proportional to current", "B": "To increase its sensitivity", "C": "To decrease magnetic flux of the magnet", "D": "To strengthen the permanent magnet" },
+    "answer": "B",
+    "explanation": "More turns increase torque per unit current, enhancing sensitivity."
+  },
+  {
+    "number": 18,
+    "question": "Two parallel conductors carry currents in the same direction and are placed close together. They will ________.",
+    "options": { "A": "move in a circle", "B": "repel each other", "C": "remain stationary", "D": "attract each other" },
+    "answer": "D",
+    "explanation": "Parallel currents in the same direction attract; opposite directions repel."
+  },
+  {
+    "number": 19,
+    "question": "The period of a 10 kHz radio wave is ________.",
+    "options": { "A": "3.0 × 10⁻⁵ s", "B": "1.0 × 10⁻⁴ s", "C": "1.0 × 10⁴ s", "D": "3.0 × 10⁴ s" },
+    "answer": "B",
+    "explanation": "T = 1/f = 1/10,000 = 1.0×10⁻⁴ s."
+  },
+  {
+    "number": 20,
+    "question": "The magnetic material produced from metal oxides with very high electrical resistance is called ________.",
+    "options": { "A": "ferrite", "B": "paramagnetic substance", "C": "ferromagnetic substance", "D": "diamagnetic substance" },
+    "answer": "A",
+    "explanation": "Ferrites are ceramic ferromagnetic oxides with high resistivity—low eddy-current losses."
+  },
+  {
+    "number": 21,
+    "question": "A body of mass M and velocity V has an associated wavelength λ. This phenomenon is called ________.",
+    "options": { "A": "photoelectric effect", "B": "Heisenberg uncertainty principle", "C": "Compton effect", "D": "wave–particle paradox" },
+    "answer": "D",
+    "explanation": "De Broglie matter waves show duality (wave–particle behavior), often expressed as a paradox."
+  },
+  {
+    "number": 22,
+    "question": "A straight current-carrying wire is placed in a uniform magnetic field. Which statement is correct?",
+    "options": { "A": "Maximum force if the current reverses", "B": "No motor force if the wire is parallel to the field", "C": "No motor force if the wire is perpendicular to the field", "D": "Force direction unchanged if either current or field is reversed" },
+    "answer": "B",
+    "explanation": "F = BIL sinθ. If parallel, θ = 0 ⇒ sin0 = 0 ⇒ no force."
+  },
+  {
+    "number": 23,
+    "question": "Three cells each of emf 1.0 V and internal resistance 2 Ω are connected in parallel across a 3 Ω resistor. Determine the current in the resistor.",
+    "options": { "A": "0.90 A", "B": "0.39 A", "C": "0.30 A", "D": "0.01 A" },
+    "answer": "C",
+    "explanation": "Parallel internal resistance r_T = 2/3 ≈ 0.67 Ω. I = E/(R + r_T) = 1/(3.67) ≈ 0.27–0.30 A."
+  },
+  {
+    "number": 24,
+    "question": "Which statement about electric potential energy is NOT correct?",
+    "options": { "A": "A positive charge’s potential energy increases as it moves to a higher potential", "B": "A negative charge’s potential energy increases as it moves to a lower potential", "C": "A positive charge’s potential energy decreases as it moves to a higher potential", "D": "Work done around a closed path in an electrostatic field is zero" },
+    "answer": "C",
+    "explanation": "For positive charge, moving to higher potential raises potential energy; for negative charge, it’s opposite."
+  },
+  {
+    "number": 25,
+    "question": "A galvanometer (full-scale 20 mA) reads up to 8 V when a 395 Ω series resistor is added. Find the internal resistance of the galvanometer.",
+    "options": { "A": "2.5 Ω", "B": "5.0 Ω", "C": "8.0 Ω", "D": "10.0 Ω" },
+    "answer": "B",
+    "explanation": "V = I(R_series + r_g). 8 = 0.02(395 + r_g) ⇒ r_g = 5 Ω."
+  },
+  {
+    "number": 26,
+    "question": "An inductor of 10 H is connected to a 50 V, 100 Hz a.c. source. What is the current? (π = 3.14)",
+    "options": { "A": "0.200 A", "B": "0.070 A", "C": "0.050 A", "D": "0.008 A" },
+    "answer": "D",
+    "explanation": "X_L = 2πfL = 2×3.14×100×10 = 6280 Ω. I = V/X_L = 50/6280 ≈ 0.008 A."
+  },
+  {
+    "number": 27,
+    "question": "The speed of fast neutrons in a nuclear reactor can be reduced by using ________.",
+    "options": { "A": "graphite rods", "B": "concrete shield", "C": "iron rods", "D": "boron rods" },
+    "answer": "A",
+    "explanation": "Moderators (e.g., graphite, heavy water) slow neutrons. Boron is mainly a control rod (absorber)."
+  },
+  {
+    "number": 28,
+    "question": "In a series R–L–C circuit at resonance, the impedance is ________.",
+    "options": { "A": "maximum", "B": "minimum", "C": "capacitive", "D": "inductive" },
+    "answer": "B",
+    "explanation": "At resonance, X_L = X_C; reactances cancel, Z = R (minimum)."
+  },
+  {
+    "number": 29,
+    "question": "A lamp is rated 240 V, 60 W. What is its resistance when lit?",
+    "options": { "A": "120 Ω", "B": "240 Ω", "C": "540 Ω", "D": "960 Ω" },
+    "answer": "D",
+    "explanation": "P = V²/R ⇒ R = V²/P = 240²/60 = 960 Ω."
+  },
+  {
+    "number": 30,
+    "question": "Why are electrical appliances earthed in homes?",
+    "options": { "A": "To keep users safe from electric shock", "B": "To keep appliances at a higher potential than earth", "C": "To keep appliances at a lower potential than earth", "D": "To keep appliances at the same potential as earth" },
+    "answer": "A",
+    "explanation": "Earthing provides a low-resistance path for fault currents, protecting users from shock."
+  },
+  {
+    "number": 31,
+    "question": "In doping an intrinsic semiconductor to produce a p-type semiconductor:",
+    "options": { "A": "the semiconductor is heated", "B": "a donor element is added", "C": "an acceptor element is added", "D": "it is connected to a battery" },
+    "answer": "C",
+    "explanation": "P-type: add trivalent (acceptor) impurities to create majority holes."
+  },
+  {
+    "number": 32,
+    "question": "Arrange the radiations in order of increasing ionization of air: I. α, II. γ, III. β.",
+    "options": { "A": "I < III < II", "B": "II < I < III", "C": "II < III < I", "D": "I < II" },
+    "answer": "C",
+    "explanation": "Ionizing power: γ (least) < β < α (most)."
+  },
+  {
+    "number": 33,
+    "question": "An electron has kinetic energy 100 eV. What is its de Broglie wavelength? (h=6.6×10⁻³⁴ J·s, e=1.6×10⁻¹⁹ C, m_e=9.1×10⁻³¹ kg)",
+    "options": { "A": "1.22 × 10⁻¹⁰ m", "B": "4.10 × 10⁻¹⁰ m", "C": "3.90 × 10⁻¹⁰ m", "D": "5.50 × 10⁻¹⁴ m" },
+    "answer": "A",
+    "explanation": "λ = h/√(2mE); E = 100eV = 1.6×10⁻¹٧ J ⇒ λ ≈ 1.22×10⁻¹⁰ m."
+  },
+  {
+    "number": 34,
+    "question": "Gamma rays are produced when:",
+    "options": { "A": "high-velocity electrons are abruptly stopped in metals", "B": "energy changes occur within atomic nuclei", "C": "energy changes occur within electronic shells", "D": "electrons are deflected in strong magnetic fields" },
+    "answer": "B",
+    "explanation": "γ-rays arise from nuclear transitions; braking electrons produce X-rays (bremsstrahlung)."
+  },
+  {
+    "number": 35,
+    "question": "A radioactive substance has half-life 15 h. If a sample has mass 512 g, how long until 7/8 of it decays?",
+    "options": { "A": "15 h", "B": "30 h", "C": "45 h", "D": "60 h" },
+    "answer": "C",
+    "explanation": "Remaining mass = 512/8 = 64 g (three half-lives). Time = 3×15 = 45 h."
+  },
+  {
+    "number": 36,
+    "question": "When particle vibrations are perpendicular to wave propagation, the wave is ________.",
+    "options": { "A": "longitudinal", "B": "transverse", "C": "mechanical", "D": "a sound wave" },
+    "answer": "B",
+    "explanation": "Transverse: oscillations ⟂ direction of travel."
+  },
+  {
+    "number": 37,
+    "question": "A hunter 408 m from a cliff hears an echo 2.4 s after firing. Find the speed of sound.",
+    "options": { "A": "340 m s⁻¹", "B": "380 m s⁻¹", "C": "400 m s⁻¹", "D": "680 m s⁻¹" },
+    "answer": "A",
+    "explanation": "Echo path = 2×408 m. v = 816/2.4 ≈ 340 m s⁻¹."
+  },
+  {
+    "number": 38,
+    "question": "On a mercury-in-glass thermometer, the distance between fixed points is 30 cm. What temperature corresponds to a mercury level 10.5 cm above the lower fixed point?",
+    "options": { "A": "28.6 °C", "B": "30.0 °C", "C": "35.0 °C", "D": "40.5 °C" },
+    "answer": "C",
+    "explanation": "θ/100 = 10.5/30 ⇒ θ = 35 °C."
+  },
+  {
+    "number": 39,
+    "question": "Which statement about electromagnetic waves is NOT correct?",
+    "options": { "A": "They carry energy through space", "B": "They travel at the speed of light in vacuum", "C": "They are longitudinal", "D": "Electric and magnetic fields are mutually perpendicular" },
+    "answer": "C",
+    "explanation": "EM waves are transverse with E ⟂ B ⟂ direction of travel."
+  },
+  {
+    "number": 40,
+    "question": "A brass ring has diameter 50.00 cm at 30 °C. To what temperature must it be heated so its diameter becomes 50.29 cm? (linear expansivity α = 1.9×10⁻⁵ K⁻¹)",
+    "options": { "A": "152.6 °C", "B": "182.6 °C", "C": "306.1 °C", "D": "335.3 °C" },
+    "answer": "D",
+    "explanation": "Area (or diameter) expansion gives Δd/d = αΔT (for diameter). ΔT ≈ (0.29/50)/1.9×10⁻⁵ ≈ 305.3 °C ⇒ T ≈ 30+305.3 ≈ 335.3 °C."
+  },
+  {
+    "number": 41,
+    "question": "Which mode of heat transfer does NOT require a material medium?",
+    "options": { "A": "Conduction", "B": "Diffusion", "C": "Convection", "D": "Radiation" },
+    "answer": "D",
+    "explanation": "Radiation can travel through vacuum; conduction and convection require matter."
+  },
+  {
+    "number": 42,
+    "question": "Light passes from one medium into another. Which statement is NOT correct?",
+    "options": { "A": "The refracted angle is less than the incident angle if speed is higher in the first medium", "B": "Its wavelength does not change", "C": "It bends away from the normal if speed is lower in the first medium", "D": "Its frequency changes" },
+    "answer": "D",
+    "explanation": "At refraction: frequency remains constant; speed and wavelength change."
+  },
+  {
+    "number": 43,
+    "question": "A car engine provides forward force 1240 N; total resistive force is 800 N. Mass = 1220 kg. From rest, how far must it travel to reach 4 m s⁻¹?",
+    "options": { "A": "44.0 m", "B": "22.2 m", "C": "11.1 m", "D": "5.5 m" },
+    "answer": "B",
+    "explanation": "Net F=440 N ⇒ a=440/1220≈0.36 m s⁻². Using v²=2as ⇒ s=16/(2×0.36)≈22.2 m."
+  },
+  {
+    "number": 44,
+    "question": "Water at 0 °C is heated to 30 °C. For each degree rise, its density will ________.",
+    "options": { "A": "rise steadily", "B": "fall steadily", "C": "fall and then rise", "D": "rise and then fall" },
+    "answer": "D",
+    "explanation": "Anomalous expansion: density increases up to 4 °C, then decreases as temperature rises further."
+  },
+  {
+    "number": 45,
+    "question": "A 50 g object is released from height difference 30 m (from A to B). Find its speed at B. (g = 10 m s⁻²)",
+    "options": { "A": "1.5 m s⁻¹", "B": "6.0 m s⁻¹", "C": "17.3 m s⁻¹", "D": "24.5 m s⁻¹" },
+    "answer": "D",
+    "explanation": "v²=2gh=600 ⇒ v=√600≈24.5 m s⁻¹."
+  },
+  {
+    "number": 46,
+    "question": "The total internal energy of a liquid depends on all the following except its ________.",
+    "options": { "A": "temperature", "B": "mass", "C": "specific heat capacity", "D": "melting point" },
+    "answer": "D",
+    "explanation": "Internal energy depends on state variables like mass and temperature; melting point is a material property, not a state variable."
+  },
+  {
+    "number": 47,
+    "question": "The viscosity of a fluid depends on all the following factors except the ________.",
+    "options": { "A": "relative motion between layers", "B": "nature of the fluid", "C": "surface area in contact", "D": "normal reaction in the fluid" },
+    "answer": "D",
+    "explanation": "Viscosity relates to shear between layers, fluid nature, temperature; normal reaction is not a factor."
+  },
+  {
+    "number": 48,
+    "question": "Using vernier calipers, which reading is a correct measurement for the length of a rod?",
+    "options": { "A": "4.1 cm", "B": "4.13 cm", "C": "125 cm", "D": "1254 cm" },
+    "answer": "B",
+    "explanation": "Vernier calipers typically read to 0.01 cm (0.1 mm). 4.13 cm matches this precision."
+  },
+  {
+    "number": 49,
+    "question": "The basic operating principle of a beam balance is the ________.",
+    "options": { "A": "Hooke’s law", "B": "Archimedes’ principle", "C": "law of flotation", "D": "principle of moments" },
+    "answer": "D",
+    "explanation": "When balanced, total clockwise moment equals total anticlockwise moment about the pivot."
+  },
+  {
+    "number": 50,
+    "question": "In which situation is friction NOT useful?",
+    "options": { "A": "Operation of a grinding machine", "B": "Walking", "C": "Application of brakes", "D": "Moving piston in a sleeve" },
+    "answer": "D",
+    "explanation": "A piston should slide with minimal friction; in the other cases friction is essential."
+  }
+]

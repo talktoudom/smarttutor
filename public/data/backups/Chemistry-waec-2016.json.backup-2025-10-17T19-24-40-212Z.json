@@ -1,0 +1,603 @@
+[
+  {
+    "id": 1,
+    "question": "The following atoms of carbon 12^6C, 13^6C and 14^6C can be described as?",
+    "options": {
+      "A": "Allotropes",
+      "B": "Isomers",
+      "C": "Isotopes",
+      "D": "Isotones"
+    },
+    "correctAnswer": "C",
+    "number": 1
+  },
+  {
+    "id": 2,
+    "question": "An atom X consists of 6 protons, 6 electrons and 7 neutrons. Which of the following representations is correct?",
+    "options": {
+      "A": "13_6X",
+      "B": "13_7X",
+      "C": "19_6X",
+      "D": "19_7X"
+    },
+    "correctAnswer": "A",
+    "number": 2
+  },
+  {
+    "id": 3,
+    "question": "How many electrons are present in 9^4Be^{2+}?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "explanation": "Neutral Be has 4 e⁻. Be²⁺ has lost 2 e⁻ ⇒ 2 remain.",
+    "number": 3
+  },
+  {
+    "id": 4,
+    "question": "When element 20 Y combines with element 8 Z, it forms",
+    "options": {
+      "A": "A covalent compound, YZ",
+      "B": "A covalent compound, ZY",
+      "C": "An ionic compound, YZ",
+      "D": "An ionic compound, ZY"
+    },
+    "correctAnswer": "C",
+    "number": 4
+  },
+  {
+    "id": 5,
+    "question": "The boiling points of HF, H2O and NH3 increase in the order of",
+    "options": {
+      "A": "NH3",
+      "B": "H2O < HF",
+      "C": "HF < NH3 < H2O",
+      "D": "NH3 < HF < H2O"
+    },
+    "correctAnswer": "D",
+    "number": 5
+  },
+  {
+    "id": 6,
+    "question": "Chemicals produced in small quantities and with very high purity are",
+    "options": {
+      "A": "Bulk chemicals",
+      "B": "Fine chemicals",
+      "C": "Heavy chemicals",
+      "D": "Light chemicals"
+    },
+    "correctAnswer": "B",
+    "number": 6
+  },
+  {
+    "id": 7,
+    "question": "The mass of KOH required to make 300 cm³ of 0.4 mol dm⁻³ solution is (KOH = 56.0)",
+    "options": {
+      "A": "26.88 g",
+      "B": "13.44 g",
+      "C": "6.72 g",
+      "D": "3.36 g"
+    },
+    "correctAnswer": "C",
+    "number": 7
+  },
+  {
+    "id": 8,
+    "question": "Metals can be stretched into wires because they are",
+    "options": {
+      "A": "Ductile",
+      "B": "Good conductors",
+      "C": "Lustrous",
+      "D": "Malleable"
+    },
+    "correctAnswer": "A",
+    "number": 8
+  },
+  {
+    "id": 9,
+    "question": "Aluminium is used in the manufacture of aircraft because it",
+    "options": {
+      "A": "Is hard and brittle",
+      "B": "Is light and resists corrosion",
+      "C": "Has high density and conducts electricity",
+      "D": "Is malleable and ductile"
+    },
+    "correctAnswer": "B",
+    "number": 9
+  },
+  {
+    "id": 10,
+    "question": "An unsaturated solution differs from a saturated solution at a given temperature because it",
+    "options": {
+      "A": "Cannot dissolve more solute",
+      "B": "Can hold more solute than it can dissolve",
+      "C": "Can still dissolve more solute",
+      "D": "Forms crystals more easily on cooling"
+    },
+    "correctAnswer": "C",
+    "number": 10
+  },
+  {
+    "id": 11,
+    "question": "Which arrangement shows increasing order of reactivity of the halogens?",
+    "options": {
+      "A": "F2 > Cl2 > Br2 > I2",
+      "B": "I2 < Br2 < Cl2 < F2",
+      "C": "F2 < Cl2 < Br2 < I2",
+      "D": "I2 > Br2 > Cl2 > F2"
+    },
+    "correctAnswer": "B",
+    "number": 11
+  },
+  {
+    "id": 12,
+    "question": "The shape of the water molecule is _______?",
+    "options": {
+      "A": "Linear",
+      "B": "Pyramidal",
+      "C": "Tetrahedral",
+      "D": "V-shaped"
+    },
+    "correctAnswer": "D",
+    "number": 12
+  },
+  {
+    "id": 13,
+    "question": "Which of the following elements would produce coloured ions in aqueous solution?",
+    "options": {
+      "A": "Calcium",
+      "B": "Copper",
+      "C": "Magnesium",
+      "D": "Sodium"
+    },
+    "correctAnswer": "B",
+    "number": 13
+  },
+  {
+    "id": 14,
+    "question": "The minimum energy required for effective collisions between reacting particles is known as",
+    "options": {
+      "A": "Activation energy",
+      "B": "Bond energy",
+      "C": "Kinetic energy",
+      "D": "Potential energy"
+    },
+    "correctAnswer": "A",
+    "number": 14
+  },
+  {
+    "id": 15,
+    "question": "The bond formed between H2O and H+ to form H3O+ is",
+    "options": {
+      "A": "Dative",
+      "B": "Covalent",
+      "C": "Electrovalent",
+      "D": "Ionic"
+    },
+    "correctAnswer": "A",
+    "number": 15
+  },
+  {
+    "id": 16,
+    "question": "An element X forms oxides X2O, XO and XO2. This illustrates the law of",
+    "options": {
+      "A": "Conservation of mass",
+      "B": "Definite proportion",
+      "C": "Mass action",
+      "D": "Multiple proportion"
+    },
+    "correctAnswer": "D",
+    "number": 16
+  },
+  {
+    "id": 17,
+    "question": "How many moles of oxygen contain 1.204 × 10^24 molecules? (N_A = 6.02 × 10^23)",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "B",
+    "number": 17
+  },
+  {
+    "id": 18,
+    "question": "Which statement about solids is correct?",
+    "options": {
+      "A": "Less orderly than liquids",
+      "B": "Lower densities than liquids",
+      "C": "Greater kinetic energies than liquids",
+      "D": "Cannot be easily compressed"
+    },
+    "correctAnswer": "D",
+    "number": 18
+  },
+  {
+    "id": 19,
+    "question": "Which apparatus measures a specific volume of liquid most accurately?",
+    "options": {
+      "A": "Beaker",
+      "B": "Conical flask",
+      "C": "Measuring cylinder",
+      "D": "Pipette"
+    },
+    "correctAnswer": "D",
+    "number": 19
+  },
+  {
+    "id": 20,
+    "question": "The general gas equation (PV)/T = k is a combination of",
+    "options": {
+      "A": "Boyle's and Charles' laws",
+      "B": "Boyle's and Graham's laws",
+      "C": "Charles' and Graham's laws",
+      "D": "Dalton's and Graham's laws"
+    },
+    "correctAnswer": "A",
+    "number": 20
+  },
+  {
+    "id": 21,
+    "question": "The spreading of the scent of a flower in a garden is an example of",
+    "options": {
+      "A": "Brownian motion",
+      "B": "Diffusion",
+      "C": "Osmosis",
+      "D": "Tyndall effect"
+    },
+    "correctAnswer": "B",
+    "number": 21
+  },
+  {
+    "id": 22,
+    "question": "Propane and carbon(IV) oxide diffuse at the same rate because",
+    "options": {
+      "A": "They are both gases",
+      "B": "Their molecules contain carbon",
+      "C": "They have the same relative molecular mass",
+      "D": "Both are denser than air"
+    },
+    "correctAnswer": "C",
+    "number": 22
+  },
+  {
+    "id": 23,
+    "question": "The energy accompanying the addition of an electron to an isolated gaseous atom is",
+    "options": {
+      "A": "Atomization",
+      "B": "Electronegativity",
+      "C": "Electron affinity",
+      "D": "Ionization"
+    },
+    "correctAnswer": "C",
+    "number": 23
+  },
+  {
+    "id": 24,
+    "question": "An aqueous solution of (NH4)2SO4 is",
+    "options": {
+      "A": "Acidic",
+      "B": "Alkaline",
+      "C": "Amphoteric",
+      "D": "Neutral"
+    },
+    "correctAnswer": "A",
+    "number": 24
+  },
+  {
+    "id": 25,
+    "question": "When NH4Cl(s) dissolves in water, the container feels cold. This implies",
+    "options": {
+      "A": "The process is endothermic",
+      "B": "The process is exothermic",
+      "C": "NH4Cl forms a saturated solution",
+      "D": "NH4Cl is highly soluble"
+    },
+    "correctAnswer": "A",
+    "number": 25
+  },
+  {
+    "id": 26,
+    "question": "The pH of four solutions M,N,Q and R are 2,6,8 and 11. Which deduction is correct?",
+    "options": {
+      "A": "The pH of N increases when diluted",
+      "B": "The pH of Q increases when evaporated",
+      "C": "M is most alkaline",
+      "D": "R is most acidic"
+    },
+    "correctAnswer": "A",
+    "number": 26
+  },
+  {
+    "id": 27,
+    "question": "H3O+(aq) + OH-(aq) → 2H2O(l) represents",
+    "options": {
+      "A": "Esterification",
+      "B": "Hydrolysis",
+      "C": "Neutralization",
+      "D": "Redox"
+    },
+    "correctAnswer": "C",
+    "number": 27
+  },
+  {
+    "id": 28,
+    "question": "The refreshing taste of fizzy drinks is due to",
+    "options": {
+      "A": "CO2",
+      "B": "Glucose",
+      "C": "Hydrogen",
+      "D": "Sodium citrate"
+    },
+    "correctAnswer": "A",
+    "number": 28
+  },
+  {
+    "id": 29,
+    "question": "Chemical equilibrium is attained when",
+    "options": {
+      "A": "All reactants are used",
+      "B": "Reaction goes to completion",
+      "C": "Concentration of reactants and products remain constant",
+      "D": "Concentration of reactants and products are equal"
+    },
+    "correctAnswer": "C",
+    "number": 29
+  },
+  {
+    "id": 30,
+    "question": "Which factors affect the rate of reaction: 2HCl + CaCO3 → CaCl2 + H2O + CO2?",
+    "options": {
+      "A": "I and II only",
+      "B": "II, III and IV only",
+      "C": "I, II and III only",
+      "D": "I, II, III and IV"
+    },
+    "correctAnswer": "B",
+    "number": 30
+  },
+  {
+    "id": 31,
+    "question": "On evaporation to dryness, 350 cm³ of saturated solution of salt Z gave 55.5 g. What is the solubility? (Z=101)",
+    "options": {
+      "A": "1.57 mol dm⁻³",
+      "B": "3.14 mol dm⁻³",
+      "C": "6.28 mol dm⁻³",
+      "D": "12.56 mol dm⁻³"
+    },
+    "correctAnswer": "A",
+    "number": 31
+  },
+  {
+    "id": 32,
+    "question": "Which salt in water forms a solution that turns blue litmus red?",
+    "options": {
+      "A": "CH3COONa",
+      "B": "NH4Cl",
+      "C": "NaCl",
+      "D": "KCl"
+    },
+    "correctAnswer": "B",
+    "number": 32
+  },
+  {
+    "id": 33,
+    "question": "Which bonds are broken when ethanol is boiled?",
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "III only",
+      "D": "I, II and III"
+    },
+    "correctAnswer": "C",
+    "number": 33
+  },
+  {
+    "id": 34,
+    "question": "A compound with molecular formula CH2O2 is",
+    "options": {
+      "A": "A carbohydrate",
+      "B": "A carboxylic acid",
+      "C": "An alkanol",
+      "D": "An ester"
+    },
+    "correctAnswer": "B",
+    "number": 34
+  },
+  {
+    "id": 35,
+    "question": "The quantity of electricity required to discharge 1 mole of univalent ion is",
+    "options": {
+      "A": "9600 C",
+      "B": "48250 C",
+      "C": "96500 C",
+      "D": "193000 C"
+    },
+    "correctAnswer": "C",
+    "number": 35
+  },
+  {
+    "id": 36,
+    "question": "Chlorine water is used as a bleaching agent because it is",
+    "options": {
+      "A": "An acidic solution",
+      "B": "An alkaline solution",
+      "C": "An oxidizing agent",
+      "D": "A reducing agent"
+    },
+    "correctAnswer": "C",
+    "number": 36
+  },
+  {
+    "id": 37,
+    "question": "Which substance is a non-electrolyte?",
+    "options": {
+      "A": "H2SO4",
+      "B": "CH3COOH",
+      "C": "C6H12O6",
+      "D": "NH4Cl"
+    },
+    "correctAnswer": "C",
+    "number": 37
+  },
+  {
+    "id": 38,
+    "question": "The oxidation number of sulphur is +4 in",
+    "options": {
+      "A": "Na2S2O3",
+      "B": "H2SO3",
+      "C": "H2SO4",
+      "D": "SO3"
+    },
+    "correctAnswer": "B",
+    "number": 38
+  },
+  {
+    "id": 39,
+    "question": "Cr2O7^2- + 14H+ + ne- → 2Cr3+ + 7H2O. The value of n is",
+    "options": {
+      "A": "7",
+      "B": "6",
+      "C": "3",
+      "D": "2"
+    },
+    "correctAnswer": "B",
+    "number": 39
+  },
+  {
+    "id": 40,
+    "question": "Which is the correct overall redox equation?",
+    "options": {
+      "A": "Al + Cu2+ → Al3+ + Cu",
+      "B": "2Al + Cu2+ → 2Al + Cu",
+      "C": "2Al + 3Cu2+ → 3Cu + 2Al3+",
+      "D": "3Al + 2Cu2+ → Cu + 3Al3+"
+    },
+    "correctAnswer": "C",
+    "number": 40
+  },
+  {
+    "id": 41,
+    "question": "Amino acids are obtained from proteins by",
+    "options": {
+      "A": "Hydrolysis",
+      "B": "Oxidation",
+      "C": "Polymerization",
+      "D": "Reduction"
+    },
+    "correctAnswer": "A",
+    "number": 41
+  },
+  {
+    "id": 42,
+    "question": "When compound X is heated with conc. H2SO4 it produces an alkene. X is",
+    "options": {
+      "A": "Alkane",
+      "B": "Alkanol",
+      "C": "Alkanoate",
+      "D": "Alkyne"
+    },
+    "correctAnswer": "B",
+    "number": 42
+  },
+  {
+    "id": 43,
+    "question": "Ripening of fruits is hastened by using",
+    "options": {
+      "A": "Ethanol",
+      "B": "Ethane",
+      "C": "Ethene",
+      "D": "Ethyne"
+    },
+    "correctAnswer": "C",
+    "number": 43
+  },
+  {
+    "id": 44,
+    "question": "Palm wine tastes sour after exposure due to formation of",
+    "options": {
+      "A": "Ethanol",
+      "B": "Ethanoic acid",
+      "C": "Methanol",
+      "D": "Methanoic acid"
+    },
+    "correctAnswer": "B",
+    "number": 44
+  },
+  {
+    "id": 45,
+    "question": "Which compounds are secondary alkanols?",
+    "options": {
+      "A": "I only",
+      "B": "II only",
+      "C": "I and III only",
+      "D": "II and III only"
+    },
+    "correctAnswer": "B",
+    "number": 45
+  },
+  {
+    "id": 46,
+    "question": "Volume of O2 at s.t.p required to burn 14 g of C2H4?",
+    "options": {
+      "A": "64.2 dm³",
+      "B": "33.6 dm³",
+      "C": "11.2 dm³",
+      "D": "3.73 dm³"
+    },
+    "correctAnswer": "B",
+    "number": 46
+  },
+  {
+    "id": 47,
+    "question": "Which source of energy contributes to greenhouse effect?",
+    "options": {
+      "A": "Natural gas",
+      "B": "Nuclear",
+      "C": "Wind",
+      "D": "Solar"
+    },
+    "correctAnswer": "A",
+    "number": 47
+  },
+  {
+    "id": 48,
+    "question": "A consequence of global warming is",
+    "options": {
+      "A": "Air pollution",
+      "B": "Flooding",
+      "C": "Increased humidity",
+      "D": "Water pollution"
+    },
+    "correctAnswer": "B",
+    "number": 48
+  },
+  {
+    "id": 49,
+    "question": "Which metal is common to both brass and bronze?",
+    "options": {
+      "A": "Aluminium",
+      "B": "Copper",
+      "C": "Lead",
+      "D": "Iron"
+    },
+    "correctAnswer": "B",
+    "number": 49
+  },
+  {
+    "id": 50,
+    "question": "The alkanol obtained from soap production is",
+    "options": {
+      "A": "Dihydric alkanol",
+      "B": "Tertiary alkanol",
+      "C": "Trihydric alkanol",
+      "D": "Monohydric alkanol"
+    },
+    "correctAnswer": "C",
+    "number": 50
+  }
+]

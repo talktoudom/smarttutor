@@ -1,0 +1,38 @@
+[
+  {
+    "number": 1,
+    "question": "The road which used to be wide now appears.......because of the new drainage.",
+    "options": {
+      "A": "Widing",
+      "B": "Limited",
+      "C": "Narrow",
+      "D": "Reduced"
+    },
+    "answer": "C",
+    "explanation": "Wide means of great or more than average width. Narrow, its opposite, means of small width in relation to length."
+  },
+  {
+    "number": 2,
+    "question": "In the past, anybody who angered the gods was made to.....them.",
+    "options": {
+      "A": "Appease",
+      "B": "Reward",
+      "C": "Settle",
+      "D": "Beg"
+    },
+    "answer": "A",
+    "explanation": "Angered means to provoke anger in. Appease means to pacify or placate someone by acceding to their demands."
+  },
+  {
+    "number": 3,
+    "question": "Rather than being sensitive to the plight of the workers, the manager remained......",
+    "options": {
+      "A": "Disdainful",
+      "B": "Curious",
+      "C": "Negligent",
+      "D": "Indifferent"
+    },
+    "answer": "D",
+    "explanation": "Sensitive means quick to detect or respond to influences. Indifferent means having no particular interest or sympathy; unconcerned."
+  }
+]

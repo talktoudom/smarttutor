@@ -1,0 +1,601 @@
+[
+  {
+    "number": 1,
+    "question": "Use of following information to answer questions below D Motor vehicle 500000 Stock 35000 Debtors 18000 Cash 12850 Bank overdraft 280000 Creditors 21500 The capital is",
+    "options": {
+      "A": "D 867,350",
+      "B": "D 544,350",
+      "C": "D 264,350",
+      "D": "D 832,350"
+    },
+    "answer": "C",
+    "explanation": "Capital = Total Asset - Total Liabilities = ( 500,000 + 35,000 + 18,000 +12,850) - (280,000 + 21,500) = 264,350"
+  },
+  {
+    "number": 2,
+    "question": "Use of following information to answer questions below D Motor vehicle 500000 Stock 35000 Debtors 18000 Cash 12850 Bank overdraft 280000 Creditors 21500 The total current asset is",
+    "options": {
+      "A": "D 65,850",
+      "B": "D 367,350",
+      "C": "D 345,850",
+      "D": "D 87,850"
+    },
+    "answer": "A",
+    "explanation": "Total current asset = 35,000 + 18,000 + 12,850 = 65,850"
+  },
+  {
+    "number": 3,
+    "question": "Use of following information to answer questions below D Motor vehicle 500000 Stock 35000 Debtors 18000 Cash 12850 Bank overdraft 280000 Creditors 21500 The total current liability is",
+    "options": {
+      "A": "D 301,500",
+      "B": "D 258,500",
+      "C": "D 264,350",
+      "D": "D 280,000"
+    },
+    "answer": "A",
+    "explanation": "Total current liability = 280,000 + 21,500 = 301,500"
+  },
+  {
+    "number": 4,
+    "question": "One of the items on the credit column of a trial balance is",
+    "options": {
+      "A": "returns outwards",
+      "B": "carriage outwards",
+      "C": "returns inwards",
+      "D": "carriage inwards"
+    },
+    "answer": "A",
+    "explanation": "The rule of a trial balance is : - debit all expenses and assets - credit all income and gain and liabilities Returns outwards is the total value of goods returned to suppliers out of the goods bought and it is also known as purchases returns. Therefore, returns outwards will be credited to the trial balance."
+  },
+  {
+    "number": 5,
+    "question": "The user of accounting information who is responsible for overall performance of the business is the",
+    "options": {
+      "A": "customer",
+      "B": "employee",
+      "C": "shareholder",
+      "D": "director"
+    },
+    "answer": "D",
+    "explanation": "Directors are agents to the company. They are expected to manage the business on behave of their principal, the shareholders. As a result, they are accountable to them. To achieve accountability, the directors ensure that the business earns a profit."
+  },
+  {
+    "number": 6,
+    "question": "Use the following information to answer questions below A trader bought goods worth #16,000 and sold three-quarter of it for #20,000 The gross profit is",
+    "options": {
+      "A": "#4,000",
+      "B": "#8,000",
+      "C": "#12,000",
+      "D": "#6,000"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 7,
+    "question": "Use the following information to answer questions below A trader bought goods worth #16,000 and sold three-quarter of it for #20,000 The margin would be",
+    "options": {
+      "A": "1/2",
+      "B": "1/5",
+      "C": "2/5",
+      "D": "2/3"
+    },
+    "answer": "B",
+    "explanation": "Margin = Profit/Selling Price x 100 = 4,000/20,000 x 100 = 20% = 20/100 = 1/5"
+  },
+  {
+    "number": 8,
+    "question": "A unit of a company capital is?",
+    "options": {
+      "A": "debenture",
+      "B": "stock",
+      "C": "premium",
+      "D": "share"
+    },
+    "answer": "D",
+    "explanation": "Share can be defined as a unit of capital of a company allocated to an individual. It is the interest of the shareholder in the company mesured by in terms of money for purpose of liability in the first place and of interest in the second."
+  },
+  {
+    "number": 9,
+    "question": "An increase in provision for doubtful debts would result in",
+    "options": {
+      "A": "decrease in net profit",
+      "B": "increase in net profit",
+      "C": "decrease in gross profit",
+      "D": "increase in gross profit"
+    },
+    "answer": "A",
+    "explanation": "Increase in provision for doubtful debt occurs when the current year's provision for doubtful debts is more than the previous year's provision. In the final account, increase in provision for doubtful debts is debited to profit and loss account but in the balance sheet, the increase is added to any previous provision and the total subtracted from the debtors balance. Therefore, it will reduce the net profit from the profit and loss account."
+  },
+  {
+    "number": 10,
+    "question": "Resources owned and controlled by a business are classified as",
+    "options": {
+      "A": "assets",
+      "B": "capital",
+      "C": "liabilities",
+      "D": "drawings"
+    },
+    "answer": "A",
+    "explanation": "Assets are the resources or properties of a business organization e.g. land and building, premises, motor van etc. It is calculated as Asset =Capital + Liabilities."
+  },
+  {
+    "number": 11,
+    "question": "Use the following information to answer questions below Bola a grocer, keep petty cash on imprest system, the float being GH⊄ 8,000. These transactions took place in January 2018. GH⊄ January 1 Petty cash in hand 1034 January 1 Petty cash to restore float 6966 January 6 Bought note books 656 January 7 Paid wages 1828 January 14 Bought postage stamps 750 January 16 Paid to Biodun a creditor 1072 January 18 Paid wages 1856 January 23 Purchased envelopes 874 January 28 Purchased postage stamps 420 Amount posted to the personal ledger was",
+    "options": {
+      "A": "GH⊄ 1,034",
+      "B": "GH⊄ 1,072",
+      "C": "GH⊄ 6,966",
+      "D": "GH⊄ 3,684"
+    },
+    "answer": "B",
+    "explanation": "The amount paid to biodun a creditor represent the ledger in the petty cash book which amounted to GH⊄ 1,072"
+  },
+  {
+    "number": 12,
+    "question": "Use the following information to answer questions below Bola a grocer, keep petty cash on imprest system, the float being GH⊄ 8,000. These transactions took place in January 2018. GH⊄ January 1 Petty cash in hand 1034 January 1 Petty cash to restore float 6966 January 6 Bought note books 656 January 7 Paid wages 1828 January 14 Bought postage stamps 750 January 16 Paid to Biodun a creditor 1072 January 18 Paid wages 1856 January 23 Purchased envelopes 874 January 28 Purchased postage stamps 420 Amount spent on stationery was",
+    "options": {
+      "A": "GH⊄ 1,170",
+      "B": "GH⊄ 1,076",
+      "C": "GH⊄ 1,530",
+      "D": "GH⊄ 874"
+    },
+    "answer": "C",
+    "explanation": "Amount spent on stationery = 656 + 874 = GH⊄ 1530"
+  },
+  {
+    "number": 13,
+    "question": "Use the following information to answer questions below Bola a grocer, keep petty cash on imprest system, the float being GH⊄ 8,000. These transactions took place in January 2018. GH⊄ January 1 Petty cash in hand 1034 January 1 Petty cash to restore float 6966 January 6 Bought note books 656 January 7 Paid wages 1828 January 14 Bought postage stamps 750 January 16 Paid to Biodun a creditor 1072 January 18 Paid wages 1856 January 23 Purchased envelopes 874 January 28 Purchased postage stamps 420 Amount reimbursed at the end of the month was",
+    "options": {
+      "A": "GH⊄ 6,928",
+      "B": "GH⊄ 6,966",
+      "C": "GH⊄ 7,456",
+      "D": "GH⊄ 8,000"
+    },
+    "answer": "C",
+    "explanation": "Total transaction during the period = 656 + 1828 + 750 + 1072 + 1856 + 874 + 420 = GH⊄7456"
+  },
+  {
+    "number": 14,
+    "question": "An item that would be classified as preliminary expenses in a company's account is",
+    "options": {
+      "A": "formation expenses",
+      "B": "administrative expenses",
+      "C": "distribution expenses",
+      "D": "general expenses"
+    },
+    "answer": "A",
+    "explanation": "Preliminary expenses are expenses expended in the formation of a company. They are referred to as formation expenses and it is a part of the fictitious assets of a company."
+  },
+  {
+    "number": 15,
+    "question": "Use the information to answer questions below Years Current Assets Liabilities Fixed Assets Capital # # # # 2018 52550 78600 127450 X 2017 41650 53220 Y 116780 The letter X represents",
+    "options": {
+      "A": "#78,600",
+      "B": "#180,000",
+      "C": "#101,400",
+      "D": "#258,600"
+    },
+    "answer": "C",
+    "explanation": "X (Capital) = Total Assets - Total Liabilities = (52,550 + 127,450) - 78,600 = 180,000 - 78,600 = 101,400"
+  },
+  {
+    "number": 16,
+    "question": "Use the information to answer questions below Years Current Assets Liabilities Fixed Assets Capital # # # # 2018 52550 78600 127450 X 2017 41650 53220 Y 116780 The letter Y represents",
+    "options": {
+      "A": "#170,000",
+      "B": "#128,350",
+      "C": "#94,870",
+      "D": "#211,650"
+    },
+    "answer": "B",
+    "explanation": "Y (Fixed Assets) = Capital + Liabilities - Current Assets = 116,780 + 53,220 - 41,650 = 170,000 - 41,650 = 128,350"
+  },
+  {
+    "number": 17,
+    "question": "Revenue expenditure of a local government includes purchase of",
+    "options": {
+      "A": "x-ray machine",
+      "B": "incubators",
+      "C": "drugs",
+      "D": "theatre equipment"
+    },
+    "answer": "C",
+    "explanation": "Revenue expenditure are expenses used for the day to day running of the activities of government. These expenses are charged to consolidated fund and they are not permanent in nature e.g salaries, repairs, purchases of drugs, maintenance of vehicles and stationery etc."
+  },
+  {
+    "number": 18,
+    "question": "The sales ledger contains accounts of",
+    "options": {
+      "A": "cash sales",
+      "B": "trade debtors",
+      "C": "credit sales",
+      "D": "trade creditors"
+    },
+    "answer": "B",
+    "explanation": "The sales ledger control account is also called total debtors control account. It is the control account for sales or debtors ledger."
+  },
+  {
+    "number": 19,
+    "question": "Use the following information to answer questions below $ Cash book balance (credit) 750 Uncredited cheques 500 Unpresented cheques 1680 Direct credit 300 Bank charges 150 The adjusted cash book balance is",
+    "options": {
+      "A": "$ 600 Cr",
+      "B": "$ 300 Cr",
+      "C": "$ 900 Cr",
+      "D": "$ 1,200 Cr"
+    },
+    "answer": "B",
+    "explanation": "Adjusted cash book balance Dr side = 750 Cr side = 300 + 150 = 450 Bal c/d = 750 - 450 = 300 Cr since the debit side exceed the credit side"
+  },
+  {
+    "number": 20,
+    "question": "Use the following information to answer questions below $ Cash book balance (credit) 750 Uncredited cheques 500 Unpresented cheques 1680 Direct credit 300 Bank charges 150 Balance as per bank statement is",
+    "options": {
+      "A": "$ 580 Cr.",
+      "B": "$ 430 Dr.",
+      "C": "$ 430 Cr.",
+      "D": "$ 1,480 Cr."
+    },
+    "answer": "C",
+    "explanation": "Balance as per bank statement = 300+ 1680 - 500 = 1480"
+  },
+  {
+    "number": 21,
+    "question": "Provision for doubtful debts is made in conformity with",
+    "options": {
+      "A": "business entity concept",
+      "B": "money measurement concept",
+      "C": "prudence concept",
+      "D": "materiality concept"
+    },
+    "answer": "C",
+    "explanation": "Prudence also known as conservatism. The principles states that the accountant should not be anticipate income and will normally take figure that will understate rather than overstate the profit."
+  },
+  {
+    "number": 22,
+    "question": "The accounting concept which states that expenditure involving insignificant amounts should be regarded as expenses and not assets is",
+    "options": {
+      "A": "dual aspect concept",
+      "B": "realization concept",
+      "C": "materiality concept",
+      "D": "business entity concept"
+    },
+    "answer": "C",
+    "explanation": "Materiality is a principle which states that only items of material values are recorded. For example, the cost of a stapler should not be capitalized but expensed."
+  },
+  {
+    "number": 23,
+    "question": "Manufacturing account is prepared to ascertain",
+    "options": {
+      "A": "profit on goods produced",
+      "B": "cost of goods produced",
+      "C": "cost of goods sold",
+      "D": "profit on goods sold"
+    },
+    "answer": "B",
+    "explanation": "Manufacturing account is prepared to determine the cost of production or cost of goods manufactured during the financial year."
+  },
+  {
+    "number": 24,
+    "question": "Adiza gave an instruction to her banker to pay a premium of Le 30,000 from her account to Union Rock Insurance on a quarterly basis for a policy. This instruction is an example of",
+    "options": {
+      "A": "bank charges",
+      "B": "direct debit",
+      "C": "standing order",
+      "D": "credit transfer"
+    },
+    "answer": "C",
+    "explanation": "Standing order is an instruction given by the account holder to the bank to make regular payment on his behalf. The bank will make the payment and debit the bank statement but no entry in the cash book."
+  },
+  {
+    "number": 25,
+    "question": "Drawings made by a partner would be",
+    "options": {
+      "A": "credited to current account",
+      "B": "credited to appropriation account",
+      "C": "debited to appropriation account",
+      "D": "debited to current account"
+    },
+    "answer": "D",
+    "explanation": "Drawing is the amount withdrawn or taken out of the business by partners during the year. The drawings can be in cash or kind. it is debited to the current account."
+  },
+  {
+    "number": 26,
+    "question": "The document prepared by the buyer and sent to the seller listing the items to be supplied is",
+    "options": {
+      "A": "purchase order",
+      "B": "credit note",
+      "C": "proforma invoice",
+      "D": "sales order"
+    },
+    "answer": "A",
+    "explanation": "The purchase order is a document generated by the buyer and serves the purpose of ordering goods from the supplier. The document indicates the details on the items that are to be purchased, such as the types of goods, quantity and price."
+  },
+  {
+    "number": 27,
+    "question": "Use the following information to answer questions below Teteh and Kukuma are in partnership with capital balances of #300,000 and #200,000 respectively. They agreed to share profit on the basis of their capital. The profit for the year is #150,000 and the interest on capital is 5%. Teteh's share of profit is",
+    "options": {
+      "A": "#60,000",
+      "B": "#90,000",
+      "C": "#75,000",
+      "D": "#50,000"
+    },
+    "answer": "C",
+    "explanation": "Ratio in their capital = 300,000/200,000 = 3/2 = 3: 2 Total ratio = 3+ 2 = 5 Interest on capital = 5% Teteh = 5% x 300,000 = 15,000 Kukuma = 5% x 200,000 = 10,000 = 150,000 - ( 15,000 + 10,000) = 150,000 - 25,000 = 125,000 Teteh's share of profit = 3/5 x 125,000 = 75,000"
+  },
+  {
+    "number": 28,
+    "question": "Use the following information to answer questions below Teteh and Kukuma are in partnership with capital balances of #300,000 and #200,000 respectively. They agreed to share profit on the basis of their capital. The profit for the year is #150,000 and the interest on capital is 5%. Kukuma's current account balance is",
+    "options": {
+      "A": "#50,000",
+      "B": "#70,000",
+      "C": "#90,000",
+      "D": "#60,000"
+    },
+    "answer": "B",
+    "explanation": "Kukuma's current capital = 10,000 ( interest on capital) + 60,000( share of of profit i.e 2/5 x 125,000) = 70,000"
+  },
+  {
+    "number": 29,
+    "question": "Use the following information to answer questions below Teteh and Kukuma are in partnership with capital balances of #300,000 and #200,000 respectively. They agreed to share profit on the basis of their capital. The profit for the year is #150,000 and the interest on capital is 5%. Teteh's share of interest on capital is",
+    "options": {
+      "A": "#15,000",
+      "B": "#25,000",
+      "C": "#10,000",
+      "D": "#75,000"
+    },
+    "answer": "A",
+    "explanation": "Teteh's share of interest on capital = 5% x 300,000 = 15,000"
+  },
+  {
+    "number": 30,
+    "question": "The maximum amount a company can raise through the issue of shares is",
+    "options": {
+      "A": "paid-up capital",
+      "B": "authorized capital",
+      "C": "reserve capital",
+      "D": "loan capital"
+    },
+    "answer": "B",
+    "explanation": "Authorized capital is also known as Nominal or Registered capital. It is the capital set out in the capital clause of the company's memorandum of association."
+  },
+  {
+    "number": 31,
+    "question": "In the balance sheet of not-for-profit making organizations, subscription in arrears is shown under",
+    "options": {
+      "A": "long-term liabilites",
+      "B": "current assets",
+      "C": "current liabilities",
+      "D": "fixed assets"
+    },
+    "answer": "B",
+    "explanation": "Subscription in arrears is the sum of money due from members for a particular year but which has not been paid for that year. It is treated as current asset in the balance sheet."
+  },
+  {
+    "number": 32,
+    "question": "The authority to incur expenditure to address natural disaster is contained in",
+    "options": {
+      "A": "contingency warrant",
+      "B": "supplementary general warrant",
+      "C": "reserved expenditure warrant",
+      "D": "virement warrant"
+    },
+    "answer": "A",
+    "explanation": "Contingency warrant gives authority to the accountant general to release fund for urgent and unforeseen events. It is used when virement is not possible and there is an urgent need for the fund, which cannot be postponed."
+  },
+  {
+    "number": 33,
+    "question": "Books of accounts are opened by the use of",
+    "options": {
+      "A": "balance sheet",
+      "B": "general ledger",
+      "C": "general journal",
+      "D": "trial balance"
+    },
+    "answer": "C",
+    "explanation": "Journal is a prime entry into which transactions are entered on a daily basis. The journal is used to correct errors, recording entry transactions etc."
+  },
+  {
+    "number": 34,
+    "question": "The principal book of account where accounts are classified and summarized is",
+    "options": {
+      "A": "balance sheet",
+      "B": "ledger",
+      "C": "trial balance",
+      "D": "journal"
+    },
+    "answer": "B",
+    "explanation": "The ledger contains permanent records of all the transactions of the business in a classified and summarized form. The entries in the cash book and other original books are posted to the ledgers."
+  },
+  {
+    "number": 35,
+    "question": "Use the following information to answer questions below Le Raw materials: Stock (01/01/2017) 822000 Stock (31/12/2017) 560000 Purchases 125000 Returns of raw materials 15000 The cost of raw materials available for production is",
+    "options": {
+      "A": "Le 372,000",
+      "B": "Le 932,000",
+      "C": "Le 947,000",
+      "D": "Le 402,000"
+    },
+    "answer": "B",
+    "explanation": "Cost of raw materials available = Opening stock of raw materials + Purchases of raw materials - returns of raw materials = 822,00 + 125,000 + 15,000 = 932,000"
+  },
+  {
+    "number": 36,
+    "question": "Use the following information to answer questions below Le Raw materials: Stock (01/01/2017) 822000 Stock (31/12/2017) 560000 Purchases 125000 Returns of raw materials 15000 The cost of raw materials consumed is",
+    "options": {
+      "A": "Le 402,000",
+      "B": "Le 947,000",
+      "C": "Le 932,000",
+      "D": "Le 372,000"
+    },
+    "answer": "D",
+    "explanation": "Cost of raw materials consumed = Opening stock of raw materials + Purchases of raw materials - Returns on raw materials - Closing stock of raw materials = 822,000 + 125,000 - 15,000 - 560,000 = 372,000"
+  },
+  {
+    "number": 37,
+    "question": "An item that would be considered a first charge against profit in a company's account is",
+    "options": {
+      "A": "ordinary dividend",
+      "B": "preference dividend",
+      "C": "capital reserve",
+      "D": "general reserve"
+    },
+    "answer": "B",
+    "explanation": "Preference dividend is a dividend that is allocated to and paid on a company's shares. If a company is unable to pay all dividends, claims to preferred dividends take precedence over claims to dividends that are paid on common basis."
+  },
+  {
+    "number": 38,
+    "question": "The entries for cash drawn from the bank by a proprietor for the private use is: debit",
+    "options": {
+      "A": "Bank Account; credit Cash Account",
+      "B": "Cash Account; credit Bank Account",
+      "C": "Cash Account; credit Drawings Account",
+      "D": "Drawings Account; credit Bank Account"
+    },
+    "answer": "D",
+    "explanation": "Cash drawn from the bank by a proprietor for the private use is not contra entry but will be treated as drawings. Therefore the accounting entry is : debit drawings and credit bank account."
+  },
+  {
+    "number": 39,
+    "question": "Use the following information to answer questions below Trading Account of Umeh Enterprises for the year ended 31st December 2019 GH⊄ GH⊄ Opening stock 10000 Sales 200000 Purchases 120000 Less: (4000) 130000 196000 Closing stock (22800) Cost of goods sold ----- Gross profit ------ 196000 196000 The cost of goods sold is",
+    "options": {
+      "A": "GH⊄ 152,800",
+      "B": "GH⊄ 107,200",
+      "C": "GH⊄ 43,200",
+      "D": "GH⊄ 88,800"
+    },
+    "answer": "B",
+    "explanation": "Cost of goods sold = Opening stock + Purchases - Closing stock = 10,000 + 120,000 - 22,800 = 107,200"
+  },
+  {
+    "number": 40,
+    "question": "Use the following information to answer questions below Trading Account of Umeh Enterprises for the year ended 31st December 2019 GH⊄ GH⊄ Opening stock 10000 Sales 200000 Purchases 120000 Less: (4000) 130000 196000 Closing stock (22800) Cost of goods sold ----- Gross profit ------ 196000 196000 The gross profit is",
+    "options": {
+      "A": "GH⊄ 88,800",
+      "B": "GH⊄ 43,200",
+      "C": "GH⊄ 152,800",
+      "D": "GH⊄ 107,200"
+    },
+    "answer": "A",
+    "explanation": "Gross profit = (Sales + Return inward) - Cost of goods sold = 196,000 - 107,200 = 88,800"
+  },
+  {
+    "number": 41,
+    "question": "Use the following information to answer questions below Trading Account of Umeh Enterprises for the year ended 31st December 2019 GH⊄ GH⊄ Opening stock 10000 Sales 200000 Purchases 120000 Less: (4000) 130000 196000 Closing stock (22800) Cost of goods sold ----- Gross profit ------ 196000 196000 The GH⊄ 4,000 on the credit side is",
+    "options": {
+      "A": "carriage outwards",
+      "B": "carriage inwards",
+      "C": "returns outwards",
+      "D": "returns inwards"
+    },
+    "answer": "D",
+    "explanation": "The 4,000 represent returns inwards in the trading account. Return inwards is also known as sales returns."
+  },
+  {
+    "number": 42,
+    "question": "One of the items on the debit side of sales ledger control account is",
+    "options": {
+      "A": "bad debt",
+      "B": "returns inwards",
+      "C": "bills dishonored by debtors",
+      "D": "bills accepted by debtors"
+    },
+    "answer": "C",
+    "explanation": "Items on the debit side of the sales ledger control account are: Sales credit, interest charges, dishonoured bill, carriage outwards, discounts disallowed, debit note issued, service charges."
+  },
+  {
+    "number": 43,
+    "question": "Use the following information to answeer questions below Kako Ltd bought a machine for D 1,200,000 on 1st January 2018. Depreciation was provided annually at a rate of 10% using the diminishing balance method. The machine was sold for D 880,000 on 31st December 2021. The accumulated depreciation as at the date of disposal was",
+    "options": {
+      "A": "D 480,000",
+      "B": "D 325,200",
+      "C": "D 320,000",
+      "D": "D 412,680"
+    },
+    "answer": "B",
+    "explanation": "From 2018 to 2021 (accounting year) is three (3) years D Cost 1200000 Year 1 ( 10% x 1200000) 120000 1080000 Year 2 ( 10% x 1080000) 108000 972000 Year 3 ( 10% x 972000) 97200 Depreciation 874800 Accumulated depreciation = 1,200,000 - 874,800 = 325,200"
+  },
+  {
+    "number": 44,
+    "question": "Use the following information to answeer questions below Kako Ltd bought a machine for D 1,200,000 on 1st January 2018. Depreciation was provided annually at a rate of 10% using the diminishing balance method. The machine was sold for D 880,000 on 31st December 2021. The net book value of the machine in the balance sheet as at 31st December 2020 was",
+    "options": {
+      "A": "D 874,800",
+      "B": "D 972,000",
+      "C": "D 1,080,000",
+      "D": "D 787,320"
+    },
+    "answer": "A",
+    "explanation": "From 2018 to 2021( accounting year) is three (3) years D Cost 1200000 Year 1 ( 10% x 1200000) 120000 1080000 Year 2 ( 10% x 1080000) 108000 972000 Year 3 ( 10% x 972000) 97200 Depreciation 874800"
+  },
+  {
+    "number": 45,
+    "question": "Use the following information to answeer questions below Kako Ltd bought a machine for D 1,200,000 on 1st January 2018. Depreciation was provided annually at a rate of 10% using the diminishing balance method. The machine was sold for D 880,000 on 31st December 2021. The profit or loss on disposal of the machine was",
+    "options": {
+      "A": "D 280,000 profit",
+      "B": "D 87,480 loss",
+      "C": "D 320,000 loss",
+      "D": "D 92,680 profit"
+    },
+    "answer": "B",
+    "explanation": "From 2018 to 2021( accounting year) is three (3) years D Cost 1200000 Year 1 ( 10% x 1200000) 120000 1080000 Year 2 ( 10% x 1080000) 108000 972000 Year 3 ( 10% x 972000) 97200 Depreciation 874800"
+  },
+  {
+    "number": 46,
+    "question": "Use the following information to answer below GH⊄ Sales 200000 Purchase 170000 Opening stock 40000 Closing stock 50000 The gross profit percentage is",
+    "options": {
+      "A": "10%",
+      "B": "20%",
+      "C": "25%",
+      "D": "15%"
+    },
+    "answer": "B",
+    "explanation": "Gross profit percentage = Gross profit/Sales x 100 Cost of goods sold = 40,000 + 170,000 - 50,000 = 160,000 Gross profit = 200,000 - 160,000 = 40,000 Gross profit % = 40,000/200,000 x 100 = 20%"
+  },
+  {
+    "number": 47,
+    "question": "Use the following information to answer below GH⊄ Sales 200000 Purchase 170000 Opening stock 40000 Closing stock 50000 Stock turnover ratio is",
+    "options": {
+      "A": "3.78 times",
+      "B": "3.56 times",
+      "C": "4 times",
+      "D": "3.2 times"
+    },
+    "answer": "B",
+    "explanation": "Stock turnover = Cost of goods sold/Average stock where Average stock = Opening stock + Closing stock /2 160,000 / 40,000 +50,000 /2 = 160,000 /45,000 = 3.555 ≃ 3.56 times"
+  },
+  {
+    "number": 48,
+    "question": "A set of rules and procedures guiding the operations of a partnership is called partnership",
+    "options": {
+      "A": "code",
+      "B": "business",
+      "C": "seal",
+      "D": "deed"
+    },
+    "answer": "D",
+    "explanation": "Partnership deed is a document drawn up by partners, which contains the rules and regulations guiding the business. It is also a document, which will clarify the respective positions and duties of the partners in a business."
+  },
+  {
+    "number": 49,
+    "question": "Subscription in advance is treated in the balance sheet under",
+    "options": {
+      "A": "long-term liabilities",
+      "B": "current liabilities",
+      "C": "accumulated fund",
+      "D": "current assets"
+    },
+    "answer": "B",
+    "explanation": "Subscription in advance is the sum of money prepaid by the members of club representing their dues for next year. It is treated as a liability in the balance sheet."
+  },
+  {
+    "number": 50,
+    "question": "Items shown in the balance sheet as asset includes",
+    "options": {
+      "A": "debit balance on drawings account",
+      "B": "debit balance on a customer's account",
+      "C": "credit balance on the capital's account",
+      "D": "credit balance on a supplier's account"
+    },
+    "answer": "B",
+    "explanation": "The items which are generally present in all the balance sheet includes assets like cash, inventory, account receivable, investments, prepaid expenses and fixed assets."
+  }
+]

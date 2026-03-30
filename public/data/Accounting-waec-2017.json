@@ -1,0 +1,559 @@
+[
+  {
+    "number": 1,
+    "question": "Customers use the financial position of a company to",
+    "options": {
+      "A": "assess the financial position of the business",
+      "B": "regulate their activities",
+      "C": "ascertain the taxable profit of the business",
+      "D": "be sure of the extent of job security"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 2,
+    "question": "The claim on the assets of a business by outsiders is",
+    "options": {
+      "A": "capital",
+      "B": "liabilities",
+      "C": "reserves",
+      "D": "provisions"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 3,
+    "question": "A document sent by a bank to its current account customers detailing their transactions over a given period is",
+    "options": {
+      "A": "bank reconciliation statement",
+      "B": "bank statement",
+      "C": "credit transfer",
+      "D": "banker's advice"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 4,
+    "question": "Which of the following items will not be entered in the adjusted cash book?",
+    "options": {
+      "A": "Dishonoured cheques",
+      "B": "Direct payments to bank",
+      "C": "Uncredited cheques",
+      "D": "Standing order payments"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 5,
+    "question": "If a petty cashier has a cash float of Le 39,000 and Le 37,500 is spent, he will be reimbursed with",
+    "options": {
+      "A": "Le 40,500",
+      "B": "Le 39,000",
+      "C": "Le 37,500",
+      "D": "Le 1,500"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 6,
+    "question": "A suspense account is used in the",
+    "options": {
+      "A": "prevention of errors",
+      "B": "correction of errors",
+      "C": "detection of errors",
+      "D": "creation of errors"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 7,
+    "question": "A credit purchase of N200 from P. Osae was posted to the account of P. Osei. This is an error of",
+    "options": {
+      "A": "principle",
+      "B": "commission",
+      "C": "omission",
+      "D": "original entry"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 8,
+    "question": "Discount allowed on goods invoiced at N100,000 was calculated at the rate of 20% instead of 10%. The error is corrected by debiting",
+    "options": {
+      "A": "customer account with N20,000 crediting discount allowed with N20,000",
+      "B": "discount allowed with N10,000; crediting customer's account with N10,000",
+      "C": "customer's account with N10,000, crediting discount allowed with N10,000",
+      "D": "discount allowed with N20,000, crediting cash with N20,000"
+    },
+    "answer": "C",
+    "explanation": "This means the discount allowed was in surplus of N10,000. The discount allowed is an expense of the seller and it is recorded on the debit side of the seller's book. To correct this error, we will enter a corresponding N10,000 amount on the credit side of the book to cancel the excess amount."
+  },
+  {
+    "number": 9,
+    "question": "The balance sheet equation shows",
+    "options": {
+      "A": "current assets minus current liabilities",
+      "B": "the difference between fixed assets and current liabilities",
+      "C": "assets and sources of financing them",
+      "D": "sources of funding owner's equity"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "The effect on profit when the closing stock is understated is",
+    "options": {
+      "A": "increase in profit",
+      "B": "decrease in profit",
+      "C": "no change in profit",
+      "D": "appropriation of profit"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 11,
+    "question": "Which of the following describes a trial balance?",
+    "options": {
+      "A": "it shows all the entries in the books",
+      "B": "It reveals the financial position of a business",
+      "C": "It is a list of accounting balances on the books",
+      "D": "it is a special account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "The accounts of Jute Enterprise in the books of a supplier will be a",
+    "options": {
+      "A": "nominal account in the general ledger",
+      "B": "personal account in the sales ledger",
+      "C": "personal account in the purchases ledger",
+      "D": "real account in the general ledger"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "Account payable is classified as a",
+    "options": {
+      "A": "prepayment",
+      "B": "provision",
+      "C": "current liability",
+      "D": "long term liability"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 14,
+    "question": "The accounting concept that provides that accounting statements should not be influenced by personal opinion is",
+    "options": {
+      "A": "materiality",
+      "B": "periodicity",
+      "C": "objectivity",
+      "D": "conservatism"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 15,
+    "question": "Which of the following accounts are found in the nominal ledger? I. Advertising II. Motor repairs III. Additions to the motor vehicle",
+    "options": {
+      "A": "materiality",
+      "B": "periodicity",
+      "C": "objectivity",
+      "D": "conservatism"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 16,
+    "question": "The prudence concept demands that",
+    "options": {
+      "A": "care is exercised in recognition of profit",
+      "B": "loss should be anticipated",
+      "C": "profit should be reported",
+      "D": "income should be recognized and disclosed"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "Carriage outward expenses of a business are treated in the",
+    "options": {
+      "A": "balance sheet",
+      "B": "income surplus account",
+      "C": "profit and loss account",
+      "D": "trading account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 18,
+    "question": "The cost of transporting purchased goods to the warehouse is charged to the",
+    "options": {
+      "A": "profit and loss account",
+      "B": "appropriation account",
+      "C": "trading account",
+      "D": "income surplus account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 19,
+    "question": "An organization purchased a piece of equipment for N112,000. It is expected to be used for 6 years then sold for N16,000. What is the annual amount of depreciation, if the straight-line method is used?",
+    "options": {
+      "A": "N16,000",
+      "B": "N15,000",
+      "C": "N12,800",
+      "D": "N12,000"
+    },
+    "answer": "A",
+    "explanation": "Annual depreciation = (Cost - Residual value) / Useful life = (112,000 - 16,000)/6 = 16,000"
+  },
+  {
+    "number": 20,
+    "question": "Use the following information to answer the question: Sales ledger balances 01/06/12 - 9,000; 30/06/12 - 30,000; Cash sales 10,000; Returns inwards 3,000; Cheque dishonoured 4,000. The total sales for the month is?",
+    "options": {
+      "A": "36,000",
+      "B": "31,000",
+      "C": "30,000",
+      "D": "10,000"
+    },
+    "answer": "C",
+    "explanation": "Total sales = credit sales + cash sales = 20,000 + 10,000 = 30,000"
+  },
+  {
+    "number": 21,
+    "question": "Use the following information to answer the question: Sales ledger balances 01/06/12 - 9,000; 30/06/12 - 30,000; Cash sales 10,000; Returns inwards 3,000; Cheque dishonoured 4,000. The credit sales for the month is?",
+    "options": {
+      "A": "36,000",
+      "B": "31,000",
+      "C": "20,000",
+      "D": "30,000"
+    },
+    "answer": "C",
+    "explanation": "Sales ledger control account: Bal b/f 9,000 + Dishonored cheque 4,000 + credit sales 20,000 - Returns inwards 3,000 = 33,000; Credit sales = 20,000"
+  },
+  {
+    "number": 22,
+    "question": "The excess of the market value of goods produced over the cost of production is",
+    "options": {
+      "A": "profit on manufacturing",
+      "B": "net profit",
+      "C": "goodwill",
+      "D": "gross profit"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 23,
+    "question": "Factory wages form part of",
+    "options": {
+      "A": "administration cost",
+      "B": "selling and distribution cost",
+      "C": "overhead cost",
+      "D": "prime cost"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 24,
+    "question": "The production cost of a manufacturing firm is made up of",
+    "options": {
+      "A": "indirect materials",
+      "B": "factory overheads and prime cost",
+      "C": "direct materials and wages",
+      "D": "factory overheads and direct materials"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 25,
+    "question": "In a manufacturing enterprise, depreciation of plant is treated in the",
+    "options": {
+      "A": "trading account",
+      "B": "profit and loss account",
+      "C": "manufacturing account",
+      "D": "appropriation account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "The purpose of keeping Sales and Purchases Ledger Control Account is to",
+    "options": {
+      "A": "match credit ids Sales and credit purchases",
+      "B": "equate debtors balance to creditors balance",
+      "C": "verify total debtors and total creditors balances",
+      "D": "determine cash sales and cash purchases"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "Which of the following items will appear in the Total Creditors Account?",
+    "options": {
+      "A": "Discount allowed",
+      "B": "Credit sales",
+      "C": "Discount received",
+      "D": "Cash purchases"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "A disadvantage of single entry system of book-keeping is that",
+    "options": {
+      "A": "the profit for the period is reduced",
+      "B": "it is difficult to determine profit for the period",
+      "C": "total sales for the period is reduced",
+      "D": "the owner of the firm withdraws money from the enterprise"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "Which of the following accounts or statements is used to determine credit purchase figures in incomplete records?",
+    "options": {
+      "A": "Bank Account",
+      "B": "Control Account",
+      "C": "Profit and Loss Account",
+      "D": "Statement of Affairs"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "A trader sells goods at an average margin of 20%. His cost of sales for the month amounted to N720,000. What is his profit figure?",
+    "options": {
+      "A": "N900,000",
+      "B": "N864,000",
+      "C": "N840,000",
+      "D": "N180,000"
+    },
+    "answer": "B",
+    "explanation": "Profit = 20% of cost = (20/100) × 720,000 = 144,000; Total sales = 720,000 + 144,000 = 864,000"
+  },
+  {
+    "number": 31,
+    "question": "Donations to a club are",
+    "options": {
+      "A": "credited to the Income and Expenditure Account",
+      "B": "credit to the Receipts and Payments Account",
+      "C": "debited to the Income and Expenditure Account",
+      "D": "debited to Donation Accounts"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 32,
+    "question": "A statement of affairs shows",
+    "options": {
+      "A": "receipt and payments",
+      "B": "revenue and expenditure",
+      "C": "financial position",
+      "D": "profit or loss"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "In a not-for-profit making organization, the Receipts and Payments Accounts is the equivalent of",
+    "options": {
+      "A": "Profit and Loss Accounts",
+      "B": "Income and expenditure Accounts",
+      "C": "Cash Book",
+      "D": "Balance Sheet"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "Where there is no agreement between the partners, the Partnership Act states that",
+    "options": {
+      "A": "5% interest is to be paid on capital",
+      "B": "profit and losses are to be shared in proportion to their capital",
+      "C": "50% interest is to be charged on drawings",
+      "D": "no salary is to be paid to partners"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "Interest on partners drawings are debited in the",
+    "options": {
+      "A": "partners current accounts and credited to the appropriation account",
+      "B": "drawings account and credited to the profit and loss account",
+      "C": "profit and loss account and credited to the partners current account",
+      "D": "profit and loss account and credited to the partners' drawings account"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "Goodwill may be brought into the books when",
+    "options": {
+      "A": "no partner retires",
+      "B": "assets are more than liabilities",
+      "C": "profit for the period is high",
+      "D": "a new partner is admitted"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 37,
+    "question": "Working capital is the excess of",
+    "options": {
+      "A": "current assets over fixed assets",
+      "B": "current liabilities over current assets",
+      "C": "fixed assets over current liabilities",
+      "D": "current assets over current liabilities"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 38,
+    "question": "Share premium is classified in the balance sheet as",
+    "options": {
+      "A": "fixed capital",
+      "B": "capital reserve",
+      "C": "revenue reserve",
+      "D": "short-term capital"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 39,
+    "question": "Use the following information: Opening stock 2,300; Purchases 11,874; Sales 18,600; Closing stock 3,600; Cost of goods sold 11,500. The percentage of gross profit to sales is",
+    "options": {
+      "A": "61.82%",
+      "B": "38.17%",
+      "C": "28.49%",
+      "D": "14.25%"
+    },
+    "answer": "B",
+    "explanation": "Gross profit = sales - cost of goods sold = 18,600 - 11,500 = 7,100; Percentage = 7,100 / 18,600 × 100 = 38.17%"
+  },
+  {
+    "number": 40,
+    "question": "What is the rate of stock turnover? (Using previous info: Opening stock 2,300; Purchases 11,874; Sales 18,600; Closing stock 3,600; Cost of goods sold 11,500)",
+    "options": {
+      "A": "7 times",
+      "B": "6 times",
+      "C": "5 times",
+      "D": "4 times"
+    },
+    "answer": "D",
+    "explanation": "Rate of stock turnover = cost of goods sold / average stock; Average stock = (2,300 + 3,600)/2 = 2,950; 11,500 / 2,950 ≈ 4 times"
+  },
+  {
+    "number": 41,
+    "question": "When allotment of shares is made, applicants for shares of a company become",
+    "options": {
+      "A": "promoters",
+      "B": "creditors",
+      "C": "debtors",
+      "D": "shareholders"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 42,
+    "question": "The objective of departmental accounts is to ascertain the",
+    "options": {
+      "A": "number of staff in the department",
+      "B": "departmental performance",
+      "C": "stock held by the department",
+      "D": "departmental labour"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 43,
+    "question": "In departmental accounting, when goods are sent from one department to another for sale the transaction is treated as",
+    "options": {
+      "A": "interdepartmental transfer",
+      "B": "inter-departmental sales",
+      "C": "intra-departmental purchases",
+      "D": "intra-department sales"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 44,
+    "question": "A branch that keeps its own records prepares the records of transactions with the head office in the",
+    "options": {
+      "A": "Branch Current Account",
+      "B": "Branch Stock Account",
+      "C": "Head Office Current Account",
+      "D": "Profit and Loss Account"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 45,
+    "question": "The accounting entries when goods are sold on credit at the branch are debit",
+    "options": {
+      "A": "Branch Debtors Account; credit Sales Accounts",
+      "B": "Branch Current Account; credit Head Office Current Account",
+      "C": "Branch Debtors Account; credit Head Office Current Account",
+      "D": "Head Office Current Account; credit Sales Accounts"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 46,
+    "question": "Which of the following is not a method of charging goods to the branch by its head office?",
+    "options": {
+      "A": "Net realizable value",
+      "B": "Cost price",
+      "C": "Cost-plus profit",
+      "D": "Selling price"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 47,
+    "question": "Nzemaman Local Government incurred the following expenditure in 2015: Construction of market stalls 120,000; Staff salaries 40,000; Purchase of stationery 9,000; Sinking of boreholes; Building of classrooms; Maintenance of vehicles; Purchase of equipment. Recurrent expenditure for the year is",
+    "options": {
+      "A": "112,000",
+      "B": "84,000",
+      "C": "77,000",
+      "D": "49,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 48,
+    "question": "Using the same data as above, Capital expenditure for the local government is",
+    "options": {
+      "A": "473,000",
+      "B": "438,000",
+      "C": "422,000",
+      "D": "410,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 49,
+    "question": "A reserve is an amount",
+    "options": {
+      "A": "set aside from profit for an unknown liability",
+      "B": "of loss from trading activities",
+      "C": "of profit from trading activities",
+      "D": "set aside from profit for a specific purpose"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 50,
+    "question": "An amount set aside to meet expenses whose value is not certain is a",
+    "options": {
+      "A": "reserve",
+      "B": "liability",
+      "C": "provision",
+      "D": "prepayment"
+    },
+    "answer": "C"
+  }
+]

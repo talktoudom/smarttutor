@@ -1,0 +1,541 @@
+[
+  {
+    "number": 1,
+    "question": "External users of accounting information include",
+    "options": {
+      "A": "employees",
+      "B": "management",
+      "C": "banks",
+      "D": "directors"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 2,
+    "question": "Every asset should have",
+    "options": {
+      "A": "a non-monetary value",
+      "B": "tangible and intangible qualities",
+      "C": "monetary cost and future benefit",
+      "D": "an inadequate monetary value"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 3,
+    "question": "Which of the following are impersonal accounts?\nI. Investment\nII. Creditors\nIII. Premises\nIV. Debtors\nV. Salaries",
+    "options": {
+      "A": "I, III and IV",
+      "B": "I, III and V",
+      "C": "II and IV",
+      "D": "III and V"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 4,
+    "question": "Nwoye buys stock and pays by cheque. The entries in the books of Nwoye is Debit",
+    "options": {
+      "A": "Purchases; Credit cheque",
+      "B": "Purchases; Credit bank",
+      "C": "Bank; Credit Purchases",
+      "D": "Cheque; Credit Purchases"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 5,
+    "question": "Which of the following errors are errors of commission?\nI. A cheque paid to Adam debited to Adam's account.\nII. Credit sales to Eva credited to sales account but debited to Eve's account.\nIII. Furniture repairs debited to furniture account.\nIV. Credit purchases from Manu credited to Manu's account.",
+    "options": {
+      "A": "I and II",
+      "B": "I and IV",
+      "C": "II and IV",
+      "D": "III and IV"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 6,
+    "question": "A bank statement shows an overdraft of GH¢190,000. Kofi a debtor paid GH¢400,000 into the account. The new balance is",
+    "options": {
+      "A": "GH¢590,000",
+      "B": "GH¢590,000 overdrawn",
+      "C": "GH¢210,000",
+      "D": "GH¢210,000 overdrawn"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 7,
+    "question": "A petty cash account has an imprest of GH¢6,000. If GH¢2,000 were left, how much will be reimbursed at the end of the period?",
+    "options": {
+      "A": "GH¢8,000",
+      "B": "GH¢6,000",
+      "C": "GH¢4,000",
+      "D": "GH¢2,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 8,
+    "question": "Cash paid to Jake, ₦2,500 was entered on the credit side of his account and debited to cash account. This is an error of",
+    "options": {
+      "A": "Principle",
+      "B": "Commission",
+      "C": "Complete reversal of entries",
+      "D": "Original entry"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 9,
+    "question": "One of the purchases invoices of Mr. Dauda showed D96,240 less 12½% trade discount and cash discount of 20%. Since Mr Dauda paid within the credit period, the amount paid is",
+    "options": {
+      "A": "D77,368",
+      "B": "D73,157",
+      "C": "D67,368",
+      "D": "D63,157"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "Bank reconciliation statement is prepared to reconcile the differences between",
+    "options": {
+      "A": "Bank statement and credit transfers",
+      "B": "Cash book and bank transfers",
+      "C": "Bank statement and cash transfers",
+      "D": "Cash book and bank statement"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 11,
+    "question": "Which of the following items of expense involves actual cash payment?",
+    "options": {
+      "A": "Discounts allowed",
+      "B": "Provision for depreciation",
+      "C": "Carriage outwards",
+      "D": "Allowance for doubtful debts"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "In the preparation of the trading account of Omuya Ltd., credit sales of ₦18,000 were included. The concept guiding this treatment is",
+    "options": {
+      "A": "Materiality concept",
+      "B": "Dual aspect concept",
+      "C": "Matching concept",
+      "D": "Money measurement concept"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "In accounting context, purchases refer to",
+    "options": {
+      "A": "Goods bought and paid only",
+      "B": "Goods bought for resale only",
+      "C": "Goods bought on credit only",
+      "D": "Goods bought to be used in the firm"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 14,
+    "question": "Which of the following items is a current liability?",
+    "options": {
+      "A": "Stock of raw material",
+      "B": "Cash in hand",
+      "C": "Bills payable",
+      "D": "Cash at bank"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 15,
+    "question": "The balance sheet is prepared to reveal",
+    "options": {
+      "A": "The result of operations",
+      "B": "The financial position of the business",
+      "C": "The arithmetical accuracy of accounts",
+      "D": "Accruals and payments"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "The excess of cost of goods sold over net sales is",
+    "options": {
+      "A": "Gross profit",
+      "B": "Gross loss",
+      "C": "Net profit",
+      "D": "Net loss"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 17,
+    "question": "Rent prepaid 1/1/2014 ₦600, Rent paid 31/12/2014 ₦3,000, Rent prepaid 31/12/2014 ₦400. Rent chargeable to profit and loss for 2014 is",
+    "options": {
+      "A": "₦4,000",
+      "B": "₦3,000",
+      "C": "₦3,200",
+      "D": "₦2,800"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 18,
+    "question": "From the rent information, the balance sheet at 31st December 2014 will show",
+    "options": {
+      "A": "Current asset of ₦600",
+      "B": "Current asset of ₦400",
+      "C": "Current liability of ₦400",
+      "D": "Current asset of ₦3,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 19,
+    "question": "Which of the following would result from an increase in the provision for doubtful debts?",
+    "options": {
+      "A": "Increase in gross profit",
+      "B": "Decrease in net profit",
+      "C": "Increase in net profit",
+      "D": "Decrease in gross profit"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "Acquisition cost ₦80,000, installation ₦20,000, residual value ₦4,000. The depreciable value is",
+    "options": {
+      "A": "₦80,000",
+      "B": "₦96,000",
+      "C": "₦100,000",
+      "D": "₦104,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "Using the same information, the total cost of the computers is",
+    "options": {
+      "A": "₦80,000",
+      "B": "₦96,000",
+      "C": "₦100,000",
+      "D": "₦104,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "Which of the following expenses constitute prime cost?\nI. Direct labour\nII. Factory overheads\nIII. Hiring of machine\nIV. Warehouse rent",
+    "options": {
+      "A": "I and II only",
+      "B": "I and III only",
+      "C": "I, II and III only",
+      "D": "I, II and IV only"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 23,
+    "question": "Partly manufactured goods are treated in the balance sheet as",
+    "options": {
+      "A": "Current assets",
+      "B": "Fixed assets",
+      "C": "Current liabilities",
+      "D": "Long term liabilities"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 24,
+    "question": "Using provided data, the credit purchases is",
+    "options": {
+      "A": "D161,841",
+      "B": "D156,986",
+      "C": "D134,673",
+      "D": "D132,200"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "Using the same data, the total purchases is",
+    "options": {
+      "A": "D161,841",
+      "B": "D156,986",
+      "C": "D134,673",
+      "D": "D132,200"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 26,
+    "question": "Which of the following is a credit item in an income and expenditure account?",
+    "options": {
+      "A": "Electricity",
+      "B": "Donations",
+      "C": "Stationery",
+      "D": "Bar suppliers"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 27,
+    "question": "Purchases of fixtures and fittings by a club is recorded in the",
+    "options": {
+      "A": "Receipts and payments account only",
+      "B": "Income and expenditure account only",
+      "C": "Receipts and payments account and balance sheet",
+      "D": "Income and expenditure account and balance sheet"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 28,
+    "question": "The concept which states that the affairs of a business are treated as separate from the private activities of the owner is",
+    "options": {
+      "A": "Realization concept",
+      "B": "Business entity concept",
+      "C": "Cost concept",
+      "D": "Dual aspect concept"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "Where fixed capitals are maintained in a partnership, share of profits are",
+    "options": {
+      "A": "Credited to partners’ capital accounts",
+      "B": "Credited to partners’ current accounts",
+      "C": "Debited to partners’ capital accounts",
+      "D": "Debited to partners’ current accounts"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "In the absence of a partnership agreement, additional capital contributions by partners attract interest of",
+    "options": {
+      "A": "5%",
+      "B": "10%",
+      "C": "12%",
+      "D": "15%"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 31,
+    "question": "In preparing partnership accounts, interest on drawings is debited to current accounts and credited to",
+    "options": {
+      "A": "Capital account",
+      "B": "Appropriation account",
+      "C": "Drawings account",
+      "D": "Profit and loss account"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 32,
+    "question": "When allotments have been fully paid, subscribers are referred to as",
+    "options": {
+      "A": "Allotters",
+      "B": "Applicants",
+      "C": "Non-members",
+      "D": "Shareholders"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 33,
+    "question": "Oruma Ltd issued 300,000 ordinary shares at ₦100 each. Applications were received for 200,000 shares and all paid fully. The subscribed share capital is",
+    "options": {
+      "A": "₦300,000",
+      "B": "₦250,000",
+      "C": "₦200,000",
+      "D": "₦150,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "Using the same information, the unsubscribed share capital is",
+    "options": {
+      "A": "₦300,000",
+      "B": "₦250,000",
+      "C": "₦200,000",
+      "D": "₦150,000"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 35,
+    "question": "Using the same information, the authorized share capital is",
+    "options": {
+      "A": "₦300,000",
+      "B": "₦250,000",
+      "C": "₦200,000",
+      "D": "₦150,000"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "The entries for credit sales at a branch where the head office keeps all records are: Debit",
+    "options": {
+      "A": "Branch stock account; credit branch debtors account",
+      "B": "Branch debtors account; credit branch stock account",
+      "C": "Branch debtors account; credit branch adjustment account",
+      "D": "Branch adjustment account; credit branch debtors account"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 37,
+    "question": "The branch current account records",
+    "options": {
+      "A": "Head office transactions with the branch",
+      "B": "Branch transactions with the head office",
+      "C": "Goods sent to branch at selling price",
+      "D": "Cash received from branch as sales"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 38,
+    "question": "The cost of goods returned by branch to head office is debited to",
+    "options": {
+      "A": "Branch stock adjustment account",
+      "B": "Goods sent to branch account",
+      "C": "Branch stock account",
+      "D": "Branch profit and loss account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "Which of the following is a source of local government revenue?",
+    "options": {
+      "A": "Excise duties",
+      "B": "Market dues",
+      "C": "Import duties",
+      "D": "Loans and grants"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 40,
+    "question": "The transfer of money from one sub-head to another in the public sector is",
+    "options": {
+      "A": "Budgeting",
+      "B": "Allocation",
+      "C": "Virement",
+      "D": "Vote"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 41,
+    "question": "The total of the discounts received column in a three-column cash book is",
+    "options": {
+      "A": "Debited to discount received account",
+      "B": "Credited to discount received account",
+      "C": "Debited to discount allowed account",
+      "D": "Credited to discount allowed account"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 42,
+    "question": "Which of the following expenses is apportioned between departments based on sales?",
+    "options": {
+      "A": "Discount received",
+      "B": "Electricity",
+      "C": "Carriage inwards",
+      "D": "Carriage outwards"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 43,
+    "question": "In the purchase of a business, the excess of purchase price over net assets is called",
+    "options": {
+      "A": "Bonus",
+      "B": "Goodwill",
+      "C": "Net profit",
+      "D": "Premium"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 44,
+    "question": "Assets which are readily convertible into cash are termed",
+    "options": {
+      "A": "Liquid assets",
+      "B": "Fixed assets",
+      "C": "Intangible assets",
+      "D": "Tangible assets"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 45,
+    "question": "A loan to a company under the company’s seal is known as",
+    "options": {
+      "A": "Fixed deposit",
+      "B": "Mortgage",
+      "C": "Bond",
+      "D": "Debenture"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 46,
+    "question": "Debts which a firm is unable to recover are debited to bad debts account and credited to",
+    "options": {
+      "A": "Suppliers account",
+      "B": "Sales account",
+      "C": "Customers account",
+      "D": "Cash account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 47,
+    "question": "When a fixed asset is disposed of, the accounting entries to write off the asset are Debit",
+    "options": {
+      "A": "Profit and loss account; credit asset disposal account",
+      "B": "Asset disposal account; credit profit and loss account",
+      "C": "Asset disposal account; credit asset account",
+      "D": "Profit and loss account; credit provision for depreciation"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 48,
+    "question": "The financial statement which expresses the accounting equation is the",
+    "options": {
+      "A": "Trading account",
+      "B": "Profit and loss account",
+      "C": "Balance sheet",
+      "D": "Statement of cash flow"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 49,
+    "question": "Which of the following errors will affect the agreement of the trial balance?",
+    "options": {
+      "A": "Error of original entry",
+      "B": "Error of commission",
+      "C": "Error of transposition",
+      "D": "Error of omission"
+    },
+    "answer": "C"
+  }
+]

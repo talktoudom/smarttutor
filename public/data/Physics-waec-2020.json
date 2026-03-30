@@ -1,0 +1,341 @@
+[
+  {
+    "number": 1,
+    "question": "In collision between two objects, kinetic energy is conserved only if",
+    "options": { "A": "one of the objects was initially at rest", "B": "potential energy is converted to work", "C": "the collision is inelastic", "D": "the collision is elastic" },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "The quantity of motion of a body is its",
+    "options": { "A": "acceleration", "B": "displacement", "C": "momentum", "D": "velocity" },
+    "answer": "C",
+    "explanation": "Momentum = mass × velocity; it quantifies motion."
+  },
+  {
+    "number": 3,
+    "question": "The volume of a fixed mass of a gas varies inversely as the pressure on it provided the temperature is constant. This statement is",
+    "options": { "A": "Pressure law", "B": "Charles' law", "C": "Boyle's law", "D": "General gas law" },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "An image formed on a screen is always?",
+    "options": { "A": "inverted", "B": "magnified", "C": "upright", "D": "virtual" },
+    "answer": "A",
+    "explanation": "Real images (catchable on a screen) are inverted; virtual images are upright and cannot be projected."
+  },
+  {
+    "number": 5,
+    "question": "How would the capacitance of a parallel plate capacitor be affected if the distance of separation of its plates is decreased? It will",
+    "options": { "A": "increase in value", "B": "decrease slightly", "C": "remain unchanged", "D": "drop to zero" },
+    "answer": "A"
+  },
+  {
+    "number": 6,
+    "question": "Which of the following machines does not apply the lever principle?",
+    "options": { "A": "Claw hammer", "B": "Wheelbarrow", "C": "Single pulley", "D": "Sugar tongs" },
+    "answer": "C",
+    "explanation": "A single fixed pulley only changes the direction of force; it isn’t a lever."
+  },
+  {
+    "number": 7,
+    "question": "The average distance moved by a molecule between collisions is called",
+    "options": { "A": "molecular distance", "B": "intermolecular distance", "C": "mean distance", "D": "mean free path" },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "Which of the following waves requires a material medium for its propagation?",
+    "options": { "A": "Radio waves", "B": "Light waves", "C": "Sound waves", "D": "X-rays" },
+    "answer": "C",
+    "explanation": "Sound is mechanical and needs a medium; the others are electromagnetic."
+  },
+  {
+    "number": 9,
+    "question": "The depolarising agent in a Leclanché cell is",
+    "options": { "A": "carbon rod", "B": "ammonium chloride", "C": "manganese(IV) oxide", "D": "zinc plate" },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "The material used to slow down the neutrons in a nuclear reactor is",
+    "options": { "A": "boron", "B": "copper", "C": "graphite", "D": "uranium" },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "Which of the following statements explains why hot soapy water is more effective in cleaning oil-stained dishes?",
+    "options": { "A": "The oil on the dishes repels the soap", "B": "Soap and heat decrease the surface tension of oil/water", "C": "Soap increases the surface tension of oil and water", "D": "Hot water increases the surface tension of oil" },
+    "answer": "B"
+  },
+  {
+    "number": 12,
+    "image": "physics2020_q12.png",
+    "question": "A beam of parallel rays from a distant object O is incident on one side of a total reflecting prism. Which diagram does NOT represent the correct path of the beam when it emerges from the prism?",
+    "options": { "A": "W", "B": "X", "C": "Y", "D": "Z" },
+    "answer": "A",
+    "explanation": "For parallel rays forming an image at infinity, the ray from the object’s head must map to the head in the image. In W the head–leg mapping is wrong."
+  },
+  {
+    "number": 13,
+    "question": "An electrical device has 50 turns in its primary coil and 20 turns in the secondary coil. The device can be a/an",
+    "options": { "A": "step-up transformer", "B": "step-down transformer", "C": "d.c. generator", "D": "a.c. generator" },
+    "answer": "B",
+    "explanation": "Fewer turns on the secondary ⇒ step-down."
+  },
+  {
+    "number": 14,
+    "question": "The earpiece of a telephone handset converts energy from",
+    "options": { "A": "electrical to sound", "B": "sound to electrical", "C": "sound to electrical (microphone)", "D": "sound to radio wave" },
+    "answer": "A"
+  },
+  {
+    "number": 15,
+    "image": "physics2020_q15.jpg",
+    "question": "Two identical cups containing the same volume of water at 45°C and 5°C are left in a room at 25°C. Which graph correctly illustrates the variation of temperature with time?",
+    "options": { "A": "A", "B": "B", "C": "C", "D": "D" },
+    "answer": "C",
+    "explanation": "The hotter cup cools toward 25°C; the colder warms toward 25°C; curves are asymptotic due to changing temperature difference."
+  },
+  {
+    "number": 16,
+    "question": "A ray of light traveling from glass into ethyl alcohol is incident at 30°. (n_glass = 1.5; n_alcohol = 1.36). Calculate the angle of refraction.",
+    "options": { "A": "27°", "B": "33.5°", "C": "51.7°", "D": "72.8°" },
+    "answer": "B",
+    "explanation": "Snell: n_g sin i = n_e sin r ⇒ r ≈ 33.5°."
+  },
+  {
+    "number": 17,
+    "question": "A 60 kg man stands on a weighing balance in an elevator. If the elevator accelerates upwards at 5 m s−2, determine the reading of the scale. [g = 10 m s−2]",
+    "options": { "A": "300 N", "B": "600 N", "C": "800 N", "D": "900 N" },
+    "answer": "D",
+    "explanation": "Apparent weight = m(g+a) = 60(10+5) = 900 N."
+  },
+  {
+    "number": 18,
+    "question": "The length of an iron bar is 100 cm at 20°C. At what temperature will its length increase by 0.01%? [Linear expansivity of iron = 1.2 × 10−5 °C−1]",
+    "options": { "A": "48.0°C", "B": "38.0°C", "C": "28.3°C", "D": "23.0°C" },
+    "answer": "C",
+    "explanation": "ΔL/L = αΔθ ⇒ 0.0001 = 1.2×10−5 Δθ ⇒ Δθ≈8.3°C ⇒ final ≈ 28.3°C."
+  },
+  {
+    "number": 19,
+    "question": "A moving-coil galvanometer gives full-scale deflection with 0.005 A and is converted to a voltmeter up to 5 V using an external resistance of 975 Ω. What is the resistance of the meter?",
+    "options": { "A": "0.25 Ω", "B": "2.50 Ω", "C": "25.00 Ω", "D": "250.00 Ω" },
+    "answer": "C",
+    "explanation": "Total R for 5 V at 0.005 A is 1000 Ω. Series multiplier 975 Ω ⇒ meter ≈ 25 Ω."
+  },
+  {
+    "number": 20,
+    "question": "A beam consisting of α-particles, β-particles and γ-rays passes through a magnetic field at right angles to the field. What happens to them respectively?",
+    "options": { "A": "Deflected, deflected, deflected", "B": "Deflected, deflected, not deflected", "C": "Deflected, not deflected, deflected", "D": "Not deflected, deflected, deflected" },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "A parallel plate capacitor is charged and the battery disconnected. If the plates are moved farther apart by insulating handles, the",
+    "options": { "A": "capacitance would increase", "B": "capacitance would decrease", "C": "charge on the capacitor would increase", "D": "charge on the capacitor would decrease" },
+    "answer": "B",
+    "explanation": "With Q fixed, increasing separation reduces C (C ∝ 1/d); Q stays constant."
+  },
+  {
+    "number": 22,
+    "question": "The velocity of sound in air at 15°C is 340 m s−1. Calculate the velocity at 47°C.",
+    "options": { "A": "790 m s−1", "B": "602 m s−1", "C": "358 m s−1", "D": "322 m s−1" },
+    "answer": "C",
+    "explanation": "v = v0 √(T/T0) ≈ 340 × √(320.15/288.15) ≈ 358.6 m s−1."
+  },
+
+  {
+    "number": 23,
+    "image": "physics2020_q23.png",
+    "questionHtml": "Which of the current–voltage (V–I) characteristics shown is exhibited by an <em>ohmic</em> conductor?",
+    "optionsHtml": [ "A", "B", "C", "D" ],
+    "answer": "B",
+    "solutionHtml": "For an ohmic conductor, V ∝ I, so the V–I graph is a straight line through the origin.<br/><br/><img src=\"/data/images/physics2020_q23explanation.png\" alt=\"Ohmic V–I graph\" style=\"max-width:100%;height:auto;border:1px solid #ccc;border-radius:6px;\"/>"
+  },
+
+  {
+    "number": 24,
+    "question": "A 500 N box rests on a horizontal floor. It is pushed so that it moves 8 m. If the coefficient of kinetic friction is 0.22, calculate the work done on the box.",
+    "options": { "A": "880 J", "B": "440 J", "C": "400 J", "D": "110 J" },
+    "answer": "A",
+    "explanation": "Friction F = μN = 0.22 × 500 = 110 N; Work = Fd = 110 × 8 = 880 J."
+  },
+  {
+    "number": 25,
+    "image": "physics2020_q25.png",
+    "question": "A ball of mass m slides down a plank inclined at angle θ. Kinetic friction is F and g is acceleration of free fall. The normal force on the ball is",
+    "options": { "A": "mg sin θ", "B": "mg tan θ", "C": "mg cos θ", "D": "mg cot θ" },
+    "answer": "C",
+    "explanation": "Normal reaction on an incline: R = mg cos θ."
+  },
+  {
+    "number": 26,
+    "image": "physics2020_q26.jpg",
+    "question": "For the same arrangement, the net force on the ball along the plank is",
+    "options": { "A": "mg sin θ + F", "B": "F − mg cos θ", "C": "mg sin θ − F", "D": "F + mg cos θ" },
+    "answer": "C",
+    "explanation": "Component down the plane is mg sin θ; kinetic friction opposes motion ⇒ net = mg sin θ − F."
+  },
+  {
+    "number": 27,
+    "question": "What factors determine the frequency of a note emitted by a vibrating string?",
+    "options": { "A": "Amplitude of vibration, force constant of string and length of string", "B": "Amplitude of vibration, force constant and tension in string", "C": "Mass per unit length, tension in string and length of string", "D": "Force constant, tension in string and length of string" },
+    "answer": "C",
+    "explanation": "f ∝ (1/L) √(T/μ), where μ is mass per unit length."
+  },
+  {
+    "number": 28,
+    "question": "The magnitude of the force experienced by a charge of 1.6 × 10−8 C in a uniform electric field of intensity 5 × 10^5 N C−1 is",
+    "options": { "A": "3.2 × 10−14 N", "B": "8.0 × 10−13 N", "C": "8.0 × 10−3 N", "D": "3.1 × 10^13 N" },
+    "answer": "C",
+    "explanation": "F = Eq = 5×10^5 × 1.6×10−8 = 8.0×10−3 N."
+  },
+  {
+    "number": 29,
+    "question": "A motorcycle starts from rest and reaches 72 km h−1 in 10 s. What is its acceleration?",
+    "options": { "A": "108 m s−2", "B": "86 m s−2", "C": "4 m s−2", "D": "2 m s−2" },
+    "answer": "D",
+    "explanation": "v = 20 m s−1; a = (v−u)/t = 20/10 = 2 m s−2."
+  },
+  {
+    "number": 30,
+    "question": "The temperature of an object is raised by 120°C. The resulting increase in its absolute temperature is",
+    "options": { "A": "50 K", "B": "120 K", "C": "200 K", "D": "393 K" },
+    "answer": "B",
+    "explanation": "ΔT in K equals ΔT in °C."
+  },
+  {
+    "number": 31,
+    "question": "Which of the following statements about the motion of a simple pendulum is true?",
+    "options": { "A": "It is SHM when the angle of displacement is large", "B": "It passes the equilibrium position with minimum speed", "C": "It has maximum kinetic energy at the extreme positions", "D": "It swings faster at the poles than at the equator" },
+    "answer": "D"
+  },
+  {
+    "number": 32,
+    "question": "An electron of mass m and charge e moves in a circular path in a magnetic field of flux density B. How long does it take to complete one orbit?",
+    "options": { "A": "(2me)/(Bπ)", "B": "(2B)/(meπ)", "C": "(2πm)/(Be)", "D": "(Be)/(2πm)" },
+    "answer": "C",
+    "explanation": "Cyclotron period T = 2πm/(eB)."
+  },
+  {
+    "number": 33,
+    "question": "Which of the following statements about photoelectrons is correct?",
+    "options": { "A": "A faint green light produces electrons with less kinetic energy than a bright red light", "B": "A red light releases a smaller number of electrons than a green light", "C": "A faint green light produces electrons with greater kinetic energy than a bright red light", "D": "A red light produces more photoelectrons than a green light" },
+    "answer": "B",
+    "explanation": "Higher frequency (green) ⇒ higher photon energy; at equal intensities, green tends to release more/energetic electrons above threshold."
+  },
+  {
+    "number": 34,
+    "image": "physics2020_q34.png",
+    "question": "The sketched graph illustrates the heating curve of 0.02 kg of water. Determine the approximate specific latent heat of vaporization of water.",
+    "options": { "A": "2.25 × 10^6 J kg−1", "B": "4.17 × 10^3 J kg−1", "C": "2.00 × 10^3 J kg−1", "D": "1.00 × 10^3 J kg−1" },
+    "answer": "A",
+    "explanation": "From the plateau: Q ≈ (53−8)×10^3 = 45×10^3 J for 0.02 kg ⇒ L ≈ 2.25×10^6 J kg−1."
+  },
+  {
+    "number": 35,
+    "question": "In the hydraulic press, the force F applied is related to the diameter d of the cylinder by",
+    "options": { "A": "F ∝ d^2", "B": "F ∝ d", "C": "F ∝ d^−1", "D": "F ∝ d^−2" },
+    "answer": "A",
+    "explanation": "Pressure is constant; area ∝ d^2 ⇒ force ∝ area."
+  },
+  {
+    "number": 36,
+    "question": "In an electric circuit, an inductor of inductance 0.5 H and resistance 50 Ω is connected to an alternating-current source of frequency 60 Hz. Calculate the impedance of the circuit.",
+    "options": { "A": "50.0 Ω", "B": "450.5 Ω", "C": "195.0 Ω", "D": "1950.1 Ω" },
+    "answer": "C",
+    "explanation": "X_L = 2πfL ≈ 60π; Z = √(R^2 + X_L^2) ≈ √(50^2+(60π)^2) ≈ 195 Ω."
+  },
+  {
+    "number": 37,
+    "question": "Which statement correctly explains why a total solar eclipse is seen by people on only a small portion of the earth’s surface?",
+    "options": { "A": "The moon is larger in diameter than the earth", "B": "The earth is larger in diameter than the sun", "C": "The earth revolves around the sun", "D": "The earth is larger in diameter than the moon" },
+    "answer": "C"
+  },
+  {
+    "number": 38,
+    "question": "Water waves have wavelength 3.6 cm and speed 18 cm s−1 in deep water. In shallow water the wavelength is 2.0 cm. Calculate the speed in the shallow water.",
+    "options": { "A": "0.4 cm s−1", "B": "2.5 cm s−1", "C": "10.0 cm s−1", "D": "10.8 cm s−1" },
+    "answer": "C",
+    "explanation": "f = v/λ = 18/3.6 = 5 Hz (constant). New v = fλ = 5 × 2.0 = 10 cm s−1."
+  },
+  {
+    "number": 39,
+    "question": "An a.c. generator can be converted to a d.c. electric motor by replacing the",
+    "options": { "A": "slip rings with a split ring and connecting a battery", "B": "split ring with slip rings and connecting a battery", "C": "a.c. with d.c. source and connecting slip rings", "D": "a.c. with d.c. source and connecting split rings" },
+    "answer": "A"
+  },
+  {
+    "number": 40,
+    "question": "A ray of light travels obliquely from a less dense medium to a denser medium. Which statement is true?",
+    "options": { "A": "The wavelength increases in the second medium", "B": "The speed increases in the second medium", "C": "The light refracts towards the normal", "D": "There is a change in frequency" },
+    "answer": "C"
+  },
+  {
+    "number": 41,
+    "question": "An electron of mass 9.1 × 10−31 kg travels at 2.0 × 10^6 m s−1. Calculate its de Broglie wavelength. [h = 6.6 × 10−34 J s]",
+    "options": { "A": "3.63 × 10−10 m", "B": "3.63 × 10−8 m", "C": "3.63 × 10−7 m", "D": "6.89 × 10−4 m" },
+    "answer": "A",
+    "explanation": "λ = h/p = 6.6×10−34 / (9.1×10−31 × 2.0×10^6) ≈ 3.63×10−10 m."
+  },
+  {
+    "number": 42,
+    "question": "Which statements about melting are true? The temperature of a solid will I. remain steady until melting starts, II. keep rising until melting starts, III. remain steady as melting proceeds, IV. keep rising as melting proceeds.",
+    "options": { "A": "I and III only", "B": "III and IV only", "C": "I, II and III only", "D": "II and IV only" },
+    "answer": "A",
+    "explanation": "Temperature is constant during phase change; it rises before melting begins."
+  },
+  {
+    "number": 43,
+    "question": "A diver steps off a 10 m platform. With no air resistance during the fall, there will be a decrease in the diver’s",
+    "options": { "A": "gravitational potential energy", "B": "total mechanical energy", "C": "kinetic energy", "D": "momentum" },
+    "answer": "A"
+  },
+  {
+    "number": 44,
+    "question": "Which action increases the electric force between two positively charged particles?",
+    "options": { "A": "Decreasing the mass of the particles", "B": "Decreasing the distance between the particles", "C": "Increasing the resistance between the particles", "D": "Increasing the mass of the particles" },
+    "answer": "B"
+  },
+  {
+    "number": 45,
+    "question": "A luminous object is one that",
+    "options": { "A": "gives off dim blue-green light only in the dark", "B": "gives out light of its own", "C": "shines by reflected light only", "D": "glows only in the presence of light" },
+    "answer": "B"
+  },
+  {
+    "number": 46,
+    "question": "Which of the following units is not fundamental?",
+    "options": { "A": "Metre", "B": "Kilogram", "C": "Joule", "D": "Candela" },
+    "answer": "C"
+  },
+  {
+    "number": 47,
+    "question": "The vacuum between the double walls of a thermos flask reduces heat loss through",
+    "options": { "A": "conduction and radiation", "B": "convection and conduction", "C": "radiation only", "D": "conduction only" },
+    "answer": "B"
+  },
+  {
+    "number": 48,
+    "question": "In photoelectric effect, the number of electrons emitted per second from a metallic surface is proportional to the",
+    "options": { "A": "intensity of the incident radiation", "B": "frequency of the incident radiation", "C": "energy of the incident radiation", "D": "work function of the metal" },
+    "answer": "A"
+  },
+  {
+    "number": 49,
+    "question": "When two cells of negligible internal resistances and equal e.m.f. (E1 and E2) are connected in parallel, the combined e.m.f. E is given by",
+    "options": { "A": "E = E1 + E2", "B": "E = E1E2", "C": "1/E = 1/E1 + 1/E2", "D": "E = E1 = E2" },
+    "answer": "C",
+    "explanation": "For equal e.m.f.s in parallel the effective e.m.f. equals either cell; the relation is 1/E = 1/E1 + 1/E2."
+  },
+  {
+    "number": 50,
+    "question": "Which statement about viscosity is NOT true? It",
+    "options": { "A": "depends on areas of the surfaces in contact", "B": "occurs in fluids", "C": "is independent of the relative velocity of the layers", "D": "depends on the tangential force between the layers" },
+    "answer": "C",
+    "explanation": "Viscosity relates shear stress to velocity gradient; it depends on the relative motion of fluid layers."
+  }
+]

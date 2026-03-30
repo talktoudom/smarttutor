@@ -1,0 +1,1686 @@
+{
+  "year": "2023",
+  "subject": "English",
+  "questions": [
+    {
+      "number": 1,
+      "question": "From the words lettered A to D, choose the one that has the correct stress.\ncumulative",
+      "options": {
+        "A": "CU-mu-la-tive",
+        "B": "cu-MU-la-tive",
+        "C": "cu-mu-LA-tive",
+        "D": "cu-mu-la-TIVE"
+      },
+      "answer": "A",
+      "explanation": "The stress in cumulative falls on the first syllable (CU-)."
+    },
+    {
+      "number": 2,
+      "question": "From the words lettered A to D, choose the one that has the correct stress.\nconcessionaire",
+      "options": {
+        "A": "con-cess-ion-AIRE",
+        "B": "con-cess-ION-aire",
+        "C": "con-CESS-ion-aire",
+        "D": "CON-cess-ion-aire"
+      },
+      "answer": "A",
+      "explanation": "The stress in concessionaire falls on the last syllable (-AIRE)."
+    },
+    {
+      "number": 3,
+      "question": "From the words lettered A to D, choose the one that has the correct stress.\nhorizontal",
+      "options": {
+        "A": "hor-I-zon-tal",
+        "B": "hor-i-zon-TAL",
+        "C": "hor-i-ZON-tal",
+        "D": "HOR-i-zon-tal"
+      },
+      "answer": "B",
+      "explanation": "The stress in horizontal falls on the last syllable (TAL)."
+    },
+    {
+      "number": 4,
+      "question": "From the words lettered A to D, choose the one that has the correct stress.\napathetic",
+      "options": {
+        "A": "ap-a-THET-ic",
+        "B": "AP-a-thet-ic",
+        "C": "ap-A-thet-ic",
+        "D": "ap-a-thet-IC"
+      },
+      "answer": "A",
+      "explanation": "The stress in apathetic falls on the third syllable (THET)."
+    },
+    {
+      "number": 5,
+      "question": "From the words lettered A to D, choose the one that has the correct stress.\neffeminate",
+      "options": {
+        "A": "e-FFEM-i-nate",
+        "B": "e-ffem-i-NATE",
+        "C": "e-ffem-I-nate",
+        "D": "E-ffem-i-nate"
+      },
+      "answer": "A",
+      "explanation": "The stress in effeminate falls on the second syllable (FFEM)."
+    },
+    {
+      "number": 6,
+      "question": "From the words lettered A to D, choose the word that rhymes with the given word.\nFright",
+      "options": {
+        "A": "height",
+        "B": "hate",
+        "C": "freight",
+        "D": "plait"
+      },
+      "answer": "A",
+      "explanation": "Fright rhymes with height because both share the same “-ight” sound."
+    },
+    {
+      "number": 7,
+      "question": "From the words lettered A to D, choose the word that rhymes with the given word.\ntie",
+      "options": {
+        "A": "dim",
+        "B": "claim",
+        "C": "aim",
+        "D": "high"
+      },
+      "answer": "D",
+      "explanation": "Tie rhymes with high because both end with the “-igh” (/ai/) sound."
+    },
+    {
+      "number": 8,
+      "question": "From the words lettered A to D, choose the word that rhymes with the given word.\ntern",
+      "options": {
+        "A": "fan",
+        "B": "birth",
+        "C": "earn",
+        "D": "born"
+      },
+      "answer": "C",
+      "explanation": "Tern rhymes with earn because both share the “-ern” sound."
+    },
+    {
+      "number": 9,
+      "question": "From the words lettered A to D, choose the word that rhymes with the given word.\nfear",
+      "options": {
+        "A": "care",
+        "B": "there",
+        "C": "wore",
+        "D": "deer"
+      },
+      "answer": "D",
+      "explanation": "Fear rhymes with deer because both share the “-ear” sound."
+    },
+    {
+      "number": 10,
+      "question": "From the words lettered A to D, choose the word that rhymes with the given word.\nmother",
+      "options": {
+        "A": "smoulder",
+        "B": "other",
+        "C": "smoothen",
+        "D": "murder"
+      },
+      "answer": "B",
+      "explanation": "Mother rhymes with other because both share the “-other” sound."
+    },
+    {
+      "number": 11,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nThe posh cars were sandwiched between two ______ ones.",
+      "options": {
+        "A": "rugged",
+        "B": "rickety",
+        "C": "dented",
+        "D": "modest"
+      },
+      "answer": "B",
+      "explanation": "Posh means stylish, elegant, or luxurious. Its opposite in the context of cars would be rickety (old, weak, and poorly maintained)."
+    },
+    {
+      "number": 12,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nA trivial issue often becomes _____ when it is not properly handled.",
+      "options": {
+        "A": "serious",
+        "B": "valuable",
+        "C": "ordinary",
+        "D": "unbearable"
+      },
+      "answer": "A",
+      "explanation": "Trivial means unimportant or insignificant. Its opposite is serious, meaning important and weighty."
+    },
+    {
+      "number": 13,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nThe rockstar's stellar performance contrasted sharply with the ______ showing of the amateur group.",
+      "options": {
+        "A": "awkward",
+        "B": "mundane",
+        "C": "woeful",
+        "D": "routine"
+      },
+      "answer": "C",
+      "explanation": "Stellar means excellent, outstanding, or brilliant. The opposite here is woeful, which means terrible or very poor."
+    },
+    {
+      "number": 14,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nTolu was sanctioned for late coming but his friend was ______.",
+      "options": {
+        "A": "ignored",
+        "B": "released",
+        "C": "exempted",
+        "D": "pardoned"
+      },
+      "answer": "D",
+      "explanation": "Sanctioned means punished or penalized. Its opposite is pardoned, which means forgiven or excused."
+    },
+    {
+      "number": 15,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nWhile other teachers' support for the action was ____, Victor's was dogged.",
+      "options": {
+        "A": "declining",
+        "B": "disappointing",
+        "C": "wavering",
+        "D": "woeful"
+      },
+      "answer": "C",
+      "explanation": "Dogged means persistent, determined, or unyielding. The opposite is wavering, which means indecisive, uncertain, or lacking firmness."
+    },
+    {
+      "number": 16,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nSome people are good at terminating other people's projects but are not capable of ______ theirs.",
+      "options": {
+        "A": "initiating",
+        "B": "executing",
+        "C": "designing",
+        "D": "organising"
+      },
+      "answer": "A",
+      "explanation": "Terminating means ending or stopping something. The opposite is initiating, which means starting or beginning something."
+    },
+    {
+      "number": 17,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nThe precarious terraces of the stadium have been transformed into a ______ walkway.",
+      "options": {
+        "A": "narrow",
+        "B": "smooth",
+        "C": "durable",
+        "D": "secure"
+      },
+      "answer": "D",
+      "explanation": "Precarious means unsafe, dangerous, or unstable. The opposite is secure, meaning safe and stable."
+    },
+    {
+      "number": 18,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nJane was loud as a teenager but ______ as an adult.",
+      "options": {
+        "A": "reserved",
+        "B": "peaceful",
+        "C": "humble",
+        "D": "respectful"
+      },
+      "answer": "A",
+      "explanation": "Loud here refers to being noisy or expressive. The opposite is reserved, which means quiet, restrained, or not outspoken."
+    },
+    {
+      "number": 19,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nDo not always reprimand your children; it is good to ______ them at times.",
+      "options": {
+        "A": "advise",
+        "B": "forgive",
+        "C": "compliment",
+        "D": "pamper"
+      },
+      "answer": "C",
+      "explanation": "Reprimand means scold or criticize. The opposite is compliment, which means praise or commend."
+    },
+    {
+      "number": 20,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nThe aggrieved customers staged a fierce ______ on the street.",
+      "options": {
+        "A": "contest",
+        "B": "argument",
+        "C": "fight",
+        "D": "protest"
+      },
+      "answer": "D",
+      "explanation": "A group of customers showing dissatisfaction in public would stage a protest. The other options do not fit the context."
+    },
+    {
+      "number": 21,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nThe accused was brought before the jury for a court ______.",
+      "options": {
+        "A": "judging",
+        "B": "sitting",
+        "C": "hearing",
+        "D": "proceeding"
+      },
+      "answer": "C",
+      "explanation": "A trial before a jury is formally called a court hearing. Other options do not fit the legal context."
+    },
+    {
+      "number": 22,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nFrom his ______, one can tell that he is an athlete.",
+      "options": {
+        "A": "stature",
+        "B": "gait",
+        "C": "anatomy",
+        "D": "physique"
+      },
+      "answer": "D",
+      "explanation": "Physique refers to the body build or form, which often indicates athletic ability."
+    },
+    {
+      "number": 23,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nThe death of that journalist is still ______ in mystery.",
+      "options": {
+        "A": "conveyed",
+        "B": "shadowed",
+        "C": "shrouded",
+        "D": "confined"
+      },
+      "answer": "C",
+      "explanation": "Shrouded in mystery is the correct expression, meaning something is hidden or covered in secrecy."
+    },
+    {
+      "number": 24,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nThe defendant was charged with ______ because he caused his neighbour's death.",
+      "options": {
+        "A": "homicide",
+        "B": "fratricide",
+        "C": "patricide",
+        "D": "genocide"
+      },
+      "answer": "A",
+      "explanation": "Killing another person is called homicide. Patricide = killing one’s father, fratricide = killing one’s brother, genocide = mass killing of a group."
+    },
+    {
+      "number": 25,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nSeeing a young crop ______ from the soil is a rare experience.",
+      "options": {
+        "A": "trail",
+        "B": "project",
+        "C": "creep",
+        "D": "sprout"
+      },
+      "answer": "D",
+      "explanation": "Crops sprout when they begin to grow out of the soil."
+    },
+    {
+      "number": 26,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nLawyers are still making efforts to interpret the new ______.",
+      "options": {
+        "A": "statute",
+        "B": "system",
+        "C": "language",
+        "D": "technique"
+      },
+      "answer": "A",
+      "explanation": "A statute is a written law passed by a legislative body. Lawyers interpret statutes, not “systems” or “techniques.”"
+    },
+    {
+      "number": 27,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nThe cargo was intercepted on sea by ______.",
+      "options": {
+        "A": "robbers",
+        "B": "thieves",
+        "C": "terrorists",
+        "D": "pirates"
+      },
+      "answer": "D",
+      "explanation": "Sea criminals are specifically called pirates. Robbers or thieves operate on land, while terrorists pursue political/religious aims."
+    },
+    {
+      "number": 28,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nThe doctors ______ Bola's grandmother after the heart attack.",
+      "options": {
+        "A": "resuscitated",
+        "B": "regenerated",
+        "C": "revivified",
+        "D": "resurrected"
+      },
+      "answer": "A",
+      "explanation": "To resuscitate means to revive someone from unconsciousness or apparent death, which is correct in a medical emergency."
+    },
+    {
+      "number": 29,
+      "question": "From the words lettered A to D, choose the word that best completes the sentence.\nBecause the couple cannot agree on many things, their relationship is now ______.",
+      "options": {
+        "A": "uneasy",
+        "B": "tensed",
+        "C": "stressed",
+        "D": "strained"
+      },
+      "answer": "D",
+      "explanation": "A relationship filled with conflict and disagreements is described as strained."
+    },
+    {
+      "number": 30,
+      "question": "Choose the option that is most nearly opposite in meaning to the underlined word and that will correctly fill the gap in the sentence.\nIf one thing irritates you, it might ______ another.",
+      "options": {
+        "A": "concern",
+        "B": "delight",
+        "C": "invigorate",
+        "D": "bother"
+      },
+      "answer": "B",
+      "explanation": "The opposite of irritate (annoy) is delight (please)."
+    },
+    {
+      "number": 31,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nThe fisherman said he sighted a ........... of fish in the river.",
+      "options": {
+        "A": "pack",
+        "B": "colony",
+        "C": "shoal",
+        "D": "swarm"
+      },
+      "answer": "C",
+      "explanation": "The correct collective noun for a group of fish is shoal (or school of fish)."
+    },
+    {
+      "number": 32,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nThe principal corrected no one else but ______.",
+      "options": {
+        "A": "Me",
+        "B": "I",
+        "C": "She",
+        "D": "Myself"
+      },
+      "answer": "A",
+      "explanation": "After the preposition but, the objective case is required. Hence, “no one else but me.”"
+    },
+    {
+      "number": 33,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nThe thug was ......... murder.",
+      "options": {
+        "A": "convicted for",
+        "B": "charged with",
+        "C": "charged for",
+        "D": "sued with"
+      },
+      "answer": "B",
+      "explanation": "The correct idiomatic expression is charged with murder."
+    },
+    {
+      "number": 34,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nAsokoro office ................ is located in Ibadan.",
+      "options": {
+        "A": "headquarters'",
+        "B": "headquarter",
+        "C": "headquarter's",
+        "D": "headquarters"
+      },
+      "answer": "D",
+      "explanation": "The noun headquarters remains the same whether singular or plural."
+    },
+    {
+      "number": 35,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nJohn should be through with his work,_______?",
+      "options": {
+        "A": "can't he",
+        "B": "didn't he",
+        "C": "shouldn't he",
+        "D": "isn't it"
+      },
+      "answer": "C",
+      "explanation": "Question tags must agree with the auxiliary verb in the main statement. Since should appears, the correct tag is “shouldn’t he?”"
+    },
+    {
+      "number": 36,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nThis is the man ........... I said told me the interesting story.",
+      "options": {
+        "A": "which",
+        "B": "whose",
+        "C": "whom",
+        "D": "who"
+      },
+      "answer": "D",
+      "explanation": "The correct relative pronoun for a subject is who. “This is the man who told me the story.”"
+    },
+    {
+      "number": 37,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nThe accused forgot ............",
+      "options": {
+        "A": "what the police said",
+        "B": "that the police said",
+        "C": "when the police said",
+        "D": "why the police said"
+      },
+      "answer": "A",
+      "explanation": "The correct indirect clause is “forgot what the police said.” The others do not complete the sense."
+    },
+    {
+      "number": 38,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nThe officer ............. is my brother.",
+      "options": {
+        "A": "on uniform",
+        "B": "in uniform dress",
+        "C": "in uniform",
+        "D": "with uniform"
+      },
+      "answer": "C",
+      "explanation": "The proper expression is “in uniform.” “The officer in uniform is my brother.”"
+    },
+    {
+      "number": 39,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nThe footballers have been practising __________.",
+      "options": {
+        "A": "in the stadium hard all morning",
+        "B": "all morning in the stadium hard",
+        "C": "all morning hard in the stadium",
+        "D": "hard in the stadium all morning"
+      },
+      "answer": "D",
+      "explanation": "The correct word order is “hard in the stadium all morning.” It flows naturally and is grammatically correct."
+    },
+    {
+      "number": 40,
+      "question": "From the words or group of words lettered A to D, choose the word or group of words that best completes the sentence.\nProfessor John is the leader of the ....... committee to review the new book.",
+      "options": {
+        "A": "fifty-men",
+        "B": "fifty-men's",
+        "C": "fifty-man's",
+        "D": "fifty-man"
+      },
+      "answer": "D",
+      "explanation": "Compound adjectives in English take the singular form. The correct expression is “a fifty-man committee.”"
+    },
+    {
+      "number": 41,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nMoney",
+      "options": {
+        "A": "port",
+        "B": "coney",
+        "C": "son",
+        "D": "bottle"
+      },
+      "answer": "C",
+      "explanation": "The vowel sound in money is /ʌ/ (as in son). The others have different vowel sounds."
+    },
+    {
+      "number": 42,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\npour",
+      "options": {
+        "A": "favour",
+        "B": "ore",
+        "C": "hour",
+        "D": "how"
+      },
+      "answer": "B",
+      "explanation": "The vowel sound in pour is /ɔː/ (same as ore)."
+    },
+    {
+      "number": 43,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ntie",
+      "options": {
+        "A": "hail",
+        "B": "hey",
+        "C": "bile",
+        "D": "farce"
+      },
+      "answer": "C",
+      "explanation": "The vowel sound in tie is /aɪ/ (same as bile)."
+    },
+    {
+      "number": 44,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nput",
+      "options": {
+        "A": "fool",
+        "B": "wool",
+        "C": "cool",
+        "D": "school"
+      },
+      "answer": "B",
+      "explanation": "The vowel sound in put is /ʊ/ (same as wool). Fool, cool, and school have the long vowel /uː/."
+    },
+    {
+      "number": 45,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ntailor",
+      "options": {
+        "A": "torn",
+        "B": "partake",
+        "C": "dent",
+        "D": "orchard"
+      },
+      "answer": "B",
+      "explanation": "The vowel sound in tailor is /eɪ/ (same as in partake)."
+    },
+    {
+      "number": 46,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nfate",
+      "options": {
+        "A": "weight",
+        "B": "flat",
+        "C": "share",
+        "D": "said"
+      },
+      "answer": "A",
+      "explanation": "The vowel sound in fate is /eɪ/ (same as in weight)."
+    },
+    {
+      "number": 47,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nfern",
+      "options": {
+        "A": "merge",
+        "B": "beryl",
+        "C": "heart",
+        "D": "eureka"
+      },
+      "answer": "A",
+      "explanation": "The vowel sound in fern is /ɜː/ (same as in merge)."
+    },
+    {
+      "number": 48,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\npowder",
+      "options": {
+        "A": "low",
+        "B": "loud",
+        "C": "tour",
+        "D": "potty"
+      },
+      "answer": "B",
+      "explanation": "The vowel sound in powder is /aʊ/ (same as in loud)."
+    },
+    {
+      "number": 49,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ncruise",
+      "options": {
+        "A": "move",
+        "B": "suite",
+        "C": "quit",
+        "D": "hood"
+      },
+      "answer": "A",
+      "explanation": "The vowel sound in cruise is /uː/ (same as in move)."
+    },
+    {
+      "number": 50,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\npure",
+      "options": {
+        "A": "favour",
+        "B": "fur",
+        "C": "furore",
+        "D": "schwa"
+      },
+      "answer": "C",
+      "explanation": "The vowel sound in pure is /ʊə/ or /jʊə/ (same as in furore). Fur has /ɜː/, and favour has /eɪ/."
+    },
+    {
+      "number": 51,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nspot",
+      "options": {
+        "A": "slot",
+        "B": "sport",
+        "C": "hurt",
+        "D": "glut"
+      },
+      "answer": "A",
+      "explanation": "The vowel sound in spot is /ɒ/ (same as in slot)."
+    },
+    {
+      "number": 52,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nthere",
+      "options": {
+        "A": "their",
+        "B": "fear",
+        "C": "ear",
+        "D": "peer"
+      },
+      "answer": "A",
+      "explanation": "The vowel sound in there is /eə/ (same as in their)."
+    },
+    {
+      "number": 53,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ncrest",
+      "options": {
+        "A": "goitre",
+        "B": "wheat",
+        "C": "breakfast",
+        "D": "firm"
+      },
+      "answer": "C",
+      "explanation": "The vowel sound in crest is /e/ (same as in breakfast)."
+    },
+    {
+      "number": 54,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\nsheath",
+      "options": {
+        "A": "meadow",
+        "B": "weather",
+        "C": "heart",
+        "D": "beach"
+      },
+      "answer": "D",
+      "explanation": "The vowel sound in sheath is /iː/ (same as in beach)."
+    },
+    {
+      "number": 55,
+      "question": "From the words lettered A to D, choose the word that has the same vowel sound as the one represented by the underlined letter(s).\ngorilla",
+      "options": {
+        "A": "doe",
+        "B": "colour",
+        "C": "ordain",
+        "D": "tot"
+      },
+      "answer": "B",
+      "explanation": "The vowel sound in gorilla is /ə/ (the schwa, same as in colour)."
+    },
+    {
+      "number": 56,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nOrchid",
+      "options": {
+        "A": "chagrin",
+        "B": "scepter",
+        "C": "skewer",
+        "D": "sham"
+      },
+      "answer": "C",
+      "explanation": "The underlined consonant sound in orchid is /k/, which is the same sound in skewer."
+    },
+    {
+      "number": 57,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\npicture",
+      "options": {
+        "A": "lurch",
+        "B": "passion",
+        "C": "nation",
+        "D": "castor"
+      },
+      "answer": "A",
+      "explanation": "“picture” ends with /tʃə/; “lurch” ends with /tʃ/ which matches the /tʃ/ consonant."
+    },
+    {
+      "number": 58,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nfissure",
+      "options": {
+        "A": "unsure",
+        "B": "feature",
+        "C": "erase",
+        "D": "vision"
+      },
+      "answer": "D",
+      "explanation": "The underlined consonant in “fissure” is often /ʒ/ (BrE), same as the s in “vision”."
+    },
+    {
+      "number": 59,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nvisit",
+      "options": {
+        "A": "mouse",
+        "B": "face",
+        "C": "easy",
+        "D": "peace"
+      },
+      "answer": "C",
+      "explanation": "The underlined consonant sound in visit is /z/, which is the same as in easy."
+    },
+    {
+      "number": 60,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nhack",
+      "options": {
+        "A": "behaviour",
+        "B": "schedule",
+        "C": "exhibit",
+        "D": "honourable"
+      },
+      "answer": "B",
+      "explanation": "AmE “schedule” /ˈskedʒuːl/ contains the /k/ sound; “exhibit” does not. ⚠ Review for BrE contexts where “schedule” can be /ˈʃedjuːl/."
+    },
+    {
+      "number": 61,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nleft",
+      "options": {
+        "A": "yolk",
+        "B": "bulk",
+        "C": "half",
+        "D": "could"
+      },
+      "answer": "B",
+      "explanation": "⚠ Review: None of the options share the /ft/ cluster of “left.” Closest overall consonant profile is debatable."
+    },
+    {
+      "number": 62,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nfly",
+      "options": {
+        "A": "though",
+        "B": "dough",
+        "C": "revive",
+        "D": "tough"
+      },
+      "answer": "C",
+      "explanation": "⚠ Review: “fly” (/fl aɪ/) does not contain /v/; item appears flawed though “revive” shares the /v/ sound mentioned in the original key."
+    },
+    {
+      "number": 63,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\ntext",
+      "options": {
+        "A": "risked",
+        "B": "kissed",
+        "C": "west",
+        "D": "fixed"
+      },
+      "answer": "D",
+      "explanation": "The final consonant cluster in text (/kst/) is the same as in fixed."
+    },
+    {
+      "number": 64,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nuncle",
+      "options": {
+        "A": "bangle",
+        "B": "knuckle",
+        "C": "singe",
+        "D": "ankle"
+      },
+      "answer": "D",
+      "explanation": "The underlined consonant cluster in uncle (/ŋkl/) is the same as in ankle."
+    },
+    {
+      "number": 65,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\ndrive",
+      "options": {
+        "A": "risked",
+        "B": "kicked",
+        "C": "jumped",
+        "D": "wounded"
+      },
+      "answer": "D",
+      "explanation": "The final consonant sound in drive is /d/, which also occurs at the end of wounded."
+    },
+    {
+      "number": 66,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nlaboratory",
+      "options": {
+        "A": "debtor",
+        "B": "thumb",
+        "C": "dabble",
+        "D": "subtle"
+      },
+      "answer": "A",
+      "explanation": "The underlined t in laboratory is pronounced as a /t/ sound, which also occurs in debtor."
+    },
+    {
+      "number": 67,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nupholstery",
+      "options": {
+        "A": "reception",
+        "B": "rehearsal",
+        "C": "upheaval",
+        "D": "phonetics"
+      },
+      "answer": "C",
+      "explanation": "The initial consonant cluster up- in upholstery (/ʌp/) has the same /p/ sound as upheaval."
+    },
+    {
+      "number": 68,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nrouge",
+      "options": {
+        "A": "gem",
+        "B": "rage",
+        "C": "leisure",
+        "D": "jest"
+      },
+      "answer": "C",
+      "explanation": "The underlined ge in rouge is pronounced /ʒ/, which is the same as the s in leisure."
+    },
+    {
+      "number": 69,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nthen",
+      "options": {
+        "A": "thaw",
+        "B": "smooth",
+        "C": "den",
+        "D": "wealthy"
+      },
+      "answer": "B",
+      "explanation": "The underlined th in “then” is the voiced /ð/; the same sound appears in “smooth.”"
+    },
+    {
+      "number": 70,
+      "question": "From the words lettered A to D, choose the word that has the same consonant sound(s) as the one represented by the letter(s) underlined.\nsign",
+      "options": {
+        "A": "fawn",
+        "B": "thing",
+        "C": "hymn",
+        "D": "single"
+      },
+      "answer": "C",
+      "explanation": "The underlined gn in sign is silent, leaving the consonant sound /n/. The same silent consonant pattern occurs in hymn."
+    },
+    {
+      "number": 71,
+      "question": "Jim had his first -71- in professional boxing when he was seventeen and that match has remained indelible in his memory.",
+      "options": {
+        "A": "session",
+        "B": "bout",
+        "C": "attempt",
+        "D": "entry"
+      },
+      "answer": "B",
+      "explanation": "In boxing, a single match is called a “bout,” not a session, attempt, or entry."
+    },
+    {
+      "number": 72,
+      "question": "On the D-day, he came into the -72- amidst loud cheers from the spectators…",
+      "options": {
+        "A": "stage",
+        "B": "ring",
+        "C": "cage",
+        "D": "podium"
+      },
+      "answer": "B",
+      "explanation": "Boxing matches take place in a “ring.”"
+    },
+    {
+      "number": 73,
+      "question": "…after he had been called by the -73-.",
+      "options": {
+        "A": "umpire",
+        "B": "announcer",
+        "C": "starter",
+        "D": "referee"
+      },
+      "answer": "B",
+      "explanation": "The ring announcer calls boxers to the ring; the referee officiates the fight."
+    },
+    {
+      "number": 74,
+      "question": "He was wearing customized trunks and -74- to prevent damage to his hands.",
+      "options": {
+        "A": "braces",
+        "B": "boxing gloves",
+        "C": "parachute",
+        "D": "kid’s gloves"
+      },
+      "answer": "B",
+      "explanation": "Boxing gloves are specifically used to protect the hands (and opponent) during a fight."
+    },
+    {
+      "number": 75,
+      "question": "Jim and his -75- moved round throwing punches at each other.",
+      "options": {
+        "A": "contestant",
+        "B": "fighting partner",
+        "C": "opponent",
+        "D": "sparring partner"
+      },
+      "answer": "C",
+      "explanation": "In an actual match, the other fighter is your opponent; a “sparring partner” is for practice."
+    },
+    {
+      "number": 76,
+      "question": "Jim threw a right -76-, left himself open and got cut by a strong counter punch.",
+      "options": {
+        "A": "kick",
+        "B": "hook",
+        "C": "knock",
+        "D": "smack"
+      },
+      "answer": "B",
+      "explanation": "In boxing, a “hook” is a type of punch (e.g., right hook)."
+    },
+    {
+      "number": 77,
+      "question": "After this attack from his rival, Jim raised his arms and held his -77- in front of his face…",
+      "options": {
+        "A": "fists",
+        "B": "hands",
+        "C": "palms",
+        "D": "elbow"
+      },
+      "answer": "A",
+      "explanation": "Boxers typically hold up their fists (clenched hands) to defend against punches."
+    },
+    {
+      "number": 78,
+      "question": "…to protect himself by -78- the punches as they came.",
+      "options": {
+        "A": "dubbing",
+        "B": "dodging",
+        "C": "defending",
+        "D": "parrying"
+      },
+      "answer": "D",
+      "explanation": "In boxing, “parrying” means deflecting or blocking punches."
+    },
+    {
+      "number": 79,
+      "question": "During the second -79-, Jim delivered a sucker punch…",
+      "options": {
+        "A": "turn",
+        "B": "leg",
+        "C": "round",
+        "D": "lap"
+      },
+      "answer": "C",
+      "explanation": "Boxing matches are divided into rounds."
+    },
+    {
+      "number": 80,
+      "question": "Consequently, Jim won the game by -80-.",
+      "options": {
+        "A": "unanimity",
+        "B": "luck",
+        "C": "default",
+        "D": "knockout"
+      },
+      "answer": "D",
+      "explanation": "When a boxer renders an opponent unable to continue, it is a knockout (KO)."
+    },
+    {
+      "number": 81,
+      "question": "James appears ............ wiser than his friends.",
+      "options": {
+        "A": "more",
+        "B": "much more",
+        "C": "most",
+        "D": "much"
+      },
+      "answer": "D",
+      "explanation": "Standard usage is “much wiser” (not “much more wiser,” which is double comparison)."
+    },
+    {
+      "number": 82,
+      "question": "That world famous athlete is guilty.......... way you look at it.",
+      "options": {
+        "A": "whenever",
+        "B": "whatever",
+        "C": "however",
+        "D": "whichever"
+      },
+      "answer": "D",
+      "explanation": "The idiomatic expression is “whichever way you look at it.”"
+    },
+    {
+      "number": 83,
+      "question": "We were all afraid when the alarm ________.",
+      "options": {
+        "A": "died off",
+        "B": "went off",
+        "C": "ran off",
+        "D": "rang up"
+      },
+      "answer": "B",
+      "explanation": "An alarm goes off when it starts ringing."
+    },
+    {
+      "number": 84,
+      "question": "The material used for sewing my dress is _______ to yours.",
+      "options": {
+        "A": "most superior",
+        "B": "superior",
+        "C": "very superior",
+        "D": "more superior"
+      },
+      "answer": "B",
+      "explanation": "“Superior” is already comparative; avoid more/most/very."
+    },
+    {
+      "number": 85,
+      "question": "The Chairman wasn't privy ..... that information.",
+      "options": {
+        "A": "with",
+        "B": "at",
+        "C": "on",
+        "D": "to"
+      },
+      "answer": "D",
+      "explanation": "The correct expression is “privy to.”"
+    },
+    {
+      "number": 86,
+      "question": "We were lucky our driver didn't die in the accident, ........... ?",
+      "options": {
+        "A": "did we",
+        "B": "isn't it",
+        "C": "didn't we",
+        "D": "weren't we"
+      },
+      "answer": "D",
+      "explanation": "Tag for “We were lucky …” is “weren’t we?”"
+    },
+    {
+      "number": 87,
+      "question": "The ............ were decorated with flowers.",
+      "options": {
+        "A": "girls shoes",
+        "B": "girls' shoes",
+        "C": "girls' shoes'",
+        "D": "girls shoes'"
+      },
+      "answer": "B",
+      "explanation": "Plural possessive: girls’ shoes."
+    },
+    {
+      "number": 88,
+      "question": "Before the lecturer entered the hall, we .......... the board.",
+      "options": {
+        "A": "are cleaning",
+        "B": "have cleaned",
+        "C": "clean",
+        "D": "had cleaned"
+      },
+      "answer": "D",
+      "explanation": "Past perfect for an action before another past action."
+    },
+    {
+      "number": 89,
+      "question": ".......... the hours of nine and ten, the surgeons completed the operation.",
+      "options": {
+        "A": "before",
+        "B": "upon",
+        "C": "between",
+        "D": "in"
+      },
+      "answer": "C",
+      "explanation": "“Between the hours of nine and ten.”"
+    },
+    {
+      "number": 90,
+      "question": "Mother bought ............. at the fair.",
+      "options": {
+        "A": "a red expensive Japanese car",
+        "B": "an expensive Japanese red car",
+        "C": "a Japanese red expensive car",
+        "D": "an expensive red Japanese car"
+      },
+      "answer": "D",
+      "explanation": "Adjective order: opinion → color → origin → noun."
+    },
+    {
+      "number": 91,
+      "question": "The duty of our teacher is to give instructions;.......... is to obey.",
+      "options": {
+        "A": "ours",
+        "B": "our",
+        "C": "ours'",
+        "D": "our's"
+      },
+      "answer": "A",
+      "explanation": "“Ours” is the correct possessive pronoun."
+    },
+    {
+      "number": 92,
+      "question": "The teacher has ......... with the principal.",
+      "options": {
+        "A": "fallen apart",
+        "B": "fallen out",
+        "C": "fallen of",
+        "D": "fallen down"
+      },
+      "answer": "B",
+      "explanation": "“Fall out with” = quarrel."
+    },
+    {
+      "number": 93,
+      "question": "A meeting was called ..............the instance of the chairman.",
+      "options": {
+        "A": "by",
+        "B": "for",
+        "C": "on",
+        "D": "at"
+      },
+      "answer": "D",
+      "explanation": "The idiom is “at the instance of,” meaning “at the request of.”"
+    },
+    {
+      "number": 94,
+      "question": "Business is poor these days ........... workers are on strike.",
+      "options": {
+        "A": "whereas",
+        "B": "because",
+        "C": "no matter",
+        "D": "so that"
+      },
+      "answer": "B",
+      "explanation": "Cause and effect: because workers are on strike."
+    },
+    {
+      "number": 95,
+      "question": "The test seemed ................. simple that we thought we would all pass.",
+      "options": {
+        "A": "over",
+        "B": "so",
+        "C": "very",
+        "D": "too"
+      },
+      "answer": "B",
+      "explanation": "“So + adj + that …”"
+    },
+    {
+      "number": 96,
+      "question": "Tayo: I think I can now solve the problem.\nEssien:............",
+      "options": {
+        "A": "So I can",
+        "B": "Either do I",
+        "C": "Neither can I",
+        "D": "So do I"
+      },
+      "answer": "D",
+      "explanation": "“So do I” = I also can."
+    },
+    {
+      "number": 97,
+      "question": "The .......scientist has discovered a cure for cancer.",
+      "options": {
+        "A": "brilliant young Nigerian",
+        "B": "Nigerian brilliant young",
+        "C": "young brilliant Nigerian",
+        "D": "young Nigerian brilliant"
+      },
+      "answer": "A",
+      "explanation": "Order: opinion → age → nationality → noun."
+    },
+    {
+      "number": 98,
+      "question": "The couple _______ their first child when I entered college.",
+      "options": {
+        "A": "hasn't had",
+        "B": "haven't had",
+        "C": "were not having",
+        "D": "hadn't had"
+      },
+      "answer": "D",
+      "explanation": "Past perfect before another past event."
+    },
+    {
+      "number": 99,
+      "question": "The fire fighters worked hard to .......... the inferno.",
+      "options": {
+        "A": "put by",
+        "B": "put away",
+        "C": "put off",
+        "D": "put out"
+      },
+      "answer": "D",
+      "explanation": "“Put out” = extinguish."
+    },
+    {
+      "number": 100,
+      "question": "Those novels are interesting. I wonder if you can get me ................",
+      "options": {
+        "A": "others such many",
+        "B": "many such others",
+        "C": "such many others",
+        "D": "many others such"
+      },
+      "answer": "B",
+      "explanation": "“Many such others” = many others of that kind."
+    },
+    {
+      "number": 101,
+      "question": "She could not attend the party, ........ she?",
+      "options": {
+        "A": "does",
+        "B": "could",
+        "C": "couldn’t",
+        "D": "did"
+      },
+      "answer": "B",
+      "explanation": "Negative statement takes a positive tag: “could she?”"
+    },
+    {
+      "number": 102,
+      "question": "Hardly had we sat down ........... the lights went off.",
+      "options": {
+        "A": "when",
+        "B": "than",
+        "C": "then",
+        "D": "before"
+      },
+      "answer": "A",
+      "explanation": "Correlative structure: “Hardly had… when …”"
+    },
+    {
+      "number": 103,
+      "question": "I wish I ........... known earlier.",
+      "options": {
+        "A": "have",
+        "B": "had",
+        "C": "was",
+        "D": "did"
+      },
+      "answer": "B",
+      "explanation": "Wish about the past uses the past perfect: “had known.”"
+    },
+    {
+      "number": 104,
+      "question": "We will stay here ........ the rain stops.",
+      "options": {
+        "A": "because",
+        "B": "although",
+        "C": "until",
+        "D": "unless"
+      },
+      "answer": "C",
+      "explanation": "“Until” shows continuation up to a time."
+    },
+    {
+      "number": 105,
+      "question": "No sooner had the train arrived ........ it left again.",
+      "options": {
+        "A": "than",
+        "B": "when",
+        "C": "before",
+        "D": "then"
+      },
+      "answer": "A",
+      "explanation": "Standard pairing: “No sooner… than …”"
+    },
+    {
+      "number": 106,
+      "question": "Parents encourage their children to exercise financial prudence.",
+      "options": {
+        "A": "precision",
+        "B": "caution",
+        "C": "credence",
+        "D": "sincerity"
+      },
+      "answer": "B",
+      "explanation": "Prudence ≈ caution/carefulness."
+    },
+    {
+      "number": 107,
+      "question": "Awa deceived Ahmed into handing over all his savings.",
+      "options": {
+        "A": "cooked",
+        "B": "fooled",
+        "C": "cheated",
+        "D": "betrayed"
+      },
+      "answer": "B",
+      "explanation": "To deceive ≈ to fool (mislead)."
+    },
+    {
+      "number": 108,
+      "question": "It turned out that the plaintiff's claim was false.",
+      "options": {
+        "A": "surmise",
+        "B": "pronouncement",
+        "C": "allegation",
+        "D": "contention"
+      },
+      "answer": "C",
+      "explanation": "Legal ‘claim’ ≈ allegation."
+    },
+    {
+      "number": 109,
+      "question": "The aggrieved faction held a clandestine meeting.",
+      "options": {
+        "A": "secret",
+        "B": "quiet",
+        "C": "quick",
+        "D": "brief"
+      },
+      "answer": "A",
+      "explanation": "Clandestine = secret, hidden."
+    },
+    {
+      "number": 110,
+      "question": "Morgan Pharmacy is the sole distributor of the antiviral drug.",
+      "options": {
+        "A": "only",
+        "B": "major",
+        "C": "creditable",
+        "D": "first"
+      },
+      "answer": "A",
+      "explanation": "Sole = only."
+    },
+    {
+      "number": 111,
+      "question": "Police officers holding batons impounded the banker's car.",
+      "options": {
+        "A": "collected",
+        "B": "banned",
+        "C": "banished",
+        "D": "seized"
+      },
+      "answer": "D",
+      "explanation": "Impound = seize by authority."
+    },
+    {
+      "number": 112,
+      "question": "The English teacher is always cheerful.",
+      "options": {
+        "A": "careful",
+        "B": "gleeful",
+        "C": "satisfied",
+        "D": "zealous"
+      },
+      "answer": "B",
+      "explanation": "Cheerful ≈ happy/gleeful."
+    },
+    {
+      "number": 113,
+      "question": "The Chairman is of the opinion that laying off workers is pernicious to the growth of the company.",
+      "options": {
+        "A": "crucial",
+        "B": "irrelevant",
+        "C": "indispensable",
+        "D": "harmful"
+      },
+      "answer": "D",
+      "explanation": "Pernicious = very harmful."
+    },
+    {
+      "number": 114,
+      "question": "It was she that commanded me to leave the room.",
+      "options": {
+        "A": "encouraged",
+        "B": "induced",
+        "C": "ordered",
+        "D": "persuaded"
+      },
+      "answer": "C",
+      "explanation": "Commanded = ordered."
+    },
+    {
+      "number": 115,
+      "question": "The valedictorian was admired for her perseverance while at school.",
+      "options": {
+        "A": "patience",
+        "B": "tenacity",
+        "C": "enthusiasm",
+        "D": "humility"
+      },
+      "answer": "B",
+      "explanation": "Perseverance ≈ tenacity/persistence."
+    },
+    {
+      "number": 116,
+      "question": "EMPHATIC STRESS: Ojo won the prize for the best TEACHER.",
+      "options": {
+        "A": "Did Ojo win the prize for the best dancer?",
+        "B": "Did Ojo win the award for the best teacher?",
+        "C": "Did Oke win the prize for the best teacher?",
+        "D": "Did Ojo lose the prize for the best teacher?"
+      },
+      "answer": "A",
+      "explanation": "Stress on TEACHER contrasts with ‘dancer’."
+    },
+    {
+      "number": 117,
+      "question": "EMPHATIC STRESS: The president rewarded some of the OFFICERS.",
+      "options": {
+        "A": "Did the president reward all the officers?",
+        "B": "Did the senator reward some of the officers?",
+        "C": "Did the president reward some of the students?",
+        "D": "Did the president censure some of the officers?"
+      },
+      "answer": "C",
+      "explanation": "Stress on OFFICERS contrasts with ‘students’."
+    },
+    {
+      "number": 118,
+      "question": "EMPHATIC STRESS: The woman bought a CARTON of milk.",
+      "options": {
+        "A": "Did the woman buy a tin of milk?",
+        "B": "Did the woman sell a carton of milk?",
+        "C": "Did the man buy a carton of milk?",
+        "D": "Did the woman buy a carton of fish?"
+      },
+      "answer": "A",
+      "explanation": "Stress on CARTON contrasts with another container (tin)."
+    },
+    {
+      "number": 119,
+      "question": "EMPHATIC STRESS: She will send a BAG to him today.",
+      "options": {
+        "A": "Will he send a bag to him today?",
+        "B": "Will she send a bag to her today?",
+        "C": "Will she send a shirt to him today?",
+        "D": "Will she send a bag to him tomorrow?"
+      },
+      "answer": "C",
+      "explanation": "Stress on BAG contrasts with another item (shirt)."
+    },
+    {
+      "number": 120,
+      "question": "EMPHATIC STRESS: She slept on the BIG bed.",
+      "options": {
+        "A": "Did she sleep under the big bed?",
+        "B": "Did she sleep on the small bed?",
+        "C": "Did she sleep on the big couch?",
+        "D": "Did he sleep on the big bed?"
+      },
+      "answer": "B",
+      "explanation": "Stress on BIG contrasts with size (small)."
+    },
+    {
+      "number": 121,
+      "question": "Choose the word that contains the sound represented by /ɔɪ/.",
+      "options": {
+        "A": "stock",
+        "B": "roam",
+        "C": "coin",
+        "D": "note"
+      },
+      "answer": "C",
+      "explanation": "/ɔɪ/ as in coin, boy, noise."
+    },
+    {
+      "number": 122,
+      "question": "Choose the word that contains the sound represented by /ɜː/.",
+      "options": {
+        "A": "scourge",
+        "B": "water",
+        "C": "heart",
+        "D": "shears"
+      },
+      "answer": "A",
+      "explanation": "/ɜː/ in ‘scourge’ (BrE), ‘nurse,’ ‘bird’."
+    },
+    {
+      "number": 123,
+      "question": "Choose the word that contains the sound represented by /ʃ/.",
+      "options": {
+        "A": "charade",
+        "B": "fist",
+        "C": "charm",
+        "D": "measure"
+      },
+      "answer": "A",
+      "explanation": "/ʃ/ (sh) in charade; ‘measure’ has /ʒ/."
+    },
+    {
+      "number": 124,
+      "question": "Choose the word that contains the sound represented by /ʊ/.",
+      "options": {
+        "A": "hook",
+        "B": "juice",
+        "C": "cool",
+        "D": "souse"
+      },
+      "answer": "A",
+      "explanation": "Short /ʊ/ as in book, hook, foot."
+    },
+    {
+      "number": 125,
+      "question": "Choose the word that contains the sound represented by /æ/.",
+      "options": {
+        "A": "snag",
+        "B": "around",
+        "C": "small",
+        "D": "also"
+      },
+      "answer": "A",
+      "explanation": "/æ/ as in cat, snag, map."
+    },
+    {
+      "number": 126,
+      "question": "Choose the word that contains the sound represented by /dʒ/.",
+      "options": {
+        "A": "gear",
+        "B": "siege",
+        "C": "seizure",
+        "D": "suggest"
+      },
+      "answer": "D",
+      "explanation": "/dʒ/ (j) in suggest (…gest), judge, jam."
+    },
+    {
+      "number": 127,
+      "question": "Choose the word that contains the sound represented by /ŋ/.",
+      "options": {
+        "A": "reign",
+        "B": "sink",
+        "C": "hinge",
+        "D": "thin"
+      },
+      "answer": "B",
+      "explanation": "/ŋ/ occurs in sink (the /ŋk/ cluster)."
+    },
+    {
+      "number": 128,
+      "question": "Choose the word that contains the sound represented by /θ/.",
+      "options": {
+        "A": "feather",
+        "B": "wither",
+        "C": "breathe",
+        "D": "stealthy"
+      },
+      "answer": "D",
+      "explanation": "/θ/ is the voiceless ‘th’ as in stealthy."
+    },
+    {
+      "number": 129,
+      "question": "Choose the word that contains the sound represented by /ei/.",
+      "options": {
+        "A": "said",
+        "B": "seize",
+        "C": "gale",
+        "D": "nine"
+      },
+      "answer": "C",
+      "explanation": "/eɪ/ in day, gale, fail."
+    },
+    {
+      "number": 130,
+      "question": "Choose the word that contains the sound represented by /j/ (the 'y' sound).",
+      "options": {
+        "A": "jest",
+        "B": "flew",
+        "C": "haste",
+        "D": "value"
+      },
+      "answer": "D",
+      "explanation": "Value has the palatal glide /j/ before /uː/."
+    },
+    {
+      "number": 131,
+      "question": "Revealing that information will cut the ground from under my feet. This means that it will…",
+      "options": {
+        "A": "ruin my plans",
+        "B": "support my plans",
+        "C": "promote my plans",
+        "D": "expose my plans"
+      },
+      "answer": "A",
+      "explanation": "Idiom: to undermine/ruin one’s plans or advantage."
+    },
+    {
+      "number": 132,
+      "question": "Mother always tells me to keep my nose clean. This means that she tells me to…",
+      "options": {
+        "A": "stay healthy",
+        "B": "be focused",
+        "C": "do what pleases me",
+        "D": "stay out of trouble"
+      },
+      "answer": "D",
+      "explanation": "Idiom: avoid trouble/wrongdoing."
+    },
+    {
+      "number": 133,
+      "question": "This action effectively puts the mockers on the project. This means that the project will…",
+      "options": {
+        "A": "take off soon",
+        "B": "be delayed",
+        "C": "not begin well",
+        "D": "not be executed"
+      },
+      "answer": "D",
+      "explanation": "Idiom (BrE): ‘put the mockers on’ = stop/ruin completely."
+    },
+    {
+      "number": 134,
+      "question": "You can see clearly that we are surpassed in numerical strength. This means that we are…",
+      "options": {
+        "A": "more than they are",
+        "B": "by far stronger than they",
+        "C": "much weaker than they",
+        "D": "fewer than they are"
+      },
+      "answer": "D",
+      "explanation": "Surpassed in number ⇒ the other group is larger."
+    },
+    {
+      "number": 135,
+      "question": "One of the athletes was disqualified because she jumped the gun. This means that she started…",
+      "options": {
+        "A": "on time",
+        "B": "hurriedly",
+        "C": "without permission",
+        "D": "too soon"
+      },
+      "answer": "D",
+      "explanation": "‘Jump the gun’ = start before the signal."
+    },
+    {
+      "number": 136,
+      "question": "Be careful of what you say; there are no flies on the boss. This means that the boss is…",
+      "options": {
+        "A": "strict",
+        "B": "smart",
+        "C": "gullible",
+        "D": "neat"
+      },
+      "answer": "B",
+      "explanation": "Idiom: very alert/sharp; not easily deceived."
+    },
+    {
+      "number": 137,
+      "question": "The students cocked their ears at the principal's speech. This means that they listened with…",
+      "options": {
+        "A": "no understanding",
+        "B": "rapt attention",
+        "C": "no interest",
+        "D": "little interest"
+      },
+      "answer": "B",
+      "explanation": "To cock one’s ears = listen very attentively."
+    },
+    {
+      "number": 138,
+      "question": "Your daughter will do very well in school. She has a good head on her shoulders. This means that she…",
+      "options": {
+        "A": "thinks fast",
+        "B": "is sensible",
+        "C": "is very beautiful",
+        "D": "is well behaved and diligent"
+      },
+      "answer": "B",
+      "explanation": "Idiom: wise/sensible; makes sound decisions."
+    },
+    {
+      "number": 139,
+      "question": "The accountant has been under a cloud since the fraud scandal. This means that the accountant is…",
+      "options": {
+        "A": "unhappy",
+        "B": "under suspicion",
+        "C": "worried",
+        "D": "under supervision"
+      },
+      "answer": "B",
+      "explanation": "‘Under a cloud’ = suspected of wrongdoing."
+    },
+    {
+      "number": 140,
+      "question": "Immediately the truth was revealed, Ngozi flew into a rage. This means that Ngozi…",
+      "options": {
+        "A": "ran away",
+        "B": "became sad",
+        "C": "became desperate",
+        "D": "suddenly became very angry"
+      },
+      "answer": "D",
+      "explanation": "‘Fly into a rage’ = become very angry suddenly."
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+[
+  {
+    "number": 1,
+    "question": "Something a character says on stage that is meant for the audience alone is",
+    "options": {
+      "A": "an epilogue",
+      "B": "a mime",
+      "C": "a soliloquy",
+      "D": "an aside"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "A pause within a line of poetry is",
+    "options": {
+      "A": "an alliteration",
+      "B": "a caesura",
+      "C": "a metre",
+      "D": "an assonance"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 3,
+    "question": "A recurring idea, image, or a group of images that unifies a work of literature is",
+    "options": {
+      "A": "motif",
+      "B": "allusion",
+      "C": "legend",
+      "D": "anecdote"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 4,
+    "question": "When you are old and grey and full of sleep. The rhythmic pattern of the above line is",
+    "options": {
+      "A": "anapestic",
+      "B": "dactylic",
+      "C": "trochaic",
+      "D": "iambic"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 5,
+    "question": "An inscription on a tombstone is an",
+    "options": {
+      "A": "epitaph",
+      "B": "epistle",
+      "C": "epigram",
+      "D": "ode"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 6,
+    "question": "A three-line stanza, rhymed ABA, BCB, CDC is a",
+    "options": {
+      "A": "couplet",
+      "B": "haiku",
+      "C": "terza rima",
+      "D": "heroic couplet"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 7,
+    "question": "The chorus normally features prominently in",
+    "options": {
+      "A": "poetry",
+      "B": "the epic",
+      "C": "the novel",
+      "D": "drama"
+    },
+    "answer": "D",
+    "explanation": "The chorus is a feature of classical drama, especially Greek tragedy, where it comments on the action and themes of the play."
+  },
+  {
+    "number": 8,
+    "question": "A story which explains a natural phenomenon or justifies the beliefs of a society is a",
+    "options": {
+      "A": "myth",
+      "B": "legend",
+      "C": "motif",
+      "D": "fable"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "The dominant literary device in the extract \"What happens to a dream deferred?\" is",
+    "options": {
+      "A": "the epithet",
+      "B": "the rhetorical question",
+      "C": "verbal irony",
+      "D": "paradox"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 10,
+    "question": "\"Does it stink like rotten meat?\" makes use of the sense of",
+    "options": {
+      "A": "taste",
+      "B": "touch",
+      "C": "sight",
+      "D": "smell"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 11,
+    "question": "The mood of the poem is one of",
+    "options": {
+      "A": "joy",
+      "B": "doubt",
+      "C": "anger",
+      "D": "certainty"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 12,
+    "question": "A short play performed in the pause between the acts of a longer play is an",
+    "options": {
+      "A": "denouement",
+      "B": "interlude",
+      "C": "prologue",
+      "D": "epilogue"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "The most intense part of a conflict is the",
+    "options": {
+      "A": "resolution",
+      "B": "climax",
+      "C": "denouement",
+      "D": "deus ex machina"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 14,
+    "question": "I feel a million times better than I felt yesterday is",
+    "options": {
+      "A": "an apostrophe",
+      "B": "a euphemism",
+      "C": "an irony",
+      "D": "a hyperbole"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 15,
+    "question": "Identify the odd item",
+    "options": {
+      "A": "third-person narrative",
+      "B": "literary appreciation",
+      "C": "first-person narrative",
+      "D": "epistolary technique"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "A dramatist is someone who",
+    "options": {
+      "A": "writes plays",
+      "B": "directs plays",
+      "C": "commissions plays",
+      "D": "promotes plays"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "Nando's family lives within the lower income bracket illustrates",
+    "options": {
+      "A": "sarcasm",
+      "B": "allusion",
+      "C": "climax",
+      "D": "euphemism"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 18,
+    "question": "A dramatic performance without words is",
+    "options": {
+      "A": "mime",
+      "B": "an aside",
+      "C": "a monologue",
+      "D": "a soliloquy"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 19,
+    "question": "Utopia is a term used to describe",
+    "options": {
+      "A": "strange circumstances",
+      "B": "difficult conditions",
+      "C": "pleasant feelings",
+      "D": "ideal societies"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 20,
+    "question": "The lawyer addressed the bench illustrates",
+    "options": {
+      "A": "simile",
+      "B": "oxymoron",
+      "C": "alliteration",
+      "D": "metonymy"
+    },
+    "answer": "D"
+  }
+]

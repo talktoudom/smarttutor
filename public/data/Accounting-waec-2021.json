@@ -1,0 +1,552 @@
+[
+  {
+    "number": 1,
+    "question": "The original record containing the details of a transaction which serves as a basis for posting is",
+    "options": {
+      "A": "general ledger",
+      "B": "source document",
+      "C": "subsidiary book",
+      "D": "trial balance"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 2,
+    "question": "In the preparation of financial statements, full disclosure of minor events are ignored in line with",
+    "options": {
+      "A": "accrual concept",
+      "B": "money measurement concept",
+      "C": "business entity concept",
+      "D": "materiality concept"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 3,
+    "question": "A limitation of the money measurement concept is that",
+    "options": {
+      "A": "it results in inaccurate financial statements",
+      "B": "financial statement is not easily understood",
+      "C": "important non-monetary activities are not reported",
+      "D": "the reports are not comparable to that of other businesses"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "Where partners maintain a fluctuating capital account, partners' share of profit is credited to",
+    "options": {
+      "A": "capital account",
+      "B": "profit and loss appropriate account",
+      "C": "current account",
+      "D": "profit and loss account"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 5,
+    "question": "The difference between the market value of goods produced and the cost of production is",
+    "options": {
+      "A": "net profit on goods sold",
+      "B": "gross profit on manufacturing",
+      "C": "closing stock of work-in-progress",
+      "D": "prime cost of manufacturing"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 6,
+    "question": "Use the following information below to answer this question.\n\nAttama and Wawa were in partnership sharing profits and losses in the ratio 4:3. Attama was entitled to a salary of D13,000 per annum. A net profit of D34,000 was made for the year.\n\nThe residual profit of the business for the year is",
+    "options": {
+      "A": "D47,000",
+      "B": "D34,000",
+      "C": "D22,000",
+      "D": "D21,000"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 7,
+    "question": "Use the following information below to answer this question.\n\nAttama and Wawa were in partnership sharing profits and losses in the ratio 4:3. Attama was entitled to a salary of D13,000 per annum. A net profit of D34,000 was made for the year.\n\nAttama's share of profit is",
+    "options": {
+      "A": "D21,000",
+      "B": "D19,428",
+      "C": "D12,000",
+      "D": "D9,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 8,
+    "question": "Reducing balance method charges depreciating as fixed percentage of the",
+    "options": {
+      "A": "net book value of asset",
+      "B": "cost of asset",
+      "C": "market value of asset",
+      "D": "accumulated depreciation on asset"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "Goods returned to the supplier is recorded in the accounts as: debit",
+    "options": {
+      "A": "Sales Returns Account; credit Suppliers' Account",
+      "B": "Purchases Returns Account; credit Supplier's Account",
+      "C": "Supplier's Account; credit Purchases Returns Account",
+      "D": "Supplier's Account; credit Purchases Account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "Net profit of a sole proprietor is transferred to the",
+    "options": {
+      "A": "profit and loss account",
+      "B": "profit and loss appropriation account",
+      "C": "capital account",
+      "D": "drawings account"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "Accounting evolved out of the need of businesses for",
+    "options": {
+      "A": "profit making",
+      "B": "record keeping",
+      "C": "increasing sales",
+      "D": "obtaining finance"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 12,
+    "question": "Sales account was undercast by GH¢ 1,000. When this is corrected, both the gross profit and the net profit would",
+    "options": {
+      "A": "increase by GH¢2,000",
+      "B": "increase by GH¢1,000",
+      "C": "decrease by GH¢1,000",
+      "D": "decrease by GH¢2,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "Use the following information to answer this question:\nSales for the year 450,000; Purchases for the year 230,000; Opening stock 60,000; Closing stock 40,000\n\nThe stock turnover period is",
+    "options": {
+      "A": "88 days",
+      "B": "73 days",
+      "C": "58 days",
+      "D": "41 days"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "The mark-up is",
+    "options": {
+      "A": "88%",
+      "B": "80%",
+      "C": "44.44%",
+      "D": "26.67%"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 15,
+    "question": "Company as a legal entity means that it",
+    "options": {
+      "A": "must always have a company lawyer",
+      "B": "can sue and be sued",
+      "C": "must settle disputes among shareholders in court",
+      "D": "should prepare accounts approved by a lawyer"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "The type of stock recorded in the trading account of a manufacturing business is",
+    "options": {
+      "A": "raw material",
+      "B": "work-in progress",
+      "C": "consumables",
+      "D": "finished goods"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "Accounts of fixed assets are kept in the",
+    "options": {
+      "A": "purchases ledger",
+      "B": "private ledger",
+      "C": "sales ledger",
+      "D": "general ledger"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 18,
+    "question": "Recurrent expenditure of a local government include",
+    "options": {
+      "A": "erection of market stalls",
+      "B": "repayment of loans",
+      "C": "purchase of office equipment",
+      "D": "purchase of office stationery"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "The accounting principle of double entry states that",
+    "options": {
+      "A": "debit the giver and credit the receiver",
+      "B": "assets must be equal to capital plus liabilities",
+      "C": "every debit entry must have a corresponding credit entry",
+      "D": "debit entries increase liabilities while credit entries increase assets"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 20,
+    "question": "Lima paid off debt of D2,500 owed to Dongo by cash. The entries in lima's book are: debit",
+    "options": {
+      "A": "cash D2,500; credit Dongo D2,500",
+      "B": "Dongo D2,500; credit cash D2,500",
+      "C": "Bad debt D2,500; credit Dongo D2,500",
+      "D": "Dongo D2,500; credit bad debt D2,500"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "The petty cash account has an imprest of GH¢36,000 and a debit balance of GH¢10,000 at the end of the month. The reimbursement required would be",
+    "options": {
+      "A": "GH¢46,000",
+      "B": "GH¢36,000",
+      "C": "GH¢26,000",
+      "D": "GH¢10,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "Commercial activities undertaken by a social club to raise funds include",
+    "options": {
+      "A": "donation",
+      "B": "bar",
+      "C": "grant",
+      "D": "subscription"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 23,
+    "question": "The final stage of accounting process is",
+    "options": {
+      "A": "interpretation",
+      "B": "recording",
+      "C": "reporting",
+      "D": "summarizing"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 24,
+    "question": "The value of goods sent to a branch is debited to the",
+    "options": {
+      "A": "goods sent to branch account",
+      "B": "branch debtors account",
+      "C": "branch adjustment account",
+      "D": "branch stock account"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "The major source of revenue for central/federal government is",
+    "options": {
+      "A": "tenement rate",
+      "B": "excise duty",
+      "C": "market toll",
+      "D": "parking roll"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 26,
+    "question": "A business includes 50% mark-up on all its products. This would mean margin of",
+    "options": {
+      "A": "66 2/3%",
+      "B": "66 1/3%",
+      "C": "33 2/3%",
+      "D": "33 1/3%"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 27,
+    "question": "Use the following information to answer this question:\nGross profit 50,400; Discounts relieved 3,300; Discounts allowed 2,500; Net profit 26,500; Cost of goods sold 184,000\n\nSales for the period is",
+    "options": {
+      "A": "GH¢234,400",
+      "B": "GH¢210,500",
+      "C": "GH¢133,600",
+      "D": "GH¢76,900"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "Other operating expenses for the period is",
+    "options": {
+      "A": "GH¢27,300",
+      "B": "GH¢25,700",
+      "C": "GH¢24,700",
+      "D": "GH¢23,900"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 29,
+    "question": "All cash transactions of a not-for-profit making organization are recorded in",
+    "options": {
+      "A": "three-column cash book",
+      "B": "income and expenditure account",
+      "C": "subscriptions account",
+      "D": "receipts and payments account"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "Subsidiary books of account are used to record transactions",
+    "options": {
+      "A": "made in the same period",
+      "B": "of a similar nature",
+      "C": "involving minor amounts",
+      "D": "without source documents"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 31,
+    "question": "Members of a not-for-profit making organization",
+    "options": {
+      "A": "earn dividend on their contributions",
+      "B": "do not receive surplus at the end of the year",
+      "C": "are paid interest on their contributions",
+      "D": "share profits according to their contributions"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 32,
+    "question": "Accounting information that is useful for the intended purpose and would make a difference in decision making is",
+    "options": {
+      "A": "comparable",
+      "B": "consistent",
+      "C": "relevant",
+      "D": "reliable"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 33,
+    "question": "Manufacturing account is prepared to determine the",
+    "options": {
+      "A": "cost of goods sold",
+      "B": "cost of goods produced",
+      "C": "profit on goods produced",
+      "D": "value of work-in-progress"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 34,
+    "question": "The concept that enables a business to determine the actual profit or loss for a particular period is",
+    "options": {
+      "A": "accrual concept",
+      "B": "business entity concept",
+      "C": "consistency concept",
+      "D": "going concern concept"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 35,
+    "question": "An amount set aside out of profit for a specific purpose is a",
+    "options": {
+      "A": "reserve",
+      "B": "liability",
+      "C": "provision",
+      "D": "discount"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "Use the following information to answer this question:\nCreditors (01/01/19) 223,000; Creditors (31/12/19) 316,000; Credit purchases 1,426,000; Discount received 64,000; Company's cheque dishonoured 90,000\n\nPayment to creditors is",
+    "options": {
+      "A": "₦ 1,423,000",
+      "B": "₦ 1,359,000",
+      "C": "₦ 1,333,000",
+      "D": "₦ 1,295,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 37,
+    "question": "Amount owed to creditors on 31/12/19 is",
+    "options": {
+      "A": "₦ 406,000",
+      "B": "₦ 342,000",
+      "C": "₦ 316,000",
+      "D": "₦ 226,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 38,
+    "question": "The objective of preparing departmental account is to determine the",
+    "options": {
+      "A": "sales of each department",
+      "B": "total cost attributable to each department",
+      "C": "capital employed by each department",
+      "D": "profitability of each department"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 39,
+    "question": "The partner who partakes in the management of the firm and assumes personal responsibility for the firm's debts is a",
+    "options": {
+      "A": "general partner",
+      "B": "sleeping partner",
+      "C": "quasi partner",
+      "D": "limited partner"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 40,
+    "question": "Acid test ratio of a firm measures the",
+    "options": {
+      "A": "profitability of a firm",
+      "B": "capital adequacy of a firm",
+      "C": "liquidity of a firm",
+      "D": "quality of debtors of a firm"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 41,
+    "question": "Use the following information to answer this question:\nCost of assets (01/01/18) ₦ 600,000. Annual depreciation charge is 15% on reducing balance basis.\n\nDepreciation for the year 2019 is",
+    "options": {
+      "A": "₦180,000",
+      "B": "₦166,500",
+      "C": "₦90,000",
+      "D": "₦76,500"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 42,
+    "question": "Use the following information to answer this question:\nCost of assets (01/01/18) ₦ 600,000. Annual depreciation charge is 15% on reducing balance basis.\n\nThe net book value of the asset at 31/12/19 is",
+    "options": {
+      "A": "₦523,500",
+      "B": "₦510,000",
+      "C": "₦433,500",
+      "D": "₦420,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 43,
+    "question": "Wages accrued is shown in the balance sheet as",
+    "options": {
+      "A": "an asset",
+      "B": "an income",
+      "C": "an expense",
+      "D": "a liability"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 44,
+    "question": "Provision is made in the accounts when the amount involved in the anticipated loss is",
+    "options": {
+      "A": "too much",
+      "B": "not significant",
+      "C": "not certain",
+      "D": "well known"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 45,
+    "question": "Accounting concepts are rules of accounting which are to be",
+    "options": {
+      "A": "taught in all accounting classes",
+      "B": "implemented by all professional bodies",
+      "C": "followed in the preparation of financial statements",
+      "D": "applied in correction of business errors"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 46,
+    "question": "Use the following information to answer this question:\nMonthly rent payable GH¢3,000; Rent paid on 01/01/2018 GH¢48,000\n\nRent expense for 2018 was",
+    "options": {
+      "A": "GH¢84,000",
+      "B": "GH¢48,000",
+      "C": "GH¢36,000",
+      "D": "GH¢12,000"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 47,
+    "question": "Use the following information to answer this question:\nMonthly rent payable GH¢3,000; Rent paid on 01/01/2018 GH¢48,000\n\nThe balance of rent in the balance sheet would be",
+    "options": {
+      "A": "current asset of GH¢36,000",
+      "B": "current asset of GH¢12,000",
+      "C": "current liability of GH¢12,000",
+      "D": "current liability of GH¢48,000"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 48,
+    "question": "Suspense account is used in the correction of",
+    "options": {
+      "A": "all errors in the trial balance",
+      "B": "errors that affect the agreement of a trial balance",
+      "C": "errors that do not affect the agreement of a trial balance",
+      "D": "errors that affect the accuracy of the net profit"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 49,
+    "question": "A transaction that would cause the cash book balance to be less than the bank statement balance is",
+    "options": {
+      "A": "direct debit",
+      "B": "standing order",
+      "C": "bank charges",
+      "D": "unpresented cheques"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 50,
+    "question": "The cost of goods sold for the year is Le200,000 and the mark-up is 30%. The sale for the year is",
+    "options": {
+      "A": "Le260,000",
+      "B": "Le200,000",
+      "C": "Le140,000",
+      "D": "Le60,000"
+    },
+    "answer": "A"
+  }
+]

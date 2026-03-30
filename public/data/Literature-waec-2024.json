@@ -1,0 +1,602 @@
+[
+  {
+    "number": 1,
+    "question": "A poem that is shaped in the image of the object it talks about is",
+    "options": {
+      "A": "concrete",
+      "B": "lyrical",
+      "C": "metaphysical",
+      "D": "romantic"
+    },
+    "answer": "A",
+    "explanation": "Concrete poetry, also known as shape poetry or visual poetry, arranges words to form a shape that represents the poem’s subject."
+  },
+  {
+    "number": 2,
+    "question": "The choir is on wheels to a convention illustrates",
+    "options": {
+      "A": "Hyperbole",
+      "B": "Allusion",
+      "C": "Metonymy",
+      "D": "Personification"
+    },
+    "answer": "C",
+    "explanation": "Metonymy replaces an object with something closely associated with it. Here, 'wheels' represent the bus conveying the choir."
+  },
+  {
+    "number": 3,
+    "question": "Which of the following helps best to create and sustain interest in a literary work?",
+    "options": {
+      "A": "plot",
+      "B": "rhyme",
+      "C": "rhythm",
+      "D": "suspense"
+    },
+    "answer": "D",
+    "explanation": "Suspense keeps readers engaged by creating anticipation and uncertainty about outcomes."
+  },
+  {
+    "number": 4,
+    "question": "The dominant device used in Macbeth doth murder sleep; the innocent sleep is",
+    "options": {
+      "A": "alliteration",
+      "B": "conceit",
+      "C": "metonymy",
+      "D": "personification"
+    },
+    "answer": "D",
+    "explanation": "Sleep is given human qualities, making it personification."
+  },
+  {
+    "number": 5,
+    "question": "A narrative that extols the deeds of a heroic figure is a",
+    "options": {
+      "A": "ballad",
+      "B": "folktale",
+      "C": "panegyric",
+      "D": "pastoral"
+    },
+    "answer": "C",
+    "explanation": "A panegyric praises or glorifies a heroic individual."
+  },
+  {
+    "number": 6,
+    "question": "Ife is a woman of great virtue / She is a woman of great vice illustrate",
+    "options": {
+      "A": "antithesis",
+      "B": "alliteration",
+      "C": "paradox",
+      "D": "pathos"
+    },
+    "answer": "A",
+    "explanation": "Antithesis contrasts opposing ideas such as virtue and vice."
+  },
+  {
+    "number": 7,
+    "question": "The overwhelming confidence and pride that lead to the fall of the protagonist is",
+    "options": {
+      "A": "catharsis",
+      "B": "ego",
+      "C": "hamartia",
+      "D": "hubris"
+    },
+    "answer": "D",
+    "explanation": "Hubris refers to excessive pride that causes a tragic downfall."
+  },
+  {
+    "number": 8,
+    "question": "The major divisions in a play are",
+    "options": {
+      "A": "acts",
+      "B": "chapters",
+      "C": "scenes",
+      "D": "stanzas"
+    },
+    "answer": "A",
+    "explanation": "Plays are divided into acts, with scenes as sub-divisions."
+  },
+  {
+    "number": 9,
+    "question": "The metrical pattern of the given lines is",
+    "options": {
+      "A": "anapestic",
+      "B": "dactylic",
+      "C": "iambic",
+      "D": "trochaic"
+    },
+    "answer": "C",
+    "explanation": "The poem follows iambic pentameter, common in English poetry."
+  },
+  {
+    "number": 10,
+    "question": "The mood of the poet in the given lines is that of",
+    "options": {
+      "A": "anger",
+      "B": "apathy",
+      "C": "drunkenness",
+      "D": "sadness"
+    },
+    "answer": "D",
+    "explanation": "The imagery conveys melancholy and emotional pain."
+  },
+  {
+    "number": 11,
+    "question": "A narrative composed in the form of a letter is",
+    "options": {
+      "A": "an eponymous novel",
+      "B": "an epistolary novel",
+      "C": "a novella",
+      "D": "a panegyric"
+    },
+    "answer": "B",
+    "explanation": "An epistolary novel is written through letters or personal documents."
+  },
+  {
+    "number": 12,
+    "question": "The device used in She gave him lots of cash and tender attention is",
+    "options": {
+      "A": "bathos",
+      "B": "pathos",
+      "C": "suspense",
+      "D": "zeugma"
+    },
+    "answer": "D",
+    "explanation": "A single verb governs two different objects in different senses."
+  },
+  {
+    "number": 13,
+    "question": "The Shakespearean sonnet differs from the Petrarchan sonnet by ending with a",
+    "options": {
+      "A": "couplet",
+      "B": "quatrain",
+      "C": "sestet",
+      "D": "tercet"
+    },
+    "answer": "A",
+    "explanation": "Shakespearean sonnets conclude with a rhymed couplet."
+  },
+  {
+    "number": 14,
+    "question": "The lines are examples of",
+    "options": {
+      "A": "alliteration",
+      "B": "repetition",
+      "C": "end stop",
+      "D": "run on"
+    },
+    "answer": "D",
+    "explanation": "The sentence continues across lines without punctuation."
+  },
+  {
+    "number": 15,
+    "question": "One of the important means available to a writer of a literary work is",
+    "options": {
+      "A": "diction",
+      "B": "fiction",
+      "C": "stage",
+      "D": "stanza"
+    },
+    "answer": "A",
+    "explanation": "Diction refers to the writer’s choice of words."
+  },
+  {
+    "number": 16,
+    "question": "The line is an example of",
+    "options": {
+      "A": "euphemism",
+      "B": "parallelism",
+      "C": "personification",
+      "D": "synecdoche"
+    },
+    "answer": "B",
+    "explanation": "Repeated grammatical structure creates parallelism."
+  },
+  {
+    "number": 17,
+    "question": "The image created appeals to the sense of",
+    "options": {
+      "A": "sight",
+      "B": "taste",
+      "C": "smell",
+      "D": "touch"
+    },
+    "answer": "A",
+    "explanation": "The imagery focuses on visual descriptions."
+  },
+  {
+    "number": 18,
+    "question": "Characters used as a vehicle for commentary in a play are",
+    "options": {
+      "A": "chorus",
+      "B": "dancers",
+      "C": "drummers",
+      "D": "singers"
+    },
+    "answer": "A",
+    "explanation": "The chorus comments on the action and themes."
+  },
+  {
+    "number": 19,
+    "question": "The ______ comes after the loose ends of the plot have been tied up",
+    "options": {
+      "A": "climax",
+      "B": "denouement",
+      "C": "epilogue",
+      "D": "prologue"
+    },
+    "answer": "C",
+    "explanation": "An epilogue provides closure after the story ends."
+  },
+  {
+    "number": 20,
+    "question": "The passage is about",
+    "options": {
+      "A": "a meeting place",
+      "B": "Jenny’s expert cooking",
+      "C": "the disappointment of love",
+      "D": "the passion of love"
+    },
+    "answer": "D",
+    "explanation": "Jenny’s intense emotional anticipation shows passionate love."
+  },
+  {
+    "number": 21,
+    "question": "The figure of speech used in listening to the silence of the room is",
+    "options": {
+      "A": "conceit",
+      "B": "irony",
+      "C": "oxymoron",
+      "D": "zeugma"
+    },
+    "answer": "C",
+    "explanation": "Listening and silence are contradictory, forming an oxymoron."
+  },
+  {
+    "number": 22,
+    "question": "The technique of narration is",
+    "options": {
+      "A": "first person",
+      "B": "second person",
+      "C": "third person",
+      "D": "stream of consciousness"
+    },
+    "answer": "D",
+    "explanation": "The narration flows through inner thoughts and emotions."
+  },
+  {
+    "number": 23,
+    "question": "The simile portrays one who is",
+    "options": {
+      "A": "absent minded",
+      "B": "disappointed",
+      "C": "passion driven",
+      "D": "morose"
+    },
+    "answer": "A",
+    "explanation": "Sleepwalking suggests unconscious or absent-minded movement."
+  },
+  {
+    "number": 24,
+    "question": "The mood is one of",
+    "options": {
+      "A": "anxiety",
+      "B": "despondency",
+      "C": "sorrow",
+      "D": "regret"
+    },
+    "answer": "A",
+    "explanation": "Her restless actions and pounding heart indicate anxiety."
+  },
+  {
+    "number": 25,
+    "question": "The poem is about",
+    "options": {
+      "A": "unforgettable",
+      "B": "sacrificial",
+      "C": "unrequited",
+      "D": "selfish"
+    },
+    "answer": "C",
+    "explanation": "The persona longs for love that is not returned."
+  },
+  {
+    "number": 26,
+    "question": "The poem is a",
+    "options": {
+      "A": "haiku",
+      "B": "kenning",
+      "C": "limerick",
+      "D": "lyric"
+    },
+    "answer": "D",
+    "explanation": "It expresses personal emotions and feelings."
+  },
+  {
+    "number": 27,
+    "question": "The dominant image is one of",
+    "options": {
+      "A": "beginning",
+      "B": "flying",
+      "C": "running",
+      "D": "waiting"
+    },
+    "answer": "B",
+    "explanation": "Repeated references to flight dominate the imagery."
+  },
+  {
+    "number": 28,
+    "question": "In the poem, Cupid is",
+    "options": {
+      "A": "an allusion",
+      "B": "a metonymy",
+      "C": "the persona’s mistress",
+      "D": "the persona’s rival"
+    },
+    "answer": "A",
+    "explanation": "Cupid references Roman mythology."
+  },
+  {
+    "number": 29,
+    "question": "The speaker is",
+    "options": {
+      "A": "Helena",
+      "B": "Hermia",
+      "C": "Philostrate",
+      "D": "Theseus"
+    },
+    "answer": "D",
+    "explanation": "Theseus speaks about scholars faltering in his presence."
+  },
+  {
+    "number": 30,
+    "question": "The addressee is",
+    "options": {
+      "A": "Hippolyta",
+      "B": "Lysander",
+      "C": "Philostrate",
+      "D": "Quince"
+    },
+    "answer": "A",
+    "explanation": "Theseus addresses Hippolyta."
+  },
+  {
+    "number": 31,
+    "question": "The speaker is",
+    "options": {
+      "A": "Egeus",
+      "B": "Helena",
+      "C": "Lysander",
+      "D": "Titania"
+    },
+    "answer": "B",
+    "explanation": "Helena laments chasing Demetrius."
+  },
+  {
+    "number": 32,
+    "question": "Another character present is",
+    "options": {
+      "A": "Egeus",
+      "B": "Lysander",
+      "C": "Oberon",
+      "D": "Theseus"
+    },
+    "answer": "C",
+    "explanation": "Oberon observes the scene in the forest."
+  },
+  {
+    "number": 33,
+    "question": "You and I refers to",
+    "options": {
+      "A": "Demetrius and Helena",
+      "B": "Hermia and Helena",
+      "C": "Hippolyta and Lysander",
+      "D": "Oberon and Titania"
+    },
+    "answer": "B",
+    "explanation": "Hermia recalls her childhood bond with Helena."
+  },
+  {
+    "number": 34,
+    "question": "Farewell, sweet playfellow refers to",
+    "options": {
+      "A": "Demetrius",
+      "B": "Hermia",
+      "C": "Helena",
+      "D": "Lysander"
+    },
+    "answer": "C",
+    "explanation": "Hermia bids farewell to Helena."
+  },
+  {
+    "number": 35,
+    "question": "The tone of the passage is",
+    "options": {
+      "A": "bitter",
+      "B": "comic",
+      "C": "satirical",
+      "D": "tragic"
+    },
+    "answer": "C",
+    "explanation": "The writer exposes human weaknesses through irony and subtle mockery, which is characteristic of satire."
+  },
+  {
+    "number": 36,
+    "question": "The attitude of the speaker to the subject is one of",
+    "options": {
+      "A": "admiration",
+      "B": "contempt",
+      "C": "indifference",
+      "D": "sympathy"
+    },
+    "answer": "D",
+    "explanation": "The speaker expresses understanding and emotional concern toward the subject."
+  },
+  {
+    "number": 37,
+    "question": "The extract is taken from a",
+    "options": {
+      "A": "comedy",
+      "B": "farce",
+      "C": "melodrama",
+      "D": "tragedy"
+    },
+    "answer": "A",
+    "explanation": "The humorous dialogue and light-hearted treatment of serious issues indicate comedy."
+  },
+  {
+    "number": 38,
+    "question": "The character’s speech reveals that he is",
+    "options": {
+      "A": "arrogant",
+      "B": "cowardly",
+      "C": "intelligent",
+      "D": "naive"
+    },
+    "answer": "C",
+    "explanation": "His choice of words and logical reasoning show intelligence."
+  },
+  {
+    "number": 39,
+    "question": "The dominant literary device in the passage is",
+    "options": {
+      "A": "irony",
+      "B": "metaphor",
+      "C": "personification",
+      "D": "simile"
+    },
+    "answer": "A",
+    "explanation": "The contrast between what is expected and what actually happens creates irony."
+  },
+  {
+    "number": 40,
+    "question": "The conflict in the passage is mainly",
+    "options": {
+      "A": "man against man",
+      "B": "man against nature",
+      "C": "man against society",
+      "D": "man against self"
+    },
+    "answer": "D",
+    "explanation": "The struggle occurs within the character’s thoughts and emotions."
+  },
+  {
+    "number": 41,
+    "question": "The setting of the passage is",
+    "options": {
+      "A": "a battlefield",
+      "B": "a courtroom",
+      "C": "a domestic environment",
+      "D": "a marketplace"
+    },
+    "answer": "C",
+    "explanation": "References to household activities and family interactions indicate a domestic setting."
+  },
+  {
+    "number": 42,
+    "question": "The theme of the passage is",
+    "options": {
+      "A": "betrayal",
+      "B": "greed",
+      "C": "love",
+      "D": "revenge"
+    },
+    "answer": "C",
+    "explanation": "The actions and emotions of the characters revolve around affection and emotional attachment."
+  },
+  {
+    "number": 43,
+    "question": "The phrase hard as iron is an example of",
+    "options": {
+      "A": "hyperbole",
+      "B": "metaphor",
+      "C": "personification",
+      "D": "simile"
+    },
+    "answer": "D",
+    "explanation": "The use of 'as' to compare two unlike things makes it a simile."
+  },
+  {
+    "number": 44,
+    "question": "The device used when an abstract idea is given human qualities is",
+    "options": {
+      "A": "apostrophe",
+      "B": "irony",
+      "C": "personification",
+      "D": "symbolism"
+    },
+    "answer": "C",
+    "explanation": "Personification attributes human characteristics to non-human or abstract ideas."
+  },
+  {
+    "number": 45,
+    "question": "The character who opposes the protagonist is the",
+    "options": {
+      "A": "anti-hero",
+      "B": "antagonist",
+      "C": "chorus",
+      "D": "foil"
+    },
+    "answer": "B",
+    "explanation": "An antagonist works against the protagonist in a literary work."
+  },
+  {
+    "number": 46,
+    "question": "The turning point in a dramatic work is the",
+    "options": {
+      "A": "climax",
+      "B": "denouement",
+      "C": "exposition",
+      "D": "resolution"
+    },
+    "answer": "A",
+    "explanation": "The climax marks the highest point of tension and action."
+  },
+  {
+    "number": 47,
+    "question": "The use of exaggerated statements for emphasis is known as",
+    "options": {
+      "A": "hyperbole",
+      "B": "irony",
+      "C": "litotes",
+      "D": "paradox"
+    },
+    "answer": "A",
+    "explanation": "Hyperbole involves deliberate exaggeration for effect."
+  },
+  {
+    "number": 48,
+    "question": "A short poem that expresses personal feelings is a",
+    "options": {
+      "A": "ballad",
+      "B": "epic",
+      "C": "lyric",
+      "D": "ode"
+    },
+    "answer": "C",
+    "explanation": "A lyric poem focuses on the poet’s emotions and thoughts."
+  },
+  {
+    "number": 49,
+    "question": "The repetition of initial consonant sounds is called",
+    "options": {
+      "A": "assonance",
+      "B": "alliteration",
+      "C": "consonance",
+      "D": "onomatopoeia"
+    },
+    "answer": "B",
+    "explanation": "Alliteration involves repeating consonant sounds at the beginning of words."
+  },
+  {
+    "number": 50,
+    "question": "The moral lesson conveyed by a literary work is known as its",
+    "options": {
+      "A": "message",
+      "B": "mood",
+      "C": "plot",
+      "D": "setting"
+    },
+    "answer": "A",
+    "explanation": "The message refers to the moral or lesson the writer intends to pass across."
+  }
+]

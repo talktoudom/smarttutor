@@ -1,0 +1,14 @@
+{
+  "subjects": {
+    "Math": ["2016", "2017", "2018", "2019", "2020"],
+    "English": ["2016", "2017"],
+    "Physics": ["2018", "2019"],
+    "Chemistry": ["2019", "2020"],
+    "Biology": [],
+    "Economics": [],
+    "Government": [],
+    "Literature": [],
+    "Accounting": []
+  },
+  "defaultYears": ["2016", "2017", "2018", "2019", "2020"]
+}

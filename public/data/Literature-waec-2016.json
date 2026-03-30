@@ -1,0 +1,392 @@
+[
+  {
+    "number": 1,
+    "question": "...... refers to the structure of a work of art.",
+    "options": {
+      "A": "Form",
+      "B": "Plot",
+      "C": "Setting",
+      "D": "Style"
+    },
+    "answer": "B",
+    "explanation": "Plot is the structural arrangement of a literary work."
+  },
+  {
+    "number": 2,
+    "question": "Conflict in a literary work begins to unfold with",
+    "options": {
+      "A": "Climax",
+      "B": "Episode",
+      "C": "Exposition",
+      "D": "Resolution"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 3,
+    "question": "The character assumed by the author in his writing is",
+    "options": {
+      "A": "Protagonist",
+      "B": "Chorus",
+      "C": "Persona",
+      "D": "Pseudonym"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "Oral literature is part of",
+    "options": {
+      "A": "Drama",
+      "B": "Folklore",
+      "C": "Poetry",
+      "D": "Music"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 5,
+    "question": "Poetry is written in",
+    "options": {
+      "A": "Chapters",
+      "B": "Paragraphs",
+      "C": "Scenes",
+      "D": "Lines"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 6,
+    "question": "Poetry is written in",
+    "options": {
+      "A": "Chapters",
+      "B": "Lines",
+      "C": "Paragraphs",
+      "D": "Scenes"
+    },
+    "answer": "B",
+    "explanation": "Poetry is written in lines and verses, unlike drama written in acts and scenes or prose written in chapters and paragraphs."
+  },
+  {
+    "number": 7,
+    "question": "The ....... produces comic relief in drama",
+    "options": {
+      "A": "Chorus",
+      "B": "Protagonist",
+      "C": "Antagonist",
+      "D": "Clown"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "A short play is also called a",
+    "options": {
+      "A": "Farce",
+      "B": "Novelette",
+      "C": "Playlet",
+      "D": "Slapstick"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 9,
+    "question": "The rhyme scheme of the stanza is",
+    "options": {
+      "A": "abab",
+      "B": "aaba",
+      "C": "abcc",
+      "D": "abbc"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 10,
+    "question": "The lines are iambic",
+    "options": {
+      "A": "Pentameter",
+      "B": "Trimeter",
+      "C": "Tetrameter",
+      "D": "Hexameter"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "The lines constitute",
+    "options": {
+      "A": "An epic",
+      "B": "A quatrain",
+      "C": "An ode",
+      "D": "A sestet"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 12,
+    "question": "“The sun smiled gently on the scene” illustrates",
+    "options": {
+      "A": "Paradox",
+      "B": "Euphemism",
+      "C": "Hyperbole",
+      "D": "Personification"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 13,
+    "question": "The major part of the Petrarchan sonnet is the",
+    "options": {
+      "A": "Quintet",
+      "B": "Sestet",
+      "C": "Tercet",
+      "D": "Octave"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 14,
+    "question": "A poem that celebrates an object, person or event is",
+    "options": {
+      "A": "A sonnet",
+      "B": "A dirge",
+      "C": "An ode",
+      "D": "A ballad"
+    },
+    "answer": "C",
+    "explanation": "An ode is a lyric poem written to celebrate or praise a person, object, or event."
+  },
+  {
+    "number": 15,
+    "question": "“That it will rain is not unlike” illustrates the use of",
+    "options": {
+      "A": "Irony",
+      "B": "Litotes",
+      "C": "Metaphor",
+      "D": "Metonymy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "An ...... is an indirect and usually unfavourable remark",
+    "options": {
+      "A": "Allusion",
+      "B": "Irony",
+      "C": "Aside",
+      "D": "Innuendo"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 17,
+    "question": "“Many hands make light work” illustrates the use of",
+    "options": {
+      "A": "Zeugma",
+      "B": "Hyperbole",
+      "C": "Metonymy",
+      "D": "Synecdoche"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 18,
+    "question": "Through ........ the ills of society are criticised with the objective of having them corrected",
+    "options": {
+      "A": "Dramatic irony",
+      "B": "Comic relief",
+      "C": "Satire",
+      "D": "Farce"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 19,
+    "question": "The dominant device used in the lines about the livid waters is",
+    "options": {
+      "A": "Simile",
+      "B": "Alliteration",
+      "C": "Assonance",
+      "D": "Personification"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 20,
+    "question": "The picture presented in the poem is one of",
+    "options": {
+      "A": "Quiet sea",
+      "B": "Dark sky",
+      "C": "Stormy weather",
+      "D": "Calm season"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 21,
+    "question": "The attitude of the writer towards the President is one of",
+    "options": {
+      "A": "Contempt",
+      "B": "Disdain",
+      "C": "Disinterest",
+      "D": "Approval"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "The prevailing atmosphere in the passage is",
+    "options": {
+      "A": "Tense",
+      "B": "Sad",
+      "C": "Cordial",
+      "D": "Warm"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 23,
+    "question": "“Plastered on each of their face like a death mask” illustrates",
+    "options": {
+      "A": "Alliteration and metaphor",
+      "B": "Simile and personification",
+      "C": "Personification and alliteration",
+      "D": "Metaphor and simile"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 24,
+    "question": "“Screaming anger” is an example of",
+    "options": {
+      "A": "Allusion",
+      "B": "Personification",
+      "C": "Simile",
+      "D": "Euphemism"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 25,
+    "question": "The last paragraph illustrates",
+    "options": {
+      "A": "Foreshadowing",
+      "B": "Pathos",
+      "C": "Bathos",
+      "D": "Climax"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 26,
+    "question": "The theme of the poem is",
+    "options": {
+      "A": "Indecision",
+      "B": "Separation",
+      "C": "Rejected love",
+      "D": "Requited love"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 27,
+    "question": "The speaker is",
+    "options": {
+      "A": "Decisive",
+      "B": "Frustrated",
+      "C": "Disappointed",
+      "D": "Angry"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "The dominant literary device used in the poem is",
+    "options": {
+      "A": "Paradox",
+      "B": "Parody",
+      "C": "Metaphor",
+      "D": "Oxymoron"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 29,
+    "question": "The mood of the poem is",
+    "options": {
+      "A": "Jubilant",
+      "B": "Sad",
+      "C": "Gloomy",
+      "D": "Romantic"
+    },
+    "answer": "D",
+    "explanation": "The poem conveys affection, love, and emotional warmth."
+  },
+  {
+    "number": 30,
+    "question": "The poem can be described as",
+    "options": {
+      "A": "An epitaph",
+      "B": "A lyric",
+      "C": "A lullaby",
+      "D": "An elegy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 31,
+    "question": "In William Shakespeare's *Othello*, the speaker of the passage is",
+    "options": {
+      "A": "Othello",
+      "B": "The Duke",
+      "C": "Brabantio",
+      "D": "Iago"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 32,
+    "question": "The speaker is addressing",
+    "options": {
+      "A": "Cassio",
+      "B": "Brabantio",
+      "C": "Roderigo",
+      "D": "Othello"
+    },
+    "answer": "D",
+    "explanation": "Brabantio is addressing Othello concerning his daughter."
+  },
+  {
+    "number": 33,
+    "question": "“Sooty bosom” is a metaphor for",
+    "options": {
+      "A": "A black coat",
+      "B": "Othello",
+      "C": "A breastplate",
+      "D": "Iago"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 34,
+    "question": "“Run from her guardage” refers to",
+    "options": {
+      "A": "Emilia",
+      "B": "Desdemona",
+      "C": "Bianca",
+      "D": "Cassio's mistress"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "The setting of the scene is",
+    "options": {
+      "A": "Another street outside the Sagittary",
+      "B": "A council chamber",
+      "C": "A seaport in Cyprus",
+      "D": "The citadel"
+    },
+    "answer": "B"
+  }
+]

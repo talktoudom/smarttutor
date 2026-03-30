@@ -1,0 +1,469 @@
+[
+  {
+    "number": 1,
+    "question": "When total utility is at maximum, then marginal utility is",
+    "options": {
+      "A": "decreasing",
+      "B": "increasing",
+      "C": "maximum",
+      "D": "negative",
+      "E": "zero"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 2,
+    "question": "The following are the main problems of distribution of essential commodities in Nigeria EXCEPT",
+    "options": {
+      "A": "excessive demand",
+      "B": "hoarding of goods",
+      "C": "long chain of distribution",
+      "D": "poor storage facilities",
+      "E": "poor transportation network"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 3,
+    "question": "The introduction of money into the economy has helped to resolve the following problems EXCEPT",
+    "options": {
+      "A": "accessibility of needs",
+      "B": "availability of goods",
+      "C": "coincidence of wants",
+      "D": "making deferred payments",
+      "E": "measure and store of value"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 4,
+    "question": "The types of unemployment that evolved the use of machines to replaces human labour is known as",
+    "options": {
+      "A": "cyclical unemployment",
+      "B": "frictional unemployment",
+      "C": "seasonal unemployment",
+      "D": "structural unemployment",
+      "E": "technological unemployment"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 5,
+    "question": "To an individual, the term cost will include expenditure on the following EXCEPT",
+    "options": {
+      "A": "clothing",
+      "B": "Entertainment",
+      "C": "housing",
+      "D": "payment of school fees",
+      "E": "settling national debts"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 6,
+    "question": "The assumptions of the principles of comparative cost advantage is based on I. Absence of Trade Restrictions II. No transport costs III. Constant technology",
+    "options": {
+      "A": "II & III only",
+      "B": "I & II only",
+      "C": "I, II & III only",
+      "D": "II only",
+      "E": "III only"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 7,
+    "question": "When a change in the demand for commodity A leads to a change in demand for commodity B in the same direction, demand for A & B is",
+    "options": {
+      "A": "competitive demand",
+      "B": "complementary demand",
+      "C": "composite demand",
+      "D": "independent demand"
+    },
+    "answer": "B",
+    "explanation": "Complementary demand occurs when the demand for a particular product leads to the demand for a related but different product. It is also known as joint demand. For instance, the demand for computer systems would lead to a corresponding demand for software because computers cannot function without software. When there is a change in the prices of computers, it will also affect the prices of software."
+  },
+  {
+    "number": 8,
+    "question": "In a socialist economic system, decisions relating to the fundamental economic problems are taken by",
+    "options": {
+      "A": "academicians",
+      "B": "government",
+      "C": "individuals",
+      "D": "judiciary",
+      "E": "manufacturers"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 9,
+    "question": "The most generally accepted definition of Economics was given by",
+    "options": {
+      "A": "Adam Smith",
+      "B": "David Ricardo",
+      "C": "Lord Robinson",
+      "D": "Thomas Mathus",
+      "E": "Sam Aluko"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "Which of the following is true about average cost?",
+    "options": {
+      "A": "Fixed cost/quantity",
+      "B": "Marginal + Fixed cost",
+      "C": "Quantity × Fixed cost",
+      "D": "Total cost/quantity",
+      "E": "Total cost - fixed cost Quantity"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 11,
+    "question": "Individuals who buy new shares in anticipation of reselling at higher prices in the stock exchange market are called",
+    "options": {
+      "A": "bears",
+      "B": "brokers",
+      "C": "bulls",
+      "D": "jobbers",
+      "E": "stags"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "The excess profit made by a firm in a competitive market situation in the short-term is known as",
+    "options": {
+      "A": "break even",
+      "B": "marginal profit",
+      "C": "net profit",
+      "D": "normal profit",
+      "E": "super normal profit"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 13,
+    "question": "The amount of money required for the day-to-day running of a business is known as",
+    "options": {
+      "A": "economics capital",
+      "B": "fixed capital",
+      "C": "paid- up capital",
+      "D": "reserve capital",
+      "E": "working capital"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 14,
+    "question": "Which of the following is NOT a factor to be considered in siting an industry in a particular area?",
+    "options": {
+      "A": "access to raw material",
+      "B": "availability of recreational facilities",
+      "C": "market",
+      "D": "sources of power",
+      "E": "transport facilities"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "Arrangement of wants in order of importance is brought about by",
+    "options": {
+      "A": "excess supply of goods",
+      "B": "interest in doing so",
+      "C": "scarcity of resources",
+      "D": "opportunity cost",
+      "E": "limited wants"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 16,
+    "question": "The decision of whether to use labour or capital intensive techniques in production process is a problem of",
+    "options": {
+      "A": "for whom to produce",
+      "B": "how to produce",
+      "C": "resource allocation",
+      "D": "what to produce",
+      "E": "when to produce"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 17,
+    "question": "The desire to hold cash balances in order to meet expenditures which arises due to unforeseen circumstances is",
+    "options": {
+      "A": "motive",
+      "B": "aim",
+      "C": "determination",
+      "D": "self discipline",
+      "E": "none of the above"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 18,
+    "question": "The indices used to measure the cost of living is",
+    "options": {
+      "A": "consumption expenditure",
+      "B": "national income",
+      "C": "per capital income",
+      "D": "price index",
+      "E": "savings and investment"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "In Economics, want means…………aspiration",
+    "options": {
+      "A": "endless",
+      "B": "qualitative",
+      "C": "quantifiable",
+      "D": "satisfied"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 20,
+    "question": "Which of the following will NOT be a barrier to international trade?",
+    "options": {
+      "A": "Communication hindrances",
+      "B": "Easy conversion of currencies",
+      "C": "Geographical locations",
+      "D": "Ideological differences",
+      "E": "Imposition of duties and quotas"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "Excise duties are taxes levied on",
+    "options": {
+      "A": "goods coming into the country",
+      "B": "goods going out of the country",
+      "C": "industrial incomes",
+      "D": "locally manufactured goods",
+      "E": "selected consumer durable"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 22,
+    "question": "The main differences between money market and capital market is that money markets",
+    "options": {
+      "A": "acts as advisers to investor while capital markets teleguides",
+      "B": "are owned by individuals, while capital markets are owned by government",
+      "C": "accepts collateral, while capital markets does not accept such",
+      "D": "accepts funds while capital markets disburse fun to investors",
+      "E": "provide short term loans, while capital markets provide long-term loans"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 23,
+    "question": "Which of the following is NOT a function of the wholesaler in the distributive channel?",
+    "options": {
+      "A": "Bulk breaking",
+      "B": "Direct contact with end users",
+      "C": "Feedback information to manufacturers",
+      "D": "Public relations and advertising of products",
+      "E": "Storage facilities for finished products"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 24,
+    "question": "A business organization set up for the mutual benefits of member with similar interest is known as",
+    "options": {
+      "A": "cooperative society",
+      "B": "partnership",
+      "C": "private limited company",
+      "D": "public corporation",
+      "E": "public limited company"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "A development planning which takes a long range view of the economy and covers a period of 10-20 years is regarded as",
+    "options": {
+      "A": "comprehensive planning",
+      "B": "indicative planning",
+      "C": "perspective planning",
+      "D": "regional planning",
+      "E": "sectors planning"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 26,
+    "question": "When Elasticity of Demand is greater than one, the demand is",
+    "options": {
+      "A": "perfectly elastic",
+      "B": "unitary elastic",
+      "C": "zero elastic",
+      "D": "inelastic",
+      "E": "elastic"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 27,
+    "question": "An inflation which occurs as a result of increase in production cost is known as",
+    "options": {
+      "A": "cost-push inflation",
+      "B": "creeping inflation",
+      "C": "demand-pull inflation",
+      "D": "hyper-inflation",
+      "E": "runaway inflation"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "A one-man business is controlled by",
+    "options": {
+      "A": "an active partner",
+      "B": "board of trustees",
+      "C": "board of directors",
+      "D": "dormant partner",
+      "E": "the owner"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 29,
+    "question": "A firm with a total of 54 employees produced 108 tonnes of toilet tissues in 3months. What is the average production per employee?",
+    "options": {
+      "A": "0.02 tonnes",
+      "B": "0.2 tonnes",
+      "C": "2 tonnes",
+      "D": "20 tonnes",
+      "E": "200 tonnes"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 30,
+    "question": "All the following are the objectives of economic planning EXCEPT to",
+    "options": {
+      "A": "reduce the rate of inflation and achieve stable value for the naira",
+      "B": "encourage inflow of public and private capital",
+      "C": "evolve a sequential political transition and enthronement of popular government",
+      "D": "reduce economic dependence on foreign nations",
+      "E": "achieve full employment"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 31,
+    "question": "Points outside the production possibility curves shows",
+    "options": {
+      "A": "unequal allocation of resources among factors",
+      "B": "capital production level",
+      "C": "under utilization of resources",
+      "D": "unattainable production level",
+      "E": "effective consummation of resources"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 32,
+    "question": "Which of the following factors will NOT affect supply of maize in Nigeria?",
+    "options": {
+      "A": "Extension services to farmers",
+      "B": "Improve technology",
+      "C": "Price of maize",
+      "D": "Quantity of wheat produced",
+      "E": "Weather and climatic condition"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 33,
+    "question": "The unit of satisfaction dived from the consumption of an additional unit of a commodity is known as",
+    "options": {
+      "A": "average utility",
+      "B": "marginal cost",
+      "C": "marginal product",
+      "D": "marginal utility",
+      "E": "total utility"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 34,
+    "question": "Which of the following is NOT a problem of population census in Nigeria?",
+    "options": {
+      "A": "inadequate transportation",
+      "B": "High birth rate",
+      "C": "High cost",
+      "D": "Mass illiteracy",
+      "E": "Political interest"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 35,
+    "question": "A negative effect of the discovery of petroleum on the Nigerian economy is",
+    "options": {
+      "A": "conversion of the economy into a mono product type",
+      "B": "development of infrastructures",
+      "C": "encouragement of international recognition",
+      "D": "provision of job opportunities",
+      "E": "rapid industrialization"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "Demand for labour depends on the following factors EXCEPT",
+    "options": {
+      "A": "number of industries/enterprises",
+      "B": "nature of industries/business enterprises",
+      "C": "price of labour",
+      "D": "demand for labour output and prices",
+      "E": "the period of training"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 37,
+    "question": "The main industrial cities in Nigeria are",
+    "options": {
+      "A": "Ikeja, Kano, Onitsha and Port-Harcourt",
+      "B": "Kaduna, Dutse, Ogbomoso a Calabar",
+      "C": "Kano, Ilesa, Vadeikya and Afikpo",
+      "D": "Maiduguri, Ikote Ekiti, Moniya and Akungba",
+      "E": "Mokwa, Ijebu-ode, Warri and Gummel"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 38,
+    "question": "The basic economics problem of what to produce arises as a result of",
+    "options": {
+      "A": "competing demands for scarce resources",
+      "B": "excessive supply",
+      "C": "the availability of too many experts",
+      "D": "the failure of the price system",
+      "E": "the reduction of poverty"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 39,
+    "question": "In international trade, when payments of a country are higher than the receipts, then the balance of payment is",
+    "options": {
+      "A": "favourable",
+      "B": "in equilibrium",
+      "C": "perfect",
+      "D": "unfavourable",
+      "E": "uniform"
+    },
+    "answer": "D"
+  }
+]

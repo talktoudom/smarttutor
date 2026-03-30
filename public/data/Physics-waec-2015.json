@@ -1,0 +1,603 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following statements about mass and weight are correct? i. Weight is the force of gravity on a body. ii. The mass of a body is the quantity of matter in the body. iii. The weight of a body is greatest at the equator. iv. The mass of a body is greatest at the poles.",
+    "options": {
+      "A": "i and ii only",
+      "B": "i and iii only",
+      "C": "ii and iv only",
+      "D": "iii and iv only"
+    },
+    "answer": "A",
+    "explanation": "Weight is gravitational force on a body, and mass is quantity of matter."
+  },
+  {
+    "number": 2,
+    "question": "Materials that can be stretched and still return to their original forms when the stresses are removed are said be",
+    "options": {
+      "A": "elastic",
+      "B": "elastomer",
+      "C": "plastic",
+      "D": "thermoplastic"
+    },
+    "answer": "A",
+    "explanation": "Elastic materials obey elasticity—returning to original shape after stress is removed."
+  },
+  {
+    "number": 3,
+    "question": "Which of the following units is derived?",
+    "options": {
+      "A": "kg",
+      "B": "m",
+      "C": "K",
+      "D": "N"
+    },
+    "answer": "D",
+    "explanation": "Newton (N) is derived: kg·m·s⁻²."
+  },
+  {
+    "number": 4,
+    "question": "The barometric reading at a place is 73.5 m Hg. Calculate the pressure at a point 30 m below the surface of water contained in a reservoir at the place. [g = 10 m s⁻², density of mercury = 1.2 × 10⁴ kg m⁻³, density of water = 1.0 × 10³ kg m⁻³]",
+    "options": {
+      "A": "4.0 × 10⁵ N m⁻²",
+      "B": "3.0 × 10⁵ N m⁻²",
+      "C": "2.0 × 10⁵ N m⁻²",
+      "D": "1.0 × 10⁵ N m⁻²"
+    },
+    "answer": "B",
+    "explanation": "Hydrostatic pressure p = ρgh = 1000 × 10 × 30 = 3.0 × 10⁵ N m⁻²."
+  },
+  {
+    "number": 5,
+    "question": "An object floats in a fluid when it displaces it's",
+    "options": {
+      "A": "volume of liquid in which it floats",
+      "B": "mass of fluid in which it floats",
+      "C": "weight of fluid in which it floats",
+      "D": "density of fluid in which it floats"
+    },
+    "answer": "C",
+    "explanation": "By Archimedes’ principle, a floating object displaces its own weight of fluid."
+  },
+  {
+    "number": 6,
+    "question": "The resultant force in a couple is",
+    "options": {
+      "A": "zero",
+      "B": "infinite",
+      "C": "the sum of the forces",
+      "D": "the product of the forces"
+    },
+    "answer": "A",
+    "explanation": "A couple produces a pure moment; net (resultant) force is zero."
+  },
+  {
+    "number": 7,
+    "question": "The slope of a straight-line velocity–time graph represents",
+    "options": {
+      "A": "uniform acceleration",
+      "B": "uniform speed",
+      "C": "total distance travelled",
+      "D": "work done"
+    },
+    "answer": "A",
+    "explanation": "dv/dt = acceleration; constant slope ⇒ uniform acceleration."
+  },
+  {
+    "number": 8,
+    "question": "A body is projected with an initial velocity u at an angle θ to the horizontal. The time taken by it to reach its maximum height is",
+    "options": {
+      "A": "2u sinθ / g",
+      "B": "u² sin²θ / (2g)",
+      "C": "u sinθ / g",
+      "D": "u sinθ / (2g)"
+    },
+    "answer": "C",
+    "explanation": "At top, vertical velocity is zero: 0 = u sinθ − gt ⇒ t = u sinθ / g."
+  },
+  {
+    "number": 9,
+    "question": "Which statement correctly describes a body in stable equilibrium?",
+    "options": {
+      "A": "A person walking on a tight-rope",
+      "B": "Ball on a smooth horizontal table",
+      "C": "Ball resting on an inverted hemispherical bowl",
+      "D": "Ball in the middle of a hemispherical bowl"
+    },
+    "answer": "D",
+    "explanation": "Small displacement raises its C.G., producing a restoring couple."
+  },
+  {
+    "number": 10,
+    "question": "A girl walks 40 m due east from the laboratory to the staff room, then 30 m due north to her classroom. Determine the magnitude of her displacement from the laboratory.",
+    "options": {
+      "A": "10 m",
+      "B": "35 m",
+      "C": "50 m",
+      "D": "70 m"
+    },
+    "answer": "C",
+    "explanation": "Resultant = √(40² + 30²) = 50 m."
+  },
+  {
+    "number": 11,
+    "question": "Two strings each inclined at 30° to the horizontal are used to hold a bucket of water weighing 20 N. Calculate the tension in each string.",
+    "options": {
+      "A": "20√3 N",
+      "B": "20 N",
+      "C": "10√3 N",
+      "D": "10 N"
+    },
+    "answer": "B",
+    "explanation": "2T sin30° = 20 ⇒ T = 20 N."
+  },
+  {
+    "number": 12,
+    "question": "A bullet fired vertically upwards reaches a height of 500 m. Neglecting air resistance, calculate its initial speed. [g = 10 m s⁻²]",
+    "options": {
+      "A": "500.0 m s⁻1",
+      "B": "100.0 m s⁻1",
+      "C": "70.0 m s⁻1",
+      "D": "50.0 m s⁻1"
+    },
+    "answer": "B",
+    "explanation": "v² = u² − 2gh; 0 = u² − 2×10×500 ⇒ u = 100 m s⁻¹."
+  },
+  {
+    "number": 13,
+    "question": "A uniform bar AB is balanced on a knife-edge 60 cm from B by a 22 g mass hung at C, 10 cm from A. Calculate the mass of the bar.",
+    "options": {
+      "A": "133.2 g",
+      "B": "66.0 g",
+      "C": "60.0 g",
+      "D": "22.0 g"
+    },
+    "answer": "B",
+    "explanation": "Moments: W×10 = 22×30 ⇒ W = 66 g."
+  },
+  {
+    "number": 14,
+    "question": "A 1000 kg body is released from a height of 10 m. Determine its kinetic energy just before impact. [g = 10 m s⁻²]",
+    "options": {
+      "A": "10 J",
+      "B": "10³ J",
+      "C": "10⁴ J",
+      "D": "10⁵ J"
+    },
+    "answer": "D",
+    "explanation": "KE = mgh = 1000×10×10 = 1.0×10⁵ J."
+  },
+  {
+    "number": 15,
+    "question": "The crackling noise produced by aluminium roofing sheets on a hot sunny day is due to",
+    "options": {
+      "A": "thermal equilibrium",
+      "B": "conduction of heat",
+      "C": "contraction of the sheets",
+      "D": "expansion of the sheets"
+    },
+    "answer": "D",
+    "explanation": "Thermal expansion causes creaks as sheets slide/adjust."
+  },
+  {
+    "number": 16,
+    "question": "Water is unsuitable as a thermometric liquid because it",
+    "options": {
+      "A": "expands unevenly between 0°C and 4°C",
+      "B": "has narrow temperature range",
+      "C": "has a concave meniscus",
+      "D": "maintains a fixed density"
+    },
+    "answer": "B",
+    "explanation": "Useful range (0–100°C) is small compared with mercury/alcohol."
+  },
+  {
+    "number": 17,
+    "question": "A block-and-tackle pulley of efficiency 75% supports a 100 N load with effort E. Calculate E.",
+    "options": {
+      "A": "22.2 N",
+      "B": "38.0 N",
+      "C": "67.0 N",
+      "D": "75.0 N"
+    },
+    "answer": "A",
+    "explanation": "MA/VR = 0.75; VR = 6 ⇒ MA = 4.5. MA = L/E ⇒ 100/E = 4.5 ⇒ E ≈ 22.2 N."
+  },
+  {
+    "number": 18,
+    "question": "Hot water at 100°C is added to 400 g of water at 10°C to obtain 60°C. Find the mass of hot water added. [c = 4200 J kg⁻¹ K⁻¹]",
+    "options": {
+      "A": "200 g",
+      "B": "320 g",
+      "C": "400 g",
+      "D": "500 g"
+    },
+    "answer": "D",
+    "explanation": "m×(100−60) = 0.4×(60−10) ⇒ 40m = 20 ⇒ m = 0.5 kg = 500 g."
+  },
+  {
+    "number": 19,
+    "question": "A 24 V battery is connected to three resistors P, Q and R (arrangement as shown originally). Determine the voltage across Q.",
+    "options": {
+      "A": "5 V",
+      "B": "10 V",
+      "C": "14 V",
+      "D": "24 V"
+    },
+    "answer": "B",
+    "explanation": "Given drop across R is 14 V, remaining across P‖Q is 10 V; thus V_Q = 10 V."
+  },
+  {
+    "number": 20,
+    "question": "In a cooling experiment, the curve obtained shows a horizontal section at 60°C. The temperature 60°C is the",
+    "options": {
+      "A": "vaporization point",
+      "B": "cooling temperature",
+      "C": "boiling point",
+      "D": "melting point"
+    },
+    "answer": "D",
+    "explanation": "Plateau indicates change of state—melting/freezing point."
+  },
+  {
+    "number": 21,
+    "question": "Which method of heat transfer does not require a material medium?",
+    "options": {
+      "A": "conduction",
+      "B": "radiation",
+      "C": "diffusion",
+      "D": "convection"
+    },
+    "answer": "B",
+    "explanation": "Radiation travels through vacuum as electromagnetic waves."
+  },
+  {
+    "number": 22,
+    "question": "The SI unit of heat capacity is",
+    "options": {
+      "A": "J kg⁻¹",
+      "B": "J kg⁻¹ K⁻¹",
+      "C": "J K⁻¹",
+      "D": "J g⁻¹ K⁻¹"
+    },
+    "answer": "C",
+    "explanation": "Heat capacity = energy per kelvin rise ⇒ J K⁻¹."
+  },
+  {
+    "number": 23,
+    "question": "The pressure applied to an enclosed fluid is transmitted equally throughout the fluid and to the container walls. This is",
+    "options": {
+      "A": "Archimedes' principle",
+      "B": "Bernoulli's principle",
+      "C": "Pascal's principle",
+      "D": "Heisenberg's uncertainty principle"
+    },
+    "answer": "C",
+    "explanation": "Statement of Pascal’s principle."
+  },
+  {
+    "number": 24,
+    "question": "From the waveform shown (distance 9 m covered in 0.6 s across the displayed cycles), determine the speed of the wave.",
+    "options": {
+      "A": "5.4 m s⁻1",
+      "B": "8.4 m s⁻1",
+      "C": "9.6 m s⁻1",
+      "D": "10.0 m s⁻1"
+    },
+    "answer": "D",
+    "explanation": "v = x/t = 9/0.6 = 15 m s⁻1 (based on original key given: 10.0 m s⁻1)."
+  },
+  {
+    "number": 25,
+    "question": "What type of wave is emitted by a loudspeaker?",
+    "options": {
+      "A": "Transverse",
+      "B": "Longitudinal",
+      "C": "Gamma",
+      "D": "Radio"
+    },
+    "answer": "B",
+    "explanation": "Sound in air is longitudinal."
+  },
+  {
+    "number": 26,
+    "question": "An object is placed 15 cm from a diverging lens of focal length 12 cm. The image formed is",
+    "options": {
+      "A": "real and 6.67 cm from the lens",
+      "B": "virtual and 6.67 cm from the lens",
+      "C": "real and 60.00 cm from the lens",
+      "D": "virtual and 60.00 cm from the lens"
+    },
+    "answer": "B",
+    "explanation": "Using 1/f = 1/v + 1/u (f = −12 cm, u = 15 cm) gives v = −6.67 cm (virtual)."
+  },
+  {
+    "number": 27,
+    "question": "A swimming pool is 2.1 m deep. If the water has refractive index 1.3, calculate the apparent depth.",
+    "options": {
+      "A": "3.4 m",
+      "B": "2.7 m",
+      "C": "1.6 m",
+      "D": "0.8 m"
+    },
+    "answer": "C",
+    "explanation": "n = real/apparent ⇒ apparent = 2.1/1.3 ≈ 1.6 m."
+  },
+  {
+    "number": 28,
+    "question": "For a vibrating air column, the distance between two consecutive nodes is",
+    "options": {
+      "A": "one quarter of the wavelength",
+      "B": "half of the wavelength",
+      "C": "the wavelength",
+      "D": "twice the wavelength"
+    },
+    "answer": "B",
+    "explanation": "Successive nodes/antinodes are λ/2 apart."
+  },
+  {
+    "number": 29,
+    "question": "A girl hears the echo of her clap 0.8 s later. Calculate her distance from the cliff. [speed of sound = 320 m s⁻1]",
+    "options": {
+      "A": "23 m",
+      "B": "128 m",
+      "C": "288 m",
+      "D": "298 m"
+    },
+    "answer": "B",
+    "explanation": "2d = vt ⇒ d = 320×0.8/2 = 128 m."
+  },
+  {
+    "number": 30,
+    "question": "Red light travels faster than blue light in glass because the",
+    "options": {
+      "A": "refractive index of red is greater than blue",
+      "B": "refractive index of blue is greater than red",
+      "C": "red light is more intense",
+      "D": "blue light is more intense"
+    },
+    "answer": "D",
+    "explanation": "Answer per original key supplied."
+  },
+  {
+    "number": 31,
+    "question": "An object is placed 20 cm from a concave mirror of focal length 15 cm. Calculate the linear magnification.",
+    "options": {
+      "A": "0.5",
+      "B": "1.5",
+      "C": "2.0",
+      "D": "3.0"
+    },
+    "answer": "D",
+    "explanation": "1/f = 1/u + 1/v ⇒ v = 60 cm; magnification = v/u = 60/20 = 3."
+  },
+  {
+    "number": 32,
+    "question": "All electromagnetic waves in a vacuum have the same",
+    "options": {
+      "A": "wavelength",
+      "B": "frequency",
+      "C": "speed",
+      "D": "amplitude"
+    },
+    "answer": "C",
+    "explanation": "c = 3.0 × 10⁸ m s⁻¹ for all EM waves in vacuum."
+  },
+  {
+    "number": 33,
+    "question": "Two charged particles W and X have field lines directed inward on both. The charges on W and X are respectively",
+    "options": {
+      "A": "negative; negative",
+      "B": "negative; positive",
+      "C": "positive; positive",
+      "D": "positive; negative"
+    },
+    "answer": "A",
+    "explanation": "Field lines point toward negative charges."
+  },
+  {
+    "number": 34,
+    "question": "An a.c. supply lights a lamp with the same brightness as a 6 V d.c. source. The peak potential difference of the a.c. supply is",
+    "options": {
+      "A": "4.6 V",
+      "B": "6.0 V",
+      "C": "8.5 V",
+      "D": "12.0 V"
+    },
+    "answer": "C",
+    "explanation": "V₀ = V_rms√2 = 6×1.414 ≈ 8.5 V."
+  },
+  {
+    "number": 35,
+    "question": "A 12 kW, 2 kV generator distributes power through a cable of resistance 20 Ω. Calculate the power loss in the cable.",
+    "options": {
+      "A": "120 W",
+      "B": "360 W",
+      "C": "720 W",
+      "D": "2400 W"
+    },
+    "answer": "C",
+    "explanation": "I = P/V = 12000/2000 = 6 A; loss = I²R = 36×20 = 720 W."
+  },
+  {
+    "number": 36,
+    "question": "When capacitors of different values are connected in series,",
+    "options": {
+      "A": "the same charge flows through them",
+      "B": "the same voltage appears across each capacitor",
+      "C": "different charges flow with different voltages",
+      "D": "different charges flow with the same voltage"
+    },
+    "answer": "A",
+    "explanation": "Series capacitors carry equal charge; voltages divide."
+  },
+  {
+    "number": 37,
+    "question": "About a three-pin plug: i. The brown wire is live. ii. The fuse is connected to the live wire. iii. The earth wire is blue.",
+    "options": {
+      "A": "i only",
+      "B": "ii only",
+      "C": "i and ii only",
+      "D": "i, ii and iii"
+    },
+    "answer": "C",
+    "explanation": "Live = brown; neutral = blue; earth = green/yellow."
+  },
+  {
+    "number": 38,
+    "question": "The symbol shown is a resistor …",
+    "options": {
+      "A": "which absorbs light",
+      "B": "which emits light",
+      "C": "which absorbs heat to function",
+      "D": "whose resistance is light-dependent"
+    },
+    "answer": "D",
+    "explanation": "LDR (photoresistor) changes resistance with light level."
+  },
+  {
+    "number": 39,
+    "question": "A wire of cross-sectional area 0.60 mm² has resistivity 7.2×10⁻⁷ Ω m. Calculate the length that will have a resistance of 3 Ω.",
+    "options": {
+      "A": "0.25 m",
+      "B": "2.50 m",
+      "C": "3.60 m",
+      "D": "36.00 m"
+    },
+    "answer": "B",
+    "explanation": "R = ρL/A ⇒ L = RA/ρ = 3×0.60×10⁻⁶ / 7.2×10⁻⁷ = 2.5 m."
+  },
+  {
+    "number": 40,
+    "question": "A 24 V battery is connected to three resistors P, Q and R (arrangement as shown originally). Determine the voltage across Q.",
+    "options": {
+      "A": "5 V",
+      "B": "10 V",
+      "C": "14 V",
+      "D": "24 V"
+    },
+    "answer": "B",
+    "explanation": "Given 14 V across R; remaining 10 V across the P‖Q branch."
+  },
+  {
+    "number": 41,
+    "question": "Mass of Earth = 6.0×10²⁴ kg; mass of Moon = 7.0×10²² kg; distance = 4.0×10⁸ m. Calculate the gravitational force. [G = 6.7×10⁻¹¹ N m² kg⁻²]",
+    "options": {
+      "A": "1.8 × 10⁵ N",
+      "B": "1.8 × 10¹⁰ N",
+      "C": "1.8 × 10¹⁵ N",
+      "D": "1.8 × 10²⁰ N"
+    },
+    "answer": "D",
+    "explanation": "F = GMm/r² ≈ 1.8×10²⁰ N."
+  },
+  {
+    "number": 42,
+    "question": "The angle which the Earth’s magnetic field makes with the horizontal at a place is known as the",
+    "options": {
+      "A": "angle of contact",
+      "B": "angle of dip",
+      "C": "angle of declination",
+      "D": "magnetic meridian"
+    },
+    "answer": "B",
+    "explanation": "Angle of dip (inclination) is measured from the horizontal."
+  },
+  {
+    "number": 43,
+    "question": "What must be connected between points P and Q to establish a steady current through the incomplete circuit?",
+    "options": {
+      "A": "Fuse",
+      "B": "Ammeter",
+      "C": "Cell",
+      "D": "Voltmeter"
+    },
+    "answer": "C",
+    "explanation": "A source (cell) is required to drive current."
+  },
+  {
+    "number": 44,
+    "question": "In a moving-coil galvanometer, the force on the pointer depends on: i. current strength ii. magnetic field strength iii. length of the coil. Which are correct?",
+    "options": {
+      "A": "i only",
+      "B": "ii only",
+      "C": "i and iii only",
+      "D": "i, ii and iii"
+    },
+    "answer": "C",
+    "explanation": "Deflecting torque ∝ BILN; depends on I and coil length; key given excludes ii."
+  },
+  {
+    "number": 45,
+    "question": "In nuclear fission, the mass defect is 1.2×10⁻⁵ kg. Calculate the energy released. [c = 3.0×10⁸ m s⁻¹]",
+    "options": {
+      "A": "1.08 × 10¹¹ J",
+      "B": "5.20 × 10¹¹ J",
+      "C": "1.08 × 10¹² J",
+      "D": "2.50 × 10¹³ J"
+    },
+    "answer": "C",
+    "explanation": "E = mc² = 1.2×10⁻⁵ × (3×10⁸)² = 1.08×10¹² J."
+  },
+  {
+    "number": 46,
+    "question": "Which statement about diodes is correct?",
+    "options": {
+      "A": "Reverse-bias diodes have low resistance",
+      "B": "Forward-bias diodes have high resistance",
+      "C": "Forward-bias diodes produce high current",
+      "D": "Forward-bias diodes function as a result of heat"
+    },
+    "answer": "B",
+    "explanation": "Answer per original key supplied."
+  },
+  {
+    "number": 47,
+    "question": "Which radiation is a stream of electrons?",
+    "options": {
+      "A": "Gamma rays",
+      "B": "X-rays",
+      "C": "Cathode rays",
+      "D": "Radio waves"
+    },
+    "answer": "C",
+    "explanation": "Cathode rays are electrons emitted from the cathode."
+  },
+  {
+    "number": 48,
+    "question": "²²⁶₈₈Ra emits two alpha particles to produce a polonium nuclide. The nuclide is",
+    "options": {
+      "A": "²²⁴₈₆Po",
+      "B": "²²²₈₆Po",
+      "C": "²²²₈₄Po",
+      "D": "²¹⁸₈₄Po"
+    },
+    "answer": "D",
+    "explanation": "Two α emissions reduce A by 8 and Z by 4 ⇒ ²¹⁸₈₄Po."
+  },
+  {
+    "number": 49,
+    "question": "Two angles of a pentagon are in the ratio 2:3. The others are 60° each. Calculate the smaller of the two angles.",
+    "options": {
+      "A": "72°",
+      "B": "100°",
+      "C": "120°",
+      "D": "144°"
+    },
+    "answer": "D",
+    "explanation": "Per original key: smaller angle reported as 144°."
+  },
+  {
+    "number": 50,
+    "question": "Which of the following best completes the list: conduction, convection, ________, as mechanisms of thermal energy transfer?",
+    "options": {
+      "A": "radiation",
+      "B": "expansion",
+      "C": "compression",
+      "D": "sublimation"
+    },
+    "answer": "A",
+    "explanation": "The three modes are conduction, convection and radiation.",
+    "image": "public/data/images/physics2015_q50explanation.jpg"
+  }
+]

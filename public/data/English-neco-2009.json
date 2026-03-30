@@ -1,0 +1,434 @@
+[
+  {
+    "number": 1,
+    "question": "Sola ran_________",
+    "options": {
+      "A": "round the town twice before supper",
+      "B": "round the town before supper twice",
+      "C": "round twice the town before supper",
+      "D": "the town found before supper twice",
+      "E": "twice round town before the supper"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 2,
+    "question": "The Lagos Trade Fair________ annually.",
+    "options": {
+      "A": "are held",
+      "B": "is held",
+      "C": "is holding",
+      "D": "may be holding",
+      "E": "was held"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 3,
+    "question": "He promised to do the work in no time. This means he would do the work__________",
+    "options": {
+      "A": "anytime",
+      "B": "later",
+      "C": "now",
+      "D": "sometime",
+      "E": "very quickly"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 4,
+    "question": "The house is going under the hammer. This means the house is being___________",
+    "options": {
+      "A": "constructed",
+      "B": "demolished",
+      "C": "renovated",
+      "D": "repaired",
+      "E": "sold"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 5,
+    "question": "The Senate President was impeached for being too compromising with the executive and will replace him with a more official.",
+    "options": {
+      "A": "intransigent",
+      "B": "knowledgeable",
+      "C": "popular",
+      "D": "resourceful",
+      "E": "rigid"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 6,
+    "question": "Evelyn believed in a pragmatic approach, whereas Tina’s approach is ..........",
+    "options": {
+      "A": "methodical",
+      "B": "original",
+      "C": "philosophical",
+      "D": "theoretical",
+      "E": "unorthodox"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 7,
+    "question": "John’s father has just bought a______________ car.",
+    "options": {
+      "A": "brand new blue Japanese sports",
+      "B": "brand new Japanese blue sea",
+      "C": "brand new sports Japanese blue",
+      "D": "new brand blue sports Japanese",
+      "E": "new brand Japanese blue sports"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 8,
+    "question": "Faruk _______ down while running the marathon.",
+    "options": {
+      "A": "pushed",
+      "B": "was pushed",
+      "C": "was pushing",
+      "D": "was to be pushed",
+      "E": "will have been pushed"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 9,
+    "question": "Its high time we____________ discriminating against one another.",
+    "options": {
+      "A": "are stopping",
+      "B": "are to stop",
+      "C": "had stopped",
+      "D": "stopped",
+      "E": "stops"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 10,
+    "question": "The recent policy of the Central Bank about introducing higher denominations of the Naira has NOT allayed our fears about inflation; it has them as we had expected.",
+    "options": {
+      "A": "Aggravated",
+      "B": "assuaged",
+      "C": "mitigated",
+      "D": "nullified",
+      "E": "provoked"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 11,
+    "question": "The driver inadvertently killed a man in an auto crash and was consequently convicted of ....................",
+    "options": {
+      "A": "assassination",
+      "B": "executive",
+      "C": "manslaughter",
+      "D": "murder",
+      "E": "suicide"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "The Hausa language_______ in many parts of Africa.",
+    "options": {
+      "A": "had been spoken",
+      "B": "has been spoken",
+      "C": "is speaking",
+      "D": "is spoken",
+      "E": "was being spoken"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 13,
+    "question": "I have never seen such a_________ dog always in the mood to attack.",
+    "options": {
+      "A": "Carnivorous",
+      "B": "irritant",
+      "C": "vexatious",
+      "D": "vicious",
+      "E": "voracious"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 14,
+    "question": "Despite the Herculean task before the President, he still takes time off_________ to the Press.",
+    "options": {
+      "A": "for talking",
+      "B": "talking",
+      "C": "to be talking",
+      "D": "to have talked",
+      "E": "to talk"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 15,
+    "question": "The___________ whale suddenly attacked the vessel on the Atlantic Ocean.",
+    "options": {
+      "A": "Gigantic",
+      "B": "meek",
+      "C": "omnivorous",
+      "D": "pathetic",
+      "E": "tremendous"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 16,
+    "question": "After the successful operation, he recovered by leaps and bound. This means ___________",
+    "options": {
+      "A": "He got well very rapidly",
+      "B": "His well-bound wounds aided his recovery in the middle of the night",
+      "C": "He did a lot of keep-fit exercises",
+      "D": "He used to enjoy regularly",
+      "E": "-"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "He was instructed to catch the thief dead or ______.",
+    "options": {
+      "A": "alive",
+      "B": "deceased",
+      "C": "killed",
+      "D": "living",
+      "E": "unconscious"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 18,
+    "question": "The tax rebate was a concession given to the civil servants.",
+    "options": {
+      "A": "Discount",
+      "B": "pension",
+      "C": "prize",
+      "D": "relief",
+      "E": "reward"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "Tolu___________ here before my arrival.",
+    "options": {
+      "A": "could have leave",
+      "B": "had left",
+      "C": "must had left",
+      "D": "must have to leave",
+      "E": "must leave"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "The boy is patently a rogue.",
+    "options": {
+      "A": "Generally",
+      "B": "habitually",
+      "C": "obviously",
+      "D": "possibly",
+      "E": "probably"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 21,
+    "question": "I am not going to do______________.",
+    "options": {
+      "A": "any more work today",
+      "B": "any work more today",
+      "C": "today any more work",
+      "D": "today any work more",
+      "E": "work any more today"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 22,
+    "question": "The man said that he________________",
+    "options": {
+      "A": "would sleep here a month ago",
+      "B": "will sleep there a month ago",
+      "C": "slept there next week",
+      "D": "had slept there a month before",
+      "E": "sleep here a month ago"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 23,
+    "question": "It may be unwise to consider any________ man your enemy.",
+    "options": {
+      "A": "Moral",
+      "B": "morbid",
+      "C": "mortal",
+      "D": "serious",
+      "E": "total"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 24,
+    "question": "The jilted woman eventually found herself at_______.",
+    "options": {
+      "A": "a crossroad",
+      "B": "a crossroads",
+      "C": "some crossroads",
+      "D": "the crossroad",
+      "E": "the crossroads"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 25,
+    "question": "The new refinery will turn______ five million barrels of oil daily.",
+    "options": {
+      "A": "around",
+      "B": "in",
+      "C": "out",
+      "D": "over",
+      "E": "up"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "He denied that he________ the man.",
+    "options": {
+      "A": "didn't see",
+      "B": "doesn't see",
+      "C": "had seen",
+      "D": "hadn't seen",
+      "E": "hasn't seen"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "Wole Soyinka gave his _________country a great award.",
+    "options": {
+      "A": "Ethnic",
+      "B": "foreign",
+      "C": "home",
+      "D": "indigenous",
+      "E": "local"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 28,
+    "question": "The impertinent woman has just left here with her bag and baggage. This means she left with all her________.",
+    "options": {
+      "A": "bags and boxes",
+      "B": "clothes and shoes",
+      "C": "jewellery",
+      "D": "luggage",
+      "E": "possessions"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 29,
+    "question": "In computing, data is processed to give ___________",
+    "options": {
+      "A": "an information",
+      "B": "complete informations",
+      "C": "information",
+      "D": "informations",
+      "E": "many informations"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 30,
+    "question": "No sensible government will welcome subversive criticisms from the public.",
+    "options": {
+      "A": "destructive",
+      "B": "retrogressive",
+      "C": "substantive",
+      "D": "uncontrolled",
+      "E": "unfair"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 31,
+    "question": "To keep our bodies healthy, we need a_________ diet.",
+    "options": {
+      "A": "Balanced",
+      "B": "complete",
+      "C": "mixed",
+      "D": "nutritious",
+      "E": "proteomics"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 32,
+    "question": "If he_______ there, he would have met him at home",
+    "options": {
+      "A": "can go",
+      "B": "goes",
+      "C": "had gone",
+      "D": "went",
+      "E": "would go"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "Some people believe that it is ominous for the dog to bark at night.",
+    "options": {
+      "A": "dangerous",
+      "B": "fearful",
+      "C": "frightening",
+      "D": "horrible",
+      "E": "threatening"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 34,
+    "question": "Many people watched the kidnapper_________ by the angry mob.",
+    "options": {
+      "A": "about to lynch",
+      "B": "been lynched",
+      "C": "being lynched",
+      "D": "lynch",
+      "E": "was to be lynched"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 35,
+    "question": "The introduction of religious fanaticism in state affairs is an ill wind that blows no one any good. This means that it is a ..........development.",
+    "options": {
+      "A": "Dangerous",
+      "B": "global",
+      "C": "recent",
+      "D": "strange",
+      "E": "tempestuous"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "If I_____ you, I would forgive the boy.",
+    "options": {
+      "A": "am",
+      "B": "am being",
+      "C": "have been",
+      "D": "was",
+      "E": "were"
+    },
+    "answer": "E"
+  }
+]

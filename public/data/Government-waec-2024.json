@@ -1,0 +1,602 @@
+[
+  {
+    "number": 1,
+    "question": "The ultimate source of power and authority which sets the state apart from other forms of political organisations is referred to as",
+    "options": {
+      "A": "constitutionalism",
+      "B": "checks and balances",
+      "C": "rule of law",
+      "D": "sovereignty"
+    },
+    "answer": "D",
+    "explanation": "Sovereignty is the supreme power and authority of a state to govern itself without external interference."
+  },
+  {
+    "number": 2,
+    "question": "The institution through which leaders exercise power to make and enforce laws is the",
+    "options": {
+      "A": "government",
+      "B": "judiciary",
+      "C": "political party",
+      "D": "security agency"
+    },
+    "answer": "A",
+    "explanation": "The government is the institution through which laws are made and enforced in a state."
+  },
+  {
+    "number": 3,
+    "question": "The fundamental principles by which a state is ordered and governed are usually outlined in a",
+    "options": {
+      "A": "bill",
+      "B": "constitution",
+      "C": "parliamentary proceedings",
+      "D": "state manual"
+    },
+    "answer": "B",
+    "explanation": "A constitution outlines the structure of government, distribution of powers and citizens’ rights."
+  },
+  {
+    "number": 4,
+    "question": "Which one among the following factors greatly restrains the government in a democratic society?",
+    "options": {
+      "A": "Consent of the governed",
+      "B": "Consent of the civil society organisation",
+      "C": "Ideology of the party",
+      "D": "Parliamentary debates"
+    },
+    "answer": "A",
+    "explanation": "In democracy, government authority depends on the consent of the people."
+  },
+  {
+    "number": 5,
+    "question": "The following factors are challenges faced by the judiciary under the doctrine of Separation of Powers except",
+    "options": {
+      "A": "appointment of judges",
+      "B": "financial autonomy",
+      "C": "removal of judges from office",
+      "D": "poor legal infrastructure"
+    },
+    "answer": "D",
+    "explanation": "Poor legal infrastructure is administrative, not directly related to separation of powers."
+  },
+  {
+    "number": 6,
+    "question": "Accountability in constitutional democracy is best enforced through a system of",
+    "options": {
+      "A": "checks and balances",
+      "B": "civil society organisations",
+      "C": "subversion of the law",
+      "D": "selection of the right leaders"
+    },
+    "answer": "A",
+    "explanation": "Checks and balances prevent abuse of power by any arm of government."
+  },
+  {
+    "number": 7,
+    "question": "The application of common principles to improve decision-making and strengthen democracy is best described as",
+    "options": {
+      "A": "fundamental human rights",
+      "B": "good governance",
+      "C": "separation of powers",
+      "D": "social democracy"
+    },
+    "answer": "B",
+    "explanation": "Good governance promotes transparency, accountability and development."
+  },
+  {
+    "number": 8,
+    "question": "One reason for having two legislative chambers is to ensure",
+    "options": {
+      "A": "the executive is checked",
+      "B": "suppression of the lower chamber",
+      "C": "strict control of state affairs",
+      "D": "thorough scrutiny of legislation"
+    },
+    "answer": "D",
+    "explanation": "Bicameral legislatures allow bills to be carefully reviewed."
+  },
+  {
+    "number": 9,
+    "question": "Which factor has largely contributed to the poor performance of state institutions in West Africa?",
+    "options": {
+      "A": "corruption",
+      "B": "globalisation",
+      "C": "low remuneration",
+      "D": "weak institutional memory"
+    },
+    "answer": "A",
+    "explanation": "Corruption undermines efficiency, accountability and service delivery."
+  },
+  {
+    "number": 10,
+    "question": "One of the paramount roles of a citizen in sustaining democracy is to",
+    "options": {
+      "A": "avoid criticism of government",
+      "B": "play the partisan card",
+      "C": "pray for good leaders",
+      "D": "register and vote"
+    },
+    "answer": "D",
+    "explanation": "Voting allows citizens to choose leaders and hold them accountable."
+  },
+  {
+    "number": 11,
+    "question": "The responsibility of citizens towards nation-building is to",
+    "options": {
+      "A": "encourage civil disobedience",
+      "B": "participate in decision making",
+      "C": "stampede government policies",
+      "D": "boycott state services"
+    },
+    "answer": "B",
+    "explanation": "Citizen participation strengthens governance and development."
+  },
+  {
+    "number": 12,
+    "question": "By competing in general elections, political parties offer citizens",
+    "options": {
+      "A": "a choice in government",
+      "B": "automatic membership",
+      "C": "extreme loyalty",
+      "D": "opportunity to vilify government"
+    },
+    "answer": "A",
+    "explanation": "Elections give voters alternative policy and leadership options."
+  },
+  {
+    "number": 13,
+    "question": "Public opinion is essential in democracy because it acts as a",
+    "options": {
+      "A": "check on leadership",
+      "B": "mouthpiece of opposition only",
+      "C": "media outlet only",
+      "D": "government propaganda tool"
+    },
+    "answer": "A",
+    "explanation": "Public opinion helps hold leaders accountable."
+  },
+  {
+    "number": 14,
+    "question": "The media serve democracy by",
+    "options": {
+      "A": "connecting government and people",
+      "B": "dictating government actions",
+      "C": "forming political parties",
+      "D": "manipulating leaders"
+    },
+    "answer": "A",
+    "explanation": "Media promote transparency and information flow."
+  },
+  {
+    "number": 15,
+    "question": "One pivotal role of pressure groups is",
+    "options": {
+      "A": "policy implementation",
+      "B": "influencing public policy",
+      "C": "praising government always",
+      "D": "blackmailing government"
+    },
+    "answer": "B",
+    "explanation": "Pressure groups lobby to shape public policies."
+  },
+  {
+    "number": 16,
+    "question": "Promoting electoral integrity is the function of the",
+    "options": {
+      "A": "civil society",
+      "B": "executive",
+      "C": "electoral management body",
+      "D": "security services"
+    },
+    "answer": "C",
+    "explanation": "Electoral bodies ensure free and fair elections."
+  },
+  {
+    "number": 17,
+    "question": "Rights explicitly protected by the constitution are called",
+    "options": {
+      "A": "checks and balances",
+      "B": "constitutional clauses",
+      "C": "entrenched clauses",
+      "D": "separation of powers"
+    },
+    "answer": "C",
+    "explanation": "Entrenched clauses protect fundamental rights."
+  },
+  {
+    "number": 18,
+    "question": "Local government administration is controlled by states through",
+    "options": {
+      "A": "administrators",
+      "B": "legislation",
+      "C": "native laws",
+      "D": "state bureau"
+    },
+    "answer": "B",
+    "explanation": "States regulate local governments through laws."
+  },
+  {
+    "number": 19,
+    "question": "The bureaucratic wing responsible for government administration is the",
+    "options": {
+      "A": "Bureau of National Affairs",
+      "B": "Civil Service",
+      "C": "Controller of services",
+      "D": "Public services board"
+    },
+    "answer": "B",
+    "explanation": "The civil service implements government policies."
+  },
+  {
+    "number": 20,
+    "question": "A major problem facing local governments is",
+    "options": {
+      "A": "employment retention",
+      "B": "illiterate authorities",
+      "C": "lack of land",
+      "D": "weak institutions"
+    },
+    "answer": "A",
+    "explanation": "Low motivation and poor conditions affect staff retention."
+  },
+  {
+    "number": 21,
+    "question": "Which does not ensure judicial independence?",
+    "options": {
+      "A": "immunity from prosecution",
+      "B": "promotion on merit",
+      "C": "security of tenure",
+      "D": "salary fixed by executive"
+    },
+    "answer": "D",
+    "explanation": "Executive control of salaries undermines independence."
+  },
+  {
+    "number": 22,
+    "question": "The Public Service Commission operates to",
+    "options": {
+      "A": "appoint its chairman",
+      "B": "carry out presidential orders",
+      "C": "recruit high-ranking civil servants",
+      "D": "review executive salaries"
+    },
+    "answer": "C",
+    "explanation": "It oversees recruitment and discipline in public service."
+  },
+  {
+    "number": 23,
+    "question": "Civil servants must be impartial because they serve the",
+    "options": {
+      "A": "bureaucrat",
+      "B": "executive",
+      "C": "presidency",
+      "D": "state"
+    },
+    "answer": "D",
+    "explanation": "Civil servants work in the interest of the state."
+  },
+  {
+    "number": 24,
+    "question": "Which does not influence constituency delimitation?",
+    "options": {
+      "A": "administrative convenience",
+      "B": "geographical proximity",
+      "C": "historical experience",
+      "D": "political socialisation"
+    },
+    "answer": "D",
+    "explanation": "Political socialisation does not affect boundary drawing."
+  },
+  {
+    "number": 25,
+    "question": "A constitution suitable for a federal state is",
+    "options": {
+      "A": "flexible",
+      "B": "rigid",
+      "C": "republican",
+      "D": "parliamentary"
+    },
+    "answer": "B",
+    "explanation": "Rigid constitutions protect federal structures."
+  },
+  {
+    "number": 26,
+    "question": "Principles guiding government policy for citizens’ welfare are called",
+    "options": {
+      "A": "directive principles of state policy",
+      "B": "constitutional provisions",
+      "C": "human rights",
+      "D": "customs"
+    },
+    "answer": "A",
+    "explanation": "They guide governance and development."
+  },
+  {
+    "number": 27,
+    "question": "Which situation encourages military intervention?",
+    "options": {
+      "A": "election boycott",
+      "B": "economic crisis",
+      "C": "political crisis",
+      "D": "youth unemployment"
+    },
+    "answer": "C",
+    "explanation": "Political instability weakens democratic institutions."
+  },
+  {
+    "number": 28,
+    "question": "ECOWAS has promoted",
+    "options": {
+      "A": "regime protection",
+      "B": "anti-globalisation",
+      "C": "self-reliance",
+      "D": "regional integration"
+    },
+    "answer": "D",
+    "explanation": "ECOWAS fosters cooperation among West African states."
+  },
+  {
+    "number": 29,
+    "question": "The UN is influential because it",
+    "options": {
+      "A": "plays a key diplomatic role",
+      "B": "supports wars",
+      "C": "promotes regime change",
+      "D": "blocks aid"
+    },
+    "answer": "A",
+    "explanation": "It provides a global forum for diplomacy."
+  },
+  {
+    "number": 30,
+    "question": "The AU aims to ensure all except",
+    "options": {
+      "A": "wealth distribution",
+      "B": "governance and democracy",
+      "C": "peace and security",
+      "D": "social development"
+    },
+    "answer": "B",
+    "explanation": "Governance is largely internal to states."
+  },
+  {
+    "number": 31,
+    "question": "The Commonwealth promotes",
+    "options": {
+      "A": "overthrow of governments",
+      "B": "conduct of elections",
+      "C": "financial control",
+      "D": "peace and security"
+    },
+    "answer": "D",
+    "explanation": "It fosters peace and cooperation."
+  },
+  {
+    "number": 32,
+    "question": "AU organ promoting women empowerment is",
+    "options": {
+      "A": "African Peer Review Mechanism",
+      "B": "African Development Bank",
+      "C": "New Partnership for Africa's Development",
+      "D": "Solemn Declaration on Gender Equality in Africa"
+    },
+    "answer": "D",
+    "explanation": "The Solemn Declaration on Gender Equality in Africa is the African Union framework dedicated to promoting women empowerment and gender equality."
+  },
+  {
+    "number": 33,
+    "question": "Diplomatic and security actions of a state are its",
+    "options": {
+      "A": "alliances",
+      "B": "foreign policy",
+      "C": "national interest",
+      "D": "constitutionalism"
+    },
+    "answer": "B",
+    "explanation": "Foreign policy guides external relations."
+  },
+  {
+    "number": 34,
+    "question": "Colonial policy that undermined traditional authority was",
+    "options": {
+      "A": "Crown Colony",
+      "B": "Expatriate edict",
+      "C": "Indirect Rule",
+      "D": "Protectorate edict"
+    },
+    "answer": "C",
+    "explanation": "Indirect Rule weakened true sovereignty."
+  },
+  {
+    "number": 35,
+    "question": "Nationalism was fueled by colonial oppression and",
+    "options": {
+      "A": "territorial partition",
+      "B": "civilisation",
+      "C": "Pan-Africanism",
+      "D": "resource monopoly"
+    },
+    "answer": "C",
+    "explanation": "Pan-Africanism inspired unity and resistance."
+  },
+  {
+    "number": 36,
+    "question": "Institution that represents interests politically is the",
+    "options": {
+      "A": "advocacy group",
+      "B": "democracy",
+      "C": "judiciary",
+      "D": "political party"
+    },
+    "answer": "D",
+    "explanation": "Political parties aggregate interests."
+  },
+  {
+    "number": 37,
+    "question": "Nationalism fostered independence through",
+    "options": {
+      "A": "hatred of western rule",
+      "B": "violence",
+      "C": "border removal",
+      "D": "political consciousness"
+    },
+    "answer": "D",
+    "explanation": "It raised awareness of self-rule."
+  },
+  {
+    "number": 38,
+    "question": "Crown Colony policy introduced",
+    "options": {
+      "A": "rigid class system",
+      "B": "traditional ruler education",
+      "C": "western legal system",
+      "D": "military academy"
+    },
+    "answer": "C",
+    "explanation": "British law was imposed."
+  },
+  {
+    "number": 39,
+    "question": "Who was not a West African nationalist?",
+    "options": {
+      "A": "Dawda Jawara",
+      "B": "Kwame Nkrumah",
+      "C": "Nnamdi Azikiwe",
+      "D": "Oliver Tambo"
+    },
+    "answer": "D",
+    "explanation": "Oliver Tambo was South African."
+  },
+  {
+    "number": 40,
+    "question": "Diplomacy helps maintain",
+    "options": {
+      "A": "bipolar world",
+      "B": "global stability",
+      "C": "power blocs",
+      "D": "unipolar world"
+    },
+    "answer": "B",
+    "explanation": "Diplomacy prevents conflict."
+  },
+  {
+    "number": 41,
+    "question": "Military rule threatens",
+    "options": {
+      "A": "human rights",
+      "B": "borders",
+      "C": "patriotism",
+      "D": "sovereignty"
+    },
+    "answer": "A",
+    "explanation": "Civil liberties are often suspended."
+  },
+  {
+    "number": 42,
+    "question": "Independent constitutions exclude",
+    "options": {
+      "A": "army leadership for nationalists",
+      "B": "democratic principles",
+      "C": "national unity",
+      "D": "socio-economic rights"
+    },
+    "answer": "A",
+    "explanation": "They promote civilian rule."
+  },
+  {
+    "number": 43,
+    "question": "Assimilation policy caused",
+    "options": {
+      "A": "rapid nationalism",
+      "B": "resource shortage",
+      "C": "slow political development",
+      "D": "regional wars"
+    },
+    "answer": "C",
+    "explanation": "It delayed political progress."
+  },
+  {
+    "number": 44,
+    "question": "British colonial policy excluded",
+    "options": {
+      "A": "divide and rule",
+      "B": "economic exploitation",
+      "C": "indirect rule",
+      "D": "colonial investment"
+    },
+    "answer": "D",
+    "explanation": "Development was not prioritised."
+  },
+  {
+    "number": 45,
+    "question": "Globalisation aids development through",
+    "options": {
+      "A": "economic manipulation",
+      "B": "regime support",
+      "C": "sovereignty protection",
+      "D": "technology transfer"
+    },
+    "answer": "D",
+    "explanation": "Technology boosts productivity."
+  },
+  {
+    "number": 46,
+    "question": "Power, authority, legitimacy and sovereignty are",
+    "options": {
+      "A": "basic concepts",
+      "B": "constitutional meanings",
+      "C": "structures",
+      "D": "governance forms"
+    },
+    "answer": "A",
+    "explanation": "They are foundational concepts."
+  },
+  {
+    "number": 47,
+    "question": "A corrupt government exploiting resources is a",
+    "options": {
+      "A": "autocracy",
+      "B": "capitalism",
+      "C": "kleptocracy",
+      "D": "oligarchy"
+    },
+    "answer": "C",
+    "explanation": "Kleptocracy means rule by thieves."
+  },
+  {
+    "number": 48,
+    "question": "Local governments aid development by",
+    "options": {
+      "A": "aligning local and national goals",
+      "B": "depending on central government",
+      "C": "encouraging rural-urban migration",
+      "D": "top-down policy enforcement"
+    },
+    "answer": "A",
+    "explanation": "Grassroots development supports national growth."
+  },
+  {
+    "number": 49,
+    "question": "UN’s perennial problem is",
+    "options": {
+      "A": "state policy directives",
+      "B": "diversity among members",
+      "C": "leaders’ ages",
+      "D": "poor constitutions"
+    },
+    "answer": "B",
+    "explanation": "Diverse interests hinder consensus."
+  },
+  {
+    "number": 50,
+    "question": "Executive goodwill depends on adherence to",
+    "options": {
+      "A": "Council of State",
+      "B": "unrestrained power",
+      "C": "laissez-faire",
+      "D": "political equality"
+    },
+    "answer": "D",
+    "explanation": "Equal political rights build trust."
+  }
+]

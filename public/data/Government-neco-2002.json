@@ -1,0 +1,597 @@
+[
+  {
+    "number": 1,
+    "question": "The system of government in which the sole executive is NOT obliged to accept the advice of his cabinet is known as",
+    "options": {
+      "A": "cabinet",
+      "B": "military",
+      "C": "parliamentary",
+      "D": "presidential",
+      "E": "unitary"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "Which is NOT a sub-field of government?",
+    "options": {
+      "A": "international relations",
+      "B": "local government",
+      "C": "political theory",
+      "D": "population education",
+      "E": "public administrations"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 3,
+    "question": "Which system of government is the rule of law a feature?",
+    "options": {
+      "A": "autocratic",
+      "B": "democratic",
+      "C": "military",
+      "D": "monarchical",
+      "E": "totalitarian"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 4,
+    "question": "Power tends to corrupt and absolute power corrupts absolutely’. This phrase is credited to",
+    "options": {
+      "A": "A.V. Dicey",
+      "B": "B. Mostesquiey",
+      "C": "Jean boding",
+      "D": "John Locke",
+      "E": "Lord Acton"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 5,
+    "question": "One significant change introduced by the 1954 Lyttleton constitution was the",
+    "options": {
+      "A": "adoption of Sharia laws in Northern Nigeria",
+      "B": "creation of regional governments",
+      "C": "creation of a central legislative council",
+      "D": "establishment of a Federal System of government",
+      "E": "establishment of the House of Chiefs for both Western and Northern Regions"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 6,
+    "question": "The traditional Fulani Political system could be described as",
+    "options": {
+      "A": "communal",
+      "B": "egalitarian",
+      "C": "hierarchical",
+      "D": "pyramidal",
+      "E": "totalitarian"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 7,
+    "question": "Centralization of power is another form of",
+    "options": {
+      "A": "confederal government",
+      "B": "federal state",
+      "C": "parliamentary system",
+      "D": "presidential system",
+      "E": "unitary system"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 8,
+    "question": "Local government is usually described as a grass root government because",
+    "options": {
+      "A": "all the local people participate in its affair",
+      "B": "it is the second-tier of government",
+      "C": "it has its headquarters in the villages",
+      "D": "its leaders come from the village",
+      "E": "it is the closest government to the people `"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 9,
+    "question": "Which is NOT a hindrance to fundamental human rights?",
+    "options": {
+      "A": "existence of one party system",
+      "B": "individual is restricted by law of libel",
+      "C": "restrictions during the time of emergency",
+      "D": "right to freedom of movement",
+      "E": "slow dispensation of justice"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 10,
+    "question": "Which republic is Nigeria currently operating as a democratic nation?",
+    "options": {
+      "A": "First",
+      "B": "Second",
+      "C": "Third",
+      "D": "Fourth",
+      "E": "Fifth"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 11,
+    "question": "Under the 1979 constitution in Nigeria, how many members are there in the House of Representatives?",
+    "options": {
+      "A": "360",
+      "B": "390",
+      "C": "420",
+      "D": "449",
+      "E": "490"
+    },
+    "answer": "D",
+    "explanation": "As of 1979, the bicameral Parliament of Nigeria, (the National Assembly) consists of the Senate and the House of Representatives. The Senate comprises 95 members, 5 from each of the country's 19 States. The House of Representatives has 449 members; a minimum of 10 and a maximum of 46 represent each State. All parliamentarians have 4-year terms of office."
+  },
+  {
+    "number": 12,
+    "question": "The only national political party between 1944-1951 in Nigeria was the",
+    "options": {
+      "A": "Action Group",
+      "B": "Natural Convention of Nigeria and the Cameroon",
+      "C": "Nigeria National Democratic Party",
+      "D": "Nigeria Youth Movement",
+      "E": "Northern Progressive Union"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "The 1960 Nigeria’s independence constitution established a central Parliament made up of the",
+    "options": {
+      "A": "Federal Ministers and the Senate",
+      "B": "Governor-General, Prime Minister and the Senate",
+      "C": "Queen, the Senate and the House of Representatives",
+      "D": "the Governor-General and the House of Representatives",
+      "E": "Senate and the House of Representatives"
+    },
+    "answer": "E",
+    "explanation": "The 1960 Independence Constitution of Nigeria established a bicameral legislature, consisting of: The Senate – the upper house The House of Representatives – the lower house Together, these two chambers formed the Federal Parliament of Nigeria. The Governor-General (who represented the British Queen) was part of the executive, not the legislature."
+  },
+  {
+    "number": 14,
+    "question": "Which country is NOT a member of the Economic Community of West African States (ECOWAS)?",
+    "options": {
+      "A": "Benin Republic",
+      "B": "Cameroon",
+      "C": "Mali",
+      "D": "Senegal",
+      "E": "Togo"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "The process through which members of a constituency can call back their representative in whom they have lost confidence is called",
+    "options": {
+      "A": "initiative",
+      "B": "lobby",
+      "C": "Plebiscite",
+      "D": "recall",
+      "E": "Referendum"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 16,
+    "question": "A group of people who are united by common ties, political aspirations and historical development can be called a",
+    "options": {
+      "A": "community",
+      "B": "district",
+      "C": "government",
+      "D": "Nation",
+      "E": "state"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 17,
+    "question": "The first military intervention in Nigerian politics was on",
+    "options": {
+      "A": "1-Oct-60",
+      "B": "15-Jan-66",
+      "C": "26-Jul-66",
+      "D": "12-Feb-70",
+      "E": "13-Feb-73"
+    },
+    "answer": "B",
+    "explanation": "The first military intervention in Nigeria was through a very bloody coup led by Major Nzeogwu on 15 January 1966."
+  },
+  {
+    "number": 18,
+    "question": "The complexity and technical nature of some legislative matters have created the need for",
+    "options": {
+      "A": "checks and balances",
+      "B": "delegated legislation",
+      "C": "regulatory committee",
+      "D": "separation of powers",
+      "E": "specialization in law application"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 19,
+    "question": "What is NOT true of the secretary-general of the Organization of African Unity (OAU)?",
+    "options": {
+      "A": "appointed by the Assembly of Heads of State",
+      "B": "conducts all correspondences",
+      "C": "discharges duties without fear or favour",
+      "D": "prepares agenda for the Assembly of Heads of State",
+      "E": "stays in office for a period of three years which is subject to renewal"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 20,
+    "question": "An example of a country that operates a multi-party system is",
+    "options": {
+      "A": "Britain",
+      "B": "France",
+      "C": "Kenya",
+      "D": "Tanzania",
+      "E": "United States of America"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "Who was chairman of the Transitional Council when it was inaugurated in January 1993?",
+    "options": {
+      "A": "Bashir Othma Tofa",
+      "B": "Chief Ernest Adegunle Shonekan",
+      "C": "General Sanni Abacha",
+      "D": "Major General Ibrahim Babangida",
+      "E": "Moshood Kashimawo Olawale"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 22,
+    "question": "The power to legislate is usually exercised by the",
+    "options": {
+      "A": "executive",
+      "B": "judiciary",
+      "C": "parliament",
+      "D": "police",
+      "E": "press"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 23,
+    "question": "Which reason could NOT be responsible for the creation of local governments in Nigeria.",
+    "options": {
+      "A": "agitation for more funds for the Traditional Councils",
+      "B": "bringing government nearer to the people",
+      "C": "presentation of the local culture",
+      "D": "speedy development",
+      "E": "wider participation in government"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 24,
+    "question": "The principle of popular sovereignty is the bedrock of",
+    "options": {
+      "A": "Capitalism",
+      "B": "Communism",
+      "C": "Monarchy",
+      "D": "Republicanism",
+      "E": "Socialism"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 25,
+    "question": "The means and conditions for the establishment of a representative government do NOT include",
+    "options": {
+      "A": "establishment fundamental freedom",
+      "B": "independence of the judiciary",
+      "C": "observance of arbitrary laws",
+      "D": "recognition of the opposition",
+      "E": "rule of law"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 26,
+    "question": "Katsina and Akwa lbom states were created in 1987 by General",
+    "options": {
+      "A": "Ibrahim Babangida",
+      "B": "Muhammed Buhari",
+      "C": "Olusegun Obasanjo",
+      "D": "Sani Abacha",
+      "E": "Tunde Idiagbon"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 27,
+    "question": "Nigerian foreign policy during General Sani Abacha’s regime could be described as",
+    "options": {
+      "A": "cautious and inactive",
+      "B": "dynamic and active",
+      "C": "Heavily dependent on the western Countries",
+      "D": "truly non-aligned",
+      "E": "retaliative and aggressive"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "Which region ignited the census crisis of 1963 by not accepting the government’s figures?",
+    "options": {
+      "A": "eastern",
+      "B": "mid-western",
+      "C": "Lagos territory",
+      "D": "northern",
+      "E": "western"
+    },
+    "answer": "A",
+    "explanation": "The Eastern Region (led by Dr. Michael Okpara of the NCNC) rejected the results of the 1963 census, alleging that they were inflated to favour the Northern Region. This census was highly controversial because population figures were crucial for political representation and resource allocation in Nigeria. The Western Region also raised concerns, but the Eastern Region was the most vocal in challenging the figures."
+  },
+  {
+    "number": 29,
+    "question": "The Organization of Petroleum Exporting Countries (OPEC) is an example of a/n",
+    "options": {
+      "A": "economic grouping",
+      "B": "international political organization",
+      "C": "pure Arab grouping",
+      "D": "United Nations agency",
+      "E": "world body"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 30,
+    "question": "Which political party of the second republic had the highest number of representatives in the national assembly?",
+    "options": {
+      "A": "Great Nigeria People‘s Party",
+      "B": "National Party of Nigeria",
+      "C": "Nigerian People‘s Party",
+      "D": "People’s Redemption Party",
+      "E": "Unity Party of Nigeria"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 31,
+    "question": "An election in which citizens vote for or against a specific political issue is called a/an",
+    "options": {
+      "A": "bye-election",
+      "B": "direct election",
+      "C": "indirect election",
+      "D": "recall"
+    },
+    "answer": "D",
+    "explanation": "A recall election is a procedure by which, voters can remove an elected official from office through a direct vote before that official's term has ended. A recall election can generally take place if enough voters sign a petition asking for one."
+  },
+  {
+    "number": 32,
+    "question": "Nigeria became a federation of four regions during the regime of",
+    "options": {
+      "A": "Anthony Enaharo",
+      "B": "James Robertson",
+      "C": "Nnamdi Azikwe",
+      "D": "Obafemi Awolowo",
+      "E": "Tafawa Balewa"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 33,
+    "question": "ln which region did the indirect rule system suffer the greatest opposition in Nigeria?",
+    "options": {
+      "A": "central",
+      "B": "eastern",
+      "C": "middle bet",
+      "D": "northern",
+      "E": "western"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 34,
+    "question": "One of the causes of political apathy is",
+    "options": {
+      "A": "high self-esteem",
+      "B": "high socio-economic status",
+      "C": "literacy",
+      "D": "politiculture",
+      "E": "political equality"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 35,
+    "question": "Which condition does NOT necessitate the adoption of federalism?",
+    "options": {
+      "A": "absence of domination",
+      "B": "Desire to come together",
+      "C": "geographical nearness",
+      "D": "limited resources",
+      "E": "security"
+    },
+    "answer": "A",
+    "explanation": "Federalism is adopted in multi-ethnic or diverse societies to prevent domination by one group over others. In other words, the presence of domination or the fear of it often necessitates federalism to ensure power-sharing and autonomy for different regions or ethnic groups. On the other hand, if there is already an absence of domination, there may be no strong need for federalism. Instead, a unitary system of government could function effectively. Other options like desire to come together, geographical nearness, limited resources, and security influence the adoption of federalism in various countries."
+  },
+  {
+    "number": 36,
+    "question": "In the Yoruba society the Oyomesi",
+    "options": {
+      "A": "controlled the secret cults",
+      "B": "exercised powers of general administration",
+      "C": "shared authority with the Alafin",
+      "D": "was both the executive and the legislative head",
+      "E": "was considered as semi-division"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 37,
+    "question": "During the Imperial Conference of 1926, autonomous countries within the British Empire were granted ........ status.",
+    "options": {
+      "A": "Commonwealth",
+      "B": "colonial",
+      "C": "dominion",
+      "D": "independent",
+      "E": "trusteeship"
+    },
+    "answer": "C",
+    "explanation": "The Imperial Conference of 1926 established the Balfour Declaration, which recognized autonomous communities within the British Empire as equal in status to Britain. These countries were granted Dominion status, meaning they were self-governing but still recognized the British monarch as the head of state. Examples of Dominions at the time included Canada, Australia, New Zealand, South Africa, Ireland and Newfoundland."
+  },
+  {
+    "number": 38,
+    "question": "Another name for pressure groups is .......... groups.",
+    "options": {
+      "A": "bureaucratic",
+      "B": "interest",
+      "C": "labour",
+      "D": "occupational",
+      "E": "professional"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 39,
+    "question": "The system of government in which all aspects of life are controlled by the government is",
+    "options": {
+      "A": "capitalism",
+      "B": "democracy",
+      "C": "oligarchy",
+      "D": "socialism",
+      "E": "totalitarianism"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 40,
+    "question": "The process of learning the political attitudes, values and beliefs that are relevant to the political system is known as",
+    "options": {
+      "A": "culture",
+      "B": "participation",
+      "C": "political obligation",
+      "D": "Political party",
+      "E": "political socialization"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 41,
+    "question": "An effort to manipulate public opinion favorable to a single interest is called",
+    "options": {
+      "A": "Conflicting opinion",
+      "B": "consensus opinion",
+      "C": "opinion poll",
+      "D": "propaganda",
+      "E": "the initiative"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 42,
+    "question": "General Abdulsalam Abubakar’s regime ended on",
+    "options": {
+      "A": "28-May-99",
+      "B": "29-May-99",
+      "C": "30-May-99",
+      "D": "June , 1998",
+      "E": "8-Jun-1998"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 43,
+    "question": "The dichotomy which began in 1953 between the North and South in Nigeria was caused by the disagreement over the",
+    "options": {
+      "A": "census result",
+      "B": "effects of colonial policies",
+      "C": "effects of lcano riots",
+      "D": "issue of state creation",
+      "E": "motion for his independence"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 44,
+    "question": "The leadership of the NCNC in 1946 embarked on a nation-wide tour in order to",
+    "options": {
+      "A": "conduct a free and fair election",
+      "B": "Elect new leaders for the party",
+      "C": "gain more popularity among the people",
+      "D": "raise funds to send a delegation to London",
+      "E": "solicit for votes"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 45,
+    "question": "Who was the first national president of the National Council of Nigeria and Cameroon?",
+    "options": {
+      "A": "Ahmadu Bello",
+      "B": "Edward Nilmot Blyden",
+      "C": "Herbert Macauley",
+      "D": "Nnamdi Azikwe",
+      "E": "Obafemi Awolowo"
+    },
+    "answer": "C",
+    "explanation": "The National Council of Nigeria and the Cameroons (NCNC) was founded in 1944 as one of the earliest nationalist political parties in Nigeria. Herbert Macaulay was elected as the first national president of the NCNC. Dr. Nnamdi Azikiwe served as the secretary and later became the president after Macaulay’s death in 1946."
+  },
+  {
+    "number": 46,
+    "question": "The success story of indirect rule in Northern Nigeria was largely due to the",
+    "options": {
+      "A": "appointment of Dogaris and Welfare officers",
+      "B": "classification of the society into groups",
+      "C": "expertise of the British Oflicers",
+      "D": "existence of centralised authority",
+      "E": "submissive nature of the Alkalis"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 47,
+    "question": "Which class of the civil service has the closest contact with the political class?",
+    "options": {
+      "A": "Administrative",
+      "B": "clerical",
+      "C": "executive",
+      "D": "managerial",
+      "E": "professional"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 48,
+    "question": "What is NOT a function of a political party in Nigeria?",
+    "options": {
+      "A": "discuss and debate on political issues",
+      "B": "organize elections",
+      "C": "organize the electorate",
+      "D": "present manifesto",
+      "E": "select office holders"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 49,
+    "question": "Which country was a member of the Casablanca group?",
+    "options": {
+      "A": "Ethopia",
+      "B": "Ghana",
+      "C": "Nigeria",
+      "D": "Togo",
+      "E": "Tunisia"
+    },
+    "answer": "B"
+  }
+]

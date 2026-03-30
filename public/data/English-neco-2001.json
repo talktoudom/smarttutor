@@ -1,0 +1,469 @@
+[
+  {
+    "number": 1,
+    "question": "Sola ran_________",
+    "options": {
+      "A": "round the town twice before supper",
+      "B": "round the town before supper twice",
+      "C": "round twice the town before supper",
+      "D": "the town found before supper twice",
+      "E": "twice round town before the supper"
+    },
+    "answer": "A",
+    "explanation": "This option places 'twice' after 'round the town,' which is the correct word order for indicating the number of times the action took place."
+  },
+  {
+    "number": 2,
+    "question": "The Lagos Trade Fair________ annually.",
+    "options": {
+      "A": "are held",
+      "B": "is held",
+      "C": "is holding",
+      "D": "may be holding",
+      "E": "was held"
+    },
+    "answer": "B",
+    "explanation": "This is because the Lagos Trade Fair takes place annually, which is a habitual or regular action, so the singular form 'is held' is used."
+  },
+  {
+    "number": 3,
+    "question": "He promised to do the work in no time. This means he would do the work__________",
+    "options": {
+      "A": "anytime",
+      "B": "later",
+      "C": "now",
+      "D": "sometime",
+      "E": "very quickly"
+    },
+    "answer": "E",
+    "explanation": "The phrase 'in no time' means that something will be done very quickly or in a very short period."
+  },
+  {
+    "number": 4,
+    "question": "The house is going under the hammer. This means the house is being___________",
+    "options": {
+      "A": "constructed",
+      "B": "demolished",
+      "C": "renovated",
+      "D": "repaired",
+      "E": "sold"
+    },
+    "answer": "E",
+    "explanation": "The phrase 'going under the hammer' means that the house is being sold, usually by auction."
+  },
+  {
+    "number": 5,
+    "question": "The Senate President was impeached for being too compromising with the executive and will replace him with a more official.",
+    "options": {
+      "A": "intransigent",
+      "B": "knowledgeable",
+      "C": "popular",
+      "D": "resourceful",
+      "E": "rigid"
+    },
+    "answer": "E",
+    "explanation": "The word 'compromising' means being willing to make concessions. 'Rigid' is the most nearly opposite in meaning."
+  },
+  {
+    "number": 6,
+    "question": "Evelyn believed in a pragmatic approach, whereas Tina’s approach is ..........",
+    "options": {
+      "A": "methodical",
+      "B": "original",
+      "C": "philosophical",
+      "D": "theoretical",
+      "E": "unorthodox"
+    },
+    "answer": "D",
+    "explanation": "A pragmatic approach is practical, while a theoretical approach is abstract and not based on practice."
+  },
+  {
+    "number": 7,
+    "question": "John’s father has just bought a______________ car.",
+    "options": {
+      "A": "brand new blue Japanese sports",
+      "B": "brand new Japanese blue sea",
+      "C": "brand new sports Japanese blue",
+      "D": "new brand blue sports Japanese",
+      "E": "new brand Japanese blue sports"
+    },
+    "answer": "A",
+    "explanation": "This follows the correct order of adjectives in English: opinion, color, origin and type."
+  },
+  {
+    "number": 8,
+    "question": "Faruk _______ down while running the marathon.",
+    "options": {
+      "A": "pushed",
+      "B": "was pushed",
+      "C": "was pushing",
+      "D": "was to be pushed",
+      "E": "will have been pushed"
+    },
+    "answer": "B",
+    "explanation": "The sentence suggests that Faruk was acted upon, so the passive form 'was pushed' is correct."
+  },
+  {
+    "number": 9,
+    "question": "Its high time we____________ discriminating against one another.",
+    "options": {
+      "A": "are stopping",
+      "B": "are to stop",
+      "C": "had stopped",
+      "D": "stopped",
+      "E": "stops"
+    },
+    "answer": "D",
+    "explanation": "The expression 'It is high time' is followed by a past tense verb."
+  },
+  {
+    "number": 10,
+    "question": "The recent policy of the Central Bank about introducing higher denominations of the Naira has NOT allayed our fears about inflation; it has them as we had expected.",
+    "options": {
+      "A": "aggravated",
+      "B": "assuaged",
+      "C": "mitigated",
+      "D": "nullified",
+      "E": "provoked"
+    },
+    "answer": "A",
+    "explanation": "To allay means to reduce fear. The opposite here is 'aggravated,' which means made worse."
+  },
+  {
+    "number": 11,
+    "question": "The driver inadvertently killed a man in an auto crash and was consequently convicted of ....................",
+    "options": {
+      "A": "assassination",
+      "B": "executive",
+      "C": "manslaughter",
+      "D": "murder",
+      "E": "suicide"
+    },
+    "answer": "C",
+    "explanation": "Manslaughter is unlawful killing without premeditation, often due to negligence or accident."
+  },
+  {
+    "number": 12,
+    "question": "The Hausa language_______ in many parts of Africa.",
+    "options": {
+      "A": "had been spoken",
+      "B": "has been spoken",
+      "C": "is speaking",
+      "D": "is spoken",
+      "E": "was being spoken"
+    },
+    "answer": "D",
+    "explanation": "The sentence expresses a general present fact, so 'is spoken' is correct."
+  },
+  {
+    "number": 13,
+    "question": "I have never seen such a_________ dog always in the mood to attack.",
+    "options": {
+      "A": "carnivorous",
+      "B": "irritant",
+      "C": "vexatious",
+      "D": "vicious",
+      "E": "voracious"
+    },
+    "answer": "D",
+    "explanation": "A vicious dog is aggressive and likely to attack."
+  },
+  {
+    "number": 14,
+    "question": "Despite the Herculean task before the President, he still takes time off_________ to the Press.",
+    "options": {
+      "A": "for talking",
+      "B": "talking",
+      "C": "to be talking",
+      "D": "to have talked",
+      "E": "to talk"
+    },
+    "answer": "E",
+    "explanation": "The correct infinitive construction is 'takes time off to talk.'"
+  },
+  {
+    "number": 15,
+    "question": "The___________ whale suddenly attacked the vessel on the Atlantic Ocean.",
+    "options": {
+      "A": "gigantic",
+      "B": "meek",
+      "C": "omnivorous",
+      "D": "pathetic",
+      "E": "tremendous"
+    },
+    "answer": "A",
+    "explanation": "Gigantic best describes the very large size of the whale."
+  },
+  {
+    "number": 16,
+    "question": "After the successful operation, he recovered by leaps and bounds. This means ___________",
+    "options": {
+      "A": "He got well very rapidly",
+      "B": "His well-bound wounds aided his recovery in the middle of the night.",
+      "C": "He did a lot of keep-fit exercises.",
+      "D": "He used to enjoy regularly"
+    },
+    "answer": "A",
+    "explanation": "The idiom 'by leaps and bounds' means very rapidly."
+  },
+  {
+    "number": 17,
+    "question": "He was instructed to catch the thief dead or ______.",
+    "options": {
+      "A": "alive",
+      "B": "deceased",
+      "C": "killed",
+      "D": "living",
+      "E": "unconscious"
+    },
+    "answer": "A",
+    "explanation": "The opposite of 'dead' is 'alive.'"
+  },
+  {
+    "number": 18,
+    "question": "The tax rebate was a concession given to the civil servants.",
+    "options": {
+      "A": "discount",
+      "B": "pension",
+      "C": "prize",
+      "D": "relief",
+      "E": "reward"
+    },
+    "answer": "D",
+    "explanation": "In this context, 'concession' is nearest in meaning to 'relief.'"
+  },
+  {
+    "number": 19,
+    "question": "Tolu___________ here before my arrival.",
+    "options": {
+      "A": "could have leave",
+      "B": "had left",
+      "C": "must had left",
+      "D": "must have to leave",
+      "E": "must leave"
+    },
+    "answer": "B",
+    "explanation": "The action happened before another past event, so the past perfect 'had left' is correct."
+  },
+  {
+    "number": 20,
+    "question": "The boy is patently a rogue.",
+    "options": {
+      "A": "generally",
+      "B": "habitually",
+      "C": "obviously",
+      "D": "possibly",
+      "E": "probably"
+    },
+    "answer": "C",
+    "explanation": "Patently means clearly or obviously."
+  },
+  {
+    "number": 21,
+    "question": "I am not going to do______________.",
+    "options": {
+      "A": "any more work today",
+      "B": "any work more today",
+      "C": "today any more work",
+      "D": "today any work more",
+      "E": "work any more today"
+    },
+    "answer": "A",
+    "explanation": "This is the correct English word order."
+  },
+  {
+    "number": 22,
+    "question": "The man said that he________________",
+    "options": {
+      "A": "would sleep here a month ago",
+      "B": "will sleep there a month ago",
+      "C": "slept there next week",
+      "D": "had slept there a month before",
+      "E": "sleep here a month ago"
+    },
+    "answer": "D",
+    "explanation": "Reported speech requires a backshift in tense and the correct time expression: 'had slept there a month before.'"
+  },
+  {
+    "number": 23,
+    "question": "It may be unwise to consider any________ man your enemy.",
+    "options": {
+      "A": "moral",
+      "B": "morbid",
+      "C": "mortal",
+      "D": "serious",
+      "E": "total"
+    },
+    "answer": "C",
+    "explanation": "Mortal means human or subject to death, which fits the sentence."
+  },
+  {
+    "number": 24,
+    "question": "The jilted woman eventually found herself at_______.",
+    "options": {
+      "A": "a crossroad",
+      "B": "a crossroads",
+      "C": "some crossroads",
+      "D": "the crossroad",
+      "E": "the crossroads"
+    },
+    "answer": "B",
+    "explanation": "The correct idiomatic expression is 'at a crossroads.'"
+  },
+  {
+    "number": 25,
+    "question": "The new refinery will turn______ five million barrels of oil daily.",
+    "options": {
+      "A": "around",
+      "B": "in",
+      "C": "out",
+      "D": "over",
+      "E": "up"
+    },
+    "answer": "C",
+    "explanation": "The phrasal verb 'turn out' means to produce."
+  },
+  {
+    "number": 26,
+    "question": "He denied that he________ the man.",
+    "options": {
+      "A": "didn't see",
+      "B": "doesn't see",
+      "C": "had seen",
+      "D": "hadn't seen",
+      "E": "hasn't seen"
+    },
+    "answer": "C",
+    "explanation": "In reported speech, 'denied that he had seen' is the appropriate tense form."
+  },
+  {
+    "number": 27,
+    "question": "Wole Soyinka gave his _________country a great award.",
+    "options": {
+      "A": "ethnic",
+      "B": "foreign",
+      "C": "home",
+      "D": "indigenous",
+      "E": "local"
+    },
+    "answer": "C",
+    "explanation": "The natural collocation is 'home country.'"
+  },
+  {
+    "number": 28,
+    "question": "The impertinent woman has just left here with her bag and baggage. This means she left with all her________.",
+    "options": {
+      "A": "bags and boxes",
+      "B": "clothes and shoes",
+      "C": "jewellery",
+      "D": "luggage",
+      "E": "possessions"
+    },
+    "answer": "E",
+    "explanation": "The expression 'bag and baggage' means all one's possessions."
+  },
+  {
+    "number": 29,
+    "question": "In computing, data is processed to give ___________",
+    "options": {
+      "A": "an information",
+      "B": "complete informations",
+      "C": "information",
+      "D": "informations",
+      "E": "many informations"
+    },
+    "answer": "C",
+    "explanation": "Information is an uncountable noun and does not take a plural form."
+  },
+  {
+    "number": 30,
+    "question": "No sensible government will welcome subversive criticisms from the public.",
+    "options": {
+      "A": "destructive",
+      "B": "retrogressive",
+      "C": "substantive",
+      "D": "uncontrolled",
+      "E": "unfair"
+    },
+    "answer": "A",
+    "explanation": "Subversive is nearest in meaning to destructive in this context."
+  },
+  {
+    "number": 31,
+    "question": "To keep our bodies healthy, we need a_________ diet.",
+    "options": {
+      "A": "balanced",
+      "B": "complete",
+      "C": "mixed",
+      "D": "nutritious",
+      "E": "proteomics"
+    },
+    "answer": "A",
+    "explanation": "A balanced diet contains nutrients in the right proportions."
+  },
+  {
+    "number": 32,
+    "question": "If he_______ there, he would have met him at home.",
+    "options": {
+      "A": "can go",
+      "B": "goes",
+      "C": "had gone",
+      "D": "went",
+      "E": "would go"
+    },
+    "answer": "C",
+    "explanation": "This is a third conditional sentence, so 'had gone' is correct."
+  },
+  {
+    "number": 33,
+    "question": "Some people believe that it is ominous for the dog to bark at night.",
+    "options": {
+      "A": "dangerous",
+      "B": "fearful",
+      "C": "frightening",
+      "D": "horrible",
+      "E": "threatening"
+    },
+    "answer": "E",
+    "explanation": "Ominous suggests something threatening or indicating danger."
+  },
+  {
+    "number": 34,
+    "question": "Many people watched the kidnapper_________ by the angry mob.",
+    "options": {
+      "A": "about to lynch",
+      "B": "been lynched",
+      "C": "being lynched",
+      "D": "lynch",
+      "E": "was to be lynched"
+    },
+    "answer": "C",
+    "explanation": "The sentence describes an ongoing passive action, so 'being lynched' is correct."
+  },
+  {
+    "number": 35,
+    "question": "The introduction of religious fanaticism in state affairs is an ill wind that blows no one any good. This means that it is a ..........development.",
+    "options": {
+      "A": "dangerous",
+      "B": "global",
+      "C": "recent",
+      "D": "strange",
+      "E": "tempestuous"
+    },
+    "answer": "A",
+    "explanation": "An ill wind that blows no one any good refers to a harmful or dangerous development."
+  },
+  {
+    "number": 36,
+    "question": "If I_____ you, I would forgive the boy.",
+    "options": {
+      "A": "am",
+      "B": "am being",
+      "C": "have been",
+      "D": "was",
+      "E": "were"
+    },
+    "answer": "E",
+    "explanation": "The correct subjunctive form in this conditional expression is 'If I were you.'"
+  }
+]

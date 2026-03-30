@@ -1,0 +1,99 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ------------------------
+    // Public / Admin-managed
+    // ------------------------
+
+    // Publicly readable lessons (oralLessons used by Oral English); only admins can write.
+    match /oralLessons/{lessonId} {
+      allow read: if true;
+      allow create, update, delete: if request.auth != null && request.auth.token.admin == true;
+    }
+
+    // Shared quizzes/subjects used by main app (example)
+    match /quizzes/{quizId} {
+      allow read: if true;
+      allow create, update, delete: if request.auth != null && request.auth.token.admin == true;
+    }
+
+    match /subjects/{subjectId} {
+      allow read: if true;
+      allow create, update, delete: if request.auth != null && request.auth.token.admin == true;
+    }
+
+    // ------------------------
+    // Users (profiles)
+    // ------------------------
+    // Document id must be the Firebase UID
+    match /users/{userId} {
+      // Allow user to create their own profile only (trust server or client on sign-up)
+      allow create: if request.auth != null
+                    && request.auth.uid == request.resource.data.uid
+                    && request.resource.data.uid == userId
+                    && request.resource.data.role in ["student", "teacher"];
+
+      // Allow user to read their own profile
+      allow read: if request.auth != null && request.auth.uid == userId;
+
+      // Allow teachers to read any user profile (for teacher tools)
+      allow read: if request.auth != null
+                   && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "teacher";
+
+      // Prevent client-side updates/deletes (admin/backend only)
+      allow update, delete: if false;
+    }
+
+    // Subcollections under user (if you keep progress inside user docs)
+    match /users/{userId}/{subcollection}/{docId} {
+      allow create: if request.auth != null && request.auth.uid == userId;
+      allow read: if request.auth != null && request.auth.uid == userId
+                  || (request.auth != null && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "teacher");
+      allow update, delete: if false;
+    }
+
+    // ------------------------
+    // Oral English: recordings metadata
+    // ------------------------
+    match /oralRecordings/{recordId} {
+      // Create only if authenticated and userId matches the authenticated user
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid
+                    && request.resource.data.userId is string
+                    && request.resource.data.fileName is string
+                    && request.resource.data.url is string;
+
+      // Owner can read own recordings
+      allow read: if request.auth != null && request.auth.uid == resource.data.userId;
+
+      // Teachers can read any recording for review
+      allow read: if request.auth != null
+                   && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "teacher";
+
+      // Prevent client-side updates/deletes
+      allow update, delete: if false;
+    }
+
+    // ------------------------
+    // Oral English: progress / results
+    // ------------------------
+    match /oralProgress/{progressId} {
+      // create only by owner
+      allow create: if request.auth != null && request.resource.data.userId == request.auth.uid;
+      // owner read/update/delete
+      allow read, update, delete: if request.auth != null && request.auth.uid == resource.data.userId;
+      // teachers can read student progress
+      allow read: if request.auth != null
+                   && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "teacher";
+    }
+
+    // ------------------------
+    // Fallback: deny all other access
+    // ------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+

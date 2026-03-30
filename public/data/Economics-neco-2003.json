@@ -1,0 +1,614 @@
+[
+  {
+    "number": 1,
+    "question": "The aim of indigenization policy was to",
+    "options": {
+      "A": "build more industries in the economy",
+      "B": "increase the drain in foreign exchange",
+      "C": "increase foreign domination of the economy",
+      "D": "increase the participation of Nigerians in commerce and industry",
+      "E": "send all the foreigners away from Nigeria"
+    },
+    "answer": "D",
+    "explanation": "Indigenization is the transfer of ownership and control of business enterprises from foreigners to indigenes. It is aimed at increasing the participation of indigenes in commercial activities while reducing the presence of foreign players."
+  },
+  {
+    "number": 2,
+    "question": "In calculating mean one should",
+    "options": {
+      "A": "add the highest and the lowest number",
+      "B": "divide the highest and the lowest number",
+      "C": "divide the sum of the figure by the number of the figure",
+      "D": "find the most common number",
+      "E": "pick any number that has no partner"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 3,
+    "question": "A shift of the demand curve leftward from its original position indicate",
+    "options": {
+      "A": "an increase in quantity demanded",
+      "B": "a decrease in quantity demanded",
+      "C": "an expansion of demand",
+      "D": "a fall in demand",
+      "E": "price effect on demand"
+    },
+    "answer": "D",
+    "explanation": "The curve shifts to the left if the determinant causes demand to drop or decrease."
+  },
+  {
+    "number": 4,
+    "question": "ECOWAS Visa lasts for",
+    "options": {
+      "A": "14 days",
+      "B": "30 days",
+      "C": "60 days",
+      "D": "90 days",
+      "E": "100 days"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 5,
+    "question": "Which of the following is NOT a sources of national income statistics?",
+    "options": {
+      "A": "Foreign trade figure",
+      "B": "pay-rolls of various establishment",
+      "C": "income tax return",
+      "D": "Economic surveys",
+      "E": "level of infrastructural development"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 6,
+    "question": "Which of the following is a characteristic of private enterprises?",
+    "options": {
+      "A": "business risks are borne by the buyers",
+      "B": "capital is provided by the public",
+      "C": "control and management of the business is in the hands of customer",
+      "D": "the business is owned and run by government",
+      "E": "The main aim of setting up the business is to maximize profit"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 7,
+    "question": "Averages cost (AC) equal to",
+    "options": {
+      "A": "ACTC",
+      "B": "TCAC",
+      "C": "TCAVC",
+      "D": "TCMC",
+      "E": "TCQ"
+    },
+    "answer": "D",
+    "explanation": "Average cost. In economics, average cost and/or unit cost is equal to total cost divided by the number of goods produced (the output quantity, Q). It is also equal to the sum of average variable costs (total variable costs divided by Q) plus average fixed costs (total fixed costs divided by Q)"
+  },
+  {
+    "number": 8,
+    "question": "An economy is described as spend-rift if it",
+    "options": {
+      "A": "does not concern itself with savings and investment",
+      "B": "has a great ability to generate foreign exchange from investment",
+      "C": "has greater opportunity to receive large income from investment",
+      "D": "invests in income generating industries",
+      "E": "has trade connection with other countries"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "Data presented in a circular chart is known as",
+    "options": {
+      "A": "circular chart",
+      "B": "component chart",
+      "C": "histogram",
+      "D": "pictograph",
+      "E": "pie chart"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 10,
+    "question": "Which of the following is NOT a component of agriculture?",
+    "options": {
+      "A": "crop farming",
+      "B": "drilling",
+      "C": "fishing",
+      "D": "forestry",
+      "E": "livestock farming"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 11,
+    "question": "The professional that view cost in term of alternatives sacrificed is the",
+    "options": {
+      "A": "accountant",
+      "B": "cashier",
+      "C": "economist",
+      "D": "manager",
+      "E": "tax collector"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "Which of the following is true of a perfect market situation?",
+    "options": {
+      "A": "price = AR=MC=AC",
+      "B": "price = DD = MC = AC",
+      "C": "price = AC = MC = AR",
+      "D": "price = AR = MR = DD",
+      "E": "price = MR but MR < AR"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 13,
+    "question": "The best way of presenting data in tabular form is in",
+    "options": {
+      "A": "bars and columns",
+      "B": "charts and lines",
+      "C": "maps and rows",
+      "D": "pictographs and histogram",
+      "E": "rows and columns"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 14,
+    "question": "In the equation MV = PT; V stand for",
+    "options": {
+      "A": "velocity of circulation of money",
+      "B": "velocity of price change",
+      "C": "volume of goods produced",
+      "D": "volume of money",
+      "E": "volume of transaction"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "Which of the following is a major export crop in Nigeria?",
+    "options": {
+      "A": "cocoa",
+      "B": "coffee",
+      "C": "copper",
+      "D": "kola nut",
+      "E": "soy beans"
+    },
+    "answer": "A",
+    "explanation": "In the Nigerian agricultural sector, cocoa is one of the major export crops."
+  },
+  {
+    "number": 16,
+    "question": "According to the theory of comparative advantages, countries are to specialize based on their",
+    "options": {
+      "A": "absolute cost advantages",
+      "B": "absolute cost disadvantages",
+      "C": "comparative cost advantages",
+      "D": "comparative cost disadvantages",
+      "E": "the availability of labour"
+    },
+    "answer": "C",
+    "explanation": "The theory of comparative advantage states that if countries specialise in producing goods where they have a lower opportunity cost – then there will be an increase in economic welfare. The law of comparative advantage describes how, under free trade, an agent will produce more of and consume less of a good for which they have a comparative advantage."
+  },
+  {
+    "number": 17,
+    "question": "Equilibrium prices is",
+    "options": {
+      "A": "a price which equates demand with supply",
+      "B": "a price where there is excess demand",
+      "C": "where consumers gain much",
+      "D": "where producers gain much",
+      "E": "where supply is more than demand"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 18,
+    "question": "In economics, electricity, water supply, communication networks, road, etc are known as",
+    "options": {
+      "A": "capital structure",
+      "B": "development induces",
+      "C": "development projects",
+      "D": "infrastructural facilities",
+      "E": "project growth"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 19,
+    "question": "A tax system which takes lesser percentage of a tax payers income as his income increase is known as",
+    "options": {
+      "A": "direct tax",
+      "B": "indirect tax",
+      "C": "progressive tax",
+      "D": "proportional tax",
+      "E": "regressive tax"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 20,
+    "question": "Efficiency of labour implies",
+    "options": {
+      "A": "education and training",
+      "B": "good working condition",
+      "C": "healthier workforce",
+      "D": "increased productivity worker accompanied by improvement in the quality of output",
+      "E": "the amount of incentives or remuneration given to workers"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 21,
+    "question": "Which of the following is NOT a cause of inflation?",
+    "options": {
+      "A": "excessive bank lending",
+      "B": "excessive deficit financing",
+      "C": "increase in domestics productivity",
+      "D": "increase in wages and salaries of workers",
+      "E": "increase in government expenditure"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 22,
+    "question": "One of the following is NOT a reason for increase in public expenditure",
+    "options": {
+      "A": "decrease arising from public debt and its servicing",
+      "B": "increase in capital expenditure to provide social services",
+      "C": "increase financial commitment for defence and security",
+      "D": "increase in recurrent expenditure with regard to wages and salary paid to public servant",
+      "E": "returns on viable public corporation"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 23,
+    "question": "Which of the following is a motive for holding money?",
+    "options": {
+      "A": "celebration",
+      "B": "daily purchases",
+      "C": "election campaign",
+      "D": "payment of taxes"
+    },
+    "answer": "B",
+    "explanation": "In his publication on The General Theory of Employment, Interest, & Money, Keynes outlined three reasons, or motives, for holding money or cash: Transaction Motive: to pay for goods or services. It is useful for conducting everyday transactions or purchases. Precautionary Motive: it's a relatively safe investment."
+  },
+  {
+    "number": 24,
+    "question": "Price legislation means",
+    "options": {
+      "A": "directing market specialist to fix prices",
+      "B": "interplay of either demand or supply",
+      "C": "producers are prices givers",
+      "D": "regulating the price system by the government",
+      "E": "the use of market forces"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "Which of the following is NOT a function of taxation?",
+    "options": {
+      "A": "make few people rich in the country",
+      "B": "raise revenue for the government",
+      "C": "redistribution of income",
+      "D": "reduces production and consumption of harmful goods",
+      "E": "used as anti-inflationary device"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 26,
+    "question": "Using functional relationship in economics QX = f (px, po, y, T); po stand for",
+    "options": {
+      "A": "level of income of the consumer",
+      "B": "price of x",
+      "C": "price of other commodities",
+      "D": "production function of x",
+      "E": "price index"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "Which of the following is NOT an internal dis-economy of scales?",
+    "options": {
+      "A": "Easy management and less administrative cost",
+      "B": "large firm suffers from bureaucracy or red tapism",
+      "C": "less personal relationship between management and employees",
+      "D": "Motivation may be lacking in the large firm",
+      "E": "slow response to changes"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 28,
+    "question": "Abdul is faced with a choice between buying a new NOTE book and a pen with N10. Since the N10 can NOT give him both items he decide to buy NOTE book. The money cost to him is",
+    "options": {
+      "A": "N10",
+      "B": "N20",
+      "C": "N30",
+      "D": "N40",
+      "E": "N50"
+    },
+    "answer": "A",
+    "explanation": "Money cost is the cost of acquiring a product or service in available cash. N10 is the money cost."
+  },
+  {
+    "number": 29,
+    "question": "The theory of income determination is traced to",
+    "options": {
+      "A": "Rev Thomas Mathus",
+      "B": "Lord John Mynard Keynes",
+      "C": "Prof Adam Smith",
+      "D": "R G Lipsey",
+      "E": "Prof Umar SI"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "The per capita income is calculated as",
+    "options": {
+      "A": "GNP- working age population",
+      "B": "GNP- real national income",
+      "C": "GNP- total capital expenditure",
+      "D": "GNP- dependency ratio",
+      "E": "GNP- population"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 31,
+    "question": "To finance a deficit balance of payment, a country may decide to",
+    "options": {
+      "A": "borrow from abroad",
+      "B": "increase its foreign investment",
+      "C": "privatizes its economy",
+      "D": "reduce domestic consumption",
+      "E": "secure more factor of production"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 32,
+    "question": "A problem of price control is",
+    "options": {
+      "A": "development of black-market",
+      "B": "increased earning and higher profit",
+      "C": "increase in employment",
+      "D": "increase investment",
+      "E": "redistribution of income"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "The most generally accepted definition of economics is",
+    "options": {
+      "A": "an inquiry into the nature and causes of the wealth of nations",
+      "B": "the science of material welfare",
+      "C": "the science which studies human behavior as a relationship between ends and scarce means which have alternative use",
+      "D": "the science that treats phenomena from the stand point of price",
+      "E": "the practical science of production and distribution of wealth"
+    },
+    "answer": "C",
+    "explanation": "Lionel Robbins (1932) developed implications of what has been termed \"perhaps the most commonly accepted current definition of the subject\": Economics is a science which studies human behavior as a relationship between ends and scarce means which have alternative uses."
+  },
+  {
+    "number": 34,
+    "question": "The demand for a commodity for the sake of what it will yield is",
+    "options": {
+      "A": "competitive demand",
+      "B": "composite demand",
+      "C": "effective demand",
+      "D": "joint demand"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 35,
+    "question": "The first commercial oil well in Nigeria was discovered in",
+    "options": {
+      "A": "1938",
+      "B": "1951",
+      "C": "1956",
+      "D": "1958",
+      "E": "1961"
+    },
+    "answer": "C",
+    "explanation": "Oloibiri Oilfield was discovered on Sunday 15 January 1956 by Shell Darcy. It was the first commercial oil discovery in Nigeria"
+  },
+  {
+    "number": 36,
+    "question": "An economic system where both the public and individuals own and control means of production is known as ……… system",
+    "options": {
+      "A": "capitalism",
+      "B": "communist",
+      "C": "mixed",
+      "D": "socialist",
+      "E": "welfarist"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 37,
+    "question": "The law of variable proportion state that if the quantities of variable factor of production are used with fixed factor, after a certain point,",
+    "options": {
+      "A": "each successive unit of the variable factor brings about a decreasing marginal product",
+      "B": "each successive unit of the variable factor bring about equal increase in marginal product",
+      "C": "each successive unit of the variable factor bring about an increasing marginal product",
+      "D": "each successive unit of the variable factor bring about four time increase in marginal product",
+      "E": "each successive unit of the variable factor bring about more than equal increase in marginal product"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 38,
+    "question": "Which of the following is NOT a reason for the absence of an industry in the rural areas?",
+    "options": {
+      "A": "Absence of financial institution",
+      "B": "restricted market",
+      "C": "inadequate power and water supply",
+      "D": "inadequate transportation",
+      "E": "presence of external economies"
+    },
+    "answer": "E",
+    "explanation": "External economies of scale are business-enhancing factors that happen outside a company but within the same industry. It has to do with the availability of skilled labor, banking facilities, transportation, communication, etc within a company. Option E is the correct option because rural areas lack most of the things that make up a company's external economies of scale."
+  },
+  {
+    "number": 39,
+    "question": "In a free market economy, wages are determined by",
+    "options": {
+      "A": "the employees",
+      "B": "the employers",
+      "C": "trade unions",
+      "D": "interaction of demand and supply forces",
+      "E": "the government"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 40,
+    "question": "Of what importance is a wholesaler in the chain of distribution?",
+    "options": {
+      "A": "creation of artificial scarcity",
+      "B": "bulk breaking",
+      "C": "formation of trade unionism",
+      "D": "hoarding of goods",
+      "E": "making prompt payment to producers"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 41,
+    "question": "For a monopolist, the demand curve is",
+    "options": {
+      "A": "inelastic",
+      "B": "perfectly elastic",
+      "C": "perfectly inelastic",
+      "D": "elastic",
+      "E": "unitary elastic"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 42,
+    "question": "Total revenue can be obtained by multiplying",
+    "options": {
+      "A": "price by quantity sold",
+      "B": "averages revenue by the demand",
+      "C": "marginal revenue by marginal cost",
+      "D": "average revenue plus marginal revenue",
+      "E": "average cost by variable cost"
+    },
+    "answer": "A",
+    "explanation": "Total revenue can be obtained by multiplying the quantity of output sold by the market price of the product (P.Q)"
+  },
+  {
+    "number": 43,
+    "question": "Which of these is NOT a basic economic problem of society?",
+    "options": {
+      "A": "efficiency of resource use",
+      "B": "for whom to produces",
+      "C": "how to produce",
+      "D": "scale of production",
+      "E": "what to produce"
+    },
+    "answer": "D",
+    "explanation": "Scarcity, or limited resources, is one of the most basic economic problems we face. We run into scarcity because while resources are limited, we are a society with unlimited wants. The problem of - what to produce - how to produce and for - whom to produce are the basic economic problems of a society. - Efficiency of resources used Scale of production is a secondary production function."
+  },
+  {
+    "number": 44,
+    "question": "Economic growth is the",
+    "options": {
+      "A": "growth in a nation's life expectancy",
+      "B": "increase in a nation's population",
+      "C": "rate of increase in aggregate demand in a country",
+      "D": "rate of increase in a country's full employment and real output",
+      "E": "rate of increase"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 45,
+    "question": "In the demographic transition theory, stage II represents a stage where",
+    "options": {
+      "A": "declining birth rates with low death rates lead to little or no population growth",
+      "B": "high birth rate with low death rates lead to no population growth",
+      "C": "there is population growth due to high birth rates and low death rates at that stages",
+      "D": "there is a slow rate of population growth as a result of high birth rate accompanied by high but slightly fluctuating death rate",
+      "E": "there is a very high growth as population as a result of high birth rates accompanied by high but slightly fluctuating death rates"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 46,
+    "question": "The central point of the Malthusian theory is that",
+    "options": {
+      "A": "everybody should become a farmer",
+      "B": "government should provide enough accommodation and food",
+      "C": "increasing population will get enough food",
+      "D": "population increase in geometric progression while food arithmetic progression",
+      "E": "wages has nothing to do with cost of living"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 47,
+    "question": "Which of the following is NOT a factor determining supply?",
+    "options": {
+      "A": "cost of production",
+      "B": "climatic condition or weather",
+      "C": "income of the producers",
+      "D": "number of producers",
+      "E": "technological development"
+    },
+    "answer": "C",
+    "explanation": "Supply will be determined by factors such as - price, - the number of suppliers, - the state of technology, - government subsidies, - weather conditions and - the availability of workers to produce the good. The income of the producer doesn't affect supply."
+  },
+  {
+    "number": 48,
+    "question": "Central bank of Nigerian started operation",
+    "options": {
+      "A": "1958",
+      "B": "1959",
+      "C": "1960",
+      "D": "1963",
+      "E": "1973"
+    },
+    "answer": "B",
+    "explanation": "The Central Bank of Nigeria was established by the CBN Act of 1958 and commenced operations on July 1, 1959"
+  },
+  {
+    "number": 49,
+    "question": "Minimum price control is aimed at",
+    "options": {
+      "A": "increasing the size of the market",
+      "B": "minimizing the profit level",
+      "C": "punishing the consumers",
+      "D": "protecting the consumer",
+      "E": "reducing the size of the market"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 50,
+    "question": "What is meant by utility?",
+    "options": {
+      "A": "amount of money derived by a manufacture",
+      "B": "A number of things a consumer will enjoy at a time",
+      "C": "amount of satisfaction derive from the consumption of a commodity at a particular time",
+      "D": "amount of satisfaction giving to a producer",
+      "E": "total profit producers will get at a particular time"
+    },
+    "answer": "C"
+  }
+]

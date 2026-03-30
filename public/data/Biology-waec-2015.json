@@ -1,0 +1,548 @@
+[
+  {
+    "number": 1,
+    "question": "Which of the following organisms is not a protozoan?",
+    "options": {
+      "A": "Amoeba",
+      "B": "Ascaris",
+      "C": "Plasmodium",
+      "D": "Paramecium"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 2,
+    "question": "The structure of the cell membrane is a",
+    "options": {
+      "A": "double layer and a double protein layer",
+      "B": "middle bi-layer of protein with a lipid layer on either surface",
+      "C": "middle bi-layer of lipid with a protein layer on either surface",
+      "D": "protein layer with two inner lipid layers"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 3,
+    "question": "Which of the following cells is a specialized cell?",
+    "options": {
+      "A": "Amoeba",
+      "B": "Plasmodium",
+      "C": "Guard cell",
+      "D": "Meristematic cell"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 4,
+    "question": "When a Spirogyra filament is placed in a concentrated salt solution for 30 minutes, the cell would become",
+    "options": {
+      "A": "plasmolysed",
+      "B": "turgid",
+      "C": "shortened",
+      "D": "elongated"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 5,
+    "question": "Water and salts are both lost from the human body in",
+    "options": {
+      "A": "breath and sweat",
+      "B": "breath and urine",
+      "C": "breath, urine and sweat",
+      "D": "sweat and urine"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 6,
+    "question": "Which of the following features could be used to determine the growth of a seedling?",
+    "options": {
+      "A": "Number of flowers",
+      "B": "Number of leaves",
+      "C": "Length of flowers",
+      "D": "Length of radicle"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 7,
+    "question": "A plant that commonly undergoes vegetative propagation by means of leaves is",
+    "options": {
+      "A": "Hibiscus",
+      "B": "Bryophylum",
+      "C": "Crotalaria",
+      "D": "Spirogyra"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 8,
+    "question": "Blood pressure is higher in the arteries as a result of",
+    "options": {
+      "A": "stress",
+      "B": "contraction and relaxation",
+      "C": "blockage in the arteries",
+      "D": "presence of valves"
+    },
+    "answer": "B",
+    "explanation": "Arteries receive blood directly from the heart under high pressure produced by contraction and relaxation."
+  },
+  {
+    "number": 9,
+    "question": "A farmer who wants to keep seeds for three years before planting and wants to prevent them from sprouting uses",
+    "options": {
+      "A": "auxin",
+      "B": "gibberellins",
+      "C": "abscisin",
+      "D": "cytokinins"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 10,
+    "question": "A person had an accident that affected the skull but not the nose and later lost the sense of smell. The accident must have affected the",
+    "options": {
+      "A": "nose by extension",
+      "B": "olfactory lobes of the brain",
+      "C": "passage from the nose to the brain",
+      "D": "part of the skull near the nose"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 11,
+    "question": "Ability of the human eye to focus images accurately on the retina is called",
+    "options": {
+      "A": "astigmatism",
+      "B": "myopia",
+      "C": "adjustment",
+      "D": "accommodation"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 12,
+    "question": "Which of the following processes removes carbon (IV) oxide from the atmosphere?",
+    "options": {
+      "A": "Burning fuels",
+      "B": "Putrefaction",
+      "C": "Photosynthesis",
+      "D": "Respiration in plants"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 13,
+    "question": "Which of the following characteristic features is not associated with monocotyledonous plants?",
+    "options": {
+      "A": "Well differentiated sepals and petals",
+      "B": "Presence of fibrous root system",
+      "C": "Presence of narrow leaves",
+      "D": "Floral parts are in multiples of three"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "The main difference between a seed and a fruit is that a fruit",
+    "options": {
+      "A": "is large while a seed is small",
+      "B": "has two scars while a seed has one",
+      "C": "is pigmented while a seed is not",
+      "D": "can be dispersed by animals while a seed cannot"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "A student used the following steps in testing for a non-reducing sugar.\n\nI. added Benedict's solution to the sugar solution\nII. added dilute hydrochloric acid to the sugar and boiled it;\nIII. added sodium hydroxide solution to the solution in II and boiled;\nIV. added Benedict's solution to the cooled solution in III.\n\nWhy did the student add the dilute hydrochloric acid to the sugar solution in step II?",
+    "options": {
+      "A": "oxidize the sugar solution",
+      "B": "hydrolyse the sugar solution",
+      "C": "dry the sugar solution",
+      "D": "increase the volume of the sugar solution"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 16,
+    "question": "Using the same test steps for a non-reducing sugar, what is the importance of step II in the testing process?",
+    "options": {
+      "A": "neutralize the sugar solution",
+      "B": "soften the sugar solution",
+      "C": "change the colour of the sugar solution",
+      "D": "increase the acid content of the sugar solution"
+    },
+    "answer": "D",
+    "explanation": "Dilute HCl provides the acidic environment for hydrolysis to convert non\u2011reducing sugars to reducing sugars."
+  },
+  {
+    "number": 17,
+    "question": "Continuing the non-reducing sugar test above, the colour change to be observed in step IV is",
+    "options": {
+      "A": "blue-black",
+      "B": "brick-red",
+      "C": "purple",
+      "D": "violet"
+    },
+    "answer": "B",
+    "explanation": "A positive Benedict\u2019s test gives a brick\u2011red precipitate."
+  },
+  {
+    "number": 18,
+    "question": "Which of the following organs of the alimentary canal is not correctly matched with its function?",
+    "options": {
+      "A": "Gall bladder \u2013 stores bile",
+      "B": "Liver \u2013 stores glycogen",
+      "C": "Appendix \u2013 releases enzymes",
+      "D": "Teeth \u2013 grind food"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 19,
+    "question": "A person suffering from obstruction of the bile duct is advised not to eat fats and oil because",
+    "options": {
+      "A": "bile digests fats and oil",
+      "B": "fats and oil can only be absorbed when bile is absent",
+      "C": "bile emulsifies fat and oil",
+      "D": "bile adds water to digesting food"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 20,
+    "question": "A community reaches a climax when",
+    "options": {
+      "A": "only pioneer organisms are present",
+      "B": "new habitats are constantly being formed",
+      "C": "there is an introduction of new plant and animal species within the community",
+      "D": "the composition and size of a community remain constant over a long period"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 21,
+    "question": "Which of the following components make up an ecosystem?",
+    "options": {
+      "A": "Decomposers, animals and non-living factors",
+      "B": "Living and non-living factors",
+      "C": "Plants and non-living factors",
+      "D": "Plants, decomposers and non-living factors"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 22,
+    "question": "Study the diagram and answer the question: The structure labelled I is",
+    "options": {
+      "A": "a pitcher",
+      "B": "an onion",
+      "C": "a flower",
+      "D": "a tendril"
+    },
+    "answer": "A",
+    "image": "/mnt/data/biology2015_q22.jpg"
+  },
+  {
+    "number": 23,
+    "question": "Which of the following organisms is an endo-parasite?",
+    "options": {
+      "A": "Tapeworm",
+      "B": "Flea",
+      "C": "Tick",
+      "D": "Aphid"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 24,
+    "question": "Which of the following organisms is an endo-parasite?",
+    "options": {
+      "A": "Tapeworm",
+      "B": "Flea",
+      "C": "Tick",
+      "D": "Aphid"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 25,
+    "question": "Oil applied to the surface of water kills the larvae of mosquitoes through",
+    "options": {
+      "A": "dehydration",
+      "B": "poisoning",
+      "C": "starvation",
+      "D": "suffocation"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 26,
+    "question": "Which of the following natural resources is most readily available to all organisms?",
+    "options": {
+      "A": "Oil",
+      "B": "Water",
+      "C": "Air",
+      "D": "Food"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "Which of the following resources is non\u2011renewable?",
+    "options": {
+      "A": "Forest reserve",
+      "B": "Mineral deposit",
+      "C": "Water",
+      "D": "Wildlife"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "question": "Soil erosion could be prevented by",
+    "options": {
+      "A": "flooding a farmland",
+      "B": "cover\u2011cropping",
+      "C": "deforestation",
+      "D": "leaving the soil bare"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "Which of the following statements about human blood groups is not true?",
+    "options": {
+      "A": "A is dominant over B",
+      "B": "O is recessive",
+      "C": "B is dominant over O",
+      "D": "A and B are co\u2011dominant"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 30,
+    "question": "Which of the following traits is not inheritable? Ability to",
+    "options": {
+      "A": "taste PTC",
+      "B": "roll the tongue",
+      "C": "move the ear",
+      "D": "roll the eyeball"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 31,
+    "question": "A woman with blood group A gives birth to a child with blood group O. Which of the following blood groups cannot belong to the father?",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "AB",
+      "E": "O"
+    },
+    "answer": "C",
+    "explanation": "\u201cC\u201d is not a valid ABO blood group."
+  },
+  {
+    "number": 32,
+    "question": "How many chromosomes will be in a gamete if the normal cell has four chromosomes?",
+    "options": {
+      "A": "2",
+      "B": "4",
+      "C": "6",
+      "D": "8"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 33,
+    "question": "Use the diagram to answer this question: Which statement about the cross is correct?",
+    "options": {
+      "A": "The gene for the spotted coat is recessive to the gene for the black coat",
+      "B": "Black coat and spotted coat are co\u2011dominant",
+      "C": "The gene for the spotted coat is dominant over the gene for the black coat",
+      "D": "The genotypes for the F1 are homozygous dominant"
+    },
+    "answer": "C",
+    "image": "/mnt/data/biology2015_q33.png"
+  },
+  {
+    "number": 34,
+    "question": "Using the same diagram, what are the genotypes of the parents if the gene for skin colour is H?",
+    "options": {
+      "A": "Spotted Leopard HH; Black Panther hh",
+      "B": "Spotted Leopard HH; Black Panther Hh",
+      "C": "Spotted Leopard Hh; Black Panther Hh",
+      "D": "Spotted Leopard Hh; Black Panther hh"
+    },
+    "answer": "A",
+    "image": "/mnt/data/biology2015_q34.png"
+  },
+  {
+    "number": 35,
+    "question": "Again using the diagram, what are the genotypes of the parents if the gene for skin colour is H?",
+    "options": {
+      "A": "Spotted Leopard HH; Black Panther hh",
+      "B": "Spotted Leopard HH; Black Panther Hh",
+      "C": "Spotted Leopard Hh; Black Panther Hh",
+      "D": "Spotted Leopard Hh; Black Panther hh"
+    },
+    "answer": "A",
+    "image": "/mnt/data/biology2015_q35.png"
+  },
+  {
+    "number": 36,
+    "question": "According to Mendel's first law of inheritance, segregation of genes occur when",
+    "options": {
+      "A": "tall plants are crossbred",
+      "B": "short plants are crossbred",
+      "C": "tall plants and short plants are crossbred",
+      "D": "plants are crossbred"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 37,
+    "question": "Which of the following statements about sex\u2011linked characters is not true?",
+    "options": {
+      "A": "They are usually borne on the X\u2011chromosome",
+      "B": "They are more common in males",
+      "C": "Males are usually carriers",
+      "D": "They are not usually carried on the Y\u2011chromosome"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 38,
+    "question": "In explaining camouflage using the diagram of fish varieties P, Q, R and S in water plants: Which variety is likely to decrease most in number if a predatory fish is introduced?",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "answer": "C",
+    "image": "/mnt/data/biology2015_q38.png"
+  },
+  {
+    "number": 39,
+    "question": "Using the same fish diagram, which of the varieties is most likely to outlive the others?",
+    "options": {
+      "A": "P",
+      "B": "Q",
+      "C": "R",
+      "D": "S"
+    },
+    "answer": "B",
+    "image": "/mnt/data/biology2015_q39.png"
+  },
+  {
+    "number": 40,
+    "question": "The variety chosen in the previous question outlives the others because the",
+    "options": {
+      "A": "variety is the most beautiful",
+      "B": "variety does not have markings",
+      "C": "markings of the variety are similar to those of the environment",
+      "D": "predator does not like eating the variety"
+    },
+    "answer": "C",
+    "image": "/mnt/data/biology2015_q40.png"
+  },
+  {
+    "number": 41,
+    "question": "The diagram illustrates a part of the mammalian skeleton. The part of the skeleton illustrated is the",
+    "options": {
+      "A": "atlas vertebrae",
+      "B": "axis vertebrae",
+      "C": "cervical vertebrae",
+      "D": "thoracic vertebrae"
+    },
+    "answer": "C",
+    "image": "/mnt/data/biology2015_q41.png"
+  },
+  {
+    "number": 42,
+    "question": "Using the same vertebra diagram, the function of the part labelled I is to",
+    "options": {
+      "A": "provide support to the spinal cord",
+      "B": "provide surface for attachment of muscle",
+      "C": "carry the spinal cord",
+      "D": "articulate with adjacent vertebrae"
+    },
+    "answer": "C",
+    "image": "/mnt/data/biology2015_q42.png"
+  },
+  {
+    "number": 43,
+    "question": "The following diagram shows the sequence of events in early cell division. In which of the following cells is this division likely to take place?",
+    "options": {
+      "A": "Sperm cell",
+      "B": "Blood cell",
+      "C": "Muscle cell",
+      "D": "Uterine cell"
+    },
+    "answer": "C",
+    "image": "/mnt/data/biology2015_q43.png"
+  },
+  {
+    "number": 44,
+    "question": "The diagram is an illustration of a crocodile. Which of the labelled parts enable the animal to stay under water most of the time?",
+    "options": {
+      "A": "I, IV and V",
+      "B": "I, II and V",
+      "C": "I, III and IV",
+      "D": "III, IV and V"
+    },
+    "answer": "B",
+    "image": "/mnt/data/biology2015_q44.png"
+  },
+  {
+    "number": 45,
+    "question": "Using the crocodile diagram, two characteristic features of the class to which the crocodile belongs are labelled",
+    "options": {
+      "A": "I and II",
+      "B": "III and IV",
+      "C": "II and IV",
+      "D": "II and V"
+    },
+    "answer": "B",
+    "image": "/mnt/data/biology2015_q45.png"
+  },
+  {
+    "number": 46,
+    "question": "Using the crocodile diagram again, two characteristic features of the class to which the crocodile belongs are labelled",
+    "options": {
+      "A": "I and II",
+      "B": "III and IV",
+      "C": "II and IV",
+      "D": "II and V"
+    },
+    "answer": "B",
+    "image": "/mnt/data/biology2015_q46.png"
+  },
+  {
+    "number": 47,
+    "question": "The following organisms have structures for movement except",
+    "options": {
+      "A": "Amoeba",
+      "B": "Spirogyra",
+      "C": "Volvox",
+      "D": "Paramecium"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 48,
+    "question": "Which of the following statements about protoplasm of a cell is not correct? It",
+    "options": {
+      "A": "comprises the nucleus",
+      "B": "consists of the cytoplasm",
+      "C": "comprises the cell organelles",
+      "D": "consists the nucleus only"
+    },
+    "answer": "D"
+  }
+]

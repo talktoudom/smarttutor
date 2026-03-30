@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following organisms contains Chlorophyll in its cells?",
+    "options": { "A": "Caterpillar", "B": "Paramecium", "C": "Euglena", "D": "Grasshopper" },
+    "correctAnswer": "C",
+    "explanation": "Many Euglena species possess chloroplasts with chlorophyll a and b and photosynthesize when light is available; they can also feed heterotrophically in the dark.",
+    "images": []
+  },
+  {
+    "id": 2,
+    "question": "Species are groups of organisms that",
+    "options": {
+      "A": "are of different origins and are always found together",
+      "B": "are of common origin but cannot interbreed freely",
+      "C": "have similar features and can interbreed freely",
+      "D": "resemble each other and occupy different niches"
+    },
+    "correctAnswer": "C",
+    "explanation": "A biological species is the set of organisms that can interbreed naturally to produce fertile offspring.",
+    "images": []
+  },
+  {
+    "id": 3,
+    "question": "A plant with short, vertical underground stem is a",
+    "options": { "A": "bulb", "B": "corm", "C": "rhizome", "D": "tuber" },
+    "correctAnswer": "B",
+    "explanation": "A corm is a short, vertical, swollen underground stem that stores food (e.g., gladiolus, crocus). Unlike bulbs, it is solid inside.",
+    "images": ["smarttutor/public/data/images/biology2024_q3_explanation.png"]
+  },
+  {
+    "id": 4,
+    "question": "The diagram below is an illustration of a reproductive process in an organism. The type of reproduction illustrated is",
+    "options": { "A": "budding", "B": "binary fission", "C": "grafting", "D": "vegetative propagation" },
+    "correctAnswer": "B",
+    "explanation": "The single cell elongates, constricts in the middle and divides into two identical daughter cells—typical of binary fission in protozoa.",
+    "images": ["smarttutor/public/data/images/biology2024_q4.jpg"]
+  },
+  {
+    "id": 5,
+    "question": "The illustrated organism is capable of reproducing by",
+    "options": { "A": "sexual means only", "B": "asexual means only", "C": "vegetative propagation only", "D": "sexual and asexual means" },
+    "correctAnswer": "D",
+    "explanation": "Paramecium reproduces asexually by binary fission and can also undergo sexual reproduction via conjugation.",
+    "images": ["smarttutor/public/data/images/biology2024_q4.jpg"]
+  },
+  {
+    "id": 6,
+    "question": "Which of the following organisms consists of unicellular cells joined to form a filament?",
+    "options": { "A": "Amoeba", "B": "Spirogyra", "C": "Euglena", "D": "Chlamydomonas" },
+    "correctAnswer": "B",
+    "explanation": "Spirogyra is a filamentous alga composed of many similar unicellular units joined end-to-end; it has characteristic spiral chloroplasts.",
+    "images": ["smarttutor/public/data/images/biology2024_q6_explanation.png"]
+  },
+  {
+    "id": 7,
+    "question": "The structure in the cell that controls the movement of substances in and out of the cell is the",
+    "options": { "A": "cytoplasmic membrane", "B": "nuclear membrane", "C": "protoplasm", "D": "endoplasm" },
+    "correctAnswer": "A",
+    "explanation": "The plasma (cytoplasmic) membrane is selectively permeable and regulates transport into and out of the cell.",
+    "images": []
+  },
+  {
+    "id": 8,
+    "question": "The bursting of a red blood cell placed in a hypotonic solution is called",
+    "options": { "A": "crenation", "B": "haemolysis", "C": "plasmolysis", "D": "cytolysis" },
+    "correctAnswer": "B",
+    "explanation": "In hypotonic solution, water enters RBCs by osmosis; they swell and burst—haemolysis.",
+    "images": []
+  },
+  {
+    "id": 9,
+    "question": "The function of the root hair in plants is to",
+    "options": {
+      "A": "absorb soil water by the process of osmosis",
+      "B": "excrete water and mineral salts by simple diffusion",
+      "C": "purify the soil for the plant",
+      "D": "translocate manufactured food"
+    },
+    "correctAnswer": "A",
+    "explanation": "Root hairs greatly increase surface area for water uptake by osmosis and mineral ion absorption.",
+    "images": []
+  },
+  {
+    "id": 10,
+    "question": "If a germinating seed is attached horizontally to a revolving klinostat, what would be the effect on the seedling after three days?",
+    "options": {
+      "A": "Plumule curves vertically upward while radicle shows no curvature",
+      "B": "Radicle curves towards the ground while the plumule shows no curvature",
+      "C": "Plumule and radicle will not show any curvature",
+      "D": "Plumule curves vertically upwards while the radicle curves towards the ground"
+    },
+    "correctAnswer": "C",
+    "explanation": "Continuous rotation cancels a unilateral gravitational effect; directional curvature (geotropism) is not expressed.",
+    "images": []
+  },
+  {
+    "id": 11,
+    "question": "The lumbar vertebra differs from the thoracic vertebra because it possesses a",
+    "options": { "A": "longer neural spine", "B": "wider neural canal", "C": "thicker centrum", "D": "shorter transverse process" },
+    "correctAnswer": "C",
+    "explanation": "Lumbar vertebrae bear more body weight and have massive, thick centra; thoracic vertebrae bear ribs.",
+    "images": []
+  },
+  {
+    "id": 12,
+    "question": "Which of the following blood vessels carries oxygenated blood into the heart?",
+    "options": { "A": "Pulmonary artery", "B": "Anterior vena cava", "C": "Pulmonary vein", "D": "Posterior vena cava" },
+    "correctAnswer": "C",
+    "explanation": "Pulmonary veins return oxygenated blood from the lungs to the left atrium.",
+    "images": []
+  },
+  {
+    "id": 13,
+    "question": "Filtrates in the Bowman's capsule contain vitamins because",
+    "options": {
+      "A": "they have low molecular weight",
+      "B": "most of them are fat soluble",
+      "C": "they cannot be reabsorbed into the blood",
+      "D": "little amount is required by the blood"
+    },
+    "correctAnswer": "A",
+    "explanation": "Glomerular filtration lets small solutes (e.g., many vitamins) pass into the filtrate while retaining large proteins and cells.",
+    "images": []
+  },
+  {
+    "id": 14,
+    "question": "The structures that contain grey matter and white matter are found in the",
+    "options": { "A": "reproductive system", "B": "nervous system", "C": "respiratory system", "D": "digestive system" },
+    "correctAnswer": "B",
+    "explanation": "Grey and white matter are components of the CNS (brain and spinal cord).",
+    "images": []
+  },
+  {
+    "id": 15,
+    "question": "The diagram below is an illustration of a sense organ in humans. The part that protects the organ is labelled",
+    "options": { "A": "I", "B": "II", "C": "III", "D": "IV" },
+    "correctAnswer": "B",
+    "explanation": "Eyelashes (II) help protect the eye from foreign particles; the tough sclera (IV) also protects the globe.",
+    "images": ["smarttutor/public/data/images/biology2024_q15.jpg"]
+  },
+  {
+    "id": 16,
+    "question": "Using the same diagram, the part labelled III is the",
+    "options": { "A": "iris", "B": "pupil", "C": "sclera", "D": "cornea" },
+    "correctAnswer": "B",
+    "explanation": "III points to the pupil—the opening in the iris that regulates light entry.",
+    "images": ["smarttutor/public/data/images/biology2024_q16.jpg"]
+  },
+  {
+    "id": 17,
+    "question": "Two plants P and Q are shown; arrows I, II and III illustrate transfer of pollen. The types of pollination represented by I, II and III respectively are",
+    "options": { "A": "cross, self, cross", "B": "self, self, cross", "C": "self, cross, self", "D": "self, cross, cross" },
+    "correctAnswer": "B",
+    "explanation": "I and II: pollen to stigma of the same plant (self-pollination). III: pollen transfer between different plants of same species (cross-pollination).",
+    "images": ["smarttutor/public/data/images/biology2024_q17.jpg"]
+  },
+  {
+    "id": 18,
+    "question": "For successful reproduction between plants P and Q after pollination, the plants must be",
+    "options": { "A": "of the same species", "B": "brightly coloured", "C": "well scented", "D": "of different species" },
+    "correctAnswer": "A",
+    "explanation": "Pollen tubes grow and gametes fuse only between plants of the same species.",
+    "images": []
+  },
+  {
+    "id": 19,
+    "question": "The diagram illustrates a dry dehiscent fruit. The agent of dispersal of the fruit is",
+    "options": { "A": "animal", "B": "explosive mechanism", "C": "water", "D": "wind" },
+    "correctAnswer": "D",
+    "explanation": "The pappus (parachute of hairs) indicates wind dispersal as in Tridax.",
+    "images": ["smarttutor/public/data/images/biology2024_q19.jpg"]
+  },
+  {
+    "id": 20,
+    "question": "The parachute-like tuft of hairs developed from the",
+    "options": { "A": "pedicel", "B": "petals", "C": "receptacle", "D": "sepals" },
+    "correctAnswer": "D",
+    "explanation": "The pappus is a modified calyx (sepals) in Asteraceae.",
+    "images": []
+  },
+  {
+    "id": 21,
+    "question": "Which of the following events does not occur in the light reaction stage of photosynthesis?",
+    "options": {
+      "A": "Chlorophyll absorbs sunlight",
+      "B": "Carbon (IV) oxide combines with hydrogen",
+      "C": "Photolysis of water occurs",
+      "D": "Hydroxyl ions are produced"
+    },
+    "correctAnswer": "B",
+    "explanation": "CO₂ fixation (Calvin cycle) occurs in the dark reaction; the light stage captures light, splits water, and forms ATP/NADPH.",
+    "images": []
+  },
+  {
+    "id": 22,
+    "question": "The rate of photosynthesis decreases in a wilted herbaceous plant because the",
+    "options": {
+      "A": "enzymes in the leaf were denatured",
+      "B": "chlorophyll in the leaves was not broken down",
+      "C": "amount of light reaching the plant was reduced",
+      "D": "amount of carbon dioxide entering the leaf decreases"
+    },
+    "correctAnswer": "D",
+    "explanation": "Wilting closes stomata to reduce water loss; less CO₂ enters so photosynthesis falls.",
+    "images": []
+  },
+  {
+    "id": 23,
+    "question": "The element required for chlorophyll formation in plants is",
+    "options": { "A": "Iron", "B": "Calcium", "C": "Phosphorus", "D": "Sulphur" },
+    "correctAnswer": "A",
+    "explanation": "Iron (along with Mg and N) is essential for chlorophyll synthesis and chloroplast function.",
+    "images": []
+  },
+  {
+    "id": 24,
+    "question": "The process of food digestion in mammals would",
+    "options": {
+      "A": "make energy immediately available to the body",
+      "B": "promote growth and repair of tissues",
+      "C": "provide sufficient food materials within the body",
+      "D": "render food substances soluble and absorbable"
+    },
+    "correctAnswer": "D",
+    "explanation": "Digestion breaks macromolecules into soluble units absorbable into the bloodstream.",
+    "images": []
+  },
+  {
+    "id": 25,
+    "question": "Which of the following food substances would give a negative reaction with Benedict's reagent?",
+    "options": { "A": "Fructose", "B": "Glucose", "C": "Galactose", "D": "Sucrose" },
+    "correctAnswer": "D",
+    "explanation": "Benedict’s test detects reducing sugars; sucrose is non-reducing unless first hydrolysed.",
+    "images": []
+  },
+  {
+    "id": 26,
+    "question": "Sunlight is the major source of",
+    "options": { "A": "Vitamin D", "B": "Vitamin C", "C": "Vitamin B", "D": "Vitamin A" },
+    "correctAnswer": "A",
+    "explanation": "UVB exposure enables skin synthesis of vitamin D₃.",
+    "images": []
+  },
+  {
+    "id": 27,
+    "question": "Discouraging the use of poison to kill fish in a large water body is a way of",
+    "options": { "A": "impoverishing the people", "B": "conserving the fish species", "C": "allowing the fittest organism to survive", "D": "making the fish adapt to their environment" },
+    "correctAnswer": "B",
+    "explanation": "Avoiding poisoning prevents mass mortality and helps conserve aquatic biodiversity.",
+    "images": []
+  },
+  {
+    "id": 28,
+    "question": "The pathway through which nutrients are replenished and circulated in an ecosystem is called a",
+    "options": { "A": "cycle", "B": "pyramid of energy", "C": "pyramid of numbers", "D": "food chain" },
+    "correctAnswer": "A",
+    "explanation": "Biogeochemical cycles (carbon, nitrogen, etc.) recycle nutrients.",
+    "images": []
+  },
+  {
+    "id": 29,
+    "question": "Grasses → Grasshoppers → Lizards → Hawks. Which statement is NOT correct about this food chain?",
+    "options": {
+      "A": "Grasses eaten by grasshoppers are greater than the number of grasshoppers",
+      "B": "Grasses eaten by grasshoppers are fewer than the number of grasshoppers",
+      "C": "Grasshoppers eaten by lizards are greater than the number of lizards",
+      "D": "Lizards eaten by hawks are greater than the number of hawks"
+    },
+    "correctAnswer": "B",
+    "explanation": "Population numbers typically decrease up the chain; producers are most numerous.",
+    "images": []
+  },
+  {
+    "id": 30,
+    "question": "If the individual species in the chain are counted and arranged as a pyramid, the result would be a pyramid of",
+    "options": { "A": "numbers", "B": "energy", "C": "biomass", "D": "biomes" },
+    "correctAnswer": "A",
+    "explanation": "Counting individuals yields a pyramid of numbers.",
+    "images": []
+  },
+  {
+    "id": 31,
+    "question": "Which of the following gases is released during the decomposition of organic matter?",
+    "options": { "A": "Carbon(II) oxide", "B": "Sulphur(IV) oxide", "C": "Hydrogen sulphide", "D": "Nitrous oxide" },
+    "correctAnswer": "C",
+    "explanation": "Under anaerobic decomposition, H₂S (rotten-egg smell) can be produced; CO₂ and CH₄ are also common products.",
+    "images": []
+  },
+  {
+    "id": 32,
+    "question": "The diagrams below are illustrations of organisms from different habitats. The structures labelled I are for",
+    "options": { "A": "Camouflage", "B": "Chemical offence", "C": "Physical defence", "D": "Mimicry" },
+    "correctAnswer": "C",
+    "explanation": "A snail’s shell and cactus spines are physical defenses against predators and desiccation.",
+    "images": ["smarttutor/public/data/images/biology2024_q32.jpg"]
+  },
+  {
+    "id": 33,
+    "question": "Habitats of the organisms respectively are",
+    "options": { "A": "river and stream", "B": "rainforest and stream", "C": "pond and leaf litter", "D": "garden and desert" },
+    "correctAnswer": "D",
+    "explanation": "Land snails are common in gardens/leaf litter; cacti are adapted to deserts.",
+    "images": ["smarttutor/public/data/images/biology2024_q33.jpg"]
+  },
+  {
+    "id": 34,
+    "question": "An environmental problem caused by Sulphur (IV) oxide is",
+    "options": { "A": "acid rain", "B": "deforestation", "C": "global warming", "D": "Erosion" },
+    "correctAnswer": "A",
+    "explanation": "SO₂ forms sulfuric acid in the atmosphere, producing acid rain.",
+    "images": []
+  },
+  {
+    "id": 35,
+    "question": "The phenomenon by which a farmland that is left to fallow for several years develops into a forest is called",
+    "options": { "A": "Succession", "B": "afforestation", "C": "population", "D": "colonization" },
+    "correctAnswer": "A",
+    "explanation": "Secondary succession gradually replaces pioneer communities with woodland and forest.",
+    "images": []
+  },
+  {
+    "id": 36,
+    "question": "A farmer planted many seeds on a small piece of land. The plants that germinated are as shown. Which effect would NOT be observed among the population?",
+    "options": { "A": "Rise in disease condition", "B": "Death", "C": "Mutualistic relationship", "D": "Competition" },
+    "correctAnswer": "C",
+    "explanation": "Overcrowding promotes competition and disease; mutualism is not a typical consequence.",
+    "images": ["smarttutor/public/data/images/biology2024_q36.png"]
+  },
+  {
+    "id": 37,
+    "question": "The bar chart below shows sources of energy used for cooking in a community. The source mostly used is",
+    "options": { "A": "Solar", "B": "Kerosene", "C": "Coal", "D": "Wind" },
+    "correctAnswer": "B",
+    "explanation": "Kerosene bar is highest, indicating most households use it.",
+    "images": ["smarttutor/public/data/images/biology2024_q37.jpg"]
+  },
+  {
+    "id": 38,
+    "question": "The two sources of energy that would mostly lead to pollution in the community are",
+    "options": { "A": "Solar and kerosene", "B": "Coal and wind", "C": "Kerosene and coal", "D": "Solar and wind" },
+    "correctAnswer": "C",
+    "explanation": "Burning kerosene and coal emits soot and greenhouse/acidifying gases.",
+    "images": ["smarttutor/public/data/images/biology2024_q38.jpg"]
+  },
+  {
+    "id": 39,
+    "question": "An individual found a strange bird that is tagged as an endangered species. What should the individual do?",
+    "options": { "A": "Kill it", "B": "Take it to an aquatic environment", "C": "Return it to its natural habitat", "D": "Sell it at a very high price" },
+    "correctAnswer": "C",
+    "explanation": "Returning it (and informing wildlife authorities) supports conservation and compliance with protection laws.",
+    "images": []
+  },
+  {
+    "id": 40,
+    "question": "Which of the following traits is NOT inheritable? Ability to",
+    "options": { "A": "taste P.T.C", "B": "roll the tongue", "C": "move the ear", "D": "roll the eyeball" },
+    "correctAnswer": "D",
+    "explanation": "Eye-rolling as a voluntary trick is learned/behavioral; others listed are classic genetic traits (with varying heritability).",
+    "images": []
+  },
+  {
+    "id": 41,
+    "question": "Which of the following statements is correct about the ABO blood group system?",
+    "options": {
+      "A": "Antigens are located on the surface of white blood cells",
+      "B": "Antibodies are located in the blood plasma",
+      "C": "Antibodies are located on the surface of the red blood cells",
+      "D": "Antigens are located in the blood plasma"
+    },
+    "correctAnswer": "B",
+    "explanation": "RBC membranes carry A and/or B antigens; anti-A/anti-B antibodies are in the plasma.",
+    "images": []
+  },
+  {
+    "id": 42,
+    "question": "A woman with blood group A gives birth to a child with blood group O. Which of the following blood groups cannot belong to the father?",
+    "options": { "A": "B", "B": "A", "C": "AB", "D": "O" },
+    "correctAnswer": "C",
+    "explanation": "An AB father lacks the O allele; AA/AO mother × AB father cannot produce OO (group O) offspring.",
+    "images": ["smarttutor/public/data/images/biology2024_q42_explanation.jpg"]
+  },
+  {
+    "id": 43,
+    "question": "The diagram below is an illustration of a genetic cross. The parental gametes I, II, III and IV gave rise to the offspring shown. Gametes I, II, III and IV respectively are",
+    "options": { "A": "T, T, T and t", "B": "T, t, t and t", "C": "T, T, t and t", "D": "T, t, T and t" },
+    "correctAnswer": "B",
+    "explanation": "Back-tracking the offspring genotypes yields parental gametes T, t, t, t—indicating one heterozygous (Tt) and one homozygous recessive (tt) parent.",
+    "images": ["smarttutor/public/data/images/biology2024_q43.jpg","smarttutor/public/data/images/biology2024_q43_explanation.jpg"]
+  },
+  {
+    "id": 44,
+    "question": "Which of the following statements is correct about the cross?",
+    "options": { "A": "Both parents are heterozygous", "B": "The male is not heterozygous", "C": "The female is homozygous", "D": "Both parents are homozygous" },
+    "correctAnswer": "C",
+    "explanation": "From the gametes, one parent is Tt (heterozygous) and the other tt (homozygous recessive).",
+    "images": ["smarttutor/public/data/images/biology2024_q44.jpg"]
+  },
+  {
+    "id": 45,
+    "question": "The physical appearance of an organism is described as its",
+    "options": { "A": "phenotype", "B": "genotype", "C": "allele", "D": "chromosome" },
+    "correctAnswer": "A",
+    "explanation": "Phenotype is the observable expression of genes (genotype) influenced by environment.",
+    "images": []
+  },
+  {
+    "id": 46,
+    "question": "Mutation leads to evolution because it",
+    "options": {
+      "A": "kills all organisms where it has occurred",
+      "B": "gives rise to offspring having same characteristics as the parents",
+      "C": "does not confer adaptability to the offspring",
+      "D": "gives rise to new individuals that differ from their parents"
+    },
+    "correctAnswer": "D",
+    "explanation": "Mutations create heritable variation; selection can favor beneficial variants, driving evolutionary change.",
+    "images": []
+  },
+  {
+    "id": 47,
+    "question": "The male and female gametes which bear genes for inheritance in plants are located in the",
+    "options": { "A": "anthers and petals", "B": "sepals and petals", "C": "stamens and pistils", "D": "stamens and petals" },
+    "correctAnswer": "C",
+    "explanation": "Stamens (anthers) produce pollen (male gametes); pistils (ovary/ovules) contain female gametes.",
+    "images": []
+  },
+  {
+    "id": 48,
+    "question": "Which type of breeding is represented by industrial melanism in peppered moths?",
+    "options": { "A": "Artificial selection", "B": "Natural selection", "C": "Inbreeding", "D": "Outbreeding" },
+    "correctAnswer": "B",
+    "explanation": "Environmental change favored dark moths; selection increased their frequency—classic natural selection.",
+    "images": []
+  },
+  {
+    "id": 49,
+    "question": "In a test, a student paired some scientists with their famous work as shown: I. Charles Darwin → Preservation of some food with heat; II. Gregor Mendel → Natural selection; III. Jean Baptiste Lamarck → Inheritance of acquired characteristics; IV. Louis Pasteur → Independent assortment of genes. The scientists that are NOT correctly paired are",
+    "options": { "A": "I and II only", "B": "II and III only", "C": "I, II and IV", "D": "II, III and IV" },
+    "correctAnswer": "C",
+    "explanation": "Correct pairings: Darwin → natural selection; Mendel → laws of inheritance; Pasteur → pasteurization & germ theory; Lamarck → inheritance of acquired characteristics.",
+    "images": []
+  },
+  {
+    "id": 50,
+    "question": "Which of the scientists were involved in the study of evolution?",
+    "options": { "A": "I and III", "B": "II and III", "C": "I, II and IV", "D": "II, III and IV" },
+    "correctAnswer": "A",
+    "explanation": "Darwin (natural selection) and Lamarck (acquired characteristics) are key evolutionary theorists; Mendel and Pasteur are not primarily evolution scientists.",
+    "images": []
+  }
+]

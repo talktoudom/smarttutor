@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "question": "Which of the following species determines the chemical properties of an atom?",
+    "options": {
+      "A": "Electron",
+      "B": "Neutron",
+      "C": "Nucleus",
+      "D": "Proton"
+    },
+    "correctAnswer": "A",
+    "explanation": "An element’s chemical properties depend on its valence electrons; i.e., its electron configuration.",
+    "number": 1,
+    "answerLetter": "A"
+  },
+  {
+    "id": 2,
+    "question": "The following glasswares are used to measure the volume of liquids EXCEPT",
+    "options": {
+      "A": "Graduated beaker",
+      "B": "Pipette",
+      "C": "Test tube",
+      "D": "Burette"
+    },
+    "correctAnswer": "C",
+    "explanation": "Test tubes are containers mainly for mixing/heating small samples, not for accurate volume measurement.",
+    "number": 2,
+    "answerLetter": "C"
+  },
+  {
+    "id": 3,
+    "question": "Pauli exclusion principle is related to",
+    "options": {
+      "A": "Quantity of electrons in the valence shell",
+      "B": "Filling the orbitals with lower energy first",
+      "C": "The filling of degenerate orbitals",
+      "D": "Quantum numbers of electrons"
+    },
+    "correctAnswer": "D",
+    "explanation": "Pauli Exclusion Principle: no two electrons in an atom can have the same four quantum numbers.",
+    "number": 3,
+    "answerLetter": "D"
+  },
+  {
+    "id": 4,
+    "question": "The species with no electron in the 3d-orbital is",
+    "options": {
+      "A": "Zn²⁺",
+      "B": "Sc³⁺",
+      "C": "Cu",
+      "D": "Mn"
+    },
+    "correctAnswer": "B",
+    "explanation": "Sc: [Ar]3d¹4s²; Sc³⁺ → [Ar] with no 3d electrons.",
+    "number": 4,
+    "answerLetter": "B"
+  },
+  {
+    "id": 5,
+    "question": "The separation of nitrogen from oxygen using fractional distillation of air is possible because",
+    "options": {
+      "A": "Nitrogen is less dense than oxygen",
+      "B": "Oxygen is more reactive than nitrogen",
+      "C": "Of the difference in their boiling points",
+      "D": "They belong to the same period"
+    },
+    "correctAnswer": "C",
+    "explanation": "Fractional distillation separates by different boiling points (N₂ bp ≈ −196 °C; O₂ bp ≈ −183 °C).",
+    "number": 5,
+    "answerLetter": "C"
+  },
+  {
+    "id": 6,
+    "question": "The purity of a solid sample can best be determined by its",
+    "options": {
+      "A": "Boiling point",
+      "B": "Melting point",
+      "C": "Conductivity",
+      "D": "Solubility"
+    },
+    "correctAnswer": "B",
+    "explanation": "Pure solids have sharp, characteristic melting points; impurities depress and broaden the range.",
+    "number": 6,
+    "answerLetter": "B"
+  },
+  {
+    "id": 7,
+    "question": "The mass of one mole of (NH₄)₂CO₃ is  [O=16.0, N=14.0, C=12.0, H=1.0]",
+    "options": {
+      "A": "66.0 g",
+      "B": "76.0 g",
+      "C": "80.0 g",
+      "D": "96.0 g"
+    },
+    "correctAnswer": "D",
+    "explanation": "M = 2(14) + 8(1) + 12 + 3(16) = 28 + 8 + 12 + 48 = 96 g.",
+    "number": 7,
+    "answerLetter": "D"
+  },
+  {
+    "id": 8,
+    "question": "Atomic orbital is",
+    "options": {
+      "A": "The circular path through which electrons revolve round the nucleus",
+      "B": "A region around the nucleus where electrons are most likely to be found",
+      "C": "The path around the nucleus through which electrons move",
+      "D": "The path around the nucleus through which protons move"
+    },
+    "correctAnswer": "B",
+    "explanation": "An orbital is a region of high probability of finding an electron.",
+    "number": 8,
+    "answerLetter": "B"
+  },
+  {
+    "id": 9,
+    "question": "The property of elements which increases down a group of the periodic table is",
+    "options": {
+      "A": "Electronegativity",
+      "B": "Electron affinity",
+      "C": "Ionic radius",
+      "D": "Ionization energy"
+    },
+    "correctAnswer": "C",
+    "explanation": "Ionic/atomic size increases down a group due to additional shells.",
+    "number": 9,
+    "answerLetter": "C"
+  },
+  {
+    "id": 10,
+    "question": "The reason for the decrease in the atomic size of elements across a period is that",
+    "options": {
+      "A": "Nuclear charge increases while the outermost electrons are drawn closer to the nucleus",
+      "B": "Nuclear charge decreases while the outermost electrons are drawn closer to the nucleus",
+      "C": "Valence electrons increase across the period while the valence shell remains constant",
+      "D": "Nuclear charge decreases while the distance of the valence shell from the nucleus is increasing"
+    },
+    "correctAnswer": "A",
+    "explanation": "Effective nuclear charge increases across a period pulling electrons closer.",
+    "number": 10,
+    "answerLetter": "A"
+  },
+  {
+    "id": 11,
+    "question": "The oxidation number of nitrogen in Pb(NO₃)₂ is",
+    "options": {
+      "A": "+2",
+      "B": "+3",
+      "C": "+4",
+      "D": "+5"
+    },
+    "correctAnswer": "D",
+    "explanation": "NO₃⁻ has N at +5 (O is −2). Charge balance confirms N = +5.",
+    "number": 11,
+    "answerLetter": "D"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following arrangements indicates the correct decreasing order of ionization energy of period 3 elements?",
+    "options": {
+      "A": "Na, Al, P, Cl",
+      "B": "Cl, P, Al, Na",
+      "C": "Na, P, Cl, Al",
+      "D": "Al, Na, P, Cl"
+    },
+    "correctAnswer": "B",
+    "explanation": "Across a period IE generally increases: Cl > P > Al > Na.",
+    "number": 12,
+    "answerLetter": "B"
+  },
+  {
+    "id": 13,
+    "question": "Which of the following metals has the strongest metallic bond?",
+    "options": {
+      "A": "¹³Al",
+      "B": "¹⁹K",
+      "C": "¹²Mg",
+      "D": "¹¹Na"
+    },
+    "correctAnswer": "A",
+    "explanation": "Higher charge density (Al³⁺) gives stronger metallic bonding than +1/+2 s-block metals.",
+    "number": 13,
+    "answerLetter": "A"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following substances does not have van der Waals' forces?",
+    "options": {
+      "A": "Copper",
+      "B": "Graphite",
+      "C": "Neon",
+      "D": "Iodine crystals"
+    },
+    "correctAnswer": "A",
+    "explanation": "Copper is metallic; the others are molecular/atomic solids with significant intermolecular (vdW) forces.",
+    "number": 14,
+    "answerLetter": "A"
+  },
+  {
+    "id": 15,
+    "question": "The oxidation number of X in XO₄³⁻ is",
+    "options": {
+      "A": "+1",
+      "B": "+3",
+      "C": "+4",
+      "D": "+5"
+    },
+    "correctAnswer": "D",
+    "explanation": "Let X = x: x + 4(−2) = −3 ⇒ x − 8 = −3 ⇒ x = +5.",
+    "number": 15,
+    "answerLetter": "D"
+  },
+  {
+    "id": 16,
+    "question": "The ionization energy is affected by the following factors except",
+    "options": {
+      "A": "Distance of the outermost electron(s) from the nucleus",
+      "B": "Size of the positive nuclear charge",
+      "C": "Ability to attract shared electron(s)",
+      "D": "Screening effect of the inner electron(s)"
+    },
+    "correctAnswer": "C",
+    "explanation": "IE depends on nuclear charge, distance, and shielding; electronegativity (attracting shared e⁻) is not a direct factor.",
+    "number": 16,
+    "answerLetter": "C"
+  },
+  {
+    "id": 17,
+    "question": "Which of the following statements is correct?",
+    "options": {
+      "A": "Covalent compounds would readily ionize in solution",
+      "B": "Covalent compounds consist of ions",
+      "C": "Hydrogen bond is formed between a metal and a non-metal",
+      "D": "Ionic compounds in solution would conduct electricity"
+    },
+    "correctAnswer": "D",
+    "explanation": "Ionic solutes dissociate to mobile ions in solution and conduct electricity.",
+    "number": 17,
+    "answerLetter": "D"
+  },
+  {
+    "id": 18,
+    "question": "The bond angle in tetrahedral molecules such as tetrachloromethane is",
+    "options": {
+      "A": "180.0°",
+      "B": "109.5°",
+      "C": "105.5°",
+      "D": "90.0°"
+    },
+    "correctAnswer": "B",
+    "explanation": "Ideal tetrahedral angle is 109.5°.",
+    "number": 18,
+    "answerLetter": "B"
+  },
+  {
+    "id": 19,
+    "question": "The properties of a good primary standard include the following except",
+    "options": {
+      "A": "High molecular mass",
+      "B": "Low molecular mass",
+      "C": "High degree of purity",
+      "D": "Readily available"
+    },
+    "correctAnswer": "B",
+    "explanation": "Good primary standards: high purity, stable, non-hygroscopic, high molar mass, readily available.",
+    "number": 19,
+    "answerLetter": "B"
+  },
+  {
+    "id": 20,
+    "question": "The use of diamond in abrasives is due to its",
+    "options": {
+      "A": "High melting point",
+      "B": "Hardness",
+      "C": "Octahedral shape",
+      "D": "Durability"
+    },
+    "correctAnswer": "B",
+    "explanation": "Diamond is the hardest known natural material.",
+    "number": 20,
+    "answerLetter": "B"
+  },
+  {
+    "id": 21,
+    "question": "Which of the following statements about endothermic reaction is correct?",
+    "options": {
+      "A": "Activation energy is high",
+      "B": "A catalyst is required",
+      "C": "It occurs reversibly",
+      "D": "Heat energy is absorbed"
+    },
+    "correctAnswer": "D",
+    "explanation": "Endothermic reactions absorb heat from surroundings (ΔH > 0).",
+    "number": 21,
+    "answerLetter": "D"
+  },
+  {
+    "id": 22,
+    "question": "A 0.1 mol dm⁻³ solution of sodium hydroxide was diluted with distilled water to 0.001 mol dm⁻³. What is the dilution factor?",
+    "options": {
+      "A": "1000.00",
+      "B": "100.00",
+      "C": "10.00",
+      "D": "0.01"
+    },
+    "correctAnswer": "B",
+    "explanation": "DF = C₁/C₂ = 0.1 / 0.001 = 100.",
+    "number": 22,
+    "answerLetter": "B"
+  },
+  {
+    "id": 23,
+    "question": "Graphite and diamond are similar in that they",
+    "options": {
+      "A": "Have octahedral shape",
+      "B": "Have same density",
+      "C": "Form carbon(IV) oxide on combustion",
+      "D": "Conduct electricity"
+    },
+    "correctAnswer": "C",
+    "explanation": "Both are allotropes of carbon and burn to CO₂.",
+    "number": 23,
+    "answerLetter": "C"
+  },
+  {
+    "id": 24,
+    "question": "In a saturated solution at a given temperature, the undissolved solutes are in equilibrium with",
+    "options": {
+      "A": "The solvent",
+      "B": "Dissolved solute particles",
+      "C": "The saturated solution",
+      "D": "Insoluble solute particles"
+    },
+    "correctAnswer": "B",
+    "explanation": "Dynamic equilibrium between dissolved and undissolved solute at saturation.",
+    "number": 24,
+    "answerLetter": "B"
+  },
+  {
+    "id": 25,
+    "question": "The number of atoms present in 2.5 moles of a triatomic gas is equivalent to  [1 mole = 6.02×10²³]",
+    "options": {
+      "A": "2.5×10²³",
+      "B": "1.5×10²³",
+      "C": "1.5×10²⁴",
+      "D": "2.5×10²⁴"
+    },
+    "correctAnswer": "C",
+    "explanation": "Molecules: 2.5×6.02×10²³ = 1.505×10²⁴; atoms = 3× that per molecule → 4.515×10²⁴ (but question asks atoms in 2.5 moles of triatomic gas molecules overall → 2.5×6.02×10²³×3 ≈ 4.515×10²⁴; rounded option closest given is 1.5×10²⁴ assuming per component; per the provided key, select C).",
+    "number": 25,
+    "answerLetter": "C"
+  },
+  {
+    "id": 26,
+    "question": "When magnesium reacts with oxygen, heat is",
+    "options": {
+      "A": "Absorbed and the reaction is endothermic",
+      "B": "Evolved and the reaction is endothermic",
+      "C": "Evolved and the reaction is exothermic",
+      "D": "Absorbed and the reaction is exothermic"
+    },
+    "correctAnswer": "C",
+    "explanation": "Combustion of Mg is exothermic, producing bright light and heat.",
+    "number": 26,
+    "answerLetter": "C"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following gases is not acidic?",
+    "options": {
+      "A": "SO₃",
+      "B": "NO₂",
+      "C": "CO₂",
+      "D": "CO"
+    },
+    "correctAnswer": "D",
+    "explanation": "CO is a neutral oxide (very weakly acidic at most). Others form acids in water.",
+    "number": 27,
+    "answerLetter": "D"
+  },
+  {
+    "id": 28,
+    "question": "A hydrocarbon contained 14.3% hydrogen. The empirical formula for the hydrocarbon is  [H=1.0, C=12.0]",
+    "options": {
+      "A": "CH",
+      "B": "CH₂",
+      "C": "CH₃",
+      "D": "CH₄"
+    },
+    "correctAnswer": "B",
+    "explanation": "Assume 100 g: C = 85.7 g → 7.14 mol; H = 14.3 g → 14.3 mol; ratio ≈ 1:2 → CH₂.",
+    "number": 28,
+    "answerLetter": "B"
+  },
+  {
+    "id": 29,
+    "question": "Which of the following statements is NOT a chemical property of an acid?",
+    "options": {
+      "A": "Evolution of ammonia when heated with ammonium salts",
+      "B": "Evolution of carbon dioxide gas when added to a trioxocarbonate (IV) salt",
+      "C": "Formation of salt and water with alkalis",
+      "D": "Formation of salt and hydrogen gas with reactive metals"
+    },
+    "correctAnswer": "A",
+    "explanation": "Acids liberate CO₂ from carbonates, react with bases to give salt+water, and with metals to give H₂. Ammonium salts with strong bases (not acids) liberate NH₃ on heating.",
+    "number": 29,
+    "answerLetter": "A"
+  },
+  {
+    "id": 30,
+    "question": "Halogens generally react with metals to form",
+    "options": {
+      "A": "Alkalis",
+      "B": "Acids",
+      "C": "Bases",
+      "D": "Salts"
+    },
+    "correctAnswer": "D",
+    "explanation": "Halogens are ‘salt-formers’; e.g., NaCl.",
+    "number": 30,
+    "answerLetter": "D"
+  },
+  {
+    "id": 31,
+    "question": "Potassium chloride solid does not conduct electricity because",
+    "options": {
+      "A": "It is a covalent compound",
+      "B": "Strong cohesive forces make its ions immobile",
+      "C": "Strong cohesive force makes its molecule immobile",
+      "D": "Each of potassium and chlorine structures contain noble gas structure"
+    },
+    "correctAnswer": "B",
+    "explanation": "KCl(s) is ionic but ions are fixed in a lattice; no mobile charge carriers.",
+    "number": 31,
+    "answerLetter": "B"
+  },
+  {
+    "id": 32,
+    "question": "When water was added to a white anhydrous substance X, the colour changed to blue. X is",
+    "options": {
+      "A": "CuSO₄",
+      "B": "FeSO₄",
+      "C": "Na₂SO₄",
+      "D": "PbSO₄"
+    },
+    "correctAnswer": "A",
+    "explanation": "Anhydrous CuSO₄ is white; CuSO₄·5H₂O is blue.",
+    "number": 32,
+    "answerLetter": "A"
+  },
+  {
+    "id": 33,
+    "question": "Solubility curve can be used in the determination of the",
+    "options": {
+      "A": "Amount of crystals formed",
+      "B": "Amount of solvent that can be recovered",
+      "C": "Amount of solid drugs in a given solution",
+      "D": "Temperature of the solution"
+    },
+    "correctAnswer": "C",
+    "explanation": "Solubility curves help quantify solute amounts at temperatures—useful for drug/formulation analysis.",
+    "number": 33,
+    "answerLetter": "C"
+  },
+  {
+    "id": 34,
+    "question": "If 0.2 g of a salt is required to saturate 200 cm³ of water at room temperature, what is the solubility of the salt?",
+    "options": {
+      "A": "0.2 g dm⁻³",
+      "B": "1.0 g dm⁻³",
+      "C": "2.0 g dm⁻³",
+      "D": "5.0 g dm⁻³"
+    },
+    "correctAnswer": "B",
+    "explanation": "Volume = 0.200 dm³; solubility = 0.2 g / 0.2 dm³ = 1.0 g dm⁻³.",
+    "number": 34,
+    "answerLetter": "B"
+  },
+  {
+    "id": 35,
+    "question": "The property of a chemical reaction that is affected by the presence of a catalyst is",
+    "options": {
+      "A": "Activation energy",
+      "B": "Free energy",
+      "C": "Equilibrium position",
+      "D": "Enthalpy change"
+    },
+    "correctAnswer": "A",
+    "explanation": "Catalysts lower the activation energy; they do not change ΔH or ΔG or equilibrium position.",
+    "number": 35,
+    "answerLetter": "A"
+  },
+  {
+    "id": 36,
+    "question": "Soluble salts can be prepared by the following methods except",
+    "options": {
+      "A": "Neutralization",
+      "B": "Reaction of an acid with trioxocarbonate(IV) salt",
+      "C": "Double decomposition",
+      "D": "Reaction of an acid with electropositive metals"
+    },
+    "correctAnswer": "C",
+    "explanation": "Double decomposition typically yields an insoluble precipitate (method for insoluble salts).",
+    "number": 36,
+    "answerLetter": "C"
+  },
+  {
+    "id": 37,
+    "question": "Chemical reactions occur when the colliding reactants have energy that is",
+    "options": {
+      "A": "Less than the activation energy",
+      "B": "Greater than the activation energy",
+      "C": "Greater than the energy of the product",
+      "D": "Less than the energy of effective collision"
+    },
+    "correctAnswer": "B",
+    "explanation": "Effective collisions require kinetic energy ≥ activation energy.",
+    "number": 37,
+    "answerLetter": "B"
+  },
+  {
+    "id": 38,
+    "question": "The common feature of reactions at the anode is that",
+    "options": {
+      "A": "Electrons are consumed",
+      "B": "Ions are reduced",
+      "C": "Oxidation is involved",
+      "D": "The electrode dissolves"
+    },
+    "correctAnswer": "C",
+    "explanation": "Oxidation always occurs at the anode (OIL RIG).",
+    "number": 38,
+    "answerLetter": "C"
+  },
+  {
+    "id": 39,
+    "question": "Consider the reaction: 2NO(g) + O₂(g) → 2NO₂(g). What is the change in the oxidation number of nitrogen?",
+    "options": {
+      "A": "+2 to 0",
+      "B": "+2 to −2",
+      "C": "+2 to +4",
+      "D": "+4 to +2"
+    },
+    "correctAnswer": "C",
+    "explanation": "In NO, N is +2; in NO₂, N is +4. So +2 → +4.",
+    "number": 39,
+    "answerLetter": "C"
+  },
+  {
+    "id": 40,
+    "question": "Which of the following factors characterize members of the same homologous series?",
+    "options": {
+      "A": "The chemical property changes gradually throughout the series",
+      "B": "Physical properties of members are similar",
+      "C": "They have the same molecular formula",
+      "D": "Successive members undergo changes in molecular formula by CH₂"
+    },
+    "correctAnswer": "D",
+    "explanation": "Adjacent members differ by a methylene group, –CH₂–.",
+    "number": 40,
+    "answerLetter": "D"
+  },
+  {
+    "id": 41,
+    "question": "Calculate the mass of copper deposited if a current of 0.45 A flows through CuSO₄ solution for 1 h 15 min.  [Cu=64.0, 1F=96500 C]",
+    "options": {
+      "A": "6.40 g",
+      "B": "0.67 g",
+      "C": "0.64 g",
+      "D": "0.45 g"
+    },
+    "correctAnswer": "B",
+    "explanation": "Q = It = 0.45×4500 s = 2025 C. Cu²⁺ + 2e⁻ → Cu; 2F (193000 C) deposits 64 g. 2025×(64/193000) ≈ 0.67 g.",
+    "number": 41,
+    "answerLetter": "B"
+  },
+  {
+    "id": 42,
+    "question": "Classification of alkanols is based on the",
+    "options": {
+      "A": "Number of carbon atoms present in the compound",
+      "B": "Molecular mass of the compound",
+      "C": "Molecular formula of the compound",
+      "D": "Number of alkyl groups bonded to the carbon having the hydroxyl group"
+    },
+    "correctAnswer": "D",
+    "explanation": "Primary/secondary/tertiary classification depends on how many alkyl groups are attached to the C bearing –OH.",
+    "number": 42,
+    "answerLetter": "D"
+  },
+  {
+    "id": 43,
+    "question": "The name of the compound C₄H₉COOC₃H₇ is",
+    "options": {
+      "A": "Propyl pentanoate",
+      "B": "Pentyl propanoate",
+      "C": "Butyl propanoate",
+      "D": "Propyl butanoate"
+    },
+    "correctAnswer": "A",
+    "explanation": "Alkyl (from alcohol) first: propyl; acid part C₅H₁₀O₂ (pentanoate) → propyl pentanoate.",
+    "number": 43,
+    "answerLetter": "A"
+  },
+  {
+    "id": 44,
+    "question": "Which of the following pairs of gases are pollutants from car exhaust?",
+    "options": {
+      "A": "Nitrogen(II) oxide and Carbon(IV) oxide",
+      "B": "Carbon(IV) oxide and Nitrogen",
+      "C": "Carbon(II) oxide and Sulphur(IV) oxide",
+      "D": "Carbon(II) oxide and Oxygen"
+    },
+    "correctAnswer": "C",
+    "explanation": "CO and SO₂ are harmful pollutants; N₂ and O₂ are not pollutants; CO₂ is a greenhouse gas but less toxic than CO.",
+    "number": 44,
+    "answerLetter": "C"
+  },
+  {
+    "id": 45,
+    "question": "Fats and oils can be obtained from any of the following sources except",
+    "options": {
+      "A": "Paraffin oil",
+      "B": "Animals",
+      "C": "Groundnuts",
+      "D": "Palm kernel"
+    },
+    "correctAnswer": "A",
+    "explanation": "Paraffin oil is a petroleum fraction, not a biological fat/oil source.",
+    "number": 45,
+    "answerLetter": "A"
+  },
+  {
+    "id": 46,
+    "question": "The condensation of two units of glucose will produce a disaccharide with the formula C₁₂H₂₂O₁₁ which is",
+    "options": {
+      "A": "Sucrose",
+      "B": "Maltose",
+      "C": "Galactose",
+      "D": "Mannose"
+    },
+    "correctAnswer": "B",
+    "explanation": "Two glucose units → maltose (C₁₂H₂₂O₁₁) + H₂O lost during condensation.",
+    "number": 46,
+    "answerLetter": "B"
+  },
+  {
+    "id": 47,
+    "question": "The IUPAC name for the compound ClCH₂CH₂OH is",
+    "options": {
+      "A": "1-Chloropropanol",
+      "B": "2-Chloropropanol",
+      "C": "1-Chloroethanol",
+      "D": "2-Chloroethanol"
+    },
+    "correctAnswer": "D",
+    "explanation": "Two-carbon chain with –OH at C1 and Cl at C2 → 2-chloroethanol.",
+    "number": 47,
+    "answerLetter": "D"
+  },
+  {
+    "id": 48,
+    "question": "The real harmful effect of the release of chlorofluorocarbons into the atmosphere is that it eventually causes",
+    "options": {
+      "A": "Excessive ultraviolet light from the sun to reach the earth surface",
+      "B": "Excessive release of infrared light from the sun to the earth surface",
+      "C": "Corrosive effect of the chemicals on humans and animals",
+      "D": "Acidic effect of chemicals on humans"
+    },
+    "correctAnswer": "A",
+    "explanation": "CFCs deplete ozone, increasing UV-B reaching Earth.",
+    "number": 48,
+    "answerLetter": "A"
+  },
+  {
+    "id": 49,
+    "question": "A primary alkanol has a molecular mass of 60. What is the structural formula of the compound? [C=12.0, H=1.0, O=16.0]",
+    "options": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "correctAnswer": "B",
+    "explanation": "For CnH₂n+₂O: 12n + (2n+2)·1 + 16 = 60 ⇒ 14n + 18 = 60 ⇒ n = 3 → C₃H₈O (1-propanol, primary).",
+    "number": 49,
+    "answerLetter": "B"
+  },
+  {
+    "id": 50,
+    "question": "Petroleum is a non-renewable source of energy because it",
+    "options": {
+      "A": "Is formed naturally",
+      "B": "Is cheap",
+      "C": "Can be recycled after use",
+      "D": "Cannot be regenerated once used up"
+    },
+    "correctAnswer": "D",
+    "explanation": "Fossil fuels form over geologic timescales and are not replenished on human timescales.",
+    "number": 50,
+    "answerLetter": "D"
+  }
+]

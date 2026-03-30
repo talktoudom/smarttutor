@@ -1,0 +1,569 @@
+[
+  {
+    "number": 1,
+    "question": "A praise poem is ____________",
+    "options": {
+      "A": "A Ballad",
+      "B": "A Panegyric",
+      "C": "An Allegory",
+      "D": "An Epigram"
+    },
+    "answer": "B",
+    "explanation": "A panegyric is a formal speech or written verse delivered in high praise of a person or thing."
+  },
+  {
+    "number": 2,
+    "question": "A literary work in which the characters are animals is a ____________",
+    "options": {
+      "A": "Lampoon",
+      "B": "Fable",
+      "C": "Parody",
+      "D": "Pantomime"
+    },
+    "answer": "B",
+    "explanation": "A fable is a short tale that teaches a moral lesson, often using animals as characters."
+  },
+  {
+    "number": 3,
+    "question": "A short single act drama is called ____________",
+    "options": {
+      "A": "Opera",
+      "B": "Allusion",
+      "C": "Farce",
+      "D": "Playlet"
+    },
+    "answer": "D",
+    "explanation": "A playlet is a short play or dramatic piece."
+  },
+  {
+    "number": 4,
+    "question": "The underlined expression in the poem illustrates ____________ rhyme",
+    "options": {
+      "A": "End",
+      "B": "Feminine",
+      "C": "Internal",
+      "D": "Masculine"
+    },
+    "answer": "A",
+    "explanation": "End rhyme occurs when the final words of lines rhyme."
+  },
+  {
+    "number": 5,
+    "question": "The alliteration in 'stinks and stings' effectively conveys",
+    "options": {
+      "A": "Distaste",
+      "B": "Admiration",
+      "C": "Indifference",
+      "D": "Approval"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 6,
+    "question": "The poet's intention in the lines is to",
+    "options": {
+      "A": "Create humour",
+      "B": "Arouse sympathy",
+      "C": "Create fun",
+      "D": "Show contempt"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 7,
+    "question": "The lines illustrate",
+    "options": {
+      "A": "Blank verse",
+      "B": "End rhyme",
+      "C": "Internal rhyme",
+      "D": "Free verse"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "A play on words for literary effect is",
+    "options": {
+      "A": "A paradox",
+      "B": "A pun",
+      "C": "A satire",
+      "D": "An elegy"
+    },
+    "answer": "B",
+    "explanation": "A pun exploits multiple meanings of a word or words that sound alike."
+  },
+  {
+    "number": 9,
+    "question": "\"It is a matter of sad joy\" illustrates",
+    "options": {
+      "A": "Metonymy",
+      "B": "Oxymoron",
+      "C": "Euphemism",
+      "D": "Irony"
+    },
+    "answer": "B",
+    "explanation": "An oxymoron combines words of opposite meanings."
+  },
+  {
+    "number": 10,
+    "question": "The leading character in a literary work is the",
+    "options": {
+      "A": "Foil",
+      "B": "Villain",
+      "C": "Antagonist",
+      "D": "Protagonist"
+    },
+    "answer": "D",
+    "explanation": "A protagonist is the central character of a story."
+  },
+  {
+    "number": 11,
+    "question": "A narrative poem that relates heroic exploits is an",
+    "options": {
+      "A": "Epilogue",
+      "B": "Epitaph",
+      "C": "Epic",
+      "D": "Epigram"
+    },
+    "answer": "C",
+    "explanation": "An epic is a long narrative poem recounting heroic deeds."
+  },
+  {
+    "number": 12,
+    "question": "Over the cobbles it clattered and crashed is an example of",
+    "options": {
+      "A": "Oxymoron",
+      "B": "Pun",
+      "C": "Onomatopoeia",
+      "D": "Paradox"
+    },
+    "answer": "C",
+    "explanation": "Onomatopoeia imitates natural sounds."
+  },
+  {
+    "number": 13,
+    "question": "An essential feature of drama is",
+    "options": {
+      "A": "Soliloquy",
+      "B": "Conflict",
+      "C": "Irony",
+      "D": "Aside"
+    },
+    "answer": "B",
+    "explanation": "Conflict drives the plot of a drama."
+  },
+  {
+    "number": 14,
+    "question": "A humorous poem with five lines is a",
+    "options": {
+      "A": "An ode",
+      "B": "Sestet",
+      "C": "Octave",
+      "D": "A limerick"
+    },
+    "answer": "D",
+    "explanation": "A limerick is a five-line humorous poem."
+  },
+  {
+    "number": 15,
+    "question": "\"Death be not proud\" is an example of",
+    "options": {
+      "A": "Euphemism",
+      "B": "Metaphor",
+      "C": "Apostrophe",
+      "D": "Alliteration"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 16,
+    "question": "An essential part of the plot is",
+    "options": {
+      "A": "Characterization",
+      "B": "Exposition",
+      "C": "Atmosphere",
+      "D": "Foreshadow"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 17,
+    "question": "The climax in a literary work is the",
+    "options": {
+      "A": "Middle",
+      "B": "Beginning",
+      "C": "Central part of the dialogue",
+      "D": "Peak of the conflict"
+    },
+    "answer": "D",
+    "explanation": "The climax is the point of highest tension."
+  },
+  {
+    "number": 18,
+    "question": "Dramatis personae is the same as",
+    "options": {
+      "A": "Chorus",
+      "B": "Prompter",
+      "C": "Foil",
+      "D": "Cast"
+    },
+    "answer": "D",
+    "explanation": "Dramatis personae refers to the list of characters."
+  },
+  {
+    "number": 19,
+    "question": "Ten thousand saw I at a glance illustrates",
+    "options": {
+      "A": "Caesura",
+      "B": "Climax",
+      "C": "Bathos",
+      "D": "Hyperbole"
+    },
+    "answer": "D",
+    "explanation": "Hyperbole is deliberate exaggeration."
+  },
+  {
+    "number": 20,
+    "question": "Catharsis is normally associated with",
+    "options": {
+      "A": "Pantomime",
+      "B": "Tragedy",
+      "C": "Comedy",
+      "D": "Farce"
+    },
+    "answer": "B",
+    "explanation": "Catharsis is the emotional release associated with tragedy."
+  },
+  {
+    "number": 21,
+    "question": "The dominant feeling in the passage is that of",
+    "options": {
+      "A": "Hostility",
+      "B": "Anger",
+      "C": "Anxiety",
+      "D": "Bitterness"
+    },
+    "answer": "C",
+    "explanation": "The passage conveys fear and uncertainty."
+  },
+  {
+    "number": 22,
+    "question": "The feeling is conveyed by the use of",
+    "options": {
+      "A": "Long sentences",
+      "B": "Visual images",
+      "C": "Tactile images",
+      "D": "Short sentences"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 23,
+    "question": "Their silence spoke millions illustrates",
+    "options": {
+      "A": "Oxymoron",
+      "B": "Litotes",
+      "C": "Tactile images",
+      "D": "Short sentences"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 24,
+    "question": "The family bell summoned us is an example of",
+    "options": {
+      "A": "Apostrophe",
+      "B": "Personification",
+      "C": "Allusion",
+      "D": "Euphemism"
+    },
+    "answer": "B",
+    "explanation": "The bell is given human qualities."
+  },
+  {
+    "number": 25,
+    "question": "The passage is",
+    "options": {
+      "A": "In first person",
+      "B": "In third person",
+      "C": "A dialogue",
+      "D": "Monologue"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 26,
+    "question": "The first stanza is a",
+    "options": {
+      "A": "Tercet",
+      "B": "Couplet",
+      "C": "Quatrain",
+      "D": "Sestet"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 27,
+    "question": "The poem evokes the senses of",
+    "options": {
+      "A": "Smell and sight",
+      "B": "Smell and hearing",
+      "C": "Sight and hearing",
+      "D": "Touch and smell"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 28,
+    "question": "The dominant literary device used in the poem is",
+    "options": {
+      "A": "Allusion",
+      "B": "Repetition",
+      "C": "Allegory",
+      "D": "Metonymy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "The poet's tone is one of",
+    "options": {
+      "A": "Anxiety",
+      "B": "Defiance",
+      "C": "Nostalgia",
+      "D": "Regret"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 30,
+    "question": "My ears will drink by eager of choice illustrates",
+    "options": {
+      "A": "Oxymoron",
+      "B": "Onomatopoeia",
+      "C": "Synecdoche",
+      "D": "Meiosis"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 31,
+    "question": "The speaker is",
+    "options": {
+      "A": "The Duke",
+      "B": "Othello",
+      "C": "Brabantio",
+      "D": "Cassio"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 32,
+    "question": "The tale being referred to is",
+    "options": {
+      "A": "The Duke's war exploits",
+      "B": "Brabantio's rejection of the marriage",
+      "C": "Othello's war exploits",
+      "D": "Brabantio's rejection of Othello's love"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "This tale justifies",
+    "options": {
+      "A": "Roderigo's love",
+      "B": "Cassio's promotion",
+      "C": "Desdemona's attraction to Othello",
+      "D": "Brabantio's rejection"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "The underlined expression means",
+    "options": {
+      "A": "Seek counsel elsewhere",
+      "B": "Wait till war ends",
+      "C": "Take revenge",
+      "D": "Make the best out of this"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 35,
+    "question": "According to the speaker",
+    "options": {
+      "A": "The tale could win a woman's heart",
+      "B": "The fight was unnecessary",
+      "C": "The charges were useless",
+      "D": "Other matters were urgent"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "Othello is speaking to",
+    "options": {
+      "A": "Brabantio",
+      "B": "The Duke",
+      "C": "Montano",
+      "D": "Roderigo"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 37,
+    "question": "The speech illustrates",
+    "options": {
+      "A": "Irony",
+      "B": "Litotes",
+      "C": "Paradox",
+      "D": "Comic relief"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 38,
+    "question": "A man he is of honesty and trust refers to",
+    "options": {
+      "A": "Cassio",
+      "B": "Lodovico",
+      "C": "Gratiano",
+      "D": "Iago"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 39,
+    "question": "Othello is leaving to",
+    "options": {
+      "A": "Fight in Rhodes",
+      "B": "Make peace with the Turks",
+      "C": "Meet Cyprus leaders",
+      "D": "Govern Cyprus"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 40,
+    "question": "Othello then",
+    "options": {
+      "A": "Leaves with Desdemona",
+      "B": "Entrusts Desdemona to Iago",
+      "C": "Calls his lieutenant",
+      "D": "Confers with the Duke"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 41,
+    "question": "His soldiership refers to",
+    "options": {
+      "A": "Roderigo",
+      "B": "Montano",
+      "C": "Cassio",
+      "D": "Brabantio"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 42,
+    "question": "Sir refers to",
+    "options": {
+      "A": "Cassio",
+      "B": "Roderigo",
+      "C": "Othello",
+      "D": "The Duke"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 43,
+    "question": "Iago",
+    "options": {
+      "A": "Wants to go to Cyprus",
+      "B": "Despises Roderigo",
+      "C": "Is bitter about Cassio's promotion",
+      "D": ""
+    },
+    "answer": "C"
+  },
+  {
+    "number": 44,
+    "question": "His eyes refers to",
+    "options": {
+      "A": "Lodovico",
+      "B": "Cassio",
+      "C": "Othello",
+      "D": "The Duke"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 45,
+    "question": "The setting is",
+    "options": {
+      "A": "The castle",
+      "B": "Cyprus",
+      "C": "A seaport",
+      "D": "Venice"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 46,
+    "question": "The speaker is",
+    "options": {
+      "A": "Iago",
+      "B": "Othello",
+      "C": "Brabantio",
+      "D": "The Duke"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 47,
+    "question": "The first two lines express the speaker's",
+    "options": {
+      "A": "Loneliness",
+      "B": "Fear",
+      "C": "Confusion",
+      "D": "Regret"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 48,
+    "question": "The speaker has just",
+    "options": {
+      "A": "Divorced his wife",
+      "B": "Returned from war",
+      "C": "Had a nightmare",
+      "D": "Smothered his wife"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 49,
+    "question": "The speech is provoked by",
+    "options": {
+      "A": "Emilia's call",
+      "B": "Iago's treachery",
+      "C": "Cassio's confession",
+      "D": "Desdemona's plea"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 50,
+    "question": "The underlined expression suggests that",
+    "options": {
+      "A": "There is an imminent eclipse",
+      "B": "Life will never be the same again",
+      "C": "Nothing will change",
+      "D": "There is impending danger"
+    },
+    "answer": "B"
+  }
+]

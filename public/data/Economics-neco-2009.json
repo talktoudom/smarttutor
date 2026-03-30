@@ -1,0 +1,585 @@
+[
+  {
+    "number": 1,
+    "question": "The amount of satisfaction per unit of the commodity consumed is called",
+    "options": {
+      "A": "average cost",
+      "B": "average utility",
+      "C": "marginal cost",
+      "D": "marginal utility",
+      "E": "total utility"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 2,
+    "question": "In a given set of data, if the variance is 25, what is the standard deviation?",
+    "options": {
+      "A": "45",
+      "B": "5",
+      "C": "55",
+      "D": "10",
+      "E": "12"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 3,
+    "question": "A production possibility curve shows the",
+    "options": {
+      "A": "resources used to produce a particular commodity",
+      "B": "possible combinations of two commodities",
+      "C": "rate of inflation",
+      "D": "rate of unemployment in the country",
+      "E": "tabular illustration of production possibilities"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 4,
+    "question": "One of the roles of industrialization in economic development of Nigeria is",
+    "options": {
+      "A": "employment generation",
+      "B": "environmental pollution",
+      "C": "target of enemy's attack",
+      "D": "unemployment",
+      "E": "uneven development"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 5,
+    "question": "Which of the following hinder(s) effective distribution of goods in Nigeria?",
+    "options": {
+      "A": "Branding and packaging of goods",
+      "B": "Good transportation network",
+      "C": "Large quantity of goods",
+      "D": "numerous middlemen",
+      "E": "Warehousing facilities"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 6,
+    "question": "The price and quantity of crude oil and petrol sold to other countries by Nigeria is fixed by the",
+    "options": {
+      "A": "ECOWAS",
+      "B": "IMF",
+      "C": "OPEC",
+      "D": "NNPC",
+      "E": "none"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 7,
+    "question": "Taxes levied on locally manufactured goods are called",
+    "options": {
+      "A": "custom duties",
+      "B": "excise duties",
+      "C": "purchase tax",
+      "D": "sales tax",
+      "E": "VAT"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 8,
+    "question": "Which of the following is a form of business enterprise?",
+    "options": {
+      "A": "Cartel",
+      "B": "Entrepreneurship",
+      "C": "Partnership",
+      "D": "Stock exchange",
+      "E": "Supermarket"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 9,
+    "question": "The demand curve of a perfect competitive market is infinitely elastic indicating that the firm can",
+    "options": {
+      "A": "refuse to sell any quantity",
+      "B": "sell any quantity of output at the prevailing price",
+      "C": "sell fixed quantity of output at the prevailing market price",
+      "D": "sell less quantity",
+      "E": "sell more quantity at a higher price"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 10,
+    "question": "Through membership of the Economic Community of West African States (ECOWAS) countries have achieved",
+    "options": {
+      "A": "a large market for their products",
+      "B": "emancipation of Africa",
+      "C": "full employment of resources",
+      "D": "higher transportation cost of goods within the region",
+      "E": "military superiority over other African countries"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 11,
+    "question": "Economic growth can be defined as",
+    "options": {
+      "A": "a rapid and sustained rise in real output per head",
+      "B": "A rise in real income per head",
+      "C": "an increase in technology only",
+      "D": "insufficiency in food production",
+      "E": "over population in a country"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 12,
+    "question": "A monopolist is a",
+    "options": {
+      "A": "duopolist",
+      "B": "group of producers of related goods",
+      "C": "partnership business that produces a commodity with high demand",
+      "D": "single producer or seller of a commodity at cheap rate",
+      "E": "single producer or seller of a commodity that has no close substitute"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 13,
+    "question": "The purchasing power of the Naira will fall when",
+    "options": {
+      "A": "worker are retrenched",
+      "B": "the colour of the Naira is changed",
+      "C": "the military take over",
+      "D": "there is inflation",
+      "E": "none"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 14,
+    "question": "The process of building up country's capacity to process raw materials for the production of goods is known as",
+    "options": {
+      "A": "firm",
+      "B": "industry",
+      "C": "industrialization",
+      "D": "location of industry",
+      "E": "localization"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 15,
+    "question": "Which of the following is a function of the central bank?",
+    "options": {
+      "A": "Accepting deposits from the public",
+      "B": "Agent of payment for individuals",
+      "C": "Discounting bills of exchange",
+      "D": "Issuing of currency",
+      "E": "Provision of short term housing loans"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 16,
+    "question": "The following are the differences between domestic and international trade EXCEPT",
+    "options": {
+      "A": "cultural differences",
+      "B": "currency",
+      "C": "land",
+      "D": "language",
+      "E": "laws"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 17,
+    "question": "Which of the following is NOT an advantage of tabular presentation of data?",
+    "options": {
+      "A": "Enables easy location of required figures",
+      "B": "Helps to calculate derived quantities",
+      "C": "Makes for easy comparison of figures",
+      "D": "Occupies more space than mathematical equation",
+      "E": "Shows whether the figures are increasing or decreasing"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 18,
+    "question": "Average total cost can be expressed as",
+    "options": {
+      "A": "average fixed cost plus average variable cost",
+      "B": "change in total cost divided by change in output",
+      "C": "total cost divided by total output",
+      "D": "total fixed cost plus total variable cost",
+      "E": "total variable cost divided by total output"
+    },
+    "answer": "C",
+    "explanation": "Average total cost is the summation of the total cost of production divided by the total quantity of output. ATC = TC ÷ output"
+  },
+  {
+    "number": 19,
+    "question": "The mean of the following scores 30, 32, 34, 36, 38, 40 and 42 What is the mean deviation?",
+    "options": {
+      "A": "4.21",
+      "B": "3.24",
+      "C": "3.42",
+      "D": "4.54"
+    },
+    "answer": "C",
+    "explanation": "30, 32, 34, 36, 38, 40, 42 = 7 terms Assumed mean = 30+32+34+36+38+40+427"
+  },
+  {
+    "number": 2527,
+    "question": "= 36 Next we minus each value from the mean (36). Hence we have; x x - μ x - μ 30 -6 6 32 -4 4 34 -2 2 36 0 0 38 2 2 40 4 4 42 6 6 Total 24 M.D = ∑ |x−μ|N = 247 = 3.42",
+    "options": {},
+    "answer": null
+  },
+  {
+    "number": 20,
+    "question": "The value of money is affected by",
+    "options": {
+      "A": "consumer's income",
+      "B": "effective demand",
+      "C": "effective supply",
+      "D": "equilibrium price",
+      "E": "general price level"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 21,
+    "question": "Which of these factors causes a change in the quantity demanded of a commodity?",
+    "options": {
+      "A": "Income",
+      "B": "Population",
+      "C": "Price of other commodities",
+      "D": "Price of the commodity concerned",
+      "E": "Taste and fashion"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 22,
+    "question": "One of the positive contributions of the petroleum industry to Nigeria's economic development is that it",
+    "options": {
+      "A": "creates ecological problems",
+      "B": "creates political unrest",
+      "C": "creates uncertainties in government revenues",
+      "D": "is a major foreign exchange earner",
+      "E": "suppresses agricultural development"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 23,
+    "question": "The unit for measuring changes in prices and output is called ………………. index",
+    "options": {
+      "A": "capital",
+      "B": "expenditure",
+      "C": "income",
+      "D": "money",
+      "E": "price"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 24,
+    "question": "A firm is said to be a public joint-stock company when it",
+    "options": {
+      "A": "has unlimited liability",
+      "B": "is administered by the public",
+      "C": "is owned by the government",
+      "D": "operates as a public corporation",
+      "E": "sells its shares to members of the public"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 25,
+    "question": "The growth of a country's population is affected by",
+    "options": {
+      "A": "military might of the country",
+      "B": "number of births per thousand of the population",
+      "C": "number of people willing to be counted",
+      "D": "the amount of money in circulation",
+      "E": "the number of men in the population"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 26,
+    "question": "Oil was first discovered in commercial quantity in ……….. State.",
+    "options": {
+      "A": "Amasoma, Bayelsa",
+      "B": "Bonny, Rivers",
+      "C": "Oloibiri, Rivers",
+      "D": "Igbokoda, Ondo",
+      "E": "Warri, Delta"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 27,
+    "question": "Price elasticity of supply measures the responsiveness of quantity supplied to",
+    "options": {
+      "A": "a change in the demand for the product V",
+      "B": "a change in the price of the commodity",
+      "C": "changes in consumers",
+      "D": "changes in prices of other commodities",
+      "E": "changes in suppliers income"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "question": "Labour force simply means the",
+    "options": {
+      "A": "demand and supply of labour",
+      "B": "efficiency of labour",
+      "C": "job seekers",
+      "D": "unemployable population",
+      "E": "working population"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 29,
+    "question": "The concentration of firms in one area is referred to as of ……………. industries.",
+    "options": {
+      "A": "location",
+      "B": "localization",
+      "C": "multiplication",
+      "D": "proliferation",
+      "E": "pluralization"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 30,
+    "question": "Disguised unemployment is the same thing as",
+    "options": {
+      "A": "residual unemployment",
+      "B": "seasonal unemployment",
+      "C": "structural unemployment",
+      "D": "under-employment",
+      "E": "voluntary unemployment"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 31,
+    "question": "The following are qualities of money EXCEPT",
+    "options": {
+      "A": "acceptability",
+      "B": "divisibility",
+      "C": "homogeneity",
+      "D": "portability",
+      "E": "rationality"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 32,
+    "question": "The concept of choice in Economics refers to",
+    "options": {
+      "A": "a decision between one thing and another",
+      "B": "ranking of wants in an ascending order",
+      "C": "selection of most pressing wants out of a range of alternatives",
+      "D": "ranking of wants on a table of preference",
+      "E": "separating defective commodities from non-defective ones"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 33,
+    "question": "The demand for salt is …………",
+    "options": {
+      "A": "Elastic",
+      "B": "Inelastic",
+      "C": "Unitary elastic",
+      "D": "both a and b"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 34,
+    "question": "A major feature of capitalism is",
+    "options": {
+      "A": "collective ownership of means of production",
+      "B": "competition",
+      "C": "equality or egalitarianism",
+      "D": "redistribution of income",
+      "E": "socialization and welfare"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "Production is best defined in economics as",
+    "options": {
+      "A": "creation of utility yielding goods and services",
+      "B": "distribution of goods and services",
+      "C": "manufacturing of goods by small factories",
+      "D": "provision of basic amenities",
+      "E": "rendering of services only"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 36,
+    "question": "Data presented in tables are usually arranged in ………… and …………",
+    "options": {
+      "A": "charts, tables",
+      "B": ", graphs, rows",
+      "C": "pictograms, columns",
+      "D": "rows, columns"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 37,
+    "question": "The additional satisfaction derived from the consumption of one more unit of a good is called",
+    "options": {
+      "A": "marginal cost",
+      "B": "marginal product",
+      "C": "marginal revenue",
+      "D": "marginal utility",
+      "E": "total Utility"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 38,
+    "question": "When the demand for foreign exchange exceeds its supply, the value of the domestic currency",
+    "options": {
+      "A": "appreciates",
+      "B": "depreciates",
+      "C": "expands",
+      "D": "Increases",
+      "E": "inflates"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 39,
+    "question": "Time deposit is the same thing as",
+    "options": {
+      "A": "bank rate",
+      "B": "current account",
+      "C": "demand deposited",
+      "D": "fixed deposit",
+      "E": "saving account"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 40,
+    "question": "The International Monetary Fund (IMF) was set up mainly to",
+    "options": {
+      "A": "cater for financial needs of developed countries",
+      "B": "create conditions favourable for the growth of world trade",
+      "C": "create favourable balance of payment",
+      "D": "develop domestic trade",
+      "E": "offset foreign debts only"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 41,
+    "question": "The correct relationship between income (Y), consumption (C) and savings (S) is",
+    "options": {
+      "A": "C = Y + S",
+      "B": "S = Y + C",
+      "C": "S = Y + S",
+      "D": "Y = C + S",
+      "E": "Y = C – S"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 42,
+    "question": "The first National development plan period was from",
+    "options": {
+      "A": "1955-1959",
+      "B": "1962-1968",
+      "C": "1965-1970",
+      "D": "1970-1974",
+      "E": "1975-1980"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 43,
+    "question": "These are the objectives of industrial strategies in Nigeria EXCEPT",
+    "options": {
+      "A": "industrial financing",
+      "B": "maximization of local value added",
+      "C": "promotion of export oriented industries",
+      "D": "promotion of import oriented industries",
+      "E": "provision of economic and social infrastructures"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 44,
+    "question": "Using Expenditure Approach to estimate National Income, Y is equal to",
+    "options": {
+      "A": "C + l + G + X – M + P - V",
+      "B": "C + l + G + X – M + P",
+      "C": "C + l + G – X + P",
+      "D": "C – 1 + G + X – M + P",
+      "E": "C + l – G + X – M – P"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 45,
+    "question": "When the value of a country's export exceeds her imports, there will be a",
+    "options": {
+      "A": "deficit current account",
+      "B": "excess visible imports only",
+      "C": "favorable balance of trade",
+      "D": "favourable capital account",
+      "E": "surplus current account"
+    },
+    "answer": "C",
+    "explanation": "A favorable balance of trade occurs when a country's value of commodity exports exceeds the value of commodity imports."
+  },
+  {
+    "number": 46,
+    "question": "Which of the following is a determinant of elasticity of supply?",
+    "options": {
+      "A": "Consumer's income",
+      "B": "Degree of necessities",
+      "C": "Durability of the product",
+      "D": "Number of uses of the commodity",
+      "E": "Proportion of income spent on the product"
+    },
+    "answer": "C",
+    "explanation": "A favorable balance of trade occurs when a country's value of commodity exports exceeds the value of commodity imports."
+  },
+  {
+    "number": 47,
+    "question": "Entrepreneur is associated more with",
+    "options": {
+      "A": "capital management",
+      "B": "production of beverage",
+      "C": "profit making",
+      "D": "profit sharing",
+      "E": "risk bearing"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 48,
+    "question": "Inflation is a …………….",
+    "options": {
+      "A": "general increase in the price of a single product",
+      "B": "period of economic recession",
+      "C": "period of hunger",
+      "D": "period of excessive money",
+      "E": "persistent rise in the general price level"
+    },
+    "answer": "E"
+  }
+]

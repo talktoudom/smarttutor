@@ -1,0 +1,470 @@
+[
+  {
+    "number": 1,
+    "question": "The Chairman with all his Councilors______ honoured last weekend",
+    "options": {
+      "A": "Are",
+      "B": "have been",
+      "C": "is",
+      "D": "was",
+      "E": "were"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "Religious people are expected to be ascetic.",
+    "options": {
+      "A": "Extravagant",
+      "B": "flamboyant",
+      "C": "ostentatious",
+      "D": "Pious",
+      "E": "selfless"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 3,
+    "question": "Choose the word that contains the sound /b/",
+    "options": {
+      "A": "bag",
+      "B": "comb",
+      "C": "debt",
+      "D": "lamb",
+      "E": "limb"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 4,
+    "question": "Farmers PLANT crops during the rainy season.",
+    "options": {
+      "A": "Do farmers harvest crops during the rainy season?",
+      "B": "Do farmers level crops during the rainy season?",
+      "C": "Do farmers plant crops before the rainy season?",
+      "D": "Do farmers plant crops during the dry season?",
+      "E": "Do labourers plant crops during the rainy season?"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 5,
+    "question": "The lady ignores strictures on her mannerisms.",
+    "options": {
+      "A": "General complaints",
+      "B": "public outrage",
+      "C": "severe criticisms",
+      "D": "unreasonable comments",
+      "E": "useless remarks"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 6,
+    "question": "The President promised to give his countrymen and women a new ______ of life.",
+    "options": {
+      "A": "Brand",
+      "B": "leaf",
+      "C": "lease",
+      "D": "model",
+      "E": "style"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 7,
+    "question": "Choose the word with a different stress pattern",
+    "options": {
+      "A": "uncertain",
+      "B": "longevity",
+      "C": "felicity",
+      "D": "guarantee",
+      "E": "sabbatical"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 8,
+    "question": "It was surprising that even preachers could be so bellicose over a trivial issue.",
+    "options": {
+      "A": "Belligerent",
+      "B": "disenchanted",
+      "C": "enthusiastic",
+      "D": "insistent",
+      "E": "persistent"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "Choose the word with the same vowel sound as 'heir'",
+    "options": {
+      "A": "air",
+      "B": "ear",
+      "C": "hair",
+      "D": "hare",
+      "E": "here"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 10,
+    "question": "The patient looked as if she ______ about to die",
+    "options": {
+      "A": "had been",
+      "B": "is",
+      "C": "was",
+      "D": "was being",
+      "E": "were"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 11,
+    "question": "Say what you ______ I am determined to leave.",
+    "options": {
+      "A": "Can",
+      "B": "may",
+      "C": "must",
+      "D": "shall",
+      "E": "will"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 12,
+    "question": "Choose the word with same consonant sound as 'debt'",
+    "options": {
+      "A": "boat",
+      "B": "broad",
+      "C": "dark",
+      "D": "fasten",
+      "E": "think"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 13,
+    "question": "The man who purportedly stole the missing goats disappeared miraculously.",
+    "options": {
+      "A": "allegedly",
+      "B": "cleverly",
+      "C": "deliberately",
+      "D": "habitually",
+      "E": "secretly"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "Although the boy was given ______ he went ahead and did as he pleased.",
+    "options": {
+      "A": "a valuable advice",
+      "B": "some valuable advices",
+      "C": "the valuable advice",
+      "D": "valuable advice",
+      "E": "valuable advise"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 15,
+    "question": "The air in our compound is ______ with the smell of flower perfume.",
+    "options": {
+      "A": "Decorated",
+      "B": "flavoured",
+      "C": "laden",
+      "D": "ornamented",
+      "E": "redolent"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 16,
+    "question": "School children visit PARKS during the Easter holidays.",
+    "options": {
+      "A": "Do prisoners visit parks during the Easter holidays?",
+      "B": "Do school children visit parks during the Christmas holidays?",
+      "C": "Do school children visit stadia during Easter holiday?",
+      "D": "Do school children visit parks during weekends?",
+      "E": "Do school teachers visit parks during the Easter holidays?"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 17,
+    "question": "Chief Garba is the live wire of our club.",
+    "options": {
+      "A": "a NEPA official",
+      "B": "an electrician",
+      "C": "lively",
+      "D": "vital",
+      "E": "wide awake"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 18,
+    "question": "Choose correct stress for perseverance",
+    "options": {
+      "A": "PER-se-ver-ance",
+      "B": "per-se-ver-ANCE",
+      "C": "per-se-VER-ance",
+      "D": "per-SE-ver-ance",
+      "E": "PER-SE-ver-ance"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 19,
+    "question": "Choose word with same vowel sound as 'forth'",
+    "options": {
+      "A": "cough",
+      "B": "drought",
+      "C": "buck",
+      "D": "port",
+      "E": "rough"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 20,
+    "question": "Choose word with same consonant sound as 'grease'",
+    "options": {
+      "A": "aisle",
+      "B": "respond",
+      "C": "cry",
+      "D": "razor",
+      "E": "short"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "Choose word with same consonant sound as 'chalet'",
+    "options": {
+      "A": "change",
+      "B": "chrome",
+      "C": "city",
+      "D": "house",
+      "E": "shoot"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 22,
+    "question": "Choose word with same consonant sound as 'moth'",
+    "options": {
+      "A": "murder",
+      "B": "that",
+      "C": "thigh",
+      "D": "thither",
+      "E": "train"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 23,
+    "question": "Choose word with same consonant sound as 'fact'",
+    "options": {
+      "A": "acid",
+      "B": "church",
+      "C": "face",
+      "D": "knee",
+      "E": "sick"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 24,
+    "question": "We obviously require capacious hall for our numerous guests.",
+    "options": {
+      "A": "Comfortable",
+      "B": "decent",
+      "C": "roomy",
+      "D": "secure",
+      "E": "separate"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 25,
+    "question": "When Mr Audu travelled abroad, a lady was employed to keep his seat warm for him.",
+    "options": {
+      "A": "manage his office",
+      "B": "finally take over his schedule",
+      "C": "replace him",
+      "D": "represent him at official engagements",
+      "E": "temporarily occupy"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 26,
+    "question": "Choose word with same vowel sound as 'bill'",
+    "options": {
+      "A": "beard",
+      "B": "bite",
+      "C": "seat",
+      "D": "sight",
+      "E": "women"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 27,
+    "question": "Choose word with same consonant sound as 'phobia'",
+    "options": {
+      "A": "draught",
+      "B": "flame",
+      "C": "nought",
+      "D": "plate",
+      "E": "pray"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "question": "No sooner had the President entered the hall ______ the programme started.",
+    "options": {
+      "A": "and",
+      "B": "but",
+      "C": "so",
+      "D": "than",
+      "E": "when"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 29,
+    "question": "Even as at 9.00 a.m. ______ Officers were in the office.",
+    "options": {
+      "A": "a few",
+      "B": "a little",
+      "C": "few",
+      "D": "little",
+      "E": "some"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 30,
+    "question": "My father built a MANSION in the village.",
+    "options": {
+      "A": "Did my father build a hut in the village?",
+      "B": "Did my father build a mansion in the town?",
+      "C": "Did my father build many mansions in the village?",
+      "D": "Did our father build a mansion in the village?",
+      "E": "Did my uncle build a mansion in the village?"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 31,
+    "question": "Choose word with same vowel sound as 'canoe'",
+    "options": {
+      "A": "full",
+      "B": "hoe",
+      "C": "look",
+      "D": "pool",
+      "E": "robe"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 32,
+    "question": "Choose word with same consonant sound as 'thumb'",
+    "options": {
+      "A": "brown",
+      "B": "drum",
+      "C": "sing",
+      "D": "subtle",
+      "E": "tomb"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 33,
+    "question": "Choose word with same vowel sound as 'key'",
+    "options": {
+      "A": "bit",
+      "B": "fight",
+      "C": "pet",
+      "D": "pit",
+      "E": "quay"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 34,
+    "question": "Choose word with same vowel sound as 'drought'",
+    "options": {
+      "A": "cat",
+      "B": "crowd",
+      "C": "draw",
+      "D": "fault",
+      "E": "soul"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 35,
+    "question": "Choose the word with different stress pattern",
+    "options": {
+      "A": "conceal",
+      "B": "customs",
+      "C": "select",
+      "D": "tycoon",
+      "E": "unknown"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 36,
+    "question": "Mary STOLE the biro in Tunde’s locker.",
+    "options": {
+      "A": "Did Mary borrow the biro in Tunde‘s locker?",
+      "B": "Did Mary return the biro to Tunde‘s locker?",
+      "C": "Did Mary steal the biro in Ayo’s locker?",
+      "D": "Did Mary steal the biro in Tunde‘s bag?",
+      "E": "Did Rosaline steal the book in Tunde’s locker?"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 37,
+    "question": "In spite of all their shortcomings, we cannot ______ admire them.",
+    "options": {
+      "A": "and",
+      "B": "but",
+      "C": "even",
+      "D": "or",
+      "E": "to"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 38,
+    "question": "Several of her colleagues commiserated with her on the death of her brother.",
+    "options": {
+      "A": "Associated",
+      "B": "condoled",
+      "C": "identified",
+      "D": "mourned",
+      "E": "sympathized"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 39,
+    "question": "Choose the word that rhymes with 'tomb'",
+    "options": {
+      "A": "bomb",
+      "B": "boom",
+      "C": "comb",
+      "D": "rumble",
+      "E": "thumb"
+    },
+    "answer": "B"
+  }
+]

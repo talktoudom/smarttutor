@@ -1,0 +1,277 @@
+[
+  {
+  "number": 1,
+  "question": "The dimensions of momentum are",
+  "optionsHtml": [
+    "MLT",
+    "ML<sub>−1</sub>T<sub>−1</sub>",
+    "MLT<sub>−1</sub>",
+    "ML<sub>−1</sub>T"
+  ],
+  "answer": "C",
+  "solutionHtml": "Momentum = mass × velocity = M × (L T<sub>−1</sub>) = ML T<sub>−1</sub>."
+},
+  {
+    "number": 2,
+    "question": "A student measures the volume of a liquid using a measuring cylinder. What else needs to be measured by the student in order to determine the density of the liquid?",
+    "options": {
+      "A": "Depth of the liquid in the cylinder",
+      "B": "Mass of the cylinder",
+      "C": "Mass of the liquid",
+      "D": "Temperature of the liquid"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 3,
+    "question": "The diagram represents the graph of stress against strain for an elastic wire. The point Q on the graph is the",
+    "options": {
+      "A": "Elastic limit",
+      "B": "Breaking point",
+      "C": "Yield point",
+      "D": "Proportional limit"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 4,
+    "question": "A ball is dropped from the top of a tower. Due to air resistance it reaches terminal velocity. Which statement(s) about its motion is/are correct? i. The acceleration of the ball is zero. ii. The net force on the ball is zero. iii. The velocity of the ball increases.",
+    "options": {
+      "A": "i only",
+      "B": "i and ii only",
+      "C": "ii and iii only",
+      "D": "i, ii and iii"
+    },
+    "answer": "B",
+    "explanation": "At terminal velocity, net force = 0, hence acceleration = 0, and velocity is constant (not increasing)."
+  },
+  {
+    "number": 5,
+    "question": "Which of the following substances lowers the surface tension of water?",
+    "options": {
+      "A": "Metal",
+      "B": "Sand",
+      "C": "Detergent",
+      "D": "Paper"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 6,
+    "question": "An object of volume 400 cm^3 and density 2.5 g cm^{-3} is suspended from a spring balance with half its volume immersed in water (density 1 g cm^{-3}). Determine the reading on the spring balance.",
+    "options": {
+      "A": "1200 g",
+      "B": "1000 g",
+      "C": "800 g",
+      "D": "400 g"
+    },
+    "answer": "C",
+    "explanation": "Mass = ρV = 2.5 × 400 = 1000 g. Buoyancy on immersed half = ρ_w × (V/2) = 1 × 200 = 200 g. Apparent = 1000 − 200 = 800 g."
+  },
+  {
+    "number": 7,
+    "question": "The diagram illustrates a force–distance graph for a wooden block. Determine the work done when moved through a distance of 5 m.",
+    "options": {
+      "A": "4 J",
+      "B": "15 J",
+      "C": "5 J",
+      "D": "100 J"
+    },
+    "answer": "D",
+    "explanation": "W = F × s = 20 × 5 = 100 J."
+  },
+  {
+    "number": 8,
+    "questionHtml": "The two points of a body undergoing uniformly accelerated motion are (10 s, 10 m s<sup>−1</sup>) and (30 s, 50 m s<sup>−1</sup>). The slope (acceleration) on the velocity–time graph is",
+    "options": {
+      "A": "0.5 m s<sup>−2</sup>",
+      "B": "2.0 m s<sup>−2</sup>",
+      "C": "10.0 m s<sup>−2</sup>",
+      "D": "40.0 m s<sup>−2</sup>"
+    },
+    "answer": "B",
+    "solutionHtml": "<math><mfrac><mrow><mn>50</mn><mo>−</mo><mn>10</mn></mrow><mrow><mn>30</mn><mo>−</mo><mn>10</mn></mrow></mfrac></math> = 2.0 m s<sup>−2</sup>."
+  },
+  {
+    "number": 9,
+    "questionHtml": "At a birthday party, a cork shoots out of a bottle at an angle of 40° to the horizontal and travels a horizontal distance of 4.50 m in 1.25 s. Calculate the initial speed of the cork.",
+    "options": {
+      "A": "4.2 m s<sup>−1</sup>",
+      "B": "4.7 m s<sup>−1</sup>",
+      "C": "5.6 m s<sup>−1</sup>",
+      "D": "7.1 m s<sup>−1</sup>"
+    },
+    "answer": "B",
+    "solutionHtml": "Horizontal motion: <math><mi>R</mi><mo>=</mo><mi>u</mi><mi>t</mi><mi>cos</mi>40°</math>. Hence <math><mi>u</mi><mo>=</mo><mfrac><mi>R</mi><mrow><mi>t</mi><mi>cos</mi>40°</mrow></mfrac></math> = 4.50/(1.25 cos 40°) ≈ 4.7 m s<sup>−1</sup>."
+  },
+  {
+    "number": 10,
+    "question": "A uniform metre rule is balanced on a fulcrum at the 35 cm mark by suspending a mass of 120 g at the 10 cm mark. Calculate the mass of the metre rule.",
+    "options": {
+      "A": "60 g",
+      "B": "80 g",
+      "C": "120 g",
+      "D": "200 g"
+    },
+    "answer": "D",
+    "explanation": "Taking moments about the fulcrum: 120 × (35−10) = M × (50−35) ⇒ M = 200 g."
+  },
+  {
+    "number": 11,
+    "question": "A plank is placed along the path of a wheelbarrow containing sand to prevent it from sticking. The large area of the plank prevents the wheelbarrow from getting stuck by",
+    "options": {
+      "A": "Increasing the reaction on the ground",
+      "B": "Increasing the pressure on the ground",
+      "C": "Decreasing the pressure on the ground",
+      "D": "Decreasing the weight on the ground"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 12,
+    "question": "When a body is thrown vertically upwards, its velocity at the maximum height is",
+    "options": {
+      "A": "Maximum",
+      "B": "Zero",
+      "C": "Double its initial value",
+      "D": "Half its initial value"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 13,
+    "question": "Resonance occurs when one vibrating object causes a second object to vibrate at its own natural",
+    "options": {
+      "A": "Amplitude",
+      "B": "Speed",
+      "C": "Frequency",
+      "D": "Intensity"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 14,
+    "question": "The mouthpiece of a telephone handset converts",
+    "options": {
+      "A": "Electrical energy to sound energy",
+      "B": "Sound energy to electrical energy",
+      "C": "Sound energy to radio wave",
+      "D": "Radio wave to sound energy"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 15,
+    "question": "In the clinical thermometer, the function of the kink is to i. Prevent the back flow of mercury after use. ii. Ensure the back flow of mercury after use. iii. Maintain the thermometric property of mercury. iv. Allow the temperature attained to be read.",
+    "options": {
+      "A": "i only",
+      "B": "i and ii only",
+      "C": "i and iv only",
+      "D": "iii and iv only"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 16,
+    "question": "Which statement correctly defines the boiling point of a liquid? The temperature at which the",
+    "options": {
+      "A": "Saturated vapour pressure equals the atmospheric pressure",
+      "B": "Molecules leave the liquid at a rate equal to the rate at which they return",
+      "C": "Molecules leave the liquid at a rate higher than that at which they return",
+      "D": "Molecules leave the liquid at a rate lower than the rate at which they return"
+    },
+    "answer": "A",
+    "explanation": "Boiling occurs when saturated vapour pressure equals external pressure."
+  },
+  {
+    "number": 17,
+    "question": "The illustrated setup is used to determine the",
+    "options": {
+      "A": "Boiling point of water",
+      "B": "Atmospheric pressure",
+      "C": "Upper fixed point of a thermometer",
+      "D": "Amount of water in the atmosphere"
+    },
+    "answer": "C",
+    "explanation": "A thermometer in steam at 100 °C is used to mark the upper fixed point."
+  },
+  {
+    "number": 18,
+    "questionHtml": "An aluminium rod of length 1.8 m at 10&nbsp;°C is heated to produce an increase in length of 0.007 m. Calculate the temperature to which it is heated. (Linear expansivity of aluminium = 2.3 × 10<sup>−5</sup> K<sup>−1</sup>)",
+    "options": {
+      "A": "155 °C",
+      "B": "160 °C",
+      "C": "169 °C",
+      "D": "179 °C"
+    },
+    "answer": "D",
+    "solutionHtml": "<math><mrow><mi>ΔL</mi><mo>=</mo><mi>α</mi><mi>L</mi><mi>Δθ</mi></mrow></math> ⇒ <math><mi>Δθ</mi><mo>=</mo><mfrac><mi>ΔL</mi><mrow><mi>α</mi><mi>L</mi></mrow></mfrac></math> = 0.007/(2.3×10<sup>−5</sup> × 1.8) ≈ 169 °C rise, so final ≈ 10 + 169 = 179 °C."
+  },
+  {
+    "number": 19,
+    "question": "A mercury-in-glass thermometer reads 4 cm at ice point and 29 cm at steam point. Calculate the temperature when the mercury level is at 9 cm.",
+    "options": {
+      "A": "13 °C",
+      "B": "20 °C",
+      "C": "33 °C",
+      "D": "38 °C"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 20,
+    "question": "In the method of mixtures to determine specific heat capacity, continuous stirring ensures",
+    "options": {
+      "A": "Continuous dissipation of heat to the room",
+      "B": "Uniform distribution of thermal energy to all parts of the mixture",
+      "C": "That the thermal energy is confined to the mixture",
+      "D": "That there is rapid heat exchange"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 21,
+    "question": "Which statement is correct about the effect of dissolved salt on the freezing point of water?",
+    "options": {
+      "A": "The freezing point is lowered",
+      "B": "The freezing point is increased",
+      "C": "There is no change in the freezing point",
+      "D": "The change depends on the temperature of the surrounding"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 22,
+    "question": "A pressurized perfume bottle is left on the window pane of a room. What happens to the gas molecules on a sunny day? They",
+    "options": {
+      "A": "Expand",
+      "B": "Collide less often",
+      "C": "Move more rapidly",
+      "D": "Contract"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 23,
+    "questionHtml": "Given that v, f and <math><mi>&#x03BB;</mi></math> are the velocity, frequency and wavelength of a wave respectively. Which equation is correct?",
+    "optionsHtml": [
+      "<math><mi>v</mi><mo>=</mo><msup><mi>f</mi><mn>2</mn></msup><mi>&#x03BB;</mi></math>",
+      "<math><mi>f</mi><mo>=</mo><mfrac><mi>v</mi><mi>&#x03BB;</mi></mfrac></math>",
+      "<math><mi>f</mi><mo>=</mo><mfrac><mi>v</mi><msup><mi>&#x03BB;</mi><mn>2</mn></msup></mfrac></math>",
+      "<math><mi>&#x03BB;</mi><mo>=</mo><mfrac><mi>f</mi><msup><mi>v</mi><mn>2</mn></msup></mfrac></math>"
+    ],
+    "answer": "B"
+  },
+  {
+    "number": 24,
+    "questionHtml": "The distance between two successive troughs of a wave is 0.4 m. If the frequency is 825 Hz, calculate the speed of the wave.",
+    "options": {
+      "A": "165.0 m s<sup>−1</sup>",
+      "B": "330.0 m s<sup>−1</sup>",
+      "C": "41.5 m s<sup>−1</sup>",
+      "D": "85.0 m s<sup>−1</sup>"
+    },
+    "answer": "B",
+    "solutionHtml": "<math><mi>v</mi><mo>=</mo><mi>f</mi><mi>&#x03BB;</mi></math> = 825 × 0.4 = 330 m s<sup>−1</sup>."
+  }
+]

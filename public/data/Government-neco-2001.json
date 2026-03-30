@@ -1,0 +1,637 @@
+[
+  {
+    "number": 1,
+    "question": "Constitutionalism emphasises that those who govern the state should do so according to",
+    "options": {
+      "A": "laid down rules of public order",
+      "B": "the dictates of political leaders",
+      "C": "the direction of legal luminaries",
+      "D": "the satisfaction of their egos",
+      "E": "their whims and caprices"
+    },
+    "answer": "A",
+    "explanation": "Constitutionalism emphasises governance according to established laws and constitutional principles rather than arbitrary decisions."
+  },
+  {
+    "number": 2,
+    "question": "Which is NOT a type of citizenship?",
+    "options": {
+      "A": "conferment",
+      "B": "indigenousness",
+      "C": "marriage",
+      "D": "naturalization",
+      "E": "registration"
+    },
+    "answer": "B",
+    "explanation": "Indigenousness is not a type of citizenship. Recognised types include birth, naturalization, marriage or registration, and conferment."
+  },
+  {
+    "number": 3,
+    "question": "Direct democracy succeeded in Athens because",
+    "options": {
+      "A": "the civil servants were properly trained",
+      "B": "the institution of government was well established",
+      "C": "the population was small in size",
+      "D": "the people were united and purposeful",
+      "E": "they made use of professionals"
+    },
+    "answer": "C",
+    "explanation": "Direct democracy succeeded in Athens because the population was small enough for citizens to participate directly in decision-making."
+  },
+  {
+    "number": 4,
+    "question": "An instrument for exercise of power for controlling, administering and managing the affairs of people based on laws is the",
+    "options": {
+      "A": "civil service",
+      "B": "executive",
+      "C": "government",
+      "D": "judiciary",
+      "E": "state"
+    },
+    "answer": "C",
+    "explanation": "Government is the machinery through which laws are made, implemented and enforced in society."
+  },
+  {
+    "number": 5,
+    "question": "How many delegates from Nigeria and Cameroon attended the London Constitutional Conference of 1953?",
+    "options": {
+      "A": "16",
+      "B": "18",
+      "C": "19",
+      "D": "20",
+      "E": "22"
+    },
+    "answer": "C",
+    "explanation": "There were 19 delegates from Nigeria and Cameroon at the 1953 London Constitutional Conference."
+  },
+  {
+    "number": 6,
+    "question": "Primus inter pares is a term usually used to qualify the",
+    "options": {
+      "A": "electorate",
+      "B": "president",
+      "C": "prime minister",
+      "D": "queen of England",
+      "E": "senate president"
+    },
+    "answer": "C",
+    "explanation": "Primus inter pares means first among equals and is commonly used for the prime minister in a parliamentary system."
+  },
+  {
+    "number": 7,
+    "question": "The 1993 general election had been judged as the best in Nigeria, yet it was inconclusive because",
+    "options": {
+      "A": "it was widely rigged",
+      "B": "it produced no winner",
+      "C": "one of the candidates resigned on the day of election",
+      "D": "the election result was annulled",
+      "E": "the result was inconclusive when it was announced"
+    },
+    "answer": "D",
+    "explanation": "The result of the 1993 election was annulled by the military government."
+  },
+  {
+    "number": 8,
+    "question": "Nigeria started to operate on a real federal structure with the introduction of the",
+    "options": {
+      "A": "1922 Clifford Constitution",
+      "B": "1946 Richards Constitution",
+      "C": "1953 London Conference",
+      "D": "1954 Lyttleton Constitution",
+      "E": "1963 Republican Constitution"
+    },
+    "answer": "D",
+    "explanation": "The 1954 Lyttleton Constitution introduced a true federal structure in Nigeria."
+  },
+  {
+    "number": 9,
+    "question": "The official termination of each session of a House of Assembly is known as",
+    "options": {
+      "A": "adjournment",
+      "B": "closure",
+      "C": "dissolution",
+      "D": "prorogation",
+      "E": "summon"
+    },
+    "answer": "D",
+    "explanation": "Prorogation is the formal ending of a legislative session."
+  },
+  {
+    "number": 10,
+    "question": "On March 17, 1967, General Yakubu Gowon in an attempt to forestall the Eastern region of Nigeria from seceding and in response to various demands for states created",
+    "options": {
+      "A": "5 states federal structure",
+      "B": "7 states federal structure",
+      "C": "12 states federal structure",
+      "D": "17 states federal structure",
+      "E": "19 states federal structure"
+    },
+    "answer": "C",
+    "explanation": "General Gowon created 12 states in 1967."
+  },
+  {
+    "number": 11,
+    "question": "Power can be defined as the",
+    "options": {
+      "A": "ability to command obedience",
+      "B": "authority to influence others",
+      "C": "legitimate right to rule",
+      "D": "right to command respect",
+      "E": "right to apply sanctions"
+    },
+    "answer": "A",
+    "explanation": "Power is the ability to command obedience or influence behaviour."
+  },
+  {
+    "number": 12,
+    "question": "The knowledge and belief which individuals possess about the political system is known as ______ orientation.",
+    "options": {
+      "A": "affective",
+      "B": "cognitive",
+      "C": "evaluative",
+      "D": "parochial",
+      "E": "participatory"
+    },
+    "answer": "B",
+    "explanation": "Cognitive orientation refers to what individuals know and believe about the political system."
+  },
+  {
+    "number": 13,
+    "question": "Decentralization has the following as merits EXCEPT that it",
+    "options": {
+      "A": "accommodates local differences",
+      "B": "allows for leadership training",
+      "C": "allows for conflict of power",
+      "D": "enhances political participation",
+      "E": "is a check on tyranny"
+    },
+    "answer": "C",
+    "explanation": "Conflict of power is a disadvantage, not a merit, of decentralization."
+  },
+  {
+    "number": 14,
+    "question": "One of the main features of the February 1976 Local Government Reform in Nigeria was the",
+    "options": {
+      "A": "election of a chairman",
+      "B": "introduction of three arms of government",
+      "C": "introduction of a speaker of the house",
+      "D": "appointment of supervisory councillors",
+      "E": "uniform system of administration"
+    },
+    "answer": "E",
+    "explanation": "The 1976 Local Government Reform introduced a uniform system of local government administration."
+  },
+  {
+    "number": 15,
+    "question": "Which type of democracy is Nigeria operating as a democratic state?",
+    "options": {
+      "A": "classical",
+      "B": "representative",
+      "C": "restricted",
+      "D": "socialist",
+      "E": "twenty-first century"
+    },
+    "answer": "B",
+    "explanation": "Nigeria operates a representative democracy where elected officials govern on behalf of the people."
+  },
+  {
+    "number": 16,
+    "question": "The head of state or ceremonial president under the 1963 Republican Constitution was elected through",
+    "options": {
+      "A": "an open ballot",
+      "B": "an open secret ballot",
+      "C": "an option ballot",
+      "D": "a head count",
+      "E": "a secret ballot"
+    },
+    "answer": "E",
+    "explanation": "Under the 1963 Republican Constitution, the ceremonial president was elected by secret ballot."
+  },
+  {
+    "number": 17,
+    "question": "What is referred to as the fourth estate of the realm?",
+    "options": {
+      "A": "civil service",
+      "B": "executive",
+      "C": "judiciary",
+      "D": "legislature",
+      "E": "press"
+    },
+    "answer": "E",
+    "explanation": "The press is known as the fourth estate because of its watchdog role in society."
+  },
+  {
+    "number": 18,
+    "question": "What is NOT a feature of a unitary system?",
+    "options": {
+      "A": "the constitution should be flexible",
+      "B": "the people forming the society are homogeneous",
+      "C": "the question of secession does not arise",
+      "D": "there is constitutional division of powers",
+      "E": "there is only one source of authority"
+    },
+    "answer": "D",
+    "explanation": "A unitary system does not have a constitutional division of powers between central and regional governments."
+  },
+  {
+    "number": 19,
+    "question": "What is NOT a function of the civil service?",
+    "options": {
+      "A": "the responsibility of advising ministers",
+      "B": "maintaining a comprehensive record of all decisions and keeping all correspondence",
+      "C": "preparing the annual budget",
+      "D": "serving as an intermediary between the public and government",
+      "E": "writing manifestoes for political parties"
+    },
+    "answer": "E",
+    "explanation": "Writing manifestoes is the function of political parties, not the civil service."
+  },
+  {
+    "number": 20,
+    "question": "The imperial order-in-council which came into force on January 1, 1947, was generally referred to as the",
+    "options": {
+      "A": "Constitutional Conference",
+      "B": "Lyttleton Constitution",
+      "C": "Macpherson Constitution",
+      "D": "Richards Constitution",
+      "E": "Sir Arthur Richards Constitution"
+    },
+    "answer": "D",
+    "explanation": "The Richards Constitution came into force on January 1, 1947."
+  },
+  {
+    "number": 21,
+    "question": "A multi-member constituency is used to facilitate the operation of",
+    "options": {
+      "A": "absolute majority",
+      "B": "functional representation",
+      "C": "proportional representation",
+      "D": "second ballot",
+      "E": "simple majority"
+    },
+    "answer": "C",
+    "explanation": "Multi-member constituencies are commonly used in proportional representation systems."
+  },
+  {
+    "number": 22,
+    "question": "Which organ of government is responsible for the formulation and implementation of laws and policies?",
+    "options": {
+      "A": "courts",
+      "B": "executive",
+      "C": "judiciary",
+      "D": "legislature",
+      "E": "senate"
+    },
+    "answer": "B",
+    "explanation": "The executive formulates and implements laws and policies."
+  },
+  {
+    "number": 23,
+    "question": "The organisation that is responsible for the control of the senior personnel of local government in terms of appointment, transfer, promotion and termination is the",
+    "options": {
+      "A": "local government service commission",
+      "B": "speaker of the house",
+      "C": "state civil service chairman of local government",
+      "D": "chairman of local government",
+      "E": "federal civil service commission"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 24,
+    "question": "The amalgamation of the colony of Lagos and the Southern Protectorate took place in",
+    "options": {
+      "A": "1899",
+      "B": "1903",
+      "C": "1906",
+      "D": "1912",
+      "E": "1914"
+    },
+    "answer": "C",
+    "explanation": "The colony of Lagos and the Southern Protectorate were amalgamated in 1906."
+  },
+  {
+    "number": 25,
+    "question": "The existence of delegated legislation",
+    "options": {
+      "A": "encourages separation of power",
+      "B": "increases the work of parliament",
+      "C": "is another way of obtaining separation of power",
+      "D": "negates the principle of separation of power",
+      "E": "reduces the power of the executive"
+    },
+    "answer": "D",
+    "explanation": "Delegated legislation may weaken the strict separation of powers by giving law-making powers to the executive."
+  },
+  {
+    "number": 26,
+    "question": "What did NOT give birth to the development of nationalism in Nigeria?",
+    "options": {
+      "A": "discrimination in employment exercises against Nigerians",
+      "B": "key decisions were made by the Nigerians for the Europeans to carry out",
+      "C": "Nigerian culture was tampered with",
+      "D": "Nigerians were denied some facilities",
+      "E": "the Nigerian economy was controlled by foreigners"
+    },
+    "answer": "B",
+    "explanation": "Colonial decisions were made by Europeans, not Nigerians. That option does not explain the rise of nationalism."
+  },
+  {
+    "number": 27,
+    "question": "Sovereignty is known for the following apparent characteristics EXCEPT",
+    "options": {
+      "A": "absoluteness",
+      "B": "divisibility",
+      "C": "inalienability",
+      "D": "permanence",
+      "E": "universality"
+    },
+    "answer": "B",
+    "explanation": "Sovereignty is indivisible, not divisible."
+  },
+  {
+    "number": 28,
+    "question": "Public opinion is the sum total of views and feelings of citizens on matters relating to",
+    "options": {
+      "A": "the continent",
+      "B": "the nation",
+      "C": "parochial interest",
+      "D": "sectionalism",
+      "E": "self-interest"
+    },
+    "answer": "B",
+    "explanation": "Public opinion refers to citizens' views on matters affecting the nation."
+  },
+  {
+    "number": 29,
+    "question": "What is NOT a fundamental human right?",
+    "options": {
+      "A": "freedom from arbitrary arrest",
+      "B": "freedom of movement",
+      "C": "presumed guilty until found innocent",
+      "D": "right to a fair trial",
+      "E": "right to life"
+    },
+    "answer": "C",
+    "explanation": "The correct principle is presumption of innocence until proven guilty."
+  },
+  {
+    "number": 30,
+    "question": "One remarkable achievement of Lord Lugard’s regime as Governor was the",
+    "options": {
+      "A": "establishment of a council of chiefs",
+      "B": "establishment of one legislative council",
+      "C": "establishment of the Nigerian Council",
+      "D": "formation of the council of ministers",
+      "E": "formation of the council of states"
+    },
+    "answer": "C",
+    "explanation": "One major achievement of Lord Lugard was the establishment of the Nigerian Council in 1914."
+  },
+  {
+    "number": 31,
+    "question": "One major problem that threatens Nigeria as a federation is over the adoption of an acceptable formula for",
+    "options": {
+      "A": "electioneering",
+      "B": "post sharing",
+      "C": "raising fund",
+      "D": "revenue generation",
+      "E": "revenue sharing"
+    },
+    "answer": "E",
+    "explanation": "Revenue sharing has long been a major source of conflict in Nigeria’s federal system."
+  },
+  {
+    "number": 32,
+    "question": "A pressure group operates peacefully through",
+    "options": {
+      "A": "lobbying",
+      "B": "politicking",
+      "C": "strikes",
+      "D": "ultimatums",
+      "E": "voting"
+    },
+    "answer": "A",
+    "explanation": "Lobbying is a peaceful way used by pressure groups to influence policy and decision-makers."
+  },
+  {
+    "number": 33,
+    "question": "The French federated their West African colonized territories with headquarters at",
+    "options": {
+      "A": "Bamako",
+      "B": "Dakar",
+      "C": "Goree",
+      "D": "Senegal",
+      "E": "Bamako"
+    },
+    "answer": "B",
+    "explanation": "Dakar, in Senegal, served as the headquarters of French West Africa."
+  },
+  {
+    "number": 34,
+    "question": "A zero party election occurs when",
+    "options": {
+      "A": "all candidates run independently",
+      "B": "candidates bribe their way through",
+      "C": "only party candidates contest",
+      "D": "there are no party symbols",
+      "E": "voters have no parties"
+    },
+    "answer": "A",
+    "explanation": "A zero-party election is one in which candidates contest as independents, without party platforms."
+  },
+  {
+    "number": 35,
+    "question": "Which of the following is permanent in international politics?",
+    "options": {
+      "A": "bilateral relationship",
+      "B": "economic aid",
+      "C": "friendship",
+      "D": "interest",
+      "E": "peace"
+    },
+    "answer": "D",
+    "explanation": "States are guided primarily by permanent national interests in international politics."
+  },
+  {
+    "number": 36,
+    "question": "The headquarters of the Organization of Petroleum Exporting Countries (OPEC) is in",
+    "options": {
+      "A": "Beijing",
+      "B": "Cape Town",
+      "C": "London",
+      "D": "Washington",
+      "E": "Vienna"
+    },
+    "answer": "E",
+    "explanation": "OPEC is headquartered in Vienna, Austria."
+  },
+  {
+    "number": 37,
+    "question": "In a real mass party the highest policy making body in the party organizational hierarchy is the",
+    "options": {
+      "A": "national congress",
+      "B": "national executive council",
+      "C": "national secretary",
+      "D": "national publicity department",
+      "E": "parliamentary party committee"
+    },
+    "answer": "A",
+    "explanation": "The national congress is the highest policy-making organ in a real mass party."
+  },
+  {
+    "number": 38,
+    "question": "Fifty nations signed the charter of the United Nations Organization at",
+    "options": {
+      "A": "Beijing",
+      "B": "Geneva",
+      "C": "Moscow",
+      "D": "New York",
+      "E": "San Francisco"
+    },
+    "answer": "E",
+    "explanation": "The UN Charter was signed in San Francisco in 1945."
+  },
+  {
+    "number": 39,
+    "question": "Which type of government is hereditary?",
+    "options": {
+      "A": "aristocracy",
+      "B": "democracy",
+      "C": "fascism",
+      "D": "monarchy",
+      "E": "oligarchy"
+    },
+    "answer": "D",
+    "explanation": "Monarchy is hereditary because rulership passes through family lines."
+  },
+  {
+    "number": 40,
+    "question": "Habeas Corpus Act of 1679 originated from",
+    "options": {
+      "A": "Britain",
+      "B": "China",
+      "C": "Germany",
+      "D": "India",
+      "E": "Russia"
+    },
+    "answer": "A",
+    "explanation": "The Habeas Corpus Act of 1679 originated in Britain."
+  },
+  {
+    "number": 41,
+    "question": "The power of the president to assent to bills is derived from the principle of",
+    "options": {
+      "A": "checks and balances",
+      "B": "fundamental freedom",
+      "C": "political equality",
+      "D": "rule of law",
+      "E": "separation of power"
+    },
+    "answer": "E",
+    "explanation": "The president’s assent to bills is an executive function under the principle of separation of powers."
+  },
+  {
+    "number": 42,
+    "question": "Who was the electoral chairman who conducted the 1983 election?",
+    "options": {
+      "A": "Chief Israel Esua",
+      "B": "Chief Michael Ani",
+      "C": "Justice Victor Ovie-Wiskey",
+      "D": "Prof Eme Awa",
+      "E": "Prof Humphrey Nwosu"
+    },
+    "answer": "C",
+    "explanation": "Justice Victor Ovie-Wiskey chaired FEDECO during the 1983 elections."
+  },
+  {
+    "number": 43,
+    "question": "A very flexible constitution is ______ constitution",
+    "options": {
+      "A": "state",
+      "B": "unwritten",
+      "C": "written",
+      "D": "rigid",
+      "E": "none of the above"
+    },
+    "answer": "B",
+    "explanation": "An unwritten constitution is flexible because it can be changed more easily than a rigid written one."
+  },
+  {
+    "number": 44,
+    "question": "The Nigerian/Biafra civil war ended on",
+    "options": {
+      "A": "January 15, 1967",
+      "B": "27-May-67",
+      "C": "15-Jan-70",
+      "D": "27-May-70",
+      "E": "13-Jul-75"
+    },
+    "answer": "C",
+    "explanation": "The Nigerian Civil War officially ended on 15 January 1970."
+  },
+  {
+    "number": 45,
+    "question": "The Public Service Commission deals with the",
+    "options": {
+      "A": "ambassadors to foreign countries",
+      "B": "controller-general of customs",
+      "C": "permanent secretaries of ministries",
+      "D": "police force",
+      "E": "Supreme Court judges"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 46,
+    "question": "Which ideology emphasizes a classless society?",
+    "options": {
+      "A": "capitalism",
+      "B": "communism",
+      "C": "feudalism",
+      "D": "totalitarianism",
+      "E": "welfarism"
+    },
+    "answer": "B",
+    "explanation": "Communism seeks a classless society with collective ownership of the means of production."
+  },
+  {
+    "number": 47,
+    "question": "Jamiyyar Mutanen Arewa, which is a cultural organization, metamorphosed into a political party called",
+    "options": {
+      "A": "Borno Youth Movement",
+      "B": "Northern Elements Progressive Union",
+      "C": "Northern People's Congress",
+      "D": "People's Redemption Party",
+      "E": "United Middle Belt Congress"
+    },
+    "answer": "C",
+    "explanation": "Jamiyyar Mutanen Arewa later became the Northern People's Congress."
+  },
+  {
+    "number": 48,
+    "question": "Which part of Nigeria was declared an extension of Britain in 1861?",
+    "options": {
+      "A": "Calabar",
+      "B": "Kaduna",
+      "C": "Lagos",
+      "D": "Lokoja",
+      "E": "Oil Rivers"
+    },
+    "answer": "C",
+    "explanation": "Lagos was annexed by Britain in 1861."
+  },
+  {
+    "number": 49,
+    "question": "Who was NOT a victim of the January 15, 1966 coup in Nigeria?",
+    "options": {
+      "A": "Brigadier Maimalari Zachariah",
+      "B": "Festus Okotie-Eboh",
+      "C": "Michael Okpara",
+      "D": "Samuel Akintola",
+      "E": "Tafawa Balewa"
+    },
+    "answer": "C",
+    "explanation": "Michael Okpara was not killed in the January 15, 1966 coup."
+  }
+]

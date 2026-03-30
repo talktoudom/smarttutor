@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Biology",
+    "label": "Biology WAEC 2015–2024",
+    "files": [
+      "Biology-waec-2015.json",
+      "Biology-waec-2016.json",
+      "Biology-waec-2017.json",
+      "Biology-waec-2018.json",
+      "Biology-waec-2019.json",
+      "Biology-waec-2020.json",
+      "Biology-waec-2021.json",
+      "Biology-waec-2022.json",
+      "Biology-waec-2023.json",
+      "Biology-waec-2024.json"
+    ]
+  },
+  {
+    "name": "Chemistry",
+    "label": "Chemistry WAEC 2015–2017",
+    "files": [
+      "Chemistry-waec-2015.json",
+      "Chemistry-waec-2016.json",
+      "Chemistry-waec-2017.json"
+    ]
+  },
+  {
+    "name": "English",
+    "label": "English WAEC 2016–2024",
+    "files": [
+      "English-waec-2016.json",
+      "English-waec-2017.json",
+      "English-waec-2019.json",
+      "English-waec-2021.json",
+      "English-waec-2023.json",
+      "English-waec-2024.json"
+    ]
+  },
+  {
+    "name": "Physics",
+    "label": "Physics WAEC 2015–2024",
+    "files": [
+      "Physics-waec-2015.json",
+      "Physics-waec-2016.json",
+      "Physics-waec-2017.json",
+      "Physics-waec-2018.json",
+      "Physics-waec-2019.json",
+      "Physics-waec-2020.json",
+      "Physics-waec-2021.json",
+      "Physics-waec-2022.json",
+      "Physics-waec-2023.json",
+      "Physics-waec-2024.json"
+    ]
+  }
+]

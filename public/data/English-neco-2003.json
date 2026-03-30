@@ -1,0 +1,452 @@
+[
+  {
+    "number": 1,
+    "question": "Choose from the options lettered A to E, the one that contains the sound segment represented by the given phonetic symbol /θ/.",
+    "options": {
+      "A": "text",
+      "B": "that",
+      "C": "they",
+      "D": "thing",
+      "E": "there"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 2,
+    "question": "Choose from the options lettered A - E the one that has a different stress pattern from the other four.",
+    "options": {
+      "A": "fumble",
+      "B": "cushion",
+      "C": "whisper",
+      "D": "eclipse",
+      "E": "custom"
+    },
+    "answer": "D",
+    "explanation": "Eclipse has stress on the second syllable, unlike the others."
+  },
+  {
+    "number": 3,
+    "question": "Although I am watching television, I_________ you are saying.",
+    "options": {
+      "A": "am hears what",
+      "B": "can hear what",
+      "C": "does hear all that",
+      "D": "have heard everything",
+      "E": "was hearing all the things"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 4,
+    "question": "This is the kind of soft drink______________",
+    "options": {
+      "A": "I do not like the taste of which",
+      "B": "of which taste I do not like",
+      "C": "the taste of which I do not like",
+      "D": "which its taste I do not like",
+      "E": "whose I do not like the taste of it"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 5,
+    "question": "Cigarette .......... has been banned.",
+    "options": {
+      "A": "advertising",
+      "B": "campaign",
+      "C": "discussion",
+      "D": "encouragement",
+      "E": "publicity"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 6,
+    "question": "Choose from the options lettered A - E the one that has a different stress pattern from the other four.",
+    "options": {
+      "A": "lesson",
+      "B": "blessing",
+      "C": "service",
+      "D": "reason",
+      "E": "replace"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 7,
+    "question": "Choose from the options lettered A to E, the one that contains the sound segment represented by the given phonetic symbol /i:/.",
+    "options": {
+      "A": "bearing",
+      "B": "beat",
+      "C": "beauty",
+      "D": "bit",
+      "E": "lie"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 8,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'first'.",
+    "options": {
+      "A": "thirst",
+      "B": "vest",
+      "C": "will",
+      "D": "wire",
+      "E": "wiry"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 9,
+    "question": "The magistrate had hardly finished pronouncing his judgement_______ the accused collapsed.",
+    "options": {
+      "A": "as",
+      "B": "and",
+      "C": "instead",
+      "D": "when",
+      "E": "while"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 10,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'war'.",
+    "options": {
+      "A": "core",
+      "B": "cut",
+      "C": "hot",
+      "D": "work",
+      "E": "worm"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 11,
+    "question": "Although she refused to assist me when I needed her most, I shall however forgive her wholeheartedly.",
+    "options": {
+      "A": "again",
+      "B": "besides",
+      "C": "conditionally",
+      "D": "notwithstanding",
+      "E": "never"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 12,
+    "question": "Choose from the options lettered A - E the one that does not have the same vowel sound as the one represented by the emboldened letter(s) in 'gold'.",
+    "options": {
+      "A": "giro",
+      "B": "glow",
+      "C": "gnome",
+      "D": "large",
+      "E": "ocean"
+    },
+    "answer": "B",
+    "explanation": "Based on the provided source, option B is marked correct."
+  },
+  {
+    "number": 13,
+    "question": "Nwanze enjoys taking people for a ride. This means that Nwanze enjoys",
+    "options": {
+      "A": "cheating others",
+      "B": "disrespecting them",
+      "C": "driving various brands of cars",
+      "D": "giving people a ride in his car",
+      "E": "helping his fellow humans"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 14,
+    "question": "The police officer averted that his rifle went off but his victim insisted that he acted deliberately.",
+    "options": {
+      "A": "accidentally",
+      "B": "carelessly",
+      "C": "eagerly",
+      "D": "knowingly",
+      "E": "willfully"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 15,
+    "question": "We had better make_______ what is available.",
+    "options": {
+      "A": "do with",
+      "B": "on of",
+      "C": "out about",
+      "D": "over for",
+      "E": "up with"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 16,
+    "question": "I crave your .......... to formally introduce the compere for this august gathering.",
+    "options": {
+      "A": "approval",
+      "B": "co-operation",
+      "C": "indulgence",
+      "D": "permission",
+      "E": "release"
+    },
+    "answer": "C",
+    "explanation": "The phrase 'crave your indulgence' is the correct formal expression."
+  },
+  {
+    "number": 17,
+    "question": "Choose from the options lettered A to E, the one that contains the sound segment represented by the given phonetic symbol /ʌ/.",
+    "options": {
+      "A": "burn",
+      "B": "bounce",
+      "C": "true",
+      "D": "trust",
+      "E": "turn"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 18,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'sick'.",
+    "options": {
+      "A": "beast",
+      "B": "check",
+      "C": "pretty",
+      "D": "seek",
+      "E": "seize"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 19,
+    "question": "Choose from the options lettered A - E the one that has the correct stress with the word given: imagination.",
+    "options": {
+      "A": "I-ma-gi-na-tion",
+      "B": "i-MA-gi-na-tion",
+      "C": "i-ma-GI-na-tion",
+      "D": "i-ma-gi-NA-tion",
+      "E": "i-ma-gi-na-TION"
+    },
+    "answer": "D",
+    "explanation": "Words ending in 'tion' are stressed on the syllable before 'tion'."
+  },
+  {
+    "number": 20,
+    "question": "The boy______________ his father in all things.",
+    "options": {
+      "A": "makes about",
+      "B": "makes for",
+      "C": "takes from",
+      "D": "takes after",
+      "E": "takes through"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 21,
+    "question": "Choose from the options lettered A - E the one that has a different stress pattern from the other four.",
+    "options": {
+      "A": "impound",
+      "B": "logic",
+      "C": "piper",
+      "D": "table",
+      "E": "true"
+    },
+    "answer": "A",
+    "explanation": "Impound is stressed on the second syllable while the others are stressed on the first."
+  },
+  {
+    "number": 22,
+    "question": "Choose from the options lettered A - E the one that has the same consonant sound as the one represented by the underlined letter(s) in 'swindle'.",
+    "options": {
+      "A": "dew",
+      "B": "few",
+      "C": "mow",
+      "D": "slow",
+      "E": "wind"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 23,
+    "question": "When Babangida was asked to state his case, he began to beat about the bush. This means that Babangida",
+    "options": {
+      "A": "failed to deal with the real issue",
+      "B": "felt ashamed to say anything",
+      "C": "stated his case very vividly",
+      "D": "started fighting his opponent in the bush",
+      "E": "went through a bushy path"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 24,
+    "question": "The hostess treated her guests to a very expensive meal at her birthday party.",
+    "options": {
+      "A": "aromatic",
+      "B": "exclusive",
+      "C": "sumptuous",
+      "D": "tasteful",
+      "E": "unwanted"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 25,
+    "question": "As a couple, Paul and Linda are deeply in love with_________",
+    "options": {
+      "A": "every other",
+      "B": "each other",
+      "C": "one another",
+      "D": "theirselves",
+      "E": "themselves"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 26,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'dog'.",
+    "options": {
+      "A": "bag",
+      "B": "chord",
+      "C": "cord",
+      "D": "tog",
+      "E": "pony"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 27,
+    "question": "The earlier we leave for Jos, the___________",
+    "options": {
+      "A": "earlier we shall arrive",
+      "B": "better for us",
+      "C": "more earlier we get there",
+      "D": "more better it'll be for us",
+      "E": "early we can't be late"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 28,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'chief'.",
+    "options": {
+      "A": "chide",
+      "B": "field",
+      "C": "self",
+      "D": "ship",
+      "E": "sweat"
+    },
+    "answer": "B"
+  },
+  {
+    "number": 29,
+    "question": "Choose from the options lettered A to E, the one that contains the sound segment represented by the given phonetic symbol /dʒ/.",
+    "options": {
+      "A": "cheat",
+      "B": "cheek",
+      "C": "chevron",
+      "D": "judge",
+      "E": "teach"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 30,
+    "question": "Choose from the options lettered A - E the one that has the same vowel sound as the one represented by the underlined letter(s) in 'card'.",
+    "options": {
+      "A": "bad",
+      "B": "bag",
+      "C": "bard",
+      "D": "lad",
+      "E": "ward"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 31,
+    "question": "Choose from the options lettered A to E, the one that contains the sound segment represented by the given phonetic symbol /w/.",
+    "options": {
+      "A": "whom",
+      "B": "house",
+      "C": "wholesale",
+      "D": "wholesome",
+      "E": "whoop"
+    },
+    "answer": "E"
+  },
+  {
+    "number": 32,
+    "question": "The cause of the woman’s untimely death is mysterious unlike her father whose death was",
+    "options": {
+      "A": "abominable",
+      "B": "gruesome",
+      "C": "hidden",
+      "D": "known",
+      "E": "sorrowful"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 33,
+    "question": "Choose from the options lettered A - E the one that has the correct stress with the word given: photosynthesis.",
+    "options": {
+      "A": "PHO-to-syn-the-sis",
+      "B": "pho-TO-syn-the-sis",
+      "C": "pho-to-SYN-the-sis",
+      "D": "photo-syn-THE-sis",
+      "E": "pho-to-syn-the-SIS"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 34,
+    "question": "Whether in victory or in .......... politicians should always exhibit the spirit of sportsmanship.",
+    "options": {
+      "A": "defeat",
+      "B": "despair",
+      "C": "distress",
+      "D": "failure",
+      "E": "success"
+    },
+    "answer": "A"
+  },
+  {
+    "number": 35,
+    "question": "Choose from the options lettered A - E the one that has the correct stress with the word given: productivity.",
+    "options": {
+      "A": "PRO-duc-ti-vi-ty",
+      "B": "pro-DUC-ti-vi-ty",
+      "C": "pro-duc-TI-vi-ty",
+      "D": "pro-duc-ti-VI-ty",
+      "E": "pro-duc-ti-vi-TY"
+    },
+    "answer": "C"
+  },
+  {
+    "number": 36,
+    "question": "Choose from the options lettered A - E, the one that rhymes with the word given: son",
+    "options": {
+      "A": "crone",
+      "B": "spoon",
+      "C": "sum",
+      "D": "sun",
+      "E": "tune"
+    },
+    "answer": "D"
+  },
+  {
+    "number": 37,
+    "question": "Although Onyinye always discusses freely with her peers, she talks about her private life ___________.",
+    "options": {
+      "A": "cautiously",
+      "B": "daily",
+      "C": "often",
+      "D": "seldom",
+      "E": "usually"
+    },
+    "answer": "D",
+    "explanation": "The opposite of 'always' here is 'seldom'."
+  }
+]

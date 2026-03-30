@@ -1,0 +1,569 @@
+[
+  {
+    "number": 1,
+    "question": "The hydrolysis of proteins by diluting mineral acids produces",
+    "options": {
+      "A": "sucrose",
+      "B": "glucose",
+      "C": "amino acids",
+      "D": "fatty acids"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 2,
+    "question": "Which of the following oxide causes acid rain?",
+    "options": {
+      "A": "CO",
+      "B": "NO",
+      "C": "H₂O₂",
+      "D": "NO₂"
+    },
+    "explanation": "Acid rain results when SO₂ and nitrogen oxides (NOₓ) are emitted and react with water/oxygen to form sulfuric and nitric acids.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 3,
+    "question": "The ratio of carbon atoms to hydrogen atoms in a hydrocarbon is 1:2. If its molecular mass is 56, what is its molecular formula?",
+    "options": {
+      "A": "C₃H₆",
+      "B": "C₄H₈",
+      "C": "C₂H₄",
+      "D": "CH₂"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 4,
+    "question": "What is the relative molecular mass of the compound below? (Use H = 1.0; C = 12.0; O = 16.0)",
+    "options": {
+      "A": "137",
+      "B": "136",
+      "C": "64",
+      "D": "59"
+    },
+    "explanation": "The molecular formula is C₆H₅COOCH₃ → 8C + 8H + 2O = 8×12 + 8×1 + 2×16 = 136.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 5,
+    "question": "Cathodic protection of metals is based on",
+    "options": {
+      "A": "standard electrode potential of hydrogen",
+      "B": "its electrical conductivity",
+      "C": "nature of oxides formed",
+      "D": "relative tendencies of oxidation"
+    },
+    "answerLetter": "D"
+  },
+  {
+    "number": 6,
+    "question": "If humid air is polluted by chlorine discharged, the air can be restored by sprinkling",
+    "options": {
+      "A": "solid MnO₂",
+      "B": "acidified KMnO₄",
+      "C": "acidified FeSO₄",
+      "D": "saturated NaCl(aq)"
+    },
+    "explanation": "Acidified KMnO₄ oxidizes Cl₂ to Cl⁻, neutralizing the toxic chlorine gas.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 7,
+    "question": "The alkanol represented by the structure below is",
+    "options": {
+      "A": "primary and dihydric",
+      "B": "secondary and monohydric",
+      "C": "tertiary and dihydric",
+      "D": "secondary and dihydric"
+    },
+    "explanation": "The alcohol has one primary carbon bearing an –OH and two –OH groups (dihydric), hence primary dihydric.",
+    "answerLetter": "A"
+  },
+  {
+    "number": 8,
+    "question": "Which pair of compounds would form a precipitate when their aqueous solutions are mixed?",
+    "options": {
+      "A": "NaCl and KNO₃",
+      "B": "KCl and NaNO₃",
+      "C": "K₂SO₄ and BaCl₂",
+      "D": "NH₄NO₃ and CO₃²⁻"
+    },
+    "explanation": "K₂SO₄(aq) + BaCl₂(aq) → BaSO₄(s) + 2 KCl(aq); BaSO₄ is an insoluble white precipitate.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 9,
+    "question": "Which graph illustrates the variation of the rate of evolution of gas from a given length of magnesium ribbon (y) with increase in acid concentration (x)?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 10,
+    "question": "Which graph illustrates the variation of pH (y) of a given volume of strong acid when titrated with a strong base (x)?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 11,
+    "question": "Which graph illustrates the variation of solubility of a salt in water (y) with temperature (x) if the dissolution is exothermic?",
+    "options": {
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV"
+    },
+    "explanation": "For exothermic dissolution, solubility typically decreases with increasing temperature (downward trend).",
+    "answerLetter": "A"
+  },
+  {
+    "number": 12,
+    "question": "The formation of ethene from dehydration of ethanol can be described as",
+    "options": {
+      "A": "an addition reaction",
+      "B": "an elimination reaction",
+      "C": "an oxidation reaction",
+      "D": "a substitution reaction"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 13,
+    "question": "Which gas is highly soluble in water at room temperature?",
+    "options": {
+      "A": "ammonia",
+      "B": "carbon(IV) oxide",
+      "C": "chlorine",
+      "D": "nitrogen"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 14,
+    "question": "A molecule of phosphorus is",
+    "options": {
+      "A": "diatomic",
+      "B": "triatomic",
+      "C": "tetraatomic",
+      "D": "monoatomic"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 15,
+    "question": "The most common method of preparing insoluble salts is by",
+    "options": {
+      "A": "filtration",
+      "B": "decomposition",
+      "C": "neutralization",
+      "D": "double decomposition"
+    },
+    "answerLetter": "D"
+  },
+  {
+    "number": 16,
+    "question": "What number of moles of oxygen would exert a pressure of 10 atm at 320 K in an 8.2 dm³ cylinder? [R = 0.082 atm·dm³·mol⁻¹·K⁻¹]",
+    "options": {
+      "A": "0.32",
+      "B": "1.56",
+      "C": "3.13",
+      "D": "31.25"
+    },
+    "explanation": "Use PV = nRT → n = PV/(RT) = 10×8.2 / (0.082×320) ≈ 3.13 mol.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 17,
+    "question": "The basic property of salts used as drying agents is",
+    "options": {
+      "A": "efflorescence",
+      "B": "high melting point",
+      "C": "hygroscopy",
+      "D": "low solubility"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 18,
+    "question": "What is observed when aqueous ammonia is added dropwise then in excess to a solution of Cu²⁺ ions?",
+    "options": {
+      "A": "blue precipitate forms, soluble in excess ammonia",
+      "B": "brick-red precipitate formed, insoluble in excess",
+      "C": "white precipitate formed, soluble in excess",
+      "D": "green precipitate formed, insoluble in excess"
+    },
+    "explanation": "CuSO₄(aq) + 2 NH₃(aq) + 2 H₂O(ℓ) ⇌ Cu(OH)₂(s) + (NH₄)₂SO₄(aq). In excess NH₃: Cu(OH)₂(s) + 4 NH₃(aq) → [Cu(NH₃)₄](OH)₂(aq) (deep blue).",
+    "answerLetter": "A"
+  },
+  {
+    "number": 19,
+    "question": "When CuSO₄(aq) is added to Pb(NO₃)₂(aq) -----",
+    "options": {
+      "A": "no visible change",
+      "B": "a blue precipitate formed",
+      "C": "resulting solution becomes colourless",
+      "D": "a white precipitate formed"
+    },
+    "explanation": "Pb(NO₃)₂ + CuSO₄ → PbSO₄(s) (white precipitate) + Cu(NO₃)₂(aq).",
+    "answerLetter": "D"
+  },
+  {
+    "number": 20,
+    "question": "Consider the structure above. How many carbon atoms does the parent chain contain?",
+    "options": {
+      "A": "5",
+      "B": "4",
+      "C": "3",
+      "D": "2"
+    },
+    "answerLetter": "D"
+  },
+  {
+    "number": 21,
+    "question": "Under which conditions of pressure (P) and temperature (T) would the volume of an inflated balloon increase?",
+    "options": {
+      "A": "P and T are increased",
+      "B": "Both T and P are decreased",
+      "C": "T is increased and P is decreased",
+      "D": "T is decreased and P is increased"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 22,
+    "question": "The collisions between ideal gas molecules are considered perfectly elastic because",
+    "options": {
+      "A": "they collide without losing energy",
+      "B": "they move randomly in straight lines",
+      "C": "their average kinetic energy is variable",
+      "D": "the distance between them is large compared to their size"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 23,
+    "question": "Elements with high ionization energies would",
+    "options": {
+      "A": "lose electrons easily",
+      "B": "have large atomic radii",
+      "C": "have high effective nuclear charges",
+      "D": "have low atomic numbers"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 24,
+    "question": "Which statement about Group VII elements is correct?",
+    "options": {
+      "A": "They are present in the same physical state",
+      "B": "They are strong reducing agents",
+      "C": "Their reactivity decreases down the group",
+      "D": "They exist as monoatomic molecules"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 25,
+    "question": "Given a cell diagram, which cell notation represents the diagram?",
+    "options": {
+      "A": "B²⁺ | B || A | A³⁺",
+      "B": "A³⁺ | A || B | B²⁺",
+      "C": "B | B²⁺ || A | 3+",
+      "D": "A | A³⁺ || B²⁺ | B"
+    },
+    "answerLetter": "D"
+  },
+  {
+    "number": 26,
+    "question": "Which half-reaction represents the reaction at the cathode?",
+    "options": {
+      "A": "A³⁺(aq) + 3 e⁻ → A(s)",
+      "B": "B²⁺(aq) + 2 e⁻ → B(s)",
+      "C": "A(s) → A³⁺(aq) + 3 e⁻",
+      "D": "B(s) → B²⁺(aq) + 2 e⁻"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 27,
+    "question": "The reactivity of fluorine is high because of",
+    "options": {
+      "A": "its high electronegativity",
+      "B": "the small size of the fluorine atom",
+      "C": "availability of d-orbitals",
+      "D": "the strong F–F bond"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 28,
+    "question": "How many coulombs of electricity would liberate 1.08 g of Ag from a silver salt? [Ag = 108.0; 1 F = 96,500 C]",
+    "options": {
+      "A": "96,500 C",
+      "B": "9,650 C",
+      "C": "965 C",
+      "D": "9.65 C"
+    },
+    "explanation": "1 mol Ag (108 g) requires 96,500 C → 1.08 g requires 965 C (proportional).",
+    "answerLetter": "C"
+  },
+  {
+    "number": 29,
+    "question": "The Bohr model of the atom proposed the existence of",
+    "options": {
+      "A": "the nucleus",
+      "B": "electron shells",
+      "C": "nucleons",
+      "D": "neutrons"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 30,
+    "question": "Evaporation of 100 cm³ solution of K₂CO₃ to dryness gave 14 g of salt. What is the solubility (mol·dm⁻³) at 25°C? [K₂CO₃ = 138]",
+    "options": {
+      "A": "0.01",
+      "B": "0.101",
+      "C": "1.01",
+      "D": "10.0"
+    },
+    "explanation": "Mass = 14 g in 0.100 dm³ → scaled to 1 dm³: 140 g / 138 g·mol⁻¹ ≈ 1.01 mol·dm⁻³.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 31,
+    "question": "Student X titrated 25 cm³ of Na₂CO₃ with 0.1 mol·dm⁻³ HCl using methyl orange; Student Y used phenolphthalein. Which statement is true?",
+    "options": {
+      "A": "HCl gas was released in both titrations",
+      "B": "The titre values obtained are equal",
+      "C": "The titre by X is twice that of Y",
+      "D": "The titre by Y is twice that of X"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 32,
+    "question": "What is the concentration of a solution that contains 0.28 g of KOH in 100 cm³ of solution? [KOH = 56]",
+    "options": {
+      "A": "0.01 mol·dm⁻³",
+      "B": "0.05 mol·dm⁻³",
+      "C": "0.10 mol·dm⁻³",
+      "D": "0.50 mol·dm⁻³"
+    },
+    "explanation": "0.28 g / 56 g·mol⁻¹ = 0.005 mol in 0.100 dm³ → 0.005/0.1 = 0.05 mol·dm⁻³.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 33,
+    "question": "Empirical formula of a hydrocarbon containing 0.160 mol C and 0.640 mol H is",
+    "options": {
+      "A": "CH₂",
+      "B": "CH₃",
+      "C": "CH₄",
+      "D": "C₂H₄"
+    },
+    "explanation": "Mole ratio C:H = 0.160:0.640 → divide by 0.160 gives 1:4 → CH₄ empirical formula.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 34,
+    "question": "Which species has the largest ionic radius?",
+    "options": {
+      "A": "S²⁻",
+      "B": "K⁺",
+      "C": "Cl⁻",
+      "D": "Ca²⁺"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 35,
+    "question": "Which statement about ionization energy is correct? It",
+    "options": {
+      "A": "decreases across the periods",
+      "B": "results in formation of an anion",
+      "C": "causes metallic nuclei to disintegrate",
+      "D": "decreases down the group"
+    },
+    "answerLetter": "D"
+  },
+  {
+    "number": 36,
+    "question": "Potassium nitrate (KNO₃) can be obtained from its solution by",
+    "options": {
+      "A": "distillation",
+      "B": "evaporation",
+      "C": "crystallization",
+      "D": "filtration"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 37,
+    "question": "An element Q contains 69% of ⁶³Q and 31% of ⁶⁵Q. What is the relative atomic mass of Q?",
+    "options": {
+      "A": "63.0",
+      "B": "63.6",
+      "C": "65.0",
+      "D": "69.0"
+    },
+    "explanation": "Weighted average: 0.69×63 + 0.31×65 = 63.62 ≈ 63.6.",
+    "answerLetter": "B"
+  },
+  {
+    "number": 38,
+    "question": "The following ions have the same electron configuration except: O²⁻, Mg²⁺, Al³⁺, Cl⁻. Which is the exception?",
+    "options": {
+      "A": "Cl⁻",
+      "B": "O²⁻",
+      "C": "Mg²⁺",
+      "D": "Al³⁺"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 39,
+    "question": "The region around the nucleus where electrons can be located is called",
+    "options": {
+      "A": "a spectra",
+      "B": "an orbital",
+      "C": "a quanta",
+      "D": "a field"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 40,
+    "question": "Protons and electrons are called fundamental particles because they",
+    "options": {
+      "A": "are indivisible",
+      "B": "have different charges",
+      "C": "are the lightest particles",
+      "D": "are found in all matter"
+    },
+    "answerLetter": "D"
+  },
+  {
+    "number": 41,
+    "question": "Referring to an energy profile diagram, the activation energy of the reaction is",
+    "options": {
+      "A": "E_A",
+      "B": "E_B",
+      "C": "E_C",
+      "D": "E_D"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 42,
+    "question": "The enthalpy change of the reaction (ΔH) on the energy profile diagram is",
+    "options": {
+      "A": "E_A",
+      "B": "E_B",
+      "C": "E_C",
+      "D": "E_D"
+    },
+    "explanation": "ΔH = H_products − H_reactants; ED in the diagram represents the enthalpy change.",
+    "answerLetter": "D"
+  },
+  {
+    "number": 43,
+    "question": "The energy profile diagram illustrates",
+    "options": {
+      "A": "an endothermic reaction",
+      "B": "an exothermic reaction",
+      "C": "a spontaneous reaction",
+      "D": "a redox reaction"
+    },
+    "answerLetter": "B"
+  },
+  {
+    "number": 44,
+    "question": "How many molecules of oxygen occupy 2.24 cm³ at s.t.p? [Molar volume = 22,400 cm³; N_A = 6.02×10²³]",
+    "options": {
+      "A": "3.01 × 10²⁰",
+      "B": "3.01 × 10²⁷",
+      "C": "6.02 × 10¹⁹",
+      "D": "6.02 × 10²⁷"
+    },
+    "explanation": "Molecules = (2.24 / 22400) × 6.02×10²³ = 0.0001 × 6.02×10²³ = 6.02×10¹⁹.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 45,
+    "question": "Isotopes of neon: ²⁰ₓNe, ²¹_yNe, ²²_zNe. Relationship between x, y, z is",
+    "options": {
+      "A": "x > y > z",
+      "B": "x < y < z",
+      "C": "x = y = z",
+      "D": "x < z < y"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 46,
+    "question": "Which pair of molecules form hydrogen bonds?",
+    "options": {
+      "A": "C₂H₅OH and CH₃OH",
+      "B": "CH₃OH and H₂",
+      "C": "H₂S and CH₄",
+      "D": "NH₃ and SO₂"
+    },
+    "answerLetter": "A"
+  },
+  {
+    "number": 47,
+    "question": "Which statement about Group VII elements is correct?",
+    "options": {
+      "A": "Br₂ will oxidize Cl⁻",
+      "B": "F₂ has the least tendency to be reduced",
+      "C": "Cl₂ will oxidize I⁻",
+      "D": "I₂ is a stronger oxidizing agent than F₂"
+    },
+    "answerLetter": "C"
+  },
+  {
+    "number": 48,
+    "question": "Electrovalent (ionic) compounds normally",
+    "options": {
+      "A": "have low boiling points",
+      "B": "have mobile electrons",
+      "C": "conduct electricity in the solid state",
+      "D": "dissolve in polar solvent"
+    },
+    "answerLetter": "D"
+  },
+  {
+    "number": 49,
+    "question": "A coordinate (dative) covalent bond could be formed between",
+    "options": {
+      "A": "NH₃ and PCl₃",
+      "B": "BCl₃ and AlCl₃",
+      "C": "BCl₃ and NH₃",
+      "D": "H⁺ and AlCl₃"
+    },
+    "explanation": "BCl₃ (electron-deficient) can accept a lone pair from NH₃ forming a coordinate bond.",
+    "answerLetter": "C"
+  },
+  {
+    "number": 50,
+    "question": "Which scientist discovered the electron?",
+    "options": {
+      "A": "J. J. Thomson",
+      "B": "James Chadwick",
+      "C": "Amedeo Avogadro",
+      "D": "Ernest Rutherford"
+    },
+    "answerLetter": "A"
+  }
+]

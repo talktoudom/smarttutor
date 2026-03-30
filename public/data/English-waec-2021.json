@@ -1,0 +1,562 @@
+[
+  {
+    "number": 1,
+    "question": "While Mr. Ade is experienced, his son is a novice.",
+    "options": { "A": "enlightened", "B": "competent", "C": "clever", "D": "experienced" },
+    "answer": "D",
+    "explanation": "A novice is a beginner; the opposite is experienced."
+  },
+  {
+    "number": 2,
+    "question": "It is better to use persuasion rather than ______ to get witnesses to court.",
+    "options": { "A": "effort", "B": "coercion", "C": "influence", "D": "pressure" },
+    "answer": "B",
+    "explanation": "Opposite of persuasion is coercion (force)."
+  },
+  {
+    "number": 3,
+    "question": "The animosity between Fatou and Sheku is shocking, considering the ______ they once shared.",
+    "options": { "A": "company", "B": "friendship", "C": "peace", "D": "understanding" },
+    "answer": "B",
+    "explanation": "Opposite of animosity (hatred) is friendship."
+  },
+  {
+    "number": 4,
+    "question": "The reckless driver was admonished to be ______.",
+    "options": { "A": "cautious", "B": "responsible", "C": "reliable", "D": "considerate" },
+    "answer": "A",
+    "explanation": "Opposite of reckless is cautious."
+  },
+  {
+    "number": 5,
+    "question": "The old man rebuked the thug and his children ______ him for doing so.",
+    "options": { "A": "commended", "B": "embraced", "C": "thanked", "D": "supported" },
+    "answer": "A",
+    "explanation": "Opposite of rebuke (scold) is commend (praise)."
+  },
+  {
+    "number": 6,
+    "question": "All drivers were enjoined to obtain genuine and ______ licences.",
+    "options": { "A": "artificial", "B": "fraudulent", "C": "fake", "D": "substandard" },
+    "answer": "C",
+    "explanation": "Opposite of genuine is fake."
+  },
+  {
+    "number": 7,
+    "question": "There was agitation for the ______ law on libel to be re-enacted.",
+    "options": { "A": "enforced", "B": "repealed", "C": "rejected", "D": "cancelled" },
+    "answer": "B",
+    "explanation": "A repealed law is the opposite of an enacted/active law."
+  },
+  {
+    "number": 8,
+    "question": "The two political parties live today in ______ after four years of hostility.",
+    "options": { "A": "happiness", "B": "amity", "C": "agreement", "D": "freedom" },
+    "answer": "B",
+    "explanation": "Opposite of hostility is amity (friendship/peace)."
+  },
+  {
+    "number": 9,
+    "question": "The champions were elated after the tournament while their opponents looked ______.",
+    "options": { "A": "baffled", "B": "dejected", "C": "pitiful", "D": "frightened" },
+    "answer": "B",
+    "explanation": "Opposite of elated (very happy) is dejected (downcast)."
+  },
+  {
+    "number": 10,
+    "question": "That engineer was said to have used inferior rather than ______ materials in the collapsed building.",
+    "options": { "A": "excellent", "B": "recommended", "C": "quality", "D": "exceptional" },
+    "answer": "A",
+    "explanation": "Opposite of inferior is excellent."
+  },
+  {
+    "number": 11,
+    "question": "I could not read what he wrote because his handwriting was ______.",
+    "options": { "A": "tiny", "B": "eligible", "C": "untidy", "D": "illegible" },
+    "answer": "D",
+    "explanation": "Illegible = cannot be read."
+  },
+  {
+    "number": 12,
+    "question": "When all the items on the agenda had been discussed, the meeting was ______.",
+    "options": { "A": "dismissed", "B": "postponed", "C": "adjourned", "D": "dissolved" },
+    "answer": "C",
+    "explanation": "A meeting is formally adjourned (temporarily closed)."
+  },
+  {
+    "number": 13,
+    "question": "Occasionally, universities award ______ degrees to outstanding personalities.",
+    "options": { "A": "ceremonial", "B": "honorary", "C": "temporary", "D": "respectable" },
+    "answer": "B",
+    "explanation": "Universities confer honorary degrees."
+  },
+  {
+    "number": 14,
+    "question": "His thoughtlessness is simply beyond ______.",
+    "options": { "A": "idea", "B": "assurance", "C": "belief", "D": "fate" },
+    "answer": "C",
+    "explanation": "Fixed expression: beyond belief."
+  },
+  {
+    "number": 15,
+    "question": "Many doctors have ___ to western countries for better opportunities.",
+    "options": { "A": "migrated", "B": "travelled", "C": "immigrated", "D": "participant" },
+    "answer": "A",
+    "explanation": "Migrate = move to another country."
+  },
+  {
+    "number": 16,
+    "question": "The younger brother insisted that he should be a ______ to the account.",
+    "options": { "A": "partner", "B": "signatory", "C": "guarantor", "D": "participant" },
+    "answer": "B",
+    "explanation": "A signatory has authority to sign on an account."
+  },
+  {
+    "number": 17,
+    "question": "The military was able to ______ the plan to overthrow the government.",
+    "options": { "A": "fight", "B": "disrupt", "C": "thwart", "D": "disturb" },
+    "answer": "C",
+    "explanation": "Thwart = prevent from succeeding."
+  },
+  {
+    "number": 18,
+    "question": "She gave her poem to her teacher to ______ for the school magazine.",
+    "options": { "A": "read", "B": "edit", "C": "correct", "D": "label" },
+    "answer": "B",
+    "explanation": "Editors edit before publication."
+  },
+  {
+    "number": 19,
+    "question": "Freedom of movement is a ______ right of every citizen.",
+    "options": { "A": "negotiated", "B": "fundamental", "C": "privileged", "D": "foremost" },
+    "answer": "B",
+    "explanation": "It is a fundamental right."
+  },
+  {
+    "number": 20,
+    "question": "The governor granted the political prisoners ______.",
+    "options": { "A": "asylum", "B": "acquittal", "C": "amnesty", "D": "bail" },
+    "answer": "C",
+    "explanation": "Amnesty = official pardon for political offences."
+  },
+  {
+    "number": 21,
+    "question": "“The recruits are under his tutelage.” This means that he ______.",
+    "options": { "A": "assigns work to them", "B": "trains them", "C": "disciplines them at work", "D": "protects them" },
+    "answer": "B",
+    "explanation": "Tutelage = instruction/training."
+  },
+  {
+    "number": 22,
+    "question": "He listened attentively to her cock-and-bull story.",
+    "options": { "A": "a terrifying story", "B": "an interesting story", "C": "an incredible story", "D": "a lot of folktales" },
+    "answer": "C",
+    "explanation": "Cock-and-bull story = unbelievable tale."
+  },
+  {
+    "number": 23,
+    "question": "He has left the country for this good time.",
+    "options": { "A": "will never come back", "B": "left for better conditions", "C": "became an adventurer", "D": "will improve his credentials" },
+    "answer": "B",
+    "explanation": "Means leaving to seek better opportunities."
+  },
+  {
+    "number": 24,
+    "question": "The bus driver smelt a rat when an unregistered vehicle trailed him.",
+    "options": { "A": "increased his speed", "B": "became nervous", "C": "became suspicious", "D": "alerted the passengers" },
+    "answer": "C",
+    "explanation": "Smell a rat = suspect something."
+  },
+  {
+    "number": 25,
+    "question": "The newly employed workers were remunerated handsomely.",
+    "options": { "A": "both old and new workers were paid", "B": "only newly employed workers were paid", "C": "the salaries of the new workers were attractive", "D": "the salaries of the new workers were paid promptly" },
+    "answer": "C",
+    "explanation": "Handsommely remunerated = paid very well."
+  },
+  {
+    "number": 26,
+    "question": "The chairman has come under fire over this project.",
+    "options": { "A": "severely criticised", "B": "highly praised", "C": "given the go-ahead", "D": "charged to court" },
+    "answer": "A",
+    "explanation": "Come under fire = be harshly criticised."
+  },
+  {
+    "number": 27,
+    "question": "The ugly incidents of the Civil War are water under the bridge.",
+    "options": { "A": "continue to haunt us", "B": "have been experienced again", "C": "have been forgotten", "D": "cannot be wished away" },
+    "answer": "C",
+    "explanation": "Water under the bridge = past and forgotten."
+  },
+  {
+    "number": 28,
+    "question": "My heart was in my mouth as I tried to open the envelope.",
+    "options": { "A": "very happy", "B": "quite eager", "C": "deeply disappointed", "D": "extremely afraid" },
+    "answer": "D",
+    "explanation": "Heart in mouth = great fear/anxiety."
+  },
+  {
+    "number": 29,
+    "question": "Throughout the long argument, the minister maintained his ground.",
+    "options": { "A": "accepted his error", "B": "refused to change his stand", "C": "said different things", "D": "did not consider every view" },
+    "answer": "B",
+    "explanation": "Maintain one’s ground = refuse to yield."
+  },
+  {
+    "number": 30,
+    "question": "John may be sincere, but I suspect that he has an axe to grind.",
+    "options": { "A": "selfish motive", "B": "different opinion", "C": "matter to attend to", "D": "solution to the problem" },
+    "answer": "A",
+    "explanation": "Have an axe to grind = personal motive."
+  },
+  {
+    "number": 31,
+    "question": "So much effluent has been poured into the stream that its water has become unsafe for drinking.",
+    "options": { "A": "sewage", "B": "disinfectant", "C": "oil", "D": "concoction" },
+    "answer": "A",
+    "explanation": "Effluent = liquid waste/sewage."
+  },
+  {
+    "number": 32,
+    "question": "The students became restive after the authorities increased their tuition fees.",
+    "options": { "A": "alarmed", "B": "hostile", "C": "noisy", "D": "agitated" },
+    "answer": "D",
+    "explanation": "Restive ≈ agitated/uneasy."
+  },
+  {
+    "number": 33,
+    "question": "Ali plays the guitar with great dexterity.",
+    "options": { "A": "wisdom", "B": "experience", "C": "pride", "D": "skill" },
+    "answer": "D",
+    "explanation": "Dexterity = skill/deftness."
+  },
+  {
+    "number": 34,
+    "question": "Obi’s behaviour is questionable.",
+    "options": { "A": "disputable", "B": "worrisome", "C": "dubious", "D": "refutable" },
+    "answer": "C",
+    "explanation": "Questionable (here) = dubious/suspicious."
+  },
+  {
+    "number": 35,
+    "question": "The electricity supply in this community is erratic.",
+    "options": { "A": "unpredictable", "B": "disorderly", "C": "low", "D": "temporary" },
+    "answer": "A",
+    "explanation": "Erratic = irregular/unpredictable."
+  },
+  {
+    "number": 36,
+    "question": "He became really disheartened when he heard the news.",
+    "options": { "A": "defamed", "B": "dishevelled", "C": "depressed", "D": "disturbed" },
+    "answer": "C",
+    "explanation": "Disheartened = discouraged/depressed."
+  },
+  {
+    "number": 37,
+    "question": "The office has taken stringent measures to protect its facilities.",
+    "options": { "A": "suitable", "B": "right", "C": "strict", "D": "complete" },
+    "answer": "C",
+    "explanation": "Stringent = strict/tough."
+  },
+  {
+    "number": 38,
+    "question": "Adaobi was appalled by the shabby appearance of the man.",
+    "options": { "A": "shocked", "B": "discouraged", "C": "annoyed", "D": "humiliated" },
+    "answer": "A",
+    "explanation": "Appalled = horrified/shocked."
+  },
+  {
+    "number": 39,
+    "question": "Henry likes to be involved in shady deals.",
+    "options": { "A": "unknown", "B": "undisclosed", "C": "dishonest", "D": "doubtful" },
+    "answer": "C",
+    "explanation": "Shady deals = dishonest transactions."
+  },
+  {
+    "number": 40,
+    "question": "A good student should be inquisitive.",
+    "options": { "A": "hardworking", "B": "busy", "C": "curious", "D": "studious" },
+    "answer": "C",
+    "explanation": "Inquisitive = curious/eager to know."
+  },
+  {
+    "number": 41,
+    "question": "Life in the city is ______ expensive for most people.",
+    "options": { "A": "too much", "B": "much", "C": "very much", "D": "much too" },
+    "answer": "D",
+    "explanation": "Much too expensive = excessively expensive."
+  },
+  {
+    "number": 42,
+    "question": "My father made me ______ at home.",
+    "options": { "A": "stay", "B": "stayed", "C": "to be staying", "D": "to stay" },
+    "answer": "A",
+    "explanation": "Make + object + base verb: made me stay."
+  },
+  {
+    "number": 43,
+    "question": "The long-awaited match was called ______ at the last moment.",
+    "options": { "A": "off", "B": "out", "C": "down", "D": "away" },
+    "answer": "A",
+    "explanation": "Call off = cancel."
+  },
+  {
+    "number": 44,
+    "question": "Get to work! Don’t sit ______ doing nothing.",
+    "options": { "A": "about", "B": "up", "C": "on", "D": "by" },
+    "answer": "A",
+    "explanation": "Sit about doing nothing = idle."
+  },
+  {
+    "number": 45,
+    "question": "We promised to tell the truth, ______?",
+    "options": { "A": "isn’t it", "B": "didn’t we", "C": "shouldn’t we", "D": "wasn’t it" },
+    "answer": "B",
+    "explanation": "Tag for “We promised” is didn’t we?"
+  },
+  {
+    "number": 46,
+    "question": "No sooner had we set off ______ it started to rain.",
+    "options": { "A": "that", "B": "when", "C": "than", "D": "as" },
+    "answer": "C",
+    "explanation": "Idiom: No sooner … than."
+  },
+  {
+    "number": 47,
+    "question": "I cannot put up ______ his saucy behaviour.",
+    "options": { "A": "on", "B": "with", "C": "from", "D": "by" },
+    "answer": "B",
+    "explanation": "Put up with = tolerate."
+  },
+  {
+    "number": 48,
+    "question": "Several ______ attended the two-day economic summit.",
+    "options": { "A": "head of state", "B": "heads of states", "C": "heads of state", "D": "head of states" },
+    "answer": "C",
+    "explanation": "Correct plural: heads of state."
+  },
+  {
+    "number": 49,
+    "question": "I won't go to the cinema with you; I ______ the movie.",
+    "options": { "A": "seeing", "B": "have seen", "C": "seen", "D": "had seen" },
+    "answer": "B",
+    "explanation": "Present perfect fits: have seen."
+  },
+  {
+    "number": 50,
+    "question": "The committee has submitted its report ______ the students’ riot.",
+    "options": { "A": "on", "B": "for", "C": "about", "D": "at" },
+    "answer": "A",
+    "explanation": "Report on something."
+  },
+  {
+    "number": 51,
+    "question": "It's been a rough life so far, ______?",
+    "options": { "A": "hasn’t it", "B": "hadn’t it", "C": "isn’t it", "D": "wasn’t it" },
+    "answer": "A",
+    "explanation": "Present perfect tag: hasn’t it?"
+  },
+  {
+    "number": 52,
+    "question": "If I had known, I ______ not have come.",
+    "options": { "A": "should", "B": "ought", "C": "would", "D": "may" },
+    "answer": "C",
+    "explanation": "Type 3 conditional: would not have come."
+  },
+  {
+    "number": 53,
+    "question": "She had to work from ______.",
+    "options": { "A": "morning till the evening", "B": "the morning till evening", "C": "the morning till the evening", "D": "morning till evening" },
+    "answer": "D",
+    "explanation": "Natural phrasing: from morning till evening."
+  },
+  {
+    "number": 54,
+    "question": "He did it, but not ______ the way I had expected.",
+    "options": { "A": "as", "B": "quite", "C": "hardly", "D": "so" },
+    "answer": "A",
+    "explanation": "Not as … as (comparison)."
+  },
+  {
+    "number": 55,
+    "question": "After stalking its prey for a while, the lion ______ for the kill.",
+    "options": { "A": "closed in", "B": "closed up", "C": "closed on", "D": "closed down" },
+    "answer": "A",
+    "explanation": "Close in (on) = approach/envelop."
+  },
+  {
+    "number": 56,
+    "question": "Mary and Jane are always quarrelling with ______.",
+    "options": { "A": "each other", "B": "themselves", "C": "another", "D": "either" },
+    "answer": "A",
+    "explanation": "Two people → each other."
+  },
+  {
+    "number": 57,
+    "question": "They have been informed of his departure, ______?",
+    "options": { "A": "haven’t they", "B": "hadn’t they", "C": "wasn’t it", "D": "isn’t it" },
+    "answer": "A",
+    "explanation": "Present perfect tag: haven’t they?"
+  },
+  {
+    "number": 58,
+    "question": "Although some students may be innocent, ______ are guilty of this offence.",
+    "options": { "A": "much", "B": "great deal", "C": "most", "D": "a good deal" },
+    "answer": "C",
+    "explanation": "For people: most."
+  },
+  {
+    "number": 59,
+    "question": "She prefers singing ______ dancing.",
+    "options": { "A": "besides", "B": "aside", "C": "than", "D": "to" },
+    "answer": "D",
+    "explanation": "Prefer X to Y."
+  },
+  {
+    "number": 60,
+    "question": "Is that the lady ______ you planned to visit?",
+    "options": { "A": "which", "B": "who", "C": "whose", "D": "whom" },
+    "answer": "D",
+    "explanation": "Object of visit → whom."
+  },
+  {
+    "number": 61,
+    "question": "The children ______ in the pool after school.",
+    "options": { "A": "swam", "B": "swum", "C": "swimming", "D": "swim" },
+    "answer": "A",
+    "explanation": "Past tense of swim = swam."
+  },
+  {
+    "number": 62,
+    "question": "In spite of all their shortcomings, we cannot ______ admire them.",
+    "options": { "A": "only", "B": "but", "C": "also", "D": "still" },
+    "answer": "B",
+    "explanation": "Idiom: cannot but admire."
+  },
+  {
+    "number": 63,
+    "question": "The African extended family system gives ______ members.",
+    "options": { "A": "his", "B": "her", "C": "its", "D": "their" },
+    "answer": "C",
+    "explanation": "System = singular, non-human → its."
+  },
+  {
+    "number": 64,
+    "question": "We all look forward to meeting the ______.",
+    "options": { "A": "beautiful, young, Nigerian musician", "B": "young, Nigerian, beautiful musician", "C": "Nigerian, young, beautiful musician", "D": "Nigerian, beautiful, young musician" },
+    "answer": "A",
+    "explanation": "Adjective order: opinion → age → nationality."
+  },
+  {
+    "number": 65,
+    "question": "One of my ______ is a lecturer in the university.",
+    "options": { "A": "sister", "B": "sister's", "C": "sisters", "D": "sisters'" },
+    "answer": "C",
+    "explanation": "One of my sisters (from the group)."
+  },
+  {
+    "number": 66,
+    "question": "Regina pleaded with her son to ______ the habit of smoking.",
+    "options": { "A": "come out", "B": "come over", "C": "come off", "D": "come from" },
+    "answer": "C",
+    "explanation": "Come off a habit = stop it."
+  },
+  {
+    "number": 67,
+    "question": "Their proposal looks ______ than ours.",
+    "options": { "A": "more workable a little bit", "B": "a little bit more workable", "C": "more a little bit workable", "D": "workable a little bit more" },
+    "answer": "B",
+    "explanation": "Order: a little bit more + adjective."
+  },
+  {
+    "number": 68,
+    "question": "You will be none ______ for it if you take the examinations in November.",
+    "options": { "A": "the worst", "B": "worst", "C": "worse", "D": "the worse" },
+    "answer": "C",
+    "explanation": "Idiom: none the worse for it."
+  },
+  {
+    "number": 69,
+    "question": "Choose the word with the same vowel sound as the underlined: dark.",
+    "options": { "A": "stern", "B": "firm", "C": "sharp", "D": "ward" },
+    "answer": "C",
+    "explanation": "Dark and sharp share /aː/."
+  },
+  {
+    "number": 70,
+    "question": "Choose the word with the same vowel sound as the underlined: tough.",
+    "options": { "A": "cough", "B": "born", "C": "boat", "D": "done" },
+    "answer": "D",
+    "explanation": "Tough and done share /ʌ/."
+  },
+  {
+    "number": 71,
+    "question": "Money serves as a ______ of exchange in the modern world.",
+    "options": { "A": "value", "B": "medium", "C": "type", "D": "form" },
+    "answer": "B",
+    "explanation": "Fixed term: medium of exchange."
+  },
+  {
+    "number": 72,
+    "question": "This is perhaps the most important ______ of money.",
+    "options": { "A": "aspect", "B": "duty", "C": "function", "D": "feature" },
+    "answer": "C",
+    "explanation": "Economics: functions of money."
+  },
+  {
+    "number": 73,
+    "question": "People who have money can use it to buy goods and ______.",
+    "options": { "A": "handiwork", "B": "services", "C": "skill", "D": "businesses" },
+    "answer": "B",
+    "explanation": "Set phrase: goods and services."
+  },
+  {
+    "number": 74,
+    "question": "Without it, trade will be carried out on the basis of ______.",
+    "options": { "A": "barter", "B": "dealings", "C": "negotiation", "D": "exchange" },
+    "answer": "A",
+    "explanation": "Barter = exchange without money."
+  },
+  {
+    "number": 75,
+    "question": "People will have to match their ______ with those of other people.",
+    "options": { "A": "needs", "B": "intentions", "C": "wishes", "D": "desires" },
+    "answer": "A",
+    "explanation": "Barter requires a double coincidence of needs."
+  },
+  {
+    "number": 76,
+    "question": "If a hunter wants to trade his ______ for yam,",
+    "options": { "A": "kill", "B": "animal", "C": "livestock", "D": "prey" },
+    "answer": "A",
+    "explanation": "His kill = what he has hunted."
+  },
+  {
+    "number": 77,
+    "question": "He must find a ______ who needs what he is trading.",
+    "options": { "A": "grower", "B": "labourer", "C": "farmer", "D": "customer" },
+    "answer": "D",
+    "explanation": "Customer = one who needs/buys the item."
+  },
+  {
+    "number": 78,
+    "question": "Another difficulty is determining the ______ of each item needed in the exchange.",
+    "options": { "A": "portion", "B": "value", "C": "quantity", "D": "amount" },
+    "answer": "B",
+    "explanation": "Valuation is the key problem in barter."
+  },
+  {
+    "number": 79,
+    "question": "International trade boosts the ______ of a nation.",
+    "options": { "A": "economy", "B": "savings", "C": "finances", "D": "transaction" },
+    "answer": "A",
+    "explanation": "Trade strengthens a nation’s economy."
+  },
+  {
+    "number": 80,
+    "question": "The ______ frequently used in international trade is the US Dollar.",
+    "options": { "A": "cash", "B": "money", "C": "currency", "D": "notes" },
+    "answer": "C",
+    "explanation": "Proper term: currency (e.g., US Dollar)."
+  }
+]
